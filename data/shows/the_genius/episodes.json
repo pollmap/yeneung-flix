@@ -1,0 +1,4813 @@
+[
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e01",
+    "global_number": 1,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 1,
+    "air_date": "2013-04-26",
+    "title_ko": "1·2·3 게임 · 데스매치 연승게임",
+    "title_en": "The Genius S1 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-01",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 1화. 메인매치 '1·2·3 게임', 데스매치 '연승게임'. 13인의 첫 만남과 숫자 카드 심리전으로 포문을 연 시즌 1 개막전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "tg-s01-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/pXpqowgLN_k/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/pXpqowgLN_k/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 1·2·3 게임 & 데스매치 연승게임",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "pXpqowgLN_k",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스1] 연승 게임 01 | 김민서 VS 이준석 둘 중 하나는 탈락하는 데스매치! 모든 건 홍진호의 손에 달렸다",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 687,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/pXpqowgLN_k/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/pXpqowgLN_k/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e02",
+    "global_number": 2,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 2,
+    "air_date": "2013-05-03",
+    "title_ko": "대선 게임 · 데스매치 연승게임",
+    "title_en": "The Genius S1 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-01",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 2화. 메인매치 '대선 게임', 데스매치 '연승게임'. 후보 3인의 공약과 지지율 거래, 배신이 얽힌 정치 시뮬레이션 메인 매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e01",
+      "next_episode_id": "tg-s01-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 대선 게임 & 데스매치 연승게임",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "v9qoKeuh9G4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(65분) 🔥역시 머리싸움 최강자🔥 천재 홍진호의 데스매치 플레이 모음zip | 더지니어스게임의법칙",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 3864,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.82,
+          "match_reason": "official_genius_s1_season_compilation",
+          "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e03",
+    "global_number": 3,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 3,
+    "air_date": "2013-05-10",
+    "title_ko": "풍요와 기근 · 데스매치 가위바위보",
+    "title_en": "The Genius S1 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-01",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 3화. 메인매치 '풍요와 기근', 데스매치 '가위바위보'. 빵과 물의 분배 속에 탐욕과 신뢰가 충돌하는 자원 분배 심리전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e02",
+      "next_episode_id": "tg-s01-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ceEK_8wzsrc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ceEK_8wzsrc/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 풍요와 기근 & 데스매치 가위바위보",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ceEK_8wzsrc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "김구라가 아무리 이간질을 해도 이길 수 없는 게임 〈풍요와 기근〉 #더지니어스게임의법칙",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1191,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/ceEK_8wzsrc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ceEK_8wzsrc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e04",
+    "global_number": 4,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 4,
+    "air_date": "2013-05-17",
+    "title_ko": "좀비 게임 · 데스매치 전략 윷놀이",
+    "title_en": "The Genius S1 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-02",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 4화. 메인매치 '좀비 게임', 데스매치 '전략 윷놀이'. 인간과 숙주 좀비 간의 숨 막히는 감염 추리와 이상민의 촉이 빛난 명회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e03",
+      "next_episode_id": "tg-s01-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/HnAxqyMeMkI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HnAxqyMeMkI/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 좀비 게임 & 데스매치 전략 윷놀이",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "HnAxqyMeMkI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스1] 전략 윷놀이 01 | 모두가 놀란 김성규의 대스매치 대결 상대😱 판쓸이 선보이는 극강의 차심플ㄷㄷ",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 689,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/HnAxqyMeMkI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HnAxqyMeMkI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e05",
+    "global_number": 5,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 5,
+    "air_date": "2013-05-24",
+    "title_ko": "사기 경마 · 데스매치 전략 윷놀이",
+    "title_en": "The Genius S1 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-02",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 5화. 메인매치 '사기 경마', 데스매치 '전략 윷놀이'. 단서 거래를 통해 우승 말을 맞히는 추리와 성규의 활약이 돋보인 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e04",
+      "next_episode_id": "tg-s01-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/lsn1hgpN_sg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/lsn1hgpN_sg/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 사기 경마 & 데스매치 전략 윷놀이",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "lsn1hgpN_sg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "절대 큐브의 어마어마한 위력! 은밀한 거래와 뛰어난 전략으로 단독 우승까지 가져간 갓성규✨ㅣ#더지니어스게임의법칙",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1962,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/lsn1hgpN_sg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/lsn1hgpN_sg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e06",
+    "global_number": 6,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 6,
+    "air_date": "2013-05-31",
+    "title_ko": "도둑 잡기 · 데스매치 베팅 가위바위보",
+    "title_en": "The Genius S1 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-02",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 6화. 메인매치 '도둑 잡기', 데스매치 '베팅 가위바위보'. 팀 간 밀실 협상과 배신이 난무하며 연합 구도가 재편되는 치열한 중반전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e05",
+      "next_episode_id": "tg-s01-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 도둑 잡기 & 데스매치 베팅 가위바위보",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "v9qoKeuh9G4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(65분) 🔥역시 머리싸움 최강자🔥 천재 홍진호의 데스매치 플레이 모음zip | 더지니어스게임의법칙",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 3864,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.82,
+          "match_reason": "official_genius_s1_season_compilation",
+          "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e07",
+    "global_number": 7,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 7,
+    "air_date": "2013-06-07",
+    "title_ko": "오픈, 패스 · 데스매치 인디언 포커",
+    "title_en": "The Genius S1 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-03",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 7화. 메인매치 '오픈, 패스', 데스매치 '인디언 포커'. 홍진호가 모두의 예상을 깨고 1인 우승을 거둔 레전드 '콩픈패스' 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e06",
+      "next_episode_id": "tg-s01-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZiRCwH0HGQM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZiRCwH0HGQM/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "poker_psychology"
+    ],
+    "signature_moment_ko": "메인매치 오픈, 패스 & 데스매치 인디언 포커",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZiRCwH0HGQM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스1] 오픈, 패스 05 | 볼 때마다 소름 돋는 홍진호의 오픈, 패스! 솔직히 콩픈패스는 레전드라 주기적으로 봐줘야 됨 | 티비냥 | CJ ENM 130607 방송",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 655,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZiRCwH0HGQM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZiRCwH0HGQM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e08",
+    "global_number": 8,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 8,
+    "air_date": "2013-06-14",
+    "title_ko": "콩의 딜레마 · 데스매치 이미지 게임",
+    "title_en": "The Genius S1 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-03",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 8화. 메인매치 '콩의 딜레마', 데스매치 '이미지 게임'. 다수의 연합에 맞서 홍진호가 규칙의 맹점을 파고든 '콩대콩' 전설의 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e07",
+      "next_episode_id": "tg-s01-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/01CJKOGc-cE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/01CJKOGc-cE/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 콩의 딜레마 & 데스매치 이미지 게임",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "01CJKOGc-cE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "다수를 가뿐히 이겨버리는 콩진호의 천재적 모먼트🥇 #더지니어스게임의법칙",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 901,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/01CJKOGc-cE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/01CJKOGc-cE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e09",
+    "global_number": 9,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 9,
+    "air_date": "2013-06-21",
+    "title_ko": "수식 경매 · 데스매치 결! 합!",
+    "title_en": "The Genius S1 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-03",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 9화. 메인매치 '수식 경매', 데스매치 '결! 합!'. 성규의 '나누기 10' 승부수와 최정문·김경란의 치열한 데스매치가 펼쳐집니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e08",
+      "next_episode_id": "tg-s01-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/qj22n7dSnWE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/qj22n7dSnWE/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "auction_economics"
+    ],
+    "signature_moment_ko": "메인매치 수식 경매 & 데스매치 결! 합!",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "qj22n7dSnWE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#지니어시스] 성규 컴백기념💛 \"나누기 10을 누가 사~ 제가 사겠습니다.\" 더 지니어스 올타임 레전드 갓성규 수식 경매편🃏│#더지니어스 #디글 | CJ ENM 130621",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 625,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/qj22n7dSnWE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/qj22n7dSnWE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e10",
+    "global_number": 10,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 10,
+    "air_date": "2013-06-28",
+    "title_ko": "협동 홀덤 · 데스매치 인디언 포커",
+    "title_en": "The Genius S1 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-04",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 10화. 메인매치 '협동 홀덤', 데스매치 '인디언 포커'. 게스트와 한 팀을 이뤄 펼치는 포커 심리전과 가넷 쟁탈전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e09",
+      "next_episode_id": "tg-s01-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/c6Q73gdYo6I/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/c6Q73gdYo6I/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "poker_psychology",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 협동 홀덤 & 데스매치 인디언 포커",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "c6Q73gdYo6I",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "죽자고 덤비는 김구라 암기로 이긴 홍진호🔥 고도의 심리전 오가는 '인디언 포커' | 더지니어스게임의법칙",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 988,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/c6Q73gdYo6I/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/c6Q73gdYo6I/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e11",
+    "global_number": 11,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 11,
+    "air_date": "2013-07-05",
+    "title_ko": "5:5 게임 · 데스매치 같은 그림 찾기",
+    "title_en": "The Genius S1 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-04",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 11화. 메인매치 '5:5 게임', 데스매치 '같은 그림 찾기'. 결승 진출자 2인을 가리는 준결승전과 극한의 기억력·심리전 데스매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e10",
+      "next_episode_id": "tg-s01-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 5:5 게임 & 데스매치 같은 그림 찾기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "d4oVPI76nsc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스1] 같은 그림 찾기 01 | 오직 기억력으로만 승부하는 준결승전 데스매치🧩",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 621,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s01-e12",
+    "global_number": 12,
+    "era_id": "tg-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (게임의 법칙)",
+    "episode_number": 12,
+    "air_date": "2013-07-12",
+    "title_ko": "결승전 — 인디언 포커·결! 합!·같은 숫자 찾기",
+    "title_en": "The Genius S1 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s01-04",
+    "synopsis_ko": "《더 지니어스》 시즌 1 (게임의 법칙) 12화. 메인매치 '결승전 — 인디언 포커·결! 합!·같은 숫자 찾기', 데스매치 '최종 결승전'. 홍진호와 김경란이 탈락자들의 아이템 지원을 안고 맞붙는 시즌 1 그랜드 파이널입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "홍진호",
+      "김경란",
+      "이상민",
+      "성규",
+      "박은지",
+      "김구라",
+      "이준석",
+      "최정문",
+      "김풍",
+      "차유람",
+      "최창엽",
+      "김민서",
+      "차민수"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "grand_finale",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "grand_final"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e11",
+      "next_episode_id": "tg-s02-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sKU8ABkxWXs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sKU8ABkxWXs/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "grand_final"
+    ],
+    "signature_moment_ko": "메인매치 결승전 — 인디언 포커·결! 합!·같은 숫자 찾기 & 데스매치 최종 결승전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sKU8ABkxWXs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스1] 결승전 07 | 승부는 한방이다💥 합을 못 찾아도 이길 수 있는 홍진호만의 필승 전략! 괜히 콩이 아님ㄷㄷ",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 656,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/sKU8ABkxWXs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sKU8ABkxWXs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e01",
+    "global_number": 13,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 1,
+    "air_date": "2013-12-07",
+    "title_ko": "먹이사슬 · 데스매치 콰트로",
+    "title_en": "The Genius S2 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-01",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 1화. 메인매치 '먹이사슬', 데스매치 '콰트로'. 초식·육식 동물의 생존 먹이사슬과 은밀한 동맹이 폭발한 시즌 2 개막전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s01-e12",
+      "next_episode_id": "tg-s02-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/dWneZqgEbuw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/dWneZqgEbuw/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 먹이사슬 & 데스매치 콰트로",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "dWneZqgEbuw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "숨 막히는 싸움! 탈락을 두고 벌이는 데스매치 | 더 지니어스: 룰 브레이커 EP.1",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1057,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/dWneZqgEbuw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/dWneZqgEbuw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e02",
+    "global_number": 14,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 2,
+    "air_date": "2013-12-14",
+    "title_ko": "자리 바꾸기 · 데스매치 해달별",
+    "title_en": "The Genius S2 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-01",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 2화. 메인매치 '자리 바꾸기', 데스매치 '해달별'. 번호석 점령과 비밀 협상이 얽힌 이동 전략 매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e01",
+      "next_episode_id": "tg-s02-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/9DXMh6dNGuk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/9DXMh6dNGuk/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 자리 바꾸기 & 데스매치 해달별",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "9DXMh6dNGuk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "메인 매치 시작! 이상민 촉 발동! 진짜 11은 과연 누구? | 더 지니어스: 룰 브레이커  EP.2",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 639,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/9DXMh6dNGuk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/9DXMh6dNGuk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e03",
+    "global_number": 15,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 3,
+    "air_date": "2013-12-21",
+    "title_ko": "왕 게임 · 데스매치 결! 합!",
+    "title_en": "The Genius S2 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-01",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 3화. 메인매치 '왕 게임', 데스매치 '결! 합!'. 왕과 반란군의 정체를 숨긴 채 권력 다툼을 벌이는 고전 심리전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e02",
+      "next_episode_id": "tg-s02-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ioSb--R5nFk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ioSb--R5nFk/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 왕 게임 & 데스매치 결! 합!",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ioSb--R5nFk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "너 이거 잘라버린다🔥 배신 한번 했다가 살기 넘실대는 왕 게임👑 | 더지니어스룰브레이커",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1155,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/ioSb--R5nFk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ioSb--R5nFk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e04",
+    "global_number": 16,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 4,
+    "air_date": "2013-12-28",
+    "title_ko": "암전 게임 · 데스매치 해달별",
+    "title_en": "The Genius S2 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-02",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 4화. 메인매치 '암전 게임', 데스매치 '해달별'. 완전 암흑 속 촉각과 기억만으로 팀 승리를 이끄는 극한 감각 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e03",
+      "next_episode_id": "tg-s02-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/qnVtG7Kix6k/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/qnVtG7Kix6k/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 암전 게임 & 데스매치 해달별",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "qnVtG7Kix6k",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "긴장감이 오가는 데스매치, 은지원의 역전! | 더 지니어스: 룰 브레이커  EP.4",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 697,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/qnVtG7Kix6k/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/qnVtG7Kix6k/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e05",
+    "global_number": 17,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 5,
+    "air_date": "2014-01-04",
+    "title_ko": "7계명 · 데스매치 레이저 장기",
+    "title_en": "The Genius S2 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-02",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 5화. 메인매치 '7계명', 데스매치 '레이저 장기'. 각자 다른 비밀 규칙이 숨겨진 계명 보드를 추리해 우승하는 게임입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e04",
+      "next_episode_id": "tg-s02-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/G8jh6e-75YE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/G8jh6e-75YE/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 7계명 & 데스매치 레이저 장기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "G8jh6e-75YE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "메인매치 7계명 시작! 서로의 개인법안을 공유하는 플레이어들 | 더 지니어스: 룰 브레이커  EP.5",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 722,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/G8jh6e-75YE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/G8jh6e-75YE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e06",
+    "global_number": 18,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 6,
+    "air_date": "2014-01-11",
+    "title_ko": "독점 게임 · 데스매치 절대평가",
+    "title_en": "The Genius S2 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-02",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 6화. 메인매치 '독점 게임', 데스매치 '절대평가'. 신분증 은닉과 연합 파괴로 논란과 파란을 일으킨 중반전 분수령입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e05",
+      "next_episode_id": "tg-s02-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/cOQbm9pMp4I/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/cOQbm9pMp4I/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 독점 게임 & 데스매치 절대평가",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "cOQbm9pMp4I",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "마지막까지 은지원을 믿은 이두희, 과연 그 결과는? | 더 지니어스: 룰 브레이커  EP.6",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 803,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/cOQbm9pMp4I/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/cOQbm9pMp4I/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e07",
+    "global_number": 19,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 7,
+    "air_date": "2014-01-18",
+    "title_ko": "신의 판결 · 데스매치 인디언 홀덤",
+    "title_en": "The Genius S2 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-03",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 7화. 메인매치 '신의 판결', 데스매치 '인디언 홀덤'. 전 시즌 우승자 홍진호와 임요환의 운명적 '임진록' 인디언 홀덤 데스매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e06",
+      "next_episode_id": "tg-s02-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/yVWnODZe9YU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/yVWnODZe9YU/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 신의 판결 & 데스매치 인디언 홀덤",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "yVWnODZe9YU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "홍진호가 2 나왔으면 말 다 했지😤 데스매치로 홍진호 찍은 은지원의 인디언 홀덤 올인🔥 | 더지니어스룰브레이커",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1219,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/yVWnODZe9YU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/yVWnODZe9YU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e08",
+    "global_number": 20,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 8,
+    "air_date": "2014-01-25",
+    "title_ko": "마이너스 경매 · 데스매치 같은 그림 찾기",
+    "title_en": "The Genius S2 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-03",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 8화. 메인매치 '마이너스 경매', 데스매치 '같은 그림 찾기'. 마이너스 숫자를 피하며 연속 숫자 세트를 완성하는 치밀한 경매 심리전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e07",
+      "next_episode_id": "tg-s02-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/wU-ojBMxjvc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/wU-ojBMxjvc/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "auction_economics"
+    ],
+    "signature_moment_ko": "메인매치 마이너스 경매 & 데스매치 같은 그림 찾기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "wU-ojBMxjvc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "상상하지 못한 전략! 과연 이번 데스매치 탈락자는? | 더 지니어스: 룰 브레이커  EP.8",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 960,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/wU-ojBMxjvc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wU-ojBMxjvc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e09",
+    "global_number": 21,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 9,
+    "air_date": "2014-02-01",
+    "title_ko": "정리해고 · 데스매치 흑과 백",
+    "title_en": "The Genius S2 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-03",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 9화. 메인매치 '정리해고', 데스매치 '흑과 백'. 회사원 직급과 해고 규칙을 이용해 생존을 도모하는 오피스형 심리 매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e08",
+      "next_episode_id": "tg-s02-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 정리해고 & 데스매치 흑과 백",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "q31_iU_HRVc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스2] (50분) 포커페이스 전략가 면모를 보여주는 임요환의 레전드 매치 모음🤡 임요환은 계획이 다 있구나~? | #편집자는",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3116,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e10",
+    "global_number": 22,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 10,
+    "air_date": "2014-02-08",
+    "title_ko": "빅딜 게임 · 데스매치 인디언 홀덤",
+    "title_en": "The Genius S2 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-04",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 10화. 메인매치 '빅딜 게임', 데스매치 '인디언 홀덤'. 게스트들과의 컬러 희소성 협상으로 우승을 겨루는 거래 게임입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e09",
+      "next_episode_id": "tg-s02-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/QXjhp4h67iQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/QXjhp4h67iQ/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 빅딜 게임 & 데스매치 인디언 홀덤",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "QXjhp4h67iQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "색깔 희소성으로 높은 흥정을 부르는 게스트들! 이거 힘드네.. | 더 지니어스: 룰 브레이커  EP.10",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 635,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/QXjhp4h67iQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/QXjhp4h67iQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e11",
+    "global_number": 23,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 11,
+    "air_date": "2014-02-15",
+    "title_ko": "엘리베이터 게임 · 데스매치 흑과 백",
+    "title_en": "The Genius S2 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-04",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 11화. 메인매치 '엘리베이터 게임', 데스매치 '흑과 백'. 최후의 결승 티켓을 건 준결승 엘리베이터 이동 전략 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e10",
+      "next_episode_id": "tg-s02-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 엘리베이터 게임 & 데스매치 흑과 백",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "nq1opNv5OTM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "마지막 데스매치! 결승전으로 올라갈 플레이어는? | 더 지니어스: 룰 브레이커  EP.11",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 819,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s02-e12",
+    "global_number": 24,
+    "era_id": "tg-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (룰 브레이커)",
+    "episode_number": 12,
+    "air_date": "2014-02-22",
+    "title_ko": "결승전 — 인디언 홀덤·진실 탐지기·콰트로",
+    "title_en": "The Genius S2 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s02-04",
+    "synopsis_ko": "《더 지니어스》 시즌 2 (룰 브레이커) 12화. 메인매치 '결승전 — 인디언 홀덤·진실 탐지기·콰트로', 데스매치 '최종 결승전'. 전략가 이상민과 황제 임요환의 치열한 시즌 2 최종 우승 결정전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "이상민",
+      "임요환",
+      "유정현",
+      "은지원",
+      "조유영",
+      "홍진호",
+      "노홍철",
+      "이두희",
+      "이은결",
+      "임윤선",
+      "김재경",
+      "남휘종",
+      "이다혜"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "grand_finale",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "grand_final",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e11",
+      "next_episode_id": "tg-s03-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/FvNklq48Er4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/FvNklq48Er4/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "grand_final",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 결승전 — 인디언 홀덤·진실 탐지기·콰트로 & 데스매치 최종 결승전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "FvNklq48Er4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "결승전 시작 전 모인 탈락자들, 그들을의 아이템은 누구에게? | 더 지니어스: 룰 브레이커  EP.12",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 610,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s2_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/FvNklq48Er4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/FvNklq48Er4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e01",
+    "global_number": 25,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 1,
+    "air_date": "2014-10-01",
+    "title_ko": "과일 가게 · 데스매치 흑과 백 II",
+    "title_en": "The Genius S3 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-01",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 1화. 메인매치 '과일 가게', 데스매치 '흑과 백 II'. 장동민의 등장과 김경훈의 첫 배신이 강렬한 인상을 남긴 시즌 3 첫 회입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s02-e12",
+      "next_episode_id": "tg-s03-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TJA6XqUtEt8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TJA6XqUtEt8/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 과일 가게 & 데스매치 흑과 백 II",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TJA6XqUtEt8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#TheGenius3] Fruit Store 02 | Genius is flustered by Kim Kyung-hoon's betrayal from the very fir...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1101,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/TJA6XqUtEt8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TJA6XqUtEt8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e02",
+    "global_number": 26,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 2,
+    "air_date": "2014-10-08",
+    "title_ko": "배심원 게임 · 데스매치 베팅! 가위바위보",
+    "title_en": "The Genius S3 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-01",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 2화. 메인매치 '배심원 게임', 데스매치 '베팅! 가위바위보'. 시민과 범죄자의 진영 추리가 빛나는 법정형 배심원 심리 매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e01",
+      "next_episode_id": "tg-s03-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 배심원 게임 & 데스매치 베팅! 가위바위보",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "l5A9Ew548Ic",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스블랙가넷] 승률이 무려 100%?! 데스매치 장인 장동민 모음.zip🏆 지능캐가 순발력까지 뛰어나면 이렇게 됩니다ㄷㄷ👍 | #인기급상승",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3294,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e03",
+    "global_number": 27,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 3,
+    "air_date": "2014-10-15",
+    "title_ko": "중간 달리기 · 데스매치 양면 포커",
+    "title_en": "The Genius S3 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-01",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 3화. 메인매치 '중간 달리기', 데스매치 '양면 포커'. 1등도 꼴찌도 아닌 중간 순위를 지켜야 사는 협동과 배신의 레이스입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e02",
+      "next_episode_id": "tg-s03-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "poker_psychology"
+    ],
+    "signature_moment_ko": "메인매치 중간 달리기 & 데스매치 양면 포커",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "oDVvrFNxySw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#지니어시스] 임요환의 설욕을 풀어주기 위해 출연한 김가연,  카이스트의 자존심 페퍼톤스 이장원의 중간 달리기 플레이!│#더지니어스 #디글",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 899,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e04",
+    "global_number": 28,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 4,
+    "air_date": "2014-10-22",
+    "title_ko": "검과 방패 · 데스매치 결! 합!",
+    "title_en": "The Genius S3 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-02",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 4화. 메인매치 '검과 방패', 데스매치 '결! 합!'. 리더의 정체를 숨기고 상대 리더를 저격하는 팀전 '장동민의 촉' 레전드 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e03",
+      "next_episode_id": "tg-s03-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/uK4yR4q_jTc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/uK4yR4q_jTc/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 검과 방패 & 데스매치 결! 합!",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "uK4yR4q_jTc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스3] 검과 방패 02 | 잘 봐, 이건 촉 싸움이다. 최연승을 압박한 촉동민과 게임을 끝낸 또 다른 누군가의 촉? | 레이다",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1196,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/uK4yR4q_jTc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/uK4yR4q_jTc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e05",
+    "global_number": 29,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 5,
+    "air_date": "2014-10-29",
+    "title_ko": "광부 게임 · 데스매치 십이장기",
+    "title_en": "The Genius S3 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-02",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 5화. 메인매치 '광부 게임', 데스매치 '십이장기'. 광석 무게의 미세한 차이를 간파한 갓동민과 오현민의 첫 십이장기 명승부입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e04",
+      "next_episode_id": "tg-s03-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/j7uxypPjgZk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/j7uxypPjgZk/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 광부 게임 & 데스매치 십이장기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "j7uxypPjgZk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "배신자 이종범을 십이장기로 탈락시킨 스무 살 오현민의 눈물💦 #더지니어스블랙가넷",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 950,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/j7uxypPjgZk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/j7uxypPjgZk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e06",
+    "global_number": 30,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 6,
+    "air_date": "2014-11-05",
+    "title_ko": "폭풍의 증권시장 · 데스매치 베팅! 흑과 백",
+    "title_en": "The Genius S3 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-02",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 6화. 메인매치 '폭풍의 증권시장', 데스매치 '베팅! 흑과 백'. 주가 변동 힌트를 조합해 막대한 수익을 올린 장오 연합 완성의 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e05",
+      "next_episode_id": "tg-s03-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/5CldgWd7tak/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5CldgWd7tak/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "auction_economics"
+    ],
+    "signature_moment_ko": "메인매치 폭풍의 증권시장 & 데스매치 베팅! 흑과 백",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "5CldgWd7tak",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스3] 폭풍의 증권시장 |  장오연합 레전드🔥 주가 타이밍을 제대로 이용한 오현민과 장동민의 갓벽한 전략 | 레이다",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1199,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/5CldgWd7tak/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5CldgWd7tak/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e07",
+    "global_number": 31,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 7,
+    "air_date": "2014-11-12",
+    "title_ko": "별자리 게임 · 데스매치 베팅! 가위바위보",
+    "title_en": "The Genius S3 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-03",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 7화. 메인매치 '별자리 게임', 데스매치 '베팅! 가위바위보'. 별자리 카드 교환과 연맹 간 견제가 치열했던 후반전 도입부입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e06",
+      "next_episode_id": "tg-s03-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/efB0a8k0Ucs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/efB0a8k0Ucs/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 별자리 게임 & 데스매치 베팅! 가위바위보",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "efB0a8k0Ucs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "그냥 우리 팀으로 오지 그랬어~ 하연주의 메소드 연기에 과연 최연승과 김유현은 넘어갈 것인가?🤔 | 더지니어스블랙가넷",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1187,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/efB0a8k0Ucs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/efB0a8k0Ucs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e08",
+    "global_number": 32,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 8,
+    "air_date": "2014-11-19",
+    "title_ko": "투자와 기부 · 데스매치 기억의 미로",
+    "title_en": "The Genius S3 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-03",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 8화. 메인매치 '투자와 기부', 데스매치 '기억의 미로'. 공공재 투자와 이기적 수전노·독지가 전략이 맞부딪힌 게임입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e07",
+      "next_episode_id": "tg-s03-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/OSgl27t6P1M/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OSgl27t6P1M/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 투자와 기부 & 데스매치 기억의 미로",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "OSgl27t6P1M",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스3] 투자와 기부 01 | 다수 연합에 단둘이 남겨진 최연승 X 김유현. 그 와중에 장동민의 작전은 꼴찌?! | 레이다",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1184,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/OSgl27t6P1M/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OSgl27t6P1M/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e09",
+    "global_number": 33,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 9,
+    "air_date": "2014-11-26",
+    "title_ko": "중간 달리기 II · 데스매치 모노레일",
+    "title_en": "The Genius S3 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-03",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 9화. 메인매치 '중간 달리기 II', 데스매치 '모노레일'. 역대급 계산과 릴레이 협상으로 펼쳐진 두 번째 중간 달리기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e08",
+      "next_episode_id": "tg-s03-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 중간 달리기 II & 데스매치 모노레일",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "l5A9Ew548Ic",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스블랙가넷] 승률이 무려 100%?! 데스매치 장인 장동민 모음.zip🏆 지능캐가 순발력까지 뛰어나면 이렇게 됩니다ㄷㄷ👍 | #인기급상승",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3294,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.82,
+          "match_reason": "official_genius_s3_season_compilation",
+          "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e10",
+    "global_number": 34,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 10,
+    "air_date": "2014-12-03",
+    "title_ko": "체인 옥션 · 데스매치 모노레일",
+    "title_en": "The Genius S3 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-04",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 10화. 메인매치 '체인 옥션', 데스매치 '모노레일'. 사칙연산 타일 경매로 1000만원 상금에 도전한 오현민의 수식 마스터피스입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e09",
+      "next_episode_id": "tg-s03-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/aApbpOGC90Q/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/aApbpOGC90Q/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "auction_economics"
+    ],
+    "signature_moment_ko": "메인매치 체인 옥션 & 데스매치 모노레일",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "aApbpOGC90Q",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "'나누기' 획득으로 빠르게 수식을 완성한 오현민! 적절한 경매와 협상을 통해 1000만 원의 상금을 차지할 지니어스는? | #더지니어스블랙가넷",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 2734,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/aApbpOGC90Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/aApbpOGC90Q/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e11",
+    "global_number": 35,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 11,
+    "air_date": "2014-12-10",
+    "title_ko": "의심 윷놀이 · 데스매치 베팅! 흑과 백",
+    "title_en": "The Genius S3 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-04",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 11화. 메인매치 '의심 윷놀이', 데스매치 '베팅! 흑과 백'. 게스트 김경훈의 트롤링과 오현민·장동민의 고뇌가 터진 준결승전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e10",
+      "next_episode_id": "tg-s03-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Osks7qqrdBA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Osks7qqrdBA/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 의심 윷놀이 & 데스매치 베팅! 흑과 백",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Osks7qqrdBA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#지니어시스] ※실제 상황※ 김경훈이 확신의 트롤이 될 수 있었던 의심 윷놀이편. 오현민 현실 표정이 찐 압권;;│#더지니어스 #디글 | CJ ENM 141210 방송",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 750,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Osks7qqrdBA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Osks7qqrdBA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s03-e12",
+    "global_number": 36,
+    "era_id": "tg-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (블랙 가넷)",
+    "episode_number": 12,
+    "air_date": "2014-12-17",
+    "title_ko": "결승전 — 십이장기·같은 숫자 찾기·베팅! 가위바위보",
+    "title_en": "The Genius S3 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s03-04",
+    "synopsis_ko": "《더 지니어스》 시즌 3 (블랙 가넷) 12화. 메인매치 '결승전 — 십이장기·같은 숫자 찾기·베팅! 가위바위보', 데스매치 '최종 결승전'. 장동민과 오현민이 3라운드 접전 끝에 명승부를 완성한 시즌 3 결승전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "오현민",
+      "최연승",
+      "하연주",
+      "김유현",
+      "신아영",
+      "이종범",
+      "김정훈",
+      "남휘종",
+      "강용석",
+      "유수진",
+      "권주리",
+      "김경훈"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "grand_finale",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "grand_final"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e11",
+      "next_episode_id": "tg-s04-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/yYOoj95IDOk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/yYOoj95IDOk/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "grand_final"
+    ],
+    "signature_moment_ko": "메인매치 결승전 — 십이장기·같은 숫자 찾기·베팅! 가위바위보 & 데스매치 최종 결승전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "yYOoj95IDOk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "게임판 통째로 외워서 오현민 멘탈 털어버린 장동민 | 결승 2R 같은숫자찾기 #더지니어스블랫가넷",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1158,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/yYOoj95IDOk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/yYOoj95IDOk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e01",
+    "global_number": 37,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 1,
+    "air_date": "2015-06-27",
+    "title_ko": "신분 교환 · 데스매치 흑과 백 II",
+    "title_en": "The Genius S4 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-01",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 1화. 메인매치 '신분 교환', 데스매치 '흑과 백 II'. 올스타 13인이 사형수·귀족 신분 카드를 맞바꾸며 시즌 4의 막을 엽니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s03-e12",
+      "next_episode_id": "tg-s04-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/1tz7RKcH3q0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1tz7RKcH3q0/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 신분 교환 & 데스매치 흑과 백 II",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "1tz7RKcH3q0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Identity Exchange 05 | \"I hate seeing multiple alliances.\" Lee Jun-seok's solo vic...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 673,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/1tz7RKcH3q0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1tz7RKcH3q0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e02",
+    "global_number": 38,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 2,
+    "air_date": "2015-07-04",
+    "title_ko": "호러 레이스 · 데스매치 전략 윷놀이",
+    "title_en": "The Genius S4 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-01",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 2화. 메인매치 '호러 레이스', 데스매치 '전략 윷놀이'. 몬스터 말 레이스와 연합 배신이 엇갈린 시즌 4 2회입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e01",
+      "next_episode_id": "tg-s04-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Tegu_QQRoxs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Tegu_QQRoxs/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 호러 레이스 & 데스매치 전략 윷놀이",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Tegu_QQRoxs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "반전은 계속된다!!! 더지니어스 숨막히는 호러 레이스 3탄 | #다시보는_더지니어스 | #Diggle",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 658,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Tegu_QQRoxs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Tegu_QQRoxs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e03",
+    "global_number": 39,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 3,
+    "air_date": "2015-07-11",
+    "title_ko": "오늘의 메뉴 · 데스매치 베팅! 가위바위보",
+    "title_en": "The Genius S4 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-01",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 3화. 메인매치 '오늘의 메뉴', 데스매치 '베팅! 가위바위보'. 메뉴 선택의 심리전과 김경훈·이상민의 베팅 가위바위보 명장면이 나온 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e02",
+      "next_episode_id": "tg-s04-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/8_rnU-rBMIY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/8_rnU-rBMIY/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 오늘의 메뉴 & 데스매치 베팅! 가위바위보",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "8_rnU-rBMIY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[더지니어스4] 오늘의 메뉴 07 | \"내가 절대 말하지 말라고 했는데 마지막까지..\" 역대급 트롤짓으로 이상민 탈락시킨 김경훈",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 668,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/8_rnU-rBMIY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/8_rnU-rBMIY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e04",
+    "global_number": 40,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 4,
+    "air_date": "2015-07-18",
+    "title_ko": "생선 가게 · 데스매치 같은 숫자 찾기",
+    "title_en": "The Genius S4 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-02",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 4화. 메인매치 '생선 가게', 데스매치 '같은 숫자 찾기'. 오현민의 치밀한 히든 연맹 설계로 전세를 뒤집은 생선 가게 매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e03",
+      "next_episode_id": "tg-s04-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/RJdbCtTFFnY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/RJdbCtTFFnY/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 생선 가게 & 데스매치 같은 숫자 찾기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "RJdbCtTFFnY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Fish Shop 06 | ⭐Legend⭐ A legendary episode where the person you thought was first...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 667,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/RJdbCtTFFnY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/RJdbCtTFFnY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e05",
+    "global_number": 41,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 5,
+    "air_date": "2015-07-25",
+    "title_ko": "충신과 역적 · 데스매치 인디언 포커",
+    "title_en": "The Genius S4 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-02",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 5화. 메인매치 '충신과 역적', 데스매치 '인디언 포커'. 원주율 100자리 최정문과 장동민의 촉 '어때 정문아'를 낳은 역대급 추리 게임입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e04",
+      "next_episode_id": "tg-s04-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/a_xCdV9Cciw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/a_xCdV9Cciw/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "poker_psychology",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 충신과 역적 & 데스매치 인디언 포커",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "a_xCdV9Cciw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#더지니어스] ⚜데스매치 스페셜⚜ 반전 탈락자! 인디언 포커 김경란 vs 김유현 시즌 4 GRAND FINAL 5화 | #지니어스스페셜 | #Diggle",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 663,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/a_xCdV9Cciw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/a_xCdV9Cciw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e06",
+    "global_number": 42,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 6,
+    "air_date": "2015-08-01",
+    "title_ko": "가넷 도둑 · 데스매치 결! 합!",
+    "title_en": "The Genius S4 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-02",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 6화. 메인매치 '가넷 도둑', 데스매치 '결! 합!'. 가넷 도둑과 경찰의 밀실 심리로 장동민의 압도적 우승을 증명한 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e05",
+      "next_episode_id": "tg-s04-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/xhsK6QD9geQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/xhsK6QD9geQ/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 가넷 도둑 & 데스매치 결! 합!",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "xhsK6QD9geQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#TheGenius4] Isn't Jang Dong-min a true genius? The Garnet Thief main match, won with a perfect ...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 2376,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/xhsK6QD9geQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/xhsK6QD9geQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e07",
+    "global_number": 43,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 7,
+    "air_date": "2015-08-08",
+    "title_ko": "시드 포커 · 데스매치 양면 포커",
+    "title_en": "The Genius S4 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-03",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 7화. 메인매치 '시드 포커', 데스매치 '양면 포커'. 홍진호 vs 김유현의 양면 포커 명승부와 장동민의 반격이 담긴 7회입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e06",
+      "next_episode_id": "tg-s04-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/VY9vATbh_Pk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/VY9vATbh_Pk/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "poker_psychology"
+    ],
+    "signature_moment_ko": "메인매치 시드 포커 & 데스매치 양면 포커",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "VY9vATbh_Pk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Seed Poker 05 | Hong Jin-ho's sudden betrayal of Jang Dong-min's sabotage bet! Jan...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1063,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/VY9vATbh_Pk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/VY9vATbh_Pk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e08",
+    "global_number": 44,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 8,
+    "air_date": "2015-08-15",
+    "title_ko": "마이너스 경매 II · 데스매치 모노레일",
+    "title_en": "The Genius S4 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-03",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 8화. 메인매치 '마이너스 경매 II', 데스매치 '모노레일'. 장동민의 3분 만에 끝낸 전설의 모노레일 최단시간 기록이 나온 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e07",
+      "next_episode_id": "tg-s04-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/6xCNIzKtXKI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/6xCNIzKtXKI/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "auction_economics"
+    ],
+    "signature_moment_ko": "메인매치 마이너스 경매 II & 데스매치 모노레일",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "6xCNIzKtXKI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Monorail | ⭐The shortest time in Genius history⭐ Lee Jun-seok pretended not to kno...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 804,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/6xCNIzKtXKI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/6xCNIzKtXKI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e09",
+    "global_number": 45,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 9,
+    "air_date": "2015-08-22",
+    "title_ko": "호러 레이스 II · 데스매치 콰트로",
+    "title_en": "The Genius S4 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-03",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 9화. 메인매치 '호러 레이스 II', 데스매치 '콰트로'. 탈락 게스트들이 복귀해 복수전을 펼친 호러 레이스 II입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e08",
+      "next_episode_id": "tg-s04-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CN3F4TmnGkw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CN3F4TmnGkw/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal"
+    ],
+    "signature_moment_ko": "메인매치 호러 레이스 II & 데스매치 콰트로",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CN3F4TmnGkw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Horror Race II 05 | \"I'm only thinking about winning alone.\" Oh Hyun-min's interfe...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 762,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/CN3F4TmnGkw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CN3F4TmnGkw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e10",
+    "global_number": 46,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 10,
+    "air_date": "2015-08-29",
+    "title_ko": "협동 홀덤 · 데스매치 십이장기",
+    "title_en": "The Genius S4 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-04",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 10화. 메인매치 '협동 홀덤', 데스매치 '십이장기'. 성냥 퍼즐과 홀덤, 그리고 장동민 vs 오현민의 십이장기 리벤지 데스매치입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e09",
+      "next_episode_id": "tg-s04-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/yJNzOuvVK_c/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/yJNzOuvVK_c/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "poker_psychology"
+    ],
+    "signature_moment_ko": "메인매치 협동 홀덤 & 데스매치 십이장기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "yJNzOuvVK_c",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Cooperative Hold'em 02 | The main match begins with a mini-game between the paired...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 620,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/yJNzOuvVK_c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/yJNzOuvVK_c/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e11",
+    "global_number": 47,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 11,
+    "air_date": "2015-09-05",
+    "title_ko": "하우 머치 · 데스매치 매듭 짓기",
+    "title_en": "The Genius S4 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-04",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 11화. 메인매치 '하우 머치', 데스매치 '매듭 짓기'. 가격 추리와 분배, 그리고 이준석·김경훈·장동민의 준결승 매듭 짓기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e10",
+      "next_episode_id": "tg-s04-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/SnHpPGLOF4Y/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/SnHpPGLOF4Y/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 하우 머치 & 데스매치 매듭 짓기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "SnHpPGLOF4Y",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[The Genius 4] Knot! Join! | A game that shows why he's a genius 💥 Jang Dong-min, who figures out...",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1065,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/SnHpPGLOF4Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/SnHpPGLOF4Y/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "the_genius",
+    "episode_id": "tg-s04-e12",
+    "global_number": 48,
+    "era_id": "tg-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (그랜드 파이널)",
+    "episode_number": 12,
+    "air_date": "2015-09-12",
+    "title_ko": "결승전 — 숫자 장기·미스터리 사인·베팅! 가위바위보",
+    "title_en": "The Genius S4 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "tg-sp-s04-04",
+    "synopsis_ko": "《더 지니어스》 시즌 4 (그랜드 파이널) 12화. 메인매치 '결승전 — 숫자 장기·미스터리 사인·베팅! 가위바위보', 데스매치 '최종 결승전'. 장동민과 김경훈이 숫자 장기·미스터리 사인으로 격돌한 더 지니어스 최종 결승전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 상암동 스튜디오"
+    ],
+    "cast_members": [
+      "장동민",
+      "김경훈",
+      "오현민",
+      "홍진호",
+      "이준석",
+      "김유현",
+      "이상민",
+      "김경란",
+      "최정문",
+      "최연승",
+      "유정현",
+      "임요환",
+      "임윤선"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "grand_finale",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "grand_final",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "tg-s04-e11",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/wGj5pq45cxc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/wGj5pq45cxc/sddefault.jpg",
+    "sub_themes": [
+      "mindgame",
+      "alliance_betrayal",
+      "grand_final",
+      "deduction_logic"
+    ],
+    "signature_moment_ko": "메인매치 결승전 — 숫자 장기·미스터리 사인·베팅! 가위바위보 & 데스매치 최종 결승전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "wGj5pq45cxc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[더지니어스4] 결승전 02 | 모든 탈락자들이 다 모였다! 과연 더 지니어스4 멤버들이 지지하는 우승자는?",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1006,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s4_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/wGj5pq45cxc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wGj5pq45cxc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

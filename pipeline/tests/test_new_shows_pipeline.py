@@ -9,19 +9,32 @@ import pytest
 from pipeline.models import (
     OFFICIAL_CHANNEL_IDS_BY_SHOW,
     PLAYABLE_STATUSES,
+    SHOW_IDS,
     AvailabilityStatus,
     CanonicalTier,
     CoverageReport,
     Episode,
     Era,
     PlaylistEntry,
+    ShowMeta,
     Special,
 )
 
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 SHOWS_DIR = ROOT_DIR / "data" / "shows"
 
-NEW_SHOW_IDS = ("great_escape", "earth_arcade", "njttw", "running_man")
+NEW_SHOW_IDS = (
+    "great_escape",
+    "the_genius",
+    "crime_scene",
+    "earth_arcade",
+    "njttw",
+    "kangs_kitchen",
+    "game_caterers",
+    "running_man",
+    "you_quiz",
+    "knowing_bros",
+)
 SHORTS_LIVE_RE = re.compile(r"(?:🔴|라이브스트리밍|#shorts\b)", re.IGNORECASE)
 
 
@@ -116,6 +129,71 @@ def test_running_man_curation_bounds_and_match_rate() -> None:
     assert any(ep.episode_number == 74 for ep in episodes), "Missing iconic Ep 74 (초능력전)"
 
 
+def test_the_genius_48_episodes_and_playable_floor() -> None:
+    episodes, specials, eras, _, report = _load_show_artifacts("the_genius")
+    assert len(episodes) == 48
+    assert report.total_episodes == 48
+    assert len(eras) == 4
+    assert {ep.season_number for ep in episodes} == {1, 2, 3, 4}
+    covered = [eid for sp in specials for eid in sp.episode_ids]
+    assert set(covered) == {ep.episode_id for ep in episodes}
+    playable = sum(1 for ep in episodes if ep.youtube.availability_status.value in PLAYABLE_STATUSES)
+    assert playable >= 38, f"the_genius playable {playable}/48 < 38"
+
+
+def test_crime_scene_34_episodes_and_playable_floor() -> None:
+    episodes, specials, eras, _, report = _load_show_artifacts("crime_scene")
+    assert len(episodes) == 34
+    assert report.total_episodes == 34
+    assert len(eras) == 3
+    assert {ep.season_number for ep in episodes} == {1, 2, 3}
+    covered = [eid for sp in specials for eid in sp.episode_ids]
+    assert set(covered) == {ep.episode_id for ep in episodes}
+    playable = sum(1 for ep in episodes if ep.youtube.availability_status.value in PLAYABLE_STATUSES)
+    assert playable >= 28, f"crime_scene playable {playable}/34 < 28"
+
+
+def test_kangs_kitchen_17_episodes_and_playable_floor() -> None:
+    episodes, specials, eras, _, report = _load_show_artifacts("kangs_kitchen")
+    assert len(episodes) == 17
+    assert report.total_episodes == 17
+    assert len(eras) == 3
+    assert len(specials) == 3
+    assert {ep.season_number for ep in episodes} == {1, 2, 3}
+    playable = sum(1 for ep in episodes if ep.youtube.availability_status.value in PLAYABLE_STATUSES)
+    assert playable >= 15, f"kangs_kitchen playable {playable}/17 < 15"
+
+
+def test_game_caterers_official_15ya_curation_and_match_rate() -> None:
+    episodes, specials, eras, _, report = _load_show_artifacts("game_caterers")
+    assert len(episodes) >= 35
+    assert report.total_episodes == len(episodes)
+    assert len(eras) == 3
+    assert len(specials) >= 10
+    playable = sum(1 for ep in episodes if ep.youtube.availability_status.value in PLAYABLE_STATUSES)
+    assert playable / len(episodes) >= 0.95, f"game_caterers match rate {playable}/{len(episodes)} < 95%"
+
+
+def test_you_quiz_curated_bounds_and_match_rate() -> None:
+    episodes, specials, eras, _, report = _load_show_artifacts("you_quiz")
+    assert 40 <= len(episodes) <= 75
+    assert report.total_episodes == len(episodes)
+    assert len(eras) >= 3
+    assert len(specials) >= 6
+    playable = sum(1 for ep in episodes if ep.youtube.availability_status.value in PLAYABLE_STATUSES)
+    assert playable / len(episodes) >= 0.90, f"you_quiz match rate {playable}/{len(episodes)} < 90%"
+
+
+def test_knowing_bros_curated_bounds_and_match_rate() -> None:
+    episodes, specials, eras, _, report = _load_show_artifacts("knowing_bros")
+    assert 50 <= len(episodes) <= 85
+    assert report.total_episodes == len(episodes)
+    assert len(eras) >= 3
+    assert len(specials) >= 6
+    playable = sum(1 for ep in episodes if ep.youtube.availability_status.value in PLAYABLE_STATUSES)
+    assert playable / len(episodes) >= 0.90, f"knowing_bros match rate {playable}/{len(episodes)} < 90%"
+
+
 @pytest.mark.parametrize("show_id", NEW_SHOW_IDS)
 def test_official_channels_no_shorts_live_segmented_exception_and_shared_dedup(
     show_id: str,
@@ -180,3 +258,36 @@ def test_official_channels_no_shorts_live_segmented_exception_and_shared_dedup(
     if report.thumbnail_probe_stats is not None:
         assert report.thumbnail_probe_stats.optimistic_fallback_count == 0
         assert report.thumbnail_probe_stats.mq_count == 0
+
+
+@pytest.mark.parametrize("show_id", SHOW_IDS)
+def test_era_episode_counts_and_show_meta_ontology_labels_complete(show_id: str) -> None:
+    episodes, specials, eras, _, _ = _load_show_artifacts(show_id)
+    shows = [
+        ShowMeta.model_validate(x)
+        for x in json.loads((ROOT_DIR / "data" / "shows.json").read_text(encoding="utf-8"))
+    ]
+    meta = next(s for s in shows if s.show_id == show_id)
+
+    for er in eras:
+        actual = sum(1 for ep in episodes if ep.era_id == er.era_id)
+        assert er.episode_count == actual, (
+            f"{show_id}/{er.era_id} declared episode_count={er.episode_count}, actual={actual}"
+        )
+
+    emitted_formats = {k for ep in episodes for k in ep.ontology.format} | {
+        k for sp in specials for k in sp.ontology.format
+    }
+    emitted_themes = {k for ep in episodes for k in ep.ontology.themes} | {
+        k for sp in specials for k in sp.ontology.themes
+    }
+    emitted_moods = {k for ep in episodes for k in ep.ontology.mood} | {
+        k for sp in specials for k in sp.ontology.mood
+    }
+
+    missing_formats = emitted_formats - set(meta.format_labels.keys())
+    missing_themes = emitted_themes - set(meta.theme_labels.keys())
+    missing_moods = emitted_moods - set(meta.mood_labels.keys())
+    assert not missing_formats, f"{show_id} missing format_labels: {sorted(missing_formats)}"
+    assert not missing_themes, f"{show_id} missing theme_labels: {sorted(missing_themes)}"
+    assert not missing_moods, f"{show_id} missing mood_labels: {sorted(missing_moods)}"

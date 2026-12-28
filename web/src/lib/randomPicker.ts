@@ -117,6 +117,7 @@ export function applyDiversitySpacing<T extends RandomPickable>(
   const windowSize = Math.min(5, n - 1);
 
   const showCounts = new Map<string, number>();
+  const lastPlacedPosByShow = new Map<string, number>();
   const specialCounts = new Map<string, number>();
   const crossFormatCounts = new Map<string, number>();
   const formatCounts = new Map<string, number>();
@@ -156,6 +157,11 @@ export function applyDiversitySpacing<T extends RandomPickable>(
     const chunkTargetSize = Math.min(6, n - chunkStart);
     const remLen = remaining.length;
 
+    let activeRemainingShows = 0;
+    for (const cnt of showCounts.values()) {
+      if (cnt > 0) activeRemainingShows += 1;
+    }
+
     let bestIdx = 0;
     let bestScore = Number.POSITIVE_INFINITY;
 
@@ -165,11 +171,16 @@ export function applyDiversitySpacing<T extends RandomPickable>(
 
       const remShowCount = cand.showId ? (showCounts.get(cand.showId) ?? 0) : 0;
       const remShowShare = remShowCount / remLen;
-      const targetShowPerChunk = chunkTargetSize * remShowShare;
+      const targetShowPerChunk =
+        activeRemainingShows >= 4
+          ? chunkTargetSize / activeRemainingShows
+          : chunkTargetSize * remShowShare;
       const showSoftCap =
-        showCounts.size >= 4 && remShowShare <= 0.4
-          ? Math.max(1, Math.floor(targetShowPerChunk + 0.3))
-          : Math.max(1, Math.ceil(targetShowPerChunk));
+        activeRemainingShows >= 6
+          ? 1
+          : activeRemainingShows >= 4 && remShowShare <= 0.4
+            ? Math.max(1, Math.floor(targetShowPerChunk + 0.3))
+            : Math.max(1, Math.ceil(targetShowPerChunk));
 
       const remCrossFmtCount = cand.crossFormat ? (crossFormatCounts.get(cand.crossFormat) ?? 0) : 0;
       const remCrossFmtShare = remCrossFmtCount / remLen;
@@ -291,12 +302,16 @@ export function applyDiversitySpacing<T extends RandomPickable>(
         }
       }
 
-      // 4. Per-6-card-chunk proportional pacing & soft cap balancing
-      if (showCounts.size > 1 && cand.showId) {
+      // 4. Per-6-card-chunk proportional pacing & fair cross-show rotation
+      if (activeRemainingShows > 1 && cand.showId) {
         if (showInChunk >= showSoftCap) {
-          score += 3_200 * (showInChunk - showSoftCap + 1);
+          score += 50_000 * (showInChunk - showSoftCap + 1);
         } else {
-          score -= Math.round((targetShowPerChunk - showInChunk) * 420);
+          const lastPos = lastPlacedPosByShow.get(cand.showId);
+          const sinceLastShow =
+            lastPos === undefined ? Math.max(12, activeRemainingShows) : pos - lastPos;
+          const rotationBonus = Math.min(Math.max(12, activeRemainingShows), sinceLastShow) * 400;
+          score -= rotationBonus;
         }
       }
       if (spInChunk > 0) score += 12_000 * spInChunk;
@@ -339,7 +354,8 @@ export function applyDiversitySpacing<T extends RandomPickable>(
       }
       if (
         cand.showId &&
-        showCounts.size > 1 &&
+        activeRemainingShows > 1 &&
+        activeRemainingShows <= 3 &&
         (showCounts.get(cand.showId) ?? 0) >= strictMajority &&
         (!prevPlaced || prevPlaced.showId !== cand.showId)
       ) {
@@ -377,6 +393,7 @@ export function applyDiversitySpacing<T extends RandomPickable>(
     placed.push(chosen);
 
     if (chosen.keys.showId) {
+      lastPlacedPosByShow.set(chosen.keys.showId, pos);
       showCounts.set(
         chosen.keys.showId,
         Math.max(0, (showCounts.get(chosen.keys.showId) ?? 1) - 1)

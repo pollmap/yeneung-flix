@@ -5,6 +5,7 @@ import type {
   AvailabilityStatus,
   CrossFormatId,
   HubIndex,
+  SearchIndexEntry,
   ShowDataset,
   ShowId,
   ShowMeta,
@@ -14,6 +15,7 @@ import type {
 import {
   AvailabilityBadge,
   CROSS_FORMAT_META,
+  ORDERED_SHOW_IDS,
   SHOW_FALLBACK_META,
   resolveShowShortTitle,
 } from '../lib/formatters';
@@ -23,7 +25,11 @@ import {
   buildPartWatchUrl,
   buildSpecialLinkPlan,
 } from '../lib/youtubeLinker';
-import { getEpisodesForSpecial } from '../lib/unifiedDataLoader';
+import {
+  getCachedSearchIndexSync,
+  getEpisodesForSpecial,
+  loadSearchIndex,
+} from '../lib/unifiedDataLoader';
 import { CrossFormatBadge, ShowBadgePill } from './BrandAssets';
 import { ThumbnailImage, getEpisodeThumbnailUrls } from './ThumbnailImage';
 import type { DetailTarget } from './DetailModal';
@@ -62,26 +68,35 @@ interface SearchHit {
   directUrl?: string | null;
 }
 
-const SHOW_ORDER: readonly ShowId[] = [
-  'mudo',
-  '1n2d',
-  'njttw',
-  'great_escape',
-  'earth_arcade',
-  'running_man',
-];
-
-function scoreQuery(q: string, fields: { title: string; subtitle?: string; cast?: string[]; guests?: string[]; date?: string; epNum?: number }): number {
+function scoreQuery(
+  q: string,
+  fields: {
+    title: string;
+    subtitle?: string;
+    cast?: string[];
+    guests?: string[];
+    themes?: string[];
+    locations?: string[];
+    date?: string;
+    epNum?: number | null;
+  }
+): number {
   const needle = q.trim().toLowerCase();
   if (!needle) return 1;
   const titleLower = fields.title.toLowerCase();
   if (titleLower === needle) return 120;
   if (titleLower.startsWith(needle)) return 95;
   if (titleLower.includes(needle)) return 75;
-  if (fields.epNum !== undefined && `${fields.epNum}화` === needle) return 90;
-  if (fields.epNum !== undefined && String(fields.epNum) === needle) return 65;
+  if (fields.epNum !== undefined && fields.epNum !== null && `${fields.epNum}화` === needle) {
+    return 90;
+  }
+  if (fields.epNum !== undefined && fields.epNum !== null && String(fields.epNum) === needle) {
+    return 65;
+  }
   if (fields.cast?.some((c) => c.toLowerCase().includes(needle))) return 60;
   if (fields.guests?.some((g) => g.toLowerCase().includes(needle))) return 55;
+  if (fields.locations?.some((loc) => loc.toLowerCase().includes(needle))) return 48;
+  if (fields.themes?.some((t) => t.toLowerCase().includes(needle))) return 44;
   if (fields.subtitle?.toLowerCase().includes(needle)) return 40;
   if (fields.date?.toLowerCase().includes(needle)) return 30;
   return 0;
@@ -102,26 +117,42 @@ export function SearchModal({
 }: SearchModalProps) {
   const [filterShow, setFilterShow] = useState<ActiveShowFilter>('all');
   const [loadingShowId, setLoadingShowId] = useState<ShowId | null>(null);
-  const [loadingAllShows, setLoadingAllShows] = useState(false);
+  const [searchIndex, setSearchIndex] = useState<SearchIndexEntry[]>(
+    () => getCachedSearchIndexSync() ?? []
+  );
+  const [loadingSearchIndex, setLoadingSearchIndex] = useState(false);
+
   const inputRef = useRef<HTMLInputElement | null>(null);
   const onCloseRef = useRef(onClose);
-
-  const unloadedShowIds = useMemo(
-    () => SHOW_ORDER.filter((id) => !loadedShows[id]),
-    [loadedShows]
-  );
-
-  const handleLoadAllShows = () => {
-    if (loadingAllShows || unloadedShowIds.length === 0) return;
-    setLoadingAllShows(true);
-    void Promise.allSettled(unloadedShowIds.map((id) => onEnsureShowLoaded(id))).finally(() => {
-      setLoadingAllShows(false);
-    });
-  };
 
   useEffect(() => {
     onCloseRef.current = onClose;
   }, [onClose]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const cached = getCachedSearchIndexSync();
+    if (cached) {
+      setSearchIndex(cached);
+      setLoadingSearchIndex(false);
+      return;
+    }
+
+    const controller = new AbortController();
+    setLoadingSearchIndex(true);
+    void loadSearchIndex({ signal: controller.signal })
+      .then((entries) => {
+        setSearchIndex(entries);
+        setLoadingSearchIndex(false);
+      })
+      .catch(() => {
+        setLoadingSearchIndex(false);
+      });
+
+    return () => {
+      controller.abort();
+    };
+  }, [isOpen]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -142,7 +173,7 @@ export function SearchModal({
 
   const handleSelectShowPill = (showId: ActiveShowFilter) => {
     setFilterShow(showId);
-    if (showId !== 'all' && !loadedShows[showId]) {
+    if (showId !== 'all' && !loadedShows[showId] && searchIndex.length === 0) {
       setLoadingShowId(showId);
       void onEnsureShowLoaded(showId).finally(() => {
         setLoadingShowId((cur) => (cur === showId ? null : cur));
@@ -154,7 +185,7 @@ export function SearchModal({
     const trimmed = query.trim();
     const hits = new Map<string, SearchHit>();
 
-    // 1. Search loaded full datasets first (higher fidelity)
+    // 1. Search loaded full datasets first (highest fidelity with full playlists/batches)
     const datasetsToSearch =
       filterShow === 'all'
         ? (Object.values(loadedShows).filter(Boolean) as ShowDataset[])
@@ -172,11 +203,14 @@ export function SearchModal({
         if (!entryEp) continue;
         const cast = Array.from(new Set(spEps.flatMap((e) => e.cast_members)));
         const guests = Array.from(new Set(spEps.flatMap((e) => e.guests)));
+        const locations = Array.from(new Set(spEps.flatMap((e) => e.filming_locations)));
         const score = scoreQuery(trimmed, {
           title: sp.title_ko,
           subtitle: sp.summary_ko,
           cast,
           guests,
+          themes: sp.ontology.themes,
+          locations,
           date: sp.start_date,
         });
         if (score <= 0) continue;
@@ -207,9 +241,11 @@ export function SearchModal({
       for (const ep of ds.episodes) {
         const score = scoreQuery(trimmed, {
           title: ep.title_ko,
-          subtitle: `${ep.synopsis_ko} ${ep.filming_locations.join(' ')}`,
+          subtitle: ep.synopsis_ko,
           cast: ep.cast_members,
           guests: ep.guests,
+          themes: ep.ontology.themes,
+          locations: ep.filming_locations,
           date: ep.air_date,
           epNum: ep.episode_number,
         });
@@ -239,7 +275,55 @@ export function SearchModal({
       }
     }
 
-    // 2. Also index hub_index units for any show not yet loaded (or to boost curated highlights)
+    // 2. Search Tier-1.5 search_index.json across all 12 shows in 1 request
+    for (const entry of searchIndex) {
+      if (filterShow !== 'all' && entry.show_id !== filterShow) continue;
+      const dedupeId =
+        entry.kind === 'special' ? (entry.special_id ?? entry.id) : entry.id;
+      const dedupeKey = `${entry.kind === 'special' ? 'sp' : 'ep'}:${entry.show_id}:${dedupeId}`;
+      if (hits.has(dedupeKey)) continue;
+
+      const score = scoreQuery(trimmed, {
+        title: entry.title_ko,
+        cast: entry.cast_members,
+        guests: entry.guests,
+        themes: entry.themes,
+        locations: entry.locations,
+        date: entry.air_date,
+        epNum: entry.episode_number,
+      });
+      if (score <= 0) continue;
+
+      const showShort = resolveShowShortTitle(entry.show_id, shows);
+      const subtitleKo =
+        entry.kind === 'special'
+          ? `${showShort} 특집 · ${entry.air_date}`
+          : `${showShort}${entry.episode_number ? ` ${entry.episode_number}화` : ''} · ${entry.air_date}`;
+      const directUrl = entry.primary_video_id
+        ? buildPartWatchUrl(entry.primary_video_id, urlMode)
+        : null;
+
+      hits.set(dedupeKey, {
+        key: dedupeKey,
+        showId: entry.show_id,
+        kind: entry.kind,
+        titleKo: entry.title_ko,
+        subtitleKo,
+        airDate: entry.air_date,
+        availabilityStatus: entry.availability_status,
+        crossFormat: entry.cross_formats[0],
+        entryEpisodeId: entry.kind === 'episode' ? entry.id : entry.id,
+        specialId: entry.special_id ?? (entry.kind === 'special' ? entry.id : null),
+        thumbnailUrl: entry.thumbnail_url,
+        hqThumbnailUrl: entry.hq_thumbnail_url,
+        castMembers: entry.cast_members,
+        guests: entry.guests,
+        score,
+        directUrl,
+      });
+    }
+
+    // 3. HubIndex curated highlights (instant fallback while Tier-1.5 index loads)
     const hubUnits = [
       ...(hub.top10_units ?? []),
       ...(hub.hero_candidates ?? []),
@@ -249,7 +333,11 @@ export function SearchModal({
 
     for (const unit of hubUnits) {
       if (filterShow !== 'all' && unit.show_id !== filterShow) continue;
-      const dedupeKey = `${unit.kind === 'special' ? 'sp' : 'ep'}:${unit.show_id}:${unit.id}`;
+      const dedupeId =
+        unit.kind === 'special'
+          ? (unit.special_id ?? unit.id)
+          : (unit.entry_episode_id || unit.id);
+      const dedupeKey = `${unit.kind === 'special' ? 'sp' : 'ep'}:${unit.show_id}:${dedupeId}`;
       if (hits.has(dedupeKey)) continue;
 
       const score = scoreQuery(trimmed, {
@@ -291,10 +379,14 @@ export function SearchModal({
       });
     }
 
-    // 3. Random pool fallback for broad cross-show recall
+    // 4. Random pool fallback
     for (const card of hub.random_pool ?? []) {
       if (filterShow !== 'all' && card.show_id !== filterShow) continue;
-      const dedupeKey = `${card.kind === 'special' ? 'sp' : 'ep'}:${card.show_id}:${card.id}`;
+      const dedupeId =
+        card.kind === 'special'
+          ? (card.special_id ?? card.id)
+          : (card.entry_episode_id || card.id);
+      const dedupeKey = `${card.kind === 'special' ? 'sp' : 'ep'}:${card.show_id}:${dedupeId}`;
       if (hits.has(dedupeKey)) continue;
 
       const score = scoreQuery(trimmed, {
@@ -328,8 +420,8 @@ export function SearchModal({
 
     return Array.from(hits.values())
       .sort((a, b) => b.score - a.score || a.airDate.localeCompare(b.airDate))
-      .slice(0, 48);
-  }, [filterShow, hub, loadedShows, query, shows, urlMode]);
+      .slice(0, 60);
+  }, [filterShow, hub, loadedShows, query, searchIndex, shows, urlMode]);
 
   if (!isOpen) return null;
 
@@ -338,7 +430,7 @@ export function SearchModal({
       className="fixed inset-0 z-50 flex items-start justify-center p-0 sm:p-6 md:pt-14"
       role="dialog"
       aria-modal="true"
-      aria-label="예능플릭스 통합 검색"
+      aria-label="예능플릭스 12대 예능 통합 검색"
       data-testid="search-modal"
     >
       <div
@@ -347,7 +439,7 @@ export function SearchModal({
         aria-hidden="true"
       />
 
-      <div className="nf-modal-in relative z-10 w-full max-w-[820px] max-h-[92vh] sm:max-h-[82vh] bg-[#181818] text-white sm:rounded-xl flex flex-col overflow-hidden border border-white/12 shadow-[0_24px_64px_rgba(0,0,0,0.9)]">
+      <div className="nf-modal-in relative z-10 w-full max-w-[840px] max-h-[92vh] sm:max-h-[82vh] bg-[#181818] text-white sm:rounded-xl flex flex-col overflow-hidden border border-white/12 shadow-[0_24px_64px_rgba(0,0,0,0.9)]">
         <div className="px-4 sm:px-5 py-3.5 border-b border-white/10 flex items-center gap-3 bg-[#141414]">
           <Search className="w-5 h-5 text-[#E50914] shrink-0" />
           <input
@@ -355,8 +447,8 @@ export function SearchModal({
             type="search"
             value={query}
             onChange={(e) => onQueryChange(e.target.value)}
-            placeholder="무한도전 가요제, 대탈출 좀비, 지락실, 출연진·회차 검색..."
-            aria-label="6대 예능 통합 검색어"
+            placeholder="더 지니어스, 크라임씬, 강식당, 출장 십오야, 유 퀴즈, 아는 형님, 게스트·회차 검색..."
+            aria-label="12대 예능 통합 검색어"
             data-testid="search-modal-input"
             className="flex-1 min-w-0 bg-transparent text-[15px] text-white placeholder:text-[#808080] focus:outline-none"
           />
@@ -397,14 +489,14 @@ export function SearchModal({
                 : 'bg-[#232323] text-[#B3B3B3] hover:text-white'
             }`}
           >
-            전체 6예능
+            전체 12예능
           </button>
 
-          {SHOW_ORDER.map((id) => {
+          {ORDERED_SHOW_IDS.map((id) => {
             const active = filterShow === id;
             const meta = shows.find((s) => s.show_id === id);
             const label = meta?.short_title ?? SHOW_FALLBACK_META[id].shortTitle;
-            const isLoaded = Boolean(loadedShows[id]);
+            const isLoaded = Boolean(loadedShows[id]) || searchIndex.length > 0;
             return (
               <button
                 key={id}
@@ -435,23 +527,16 @@ export function SearchModal({
                 ? `"${query.trim()}" 검색 결과 ${results.length}건`
                 : `추천 아카이브 ${results.length}건`}
             </span>
-            {filterShow !== 'all' && !loadedShows[filterShow] ? (
-              <span>전체 회차 색인 불러오는 중...</span>
+            {loadingSearchIndex ? (
+              <span className="inline-flex items-center gap-1.5 text-[#B3B3B3]">
+                <Loader2 className="w-3 h-3 animate-spin" />
+                <span>12대 예능 통합 색인 불러오는 중...</span>
+              </span>
             ) : (
-              filterShow === 'all' &&
-              unloadedShowIds.length > 0 && (
-                <button
-                  type="button"
-                  data-testid="search-load-all-shows-btn"
-                  disabled={loadingAllShows}
-                  onClick={handleLoadAllShows}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] bg-[#242424] hover:bg-[#323232] border border-white/12 text-[#F5F2EB] text-[11px] font-bold transition-colors cursor-pointer disabled:opacity-60"
-                >
-                  {loadingAllShows && <Loader2 className="w-3 h-3 animate-spin" />}
-                  <span>
-                    {loadingAllShows ? '전체 회차 불러오는 중...' : '6대 예능 전체 회차 불러와 검색'}
-                  </span>
-                </button>
+              searchIndex.length > 0 && (
+                <span className="text-[11px] text-[#46D369] font-semibold">
+                  12대 예능 {searchIndex.length.toLocaleString()}건 통합 검색 활성
+                </span>
               )
             )}
           </div>
@@ -460,7 +545,7 @@ export function SearchModal({
             <div className="py-12 text-center space-y-2">
               <p className="text-[14px] font-bold text-white">일치하는 회차나 특집이 없습니다.</p>
               <p className="text-[12px] text-[#808080]">
-                특정 프로그램 필터를 누르면 해당 프로그램의 전 회차 목록에서 바로 검색할 수 있습니다.
+                프로그램명, 회차 번호, 게스트 이름 또는 촬영지로 다시 검색해 보세요.
               </p>
             </div>
           ) : (
@@ -469,6 +554,8 @@ export function SearchModal({
                 <div
                   key={item.key}
                   data-testid={`search-result-${item.entryEpisodeId}`}
+                  data-kind={item.kind}
+                  data-special-id={item.specialId ?? undefined}
                   className="p-2.5 sm:p-3 hover:bg-[#202020] transition-colors flex items-center gap-3"
                 >
                   <button
@@ -510,6 +597,14 @@ export function SearchModal({
                   >
                     <div className="flex flex-wrap items-center gap-1.5">
                       <ShowBadgePill showId={item.showId} size="sm" />
+                      {item.kind === 'special' && (
+                        <span
+                          data-testid={`search-special-badge-${item.specialId ?? item.entryEpisodeId}`}
+                          className="inline-flex items-center px-1.5 py-0.5 rounded-[3px] text-[10.5px] font-bold bg-[#E50914]/15 text-[#FCA5A5] border border-[#E50914]/35 whitespace-nowrap"
+                        >
+                          특집
+                        </span>
+                      )}
                       {item.crossFormat && (
                         <CrossFormatBadge
                           crossFormatId={item.crossFormat}
@@ -525,6 +620,7 @@ export function SearchModal({
                     <p className="text-[11.5px] text-[#808080] truncate tabular-nums">
                       {item.subtitleKo}
                       {item.castMembers.length > 0 ? ` · ${item.castMembers.join(', ')}` : ''}
+                      {item.guests.length > 0 ? ` · 게스트 ${item.guests.join(', ')}` : ''}
                     </p>
                   </button>
 

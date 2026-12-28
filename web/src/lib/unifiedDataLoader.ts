@@ -5,11 +5,14 @@ import type {
   HubIndex,
   InitialHubData,
   PlaylistEntry,
+  RelationshipCatalog,
+  SearchIndexEntry,
   ShowDataset,
   ShowId,
   ShowMeta,
   Special,
 } from '../types/archive';
+import { ORDERED_UNIVERSE_IDS, UNIVERSE_META } from './formatters';
 
 interface ShowDatasetIndex {
   episodesById: Map<string, Episode>;
@@ -23,11 +26,23 @@ interface ShowDatasetIndex {
 let cachedHub: InitialHubData | null = null;
 let inFlightHub: Promise<InitialHubData> | null = null;
 
+let cachedSearchIndex: SearchIndexEntry[] | null = null;
+let inFlightSearchIndex: Promise<SearchIndexEntry[]> | null = null;
+
 const showCache = new Map<ShowId, ShowDataset>();
 const inFlightShows = new Map<ShowId, Promise<ShowDataset>>();
 const showIndexCache = new WeakMap<ShowDataset, ShowDatasetIndex>();
 
 let showSwitchGeneration = 0;
+
+function createFallbackRelationshipCatalog(): RelationshipCatalog {
+  return {
+    generated_at: '',
+    universes: ORDERED_UNIVERSE_IDS.map((id) => UNIVERSE_META[id]),
+    relationships: [],
+    cross_formats: [],
+  };
+}
 
 function resolveBaseUrl(): string {
   const rawBase =
@@ -178,11 +193,12 @@ export async function loadInitialHub(forceReload = false): Promise<InitialHubDat
 
   inFlightHub = (async () => {
     try {
-      const [shows, hub] = await Promise.all([
+      const [shows, hub, relationships] = await Promise.all([
         fetchJson<ShowMeta[]>(`${dataPrefix}/shows.json`),
         fetchJson<HubIndex>(`${dataPrefix}/hub_index.json`),
+        fetchJson<RelationshipCatalog>(`${dataPrefix}/relationships.json`),
       ]);
-      const payload: InitialHubData = { shows, hub };
+      const payload: InitialHubData = { shows, hub, relationships };
       cachedHub = payload;
       return payload;
     } finally {
@@ -191,6 +207,40 @@ export async function loadInitialHub(forceReload = false): Promise<InitialHubDat
   })();
 
   return inFlightHub;
+}
+
+export async function loadSearchIndex(
+  options?: { signal?: AbortSignal; forceReload?: boolean }
+): Promise<SearchIndexEntry[]> {
+  const signal = options?.signal;
+  if (signal?.aborted) {
+    throw createAbortError();
+  }
+
+  const forceReload = options?.forceReload ?? false;
+  if (!forceReload && cachedSearchIndex) {
+    return cachedSearchIndex;
+  }
+  if (!forceReload && inFlightSearchIndex) {
+    return raceWithSignal(inFlightSearchIndex, signal);
+  }
+
+  const base = resolveBaseUrl();
+  const url = `${base}data/search_index.json`;
+
+  const fetchPromise = (async () => {
+    try {
+      const raw = await fetchJson<SearchIndexEntry[] | { items?: SearchIndexEntry[] }>(url);
+      const normalized = Array.isArray(raw) ? raw : Array.isArray(raw?.items) ? raw.items : [];
+      cachedSearchIndex = normalized;
+      return normalized;
+    } finally {
+      inFlightSearchIndex = null;
+    }
+  })();
+
+  inFlightSearchIndex = fetchPromise;
+  return raceWithSignal(fetchPromise, signal);
 }
 
 export async function loadShowDataset(
@@ -280,6 +330,10 @@ export function getCachedHubSync(): InitialHubData | null {
   return cachedHub;
 }
 
+export function getCachedSearchIndexSync(): SearchIndexEntry[] | null {
+  return cachedSearchIndex;
+}
+
 export function getCachedShowDatasetSync(showId: ShowId): ShowDataset | undefined {
   return showCache.get(showId);
 }
@@ -288,9 +342,22 @@ export function loadAllLoadedDatasets(): ShowDataset[] {
   return Array.from(showCache.values());
 }
 
-export function setHubForTest(shows: ShowMeta[], hub: HubIndex): void {
-  cachedHub = { shows, hub };
+export function setHubForTest(
+  shows: ShowMeta[],
+  hub: HubIndex,
+  relationships?: RelationshipCatalog
+): void {
+  cachedHub = {
+    shows,
+    hub,
+    relationships: relationships ?? createFallbackRelationshipCatalog(),
+  };
   inFlightHub = null;
+}
+
+export function setSearchIndexForTest(entries: SearchIndexEntry[]): void {
+  cachedSearchIndex = entries;
+  inFlightSearchIndex = null;
 }
 
 export function setShowDatasetForTest(showId: ShowId, dataset: ShowDataset): void {
@@ -307,6 +374,8 @@ export function setShowDatasetForTest(showId: ShowId, dataset: ShowDataset): voi
 export function clearUnifiedCache(): void {
   cachedHub = null;
   inFlightHub = null;
+  cachedSearchIndex = null;
+  inFlightSearchIndex = null;
   showCache.clear();
   inFlightShows.clear();
   showSwitchGeneration = 0;

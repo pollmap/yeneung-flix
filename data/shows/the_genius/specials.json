@@ -1,0 +1,1101 @@
+[
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s01-01",
+    "title_ko": "시즌 1 · 게임의 법칙 서막 (1~3화)",
+    "summary_ko": "1·2·3 게임과 대선 게임, 풍요와 기근으로 두뇌 서바이벌의 서막을 연 시즌 1 초반부입니다.",
+    "era_id": "tg-s1",
+    "episode_ids": [
+      "tg-s01-e01",
+      "tg-s01-e02",
+      "tg-s01-e03"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-04-26",
+    "end_date": "2013-05-10",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel",
+        "negotiation_politics"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing",
+        "plot_twist"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 5742,
+    "thumbnail_url": "https://i.ytimg.com/vi/pXpqowgLN_k/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/pXpqowgLN_k/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ceEK_8wzsrc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/pXpqowgLN_k/sddefault.jpg",
+      "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg",
+      "https://i.ytimg.com/vi/ceEK_8wzsrc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s01-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s01-02",
+    "title_ko": "시즌 1 · 좀비·경마·도둑잡기 (4~6화)",
+    "summary_ko": "좀비 게임과 사기 경마, 도둑 잡기를 거치며 연합과 배신이 본격화된 중반전입니다.",
+    "era_id": "tg-s1",
+    "episode_ids": [
+      "tg-s01-e04",
+      "tg-s01-e05",
+      "tg-s01-e06"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-05-17",
+    "end_date": "2013-05-31",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel",
+        "bluffing_card"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing",
+        "plot_twist"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 6515,
+    "thumbnail_url": "https://i.ytimg.com/vi/HnAxqyMeMkI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/HnAxqyMeMkI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/lsn1hgpN_sg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/HnAxqyMeMkI/sddefault.jpg",
+      "https://i.ytimg.com/vi/lsn1hgpN_sg/sddefault.jpg",
+      "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s01-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s01-03",
+    "title_ko": "시즌 1 · 콩픈패스 · 수식경매 (7~9화)",
+    "summary_ko": "홍진호의 오픈 패스·콩의 딜레마와 성규의 수식 경매가 폭발한 레전드 3연전입니다.",
+    "era_id": "tg-s1",
+    "episode_ids": [
+      "tg-s01-e07",
+      "tg-s01-e08",
+      "tg-s01-e09"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-06-07",
+    "end_date": "2013-06-21",
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2181,
+    "thumbnail_url": "https://i.ytimg.com/vi/ZiRCwH0HGQM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/ZiRCwH0HGQM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/01CJKOGc-cE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/qj22n7dSnWE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/ZiRCwH0HGQM/sddefault.jpg",
+      "https://i.ytimg.com/vi/01CJKOGc-cE/sddefault.jpg",
+      "https://i.ytimg.com/vi/qj22n7dSnWE/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s01-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s01-04",
+    "title_ko": "시즌 1 · 시즌 1 준결승 · 결승전 (10~12화)",
+    "summary_ko": "협동 홀덤과 5:5 게임을 거쳐 홍진호가 초대 우승자에 오른 시즌 1 피날레입니다.",
+    "era_id": "tg-s1",
+    "episode_ids": [
+      "tg-s01-e10",
+      "tg-s01-e11",
+      "tg-s01-e12"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-06-28",
+    "end_date": "2013-07-12",
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2265,
+    "thumbnail_url": "https://i.ytimg.com/vi/c6Q73gdYo6I/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/c6Q73gdYo6I/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/d4oVPI76nsc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/sKU8ABkxWXs/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/c6Q73gdYo6I/sddefault.jpg",
+      "https://i.ytimg.com/vi/d4oVPI76nsc/sddefault.jpg",
+      "https://i.ytimg.com/vi/sKU8ABkxWXs/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s01-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s02-01",
+    "title_ko": "시즌 2 · 먹이사슬 · 왕 게임 (1~3화)",
+    "summary_ko": "먹이사슬과 자리 바꾸기, 왕 게임으로 새 멤버 임요환·은지원·노홍철이 격돌한 초반부입니다.",
+    "era_id": "tg-s2",
+    "episode_ids": [
+      "tg-s02-e01",
+      "tg-s02-e02",
+      "tg-s02-e03"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-12-07",
+    "end_date": "2013-12-21",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "mind_blowing",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2851,
+    "thumbnail_url": "https://i.ytimg.com/vi/dWneZqgEbuw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/dWneZqgEbuw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/9DXMh6dNGuk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ioSb--R5nFk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/dWneZqgEbuw/sddefault.jpg",
+      "https://i.ytimg.com/vi/9DXMh6dNGuk/sddefault.jpg",
+      "https://i.ytimg.com/vi/ioSb--R5nFk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s02-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s02-02",
+    "title_ko": "시즌 2 · 암전 · 7계명 · 독점 (4~6화)",
+    "summary_ko": "극한 암전 게임과 7계명, 독점 게임으로 갈등이 최고조에 달한 중반 아크입니다.",
+    "era_id": "tg-s2",
+    "episode_ids": [
+      "tg-s02-e04",
+      "tg-s02-e05",
+      "tg-s02-e06"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-12-28",
+    "end_date": "2014-01-11",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2222,
+    "thumbnail_url": "https://i.ytimg.com/vi/qnVtG7Kix6k/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/qnVtG7Kix6k/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/G8jh6e-75YE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/cOQbm9pMp4I/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/qnVtG7Kix6k/sddefault.jpg",
+      "https://i.ytimg.com/vi/G8jh6e-75YE/sddefault.jpg",
+      "https://i.ytimg.com/vi/cOQbm9pMp4I/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s02-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s02-03",
+    "title_ko": "시즌 2 · 임진록 · 정리해고 (7~9화)",
+    "summary_ko": "임요환 vs 홍진호의 인디언 홀덤 명승부와 마이너스 경매·정리해고가 이어집니다.",
+    "era_id": "tg-s2",
+    "episode_ids": [
+      "tg-s02-e07",
+      "tg-s02-e08",
+      "tg-s02-e09"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-01-18",
+    "end_date": "2014-02-01",
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 5295,
+    "thumbnail_url": "https://i.ytimg.com/vi/yVWnODZe9YU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/yVWnODZe9YU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/wU-ojBMxjvc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/q31_iU_HRVc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/yVWnODZe9YU/sddefault.jpg",
+      "https://i.ytimg.com/vi/wU-ojBMxjvc/sddefault.jpg",
+      "https://i.ytimg.com/vi/q31_iU_HRVc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s02-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s02-04",
+    "title_ko": "시즌 2 · 시즌 2 준결승 · 결승전 (10~12화)",
+    "summary_ko": "빅딜과 엘리베이터 게임을 넘어 이상민과 임요환이 맞붙은 시즌 2 결승 아크입니다.",
+    "era_id": "tg-s2",
+    "episode_ids": [
+      "tg-s02-e10",
+      "tg-s02-e11",
+      "tg-s02-e12"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-02-08",
+    "end_date": "2014-02-22",
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "grand_final",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2064,
+    "thumbnail_url": "https://i.ytimg.com/vi/QXjhp4h67iQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/QXjhp4h67iQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/nq1opNv5OTM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/FvNklq48Er4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/QXjhp4h67iQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/nq1opNv5OTM/sddefault.jpg",
+      "https://i.ytimg.com/vi/FvNklq48Er4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s02-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s03-01",
+    "title_ko": "시즌 3 · 과일가게 · 중간달리기 (1~3화)",
+    "summary_ko": "장동민·오현민·김경훈의 강렬한 첫 등장과 배심원·중간 달리기가 빛나는 초반부입니다.",
+    "era_id": "tg-s3",
+    "episode_ids": [
+      "tg-s03-e01",
+      "tg-s03-e02",
+      "tg-s03-e03"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-10-01",
+    "end_date": "2014-10-15",
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "deduction_logic",
+        "poker_psychology"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "plot_twist",
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 5294,
+    "thumbnail_url": "https://i.ytimg.com/vi/TJA6XqUtEt8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/TJA6XqUtEt8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/TJA6XqUtEt8/sddefault.jpg",
+      "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg",
+      "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s03-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s03-02",
+    "title_ko": "시즌 3 · 검과방패 · 광부 · 증권시장 (4~6화)",
+    "summary_ko": "장동민의 촉과 장오 연합의 완성으로 압도적 두뇌 플레이를 선보인 중반전입니다.",
+    "era_id": "tg-s3",
+    "episode_ids": [
+      "tg-s03-e04",
+      "tg-s03-e05",
+      "tg-s03-e06"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-10-22",
+    "end_date": "2014-11-05",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel",
+        "negotiation_politics"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 3345,
+    "thumbnail_url": "https://i.ytimg.com/vi/uK4yR4q_jTc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/uK4yR4q_jTc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/j7uxypPjgZk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5CldgWd7tak/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/uK4yR4q_jTc/sddefault.jpg",
+      "https://i.ytimg.com/vi/j7uxypPjgZk/sddefault.jpg",
+      "https://i.ytimg.com/vi/5CldgWd7tak/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s03-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s03-03",
+    "title_ko": "시즌 3 · 별자리 · 투자와 기부 (7~9화)",
+    "summary_ko": "후반부 생존을 건 전략 싸움과 기억의 미로·모노레일 데스매치가 펼쳐집니다.",
+    "era_id": "tg-s3",
+    "episode_ids": [
+      "tg-s03-e07",
+      "tg-s03-e08",
+      "tg-s03-e09"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-11-12",
+    "end_date": "2014-11-26",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel",
+        "negotiation_politics"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 5665,
+    "thumbnail_url": "https://i.ytimg.com/vi/efB0a8k0Ucs/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/efB0a8k0Ucs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OSgl27t6P1M/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/efB0a8k0Ucs/sddefault.jpg",
+      "https://i.ytimg.com/vi/OSgl27t6P1M/sddefault.jpg",
+      "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s03-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s03-04",
+    "title_ko": "시즌 3 · 시즌 3 준결승 · 결승전 (10~12화)",
+    "summary_ko": "체인 옥션과 의심 윷놀이를 거쳐 장동민·오현민이 명승부를 완성한 시즌 3 피날레입니다.",
+    "era_id": "tg-s3",
+    "episode_ids": [
+      "tg-s03-e10",
+      "tg-s03-e11",
+      "tg-s03-e12"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-12-03",
+    "end_date": "2014-12-17",
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "auction_economics",
+        "grand_final"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 4642,
+    "thumbnail_url": "https://i.ytimg.com/vi/aApbpOGC90Q/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/aApbpOGC90Q/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Osks7qqrdBA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/yYOoj95IDOk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/aApbpOGC90Q/sddefault.jpg",
+      "https://i.ytimg.com/vi/Osks7qqrdBA/sddefault.jpg",
+      "https://i.ytimg.com/vi/yYOoj95IDOk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s03-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s04-01",
+    "title_ko": "시즌 4 · 신분교환 · 호러레이스 (1~3화)",
+    "summary_ko": "역대 우승자와 올스타들이 모여 신분 교환과 호러 레이스, 오늘의 메뉴로 맞붙은 개막전입니다.",
+    "era_id": "tg-s4",
+    "episode_ids": [
+      "tg-s04-e01",
+      "tg-s04-e02",
+      "tg-s04-e03"
+    ],
+    "episode_count": 3,
+    "start_date": "2015-06-27",
+    "end_date": "2015-07-11",
+    "ontology": {
+      "format": [
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing",
+        "plot_twist"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 1999,
+    "thumbnail_url": "https://i.ytimg.com/vi/1tz7RKcH3q0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/1tz7RKcH3q0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Tegu_QQRoxs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/8_rnU-rBMIY/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/1tz7RKcH3q0/sddefault.jpg",
+      "https://i.ytimg.com/vi/Tegu_QQRoxs/sddefault.jpg",
+      "https://i.ytimg.com/vi/8_rnU-rBMIY/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s04-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s04-02",
+    "title_ko": "시즌 4 · 생선가게 · 충신과역적 · 가넷도둑 (4~6화)",
+    "summary_ko": "오현민의 히든 연맹과 '어때 정문아', 가넷 도둑까지 명장면이 쏟아진 중반 아크입니다.",
+    "era_id": "tg-s4",
+    "episode_ids": [
+      "tg-s04-e04",
+      "tg-s04-e05",
+      "tg-s04-e06"
+    ],
+    "episode_count": 3,
+    "start_date": "2015-07-18",
+    "end_date": "2015-08-01",
+    "ontology": {
+      "format": [
+        "negotiation_politics",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing",
+        "plot_twist"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 3706,
+    "thumbnail_url": "https://i.ytimg.com/vi/RJdbCtTFFnY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/RJdbCtTFFnY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/a_xCdV9Cciw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xhsK6QD9geQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/RJdbCtTFFnY/sddefault.jpg",
+      "https://i.ytimg.com/vi/a_xCdV9Cciw/sddefault.jpg",
+      "https://i.ytimg.com/vi/xhsK6QD9geQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s04-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s04-03",
+    "title_ko": "시즌 4 · 시드포커 · 모노레일 · 호러레이스2 (7~9화)",
+    "summary_ko": "양면 포커 명승부와 모노레일 최단 기록, 탈락자 복귀전이 이어진 후반전입니다.",
+    "era_id": "tg-s4",
+    "episode_ids": [
+      "tg-s04-e07",
+      "tg-s04-e08",
+      "tg-s04-e09"
+    ],
+    "episode_count": 3,
+    "start_date": "2015-08-08",
+    "end_date": "2015-08-22",
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "auction_economics"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2629,
+    "thumbnail_url": "https://i.ytimg.com/vi/VY9vATbh_Pk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/VY9vATbh_Pk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/6xCNIzKtXKI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/CN3F4TmnGkw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/VY9vATbh_Pk/sddefault.jpg",
+      "https://i.ytimg.com/vi/6xCNIzKtXKI/sddefault.jpg",
+      "https://i.ytimg.com/vi/CN3F4TmnGkw/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s04-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "the_genius",
+    "special_id": "tg-sp-s04-04",
+    "title_ko": "시즌 4 · 올스타 준결승 · 최종 결승전 (10~12화)",
+    "summary_ko": "협동 홀덤·하우 머치를 거쳐 장동민과 김경훈이 최후의 숫자 장기·미스터리 사인을 겨룹니다.",
+    "era_id": "tg-s4",
+    "episode_ids": [
+      "tg-s04-e10",
+      "tg-s04-e11",
+      "tg-s04-e12"
+    ],
+    "episode_count": 3,
+    "start_date": "2015-08-29",
+    "end_date": "2015-09-12",
+    "ontology": {
+      "format": [
+        "bluffing_card",
+        "brain_survival",
+        "deathmatch_duel"
+      ],
+      "themes": [
+        "mindgame",
+        "alliance_betrayal",
+        "poker_psychology",
+        "deduction_logic"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "mind_blowing"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2691,
+    "thumbnail_url": "https://i.ytimg.com/vi/yJNzOuvVK_c/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/yJNzOuvVK_c/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/SnHpPGLOF4Y/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/wGj5pq45cxc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/yJNzOuvVK_c/sddefault.jpg",
+      "https://i.ytimg.com/vi/SnHpPGLOF4Y/sddefault.jpg",
+      "https://i.ytimg.com/vi/wGj5pq45cxc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "tg-s04-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

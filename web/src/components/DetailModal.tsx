@@ -5,18 +5,22 @@ import {
   ArrowRight,
   Copy,
   ExternalLink,
+  Info,
   Layers,
   ListVideo,
   Loader2,
   MapPin,
   Play,
   RotateCcw,
+  Sparkles,
   Tv,
   Users,
   X,
 } from 'lucide-react';
 import type {
   Episode,
+  HubIndex,
+  RelationshipCatalog,
   ShowDataset,
   ShowId,
   ShowMeta,
@@ -25,16 +29,19 @@ import type {
   YouTubeUrlMode,
 } from '../types/archive';
 import {
+  getCachedHubSync,
   getEpisodeById,
   getEpisodesForSpecial,
   getEraById,
   getPlaylistById,
   getSpecialById,
 } from '../lib/unifiedDataLoader';
+import { computeRecommendations, type RecommendationMatch } from '../lib/recommendationEngine';
 import {
   buildOrderedSpecialArc,
   getPartOrdinalInfo,
   getSpecialCastMembers,
+  resolveSpecialEntry,
 } from '../lib/seriesEntry';
 import {
   buildEpisodeLinkPlan,
@@ -69,6 +76,8 @@ export interface DetailModalProps {
   target: DetailTarget | null;
   loadedShows: Partial<Record<ShowId, ShowDataset>>;
   shows: ShowMeta[];
+  hub?: HubIndex | null;
+  relationships?: RelationshipCatalog | null;
   urlMode: YouTubeUrlMode;
   disableEscape?: boolean;
   onEnsureShowLoaded: (showId: ShowId) => Promise<ShowDataset>;
@@ -82,6 +91,8 @@ export function DetailModal({
   target,
   loadedShows,
   shows,
+  hub,
+  relationships,
   urlMode,
   disableEscape = false,
   onEnsureShowLoaded,
@@ -211,11 +222,40 @@ export function DetailModal({
     const exact = getEpisodeById(target.episodeId, dataset);
     if (exact) return exact;
     if (target.specialId) {
+      const sp = getSpecialById(target.specialId, dataset);
       const spEps = getEpisodesForSpecial(target.specialId, dataset);
+      if (sp) {
+        const resolved = resolveSpecialEntry(sp, spEps, dataset);
+        if (resolved.entryEpisode) return resolved.entryEpisode;
+      }
       if (spEps[0]) return spEps[0];
     }
     return dataset.episodes[0];
   }, [dataset, target]);
+
+  const activeSpecialForRec = useMemo(() => {
+    if (!dataset || !episode) return undefined;
+    if (target?.specialId) return getSpecialById(target.specialId, dataset);
+    if (episode.special_id) return getSpecialById(episode.special_id, dataset);
+    return undefined;
+  }, [dataset, episode, target?.specialId]);
+
+  const recommendations: RecommendationMatch[] = useMemo(() => {
+    if (!episode) return [];
+    const cached = getCachedHubSync();
+    const resolvedHub = hub ?? cached?.hub;
+    const resolvedRel = relationships ?? cached?.relationships;
+    if (!resolvedHub || !resolvedRel) return [];
+    return computeRecommendations({
+      sourceEpisode: episode,
+      sourceSpecial: activeSpecialForRec,
+      loadedShows,
+      hub: resolvedHub,
+      relationships: resolvedRel,
+      shows,
+      limit: 6,
+    });
+  }, [activeSpecialForRec, episode, hub, loadedShows, relationships, shows]);
 
   if (!target) return null;
 
@@ -283,10 +323,10 @@ export function DetailModal({
 
   const showId = dataset.show_id;
   const era = getEraById(episode.era_id, dataset);
-  const special = episode.special_id
-    ? getSpecialById(episode.special_id, dataset)
-    : target.specialId
-      ? getSpecialById(target.specialId, dataset)
+  const special = target.specialId
+    ? getSpecialById(target.specialId, dataset)
+    : episode.special_id
+      ? getSpecialById(episode.special_id, dataset)
       : undefined;
   const specialEpisodes = special ? getEpisodesForSpecial(special.special_id, dataset) : [];
   const specialPlaylist = special?.playlist_id
@@ -548,6 +588,18 @@ export function DetailModal({
                   <Layers className="w-4 h-4 shrink-0 mt-0.5" />
                   <span>
                     <strong>공식 합본 · 아크 통합 영상</strong> — 이 회차가 속한 연작 전체가 하나의 공식 합본 영상으로 연결됩니다.
+                  </span>
+                </div>
+              )}
+
+              {episode.youtube.compilation_scope_ko && (
+                <div
+                  data-testid="detail-compilation-scope-notice"
+                  className="rounded-[4px] bg-[#F5C518]/12 border border-[#F5C518]/30 px-3 py-2 flex items-start gap-2 text-[12px] text-[#FDE68A]"
+                >
+                  <Info className="w-4 h-4 shrink-0 mt-0.5" />
+                  <span>
+                    <strong>공식 시즌 합본 안내</strong> — {episode.youtube.compilation_scope_ko}
                   </span>
                 </div>
               )}
@@ -950,6 +1002,74 @@ export function DetailModal({
                     </div>
                   );
                 })}
+              </div>
+            </section>
+          )}
+
+          {recommendations.length > 0 && (
+            <section
+              aria-label="이 회차와 이어서 보기 좋은 추천"
+              data-testid="detail-recommendations"
+              className="space-y-3 pt-4 border-t border-[rgba(245,242,235,0.10)]"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="w-4 h-4 text-[#F5C518] shrink-0" />
+                  <h3 className="text-[16px] font-bold text-[#F5F2EB]">
+                    이 회차와 이어서 보기 좋은 추천
+                  </h3>
+                </div>
+                <span className="text-[11.5px] text-[#808080] tabular-nums">
+                  연결 계보 · 공통 출연진 기반 {recommendations.length}편
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                {recommendations.map((rec) => (
+                  <button
+                    key={`${rec.showId}-${rec.episodeId}`}
+                    type="button"
+                    data-testid={`detail-rec-card-${rec.showId}-${rec.episodeId}`}
+                    onClick={() =>
+                      onSelectTarget({
+                        showId: rec.showId,
+                        episodeId: rec.episodeId,
+                        previewTitle: rec.titleKo,
+                        specialId: rec.specialId,
+                      })
+                    }
+                    className="group text-left bg-[#141414]/85 hover:bg-[#222222] border border-white/8 hover:border-white/25 rounded-[6px] overflow-hidden transition-colors cursor-pointer flex flex-col"
+                  >
+                    <ThumbnailImage
+                      thumbnailUrl={rec.thumbnailUrl}
+                      hqThumbnailUrl={rec.hqThumbnailUrl}
+                      alt={`${rec.titleKo} 추천 썸네일`}
+                      placeholderTitle={rec.titleKo}
+                      placeholderSubtitle={rec.yearLabel}
+                      showId={rec.showId}
+                      className="rounded-none"
+                    />
+                    <div className="p-3 space-y-1.5 flex-1 flex flex-col justify-between">
+                      <div className="space-y-1">
+                        <div className="flex flex-wrap items-center justify-between gap-1.5">
+                          <ShowBadgePill showId={rec.showId} size="sm" />
+                          <span className="text-[11px] text-[#808080] tabular-nums">
+                            {rec.yearLabel}
+                          </span>
+                        </div>
+                        <p className="text-[13px] font-bold text-[#F5F2EB] line-clamp-1 break-keep">
+                          {rec.titleKo}
+                        </p>
+                      </div>
+                      <p
+                        data-testid={`detail-rec-reason-${rec.showId}-${rec.episodeId}`}
+                        className="text-[11px] font-semibold text-[#F5C518] line-clamp-1"
+                      >
+                        {rec.reasonKo}
+                      </p>
+                    </div>
+                  </button>
+                ))}
               </div>
             </section>
           )}

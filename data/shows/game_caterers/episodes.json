@@ -1,0 +1,5720 @@
+[
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e01",
+    "global_number": 1,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 1,
+    "air_date": "2021-03-12",
+    "title_ko": "슬기로운 캠핑생활 (1) — 첫 출장 게임 배달",
+    "title_en": "The Game Caterers S1 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-01-hosplay",
+    "synopsis_ko": "《출장 십오야》 슬기로운 의사생활 캠핑 편 (경기도 캠핑장). 99즈와 함께한 출장 십오야 대망의 첫 회! 저녁 식사를 건 릴레이 미션이 펼쳐집니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경기도 캠핑장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "조정석",
+      "유연석",
+      "정경호",
+      "김대명",
+      "전미도"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "gc-s01-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/KwtjHDydwHc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/KwtjHDydwHc/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "슬기로운 캠핑생활 (1) — 첫 출장 게임 배달",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "KwtjHDydwHc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.1-1 Not here to torment! 🧳The Game Caterers ep.1-1 ⛺Hospital Playlist Goes Camping ep.2-1",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1415,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e01",
+          "thumbnail_url": "https://i.ytimg.com/vi/KwtjHDydwHc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/KwtjHDydwHc/sddefault.jpg"
+        },
+        {
+          "video_id": "5I1D_YKYV1A",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "ep.1-2 Where did the food go? | 🧳The Game Caterers ep.1-2 ⛺Hospital Playlist Goes Camping ep.2-2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 851,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e01",
+          "thumbnail_url": "https://i.ytimg.com/vi/5I1D_YKYV1A/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5I1D_YKYV1A/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e02",
+    "global_number": 2,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 2,
+    "air_date": "2021-03-19",
+    "title_ko": "슬기로운 캠핑생활 (2) — 99즈 마피아 대난장",
+    "title_en": "The Game Caterers S1 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-01-hosplay",
+    "synopsis_ko": "《출장 십오야》 슬기로운 의사생활 캠핑 편 (경기도 캠핑장). 야외 바비큐를 건 99즈의 역대급 마피아 게임과 반전 심리전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경기도 캠핑장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "조정석",
+      "유연석",
+      "정경호",
+      "김대명",
+      "전미도"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "mafia_mindgame",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e01",
+      "next_episode_id": "gc-s01-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/KJYzjwCbeyI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/KJYzjwCbeyI/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "mafia_mindgame",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "슬기로운 캠핑생활 (2) — 99즈 마피아 대난장",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "KJYzjwCbeyI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "⛺ep.3-1 No one's stealing mine. Happy Camping Dinner | Hospital Playlist Goes Camping&🧳Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 875,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e02",
+          "thumbnail_url": "https://i.ytimg.com/vi/KJYzjwCbeyI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/KJYzjwCbeyI/sddefault.jpg"
+        },
+        {
+          "video_id": "NHGfwb2yVgM",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "⛺ep.3-2 I'm not yakuza, I'm the Mafia | Hospital Playlist Goes Camping & 🧳Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1804,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e02",
+          "thumbnail_url": "https://i.ytimg.com/vi/NHGfwb2yVgM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NHGfwb2yVgM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e03",
+    "global_number": 3,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 3,
+    "air_date": "2021-03-26",
+    "title_ko": "신서유기 특집 — 고요 속의 외침과 불쌍한 노래",
+    "title_en": "The Game Caterers S1 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-02-njttw",
+    "synopsis_ko": "《출장 십오야》 신서유기 오답노트 특집 (채널십오야 스튜디오). 신서유기 게임의 원조 멤버들과 함께 고요 속의 외침·음악 퀴즈를 복습합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "채널십오야 스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송민호",
+      "피오"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "team_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e02",
+      "next_episode_id": "gc-s01-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/DyMxVidatBo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/DyMxVidatBo/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "team_variety"
+    ],
+    "signature_moment_ko": "신서유기 특집 — 고요 속의 외침과 불쌍한 노래",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "DyMxVidatBo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.2-1 Sorry we couldn't help! Journey to the West, Shout in Silence! | 🧳The Game Caterers ep.2-1",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 967,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e03",
+          "thumbnail_url": "https://i.ytimg.com/vi/DyMxVidatBo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/DyMxVidatBo/sddefault.jpg"
+        },
+        {
+          "video_id": "VjaOSteH5zA",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.2-2 We blame it all on the song Pitiful. Tune in and find out! | 🧳The Game Caterers ep.2-2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 804,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e03",
+          "thumbnail_url": "https://i.ytimg.com/vi/VjaOSteH5zA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/VjaOSteH5zA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e04",
+    "global_number": 4,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 4,
+    "air_date": "2021-04-02",
+    "title_ko": "안테나 (1) — 유희열과 음악인들의 이어 말하기",
+    "title_en": "The Game Caterers S1 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-03-antenna",
+    "synopsis_ko": "《출장 십오야》 안테나 특집 (안테나 사옥). 음악 천재들이 예능 게임 앞에서는 속수무책! 안테나 사옥을 뒤집어 놓은 게임 배달입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "안테나 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "유희열",
+      "정재형",
+      "페퍼톤스",
+      "샘김",
+      "정승환",
+      "권진아",
+      "적재"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "music_festival"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e03",
+      "next_episode_id": "gc-s01-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/2e7288MuB3M/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/2e7288MuB3M/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "안테나 (1) — 유희열과 음악인들의 이어 말하기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "2e7288MuB3M",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.3-1 Game catered just for Antenna with a side of Youngseok!|🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1046,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e04",
+          "thumbnail_url": "https://i.ytimg.com/vi/2e7288MuB3M/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/2e7288MuB3M/sddefault.jpg"
+        },
+        {
+          "video_id": "hJEBGbamzdA",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.3-2 How Terms in Order brought Fullmoon down| 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 726,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e04",
+          "thumbnail_url": "https://i.ytimg.com/vi/hJEBGbamzdA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/hJEBGbamzdA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e05",
+    "global_number": 5,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 5,
+    "air_date": "2021-04-09",
+    "title_ko": "안테나 (2) — 탁구 대결 & 드래곤볼 용신 소환",
+    "title_en": "The Game Caterers S1 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-03-antenna",
+    "synopsis_ko": "《출장 십오야》 안테나 특집 (안테나 사옥). 안테나 체육관 탁구 대결과 연어알 아닌 드래곤볼 소원 성취 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "안테나 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "유희열",
+      "정재형",
+      "페퍼톤스",
+      "이진아",
+      "정승환",
+      "권진아"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "music_festival"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e04",
+      "next_episode_id": "gc-s01-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/dNPSI-cASuQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/dNPSI-cASuQ/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "안테나 (2) — 탁구 대결 & 드래곤볼 용신 소환",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "dNPSI-cASuQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.4-1Top ping pong players in the music world, but no English!| 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1381,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e05",
+          "thumbnail_url": "https://i.ytimg.com/vi/dNPSI-cASuQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/dNPSI-cASuQ/sddefault.jpg"
+        },
+        {
+          "video_id": "qUuP92qlbJg",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.4-2 The Dragon God appears at Antenna (with dragon balls, not salmon roe) | 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1336,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e05",
+          "thumbnail_url": "https://i.ytimg.com/vi/qUuP92qlbJg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/qUuP92qlbJg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e06",
+    "global_number": 6,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 6,
+    "air_date": "2021-04-16",
+    "title_ko": "tvN 예능 PD 특집 — 20년 차 PD들의 토크",
+    "title_en": "The Game Caterers S1 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-04-tvnpd",
+    "synopsis_ko": "《출장 십오야》 tvN PD 특집 (상암동 회의실). 나영석 사단의 찐 동료 tvN PD·작가들이 총출동해 방송사 비하인드를 방출합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "상암동 회의실"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이명한",
+      "신원호",
+      "이우정",
+      "김대주"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e05",
+      "next_episode_id": "gc-s01-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/OHPgYuku7-w/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OHPgYuku7-w/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "tvN 예능 PD 특집 — 20년 차 PD들의 토크",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "OHPgYuku7-w",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.5-1 Being honest after 20 years at tvN! (Feat. poor time management)|🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 922,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e06",
+          "thumbnail_url": "https://i.ytimg.com/vi/OHPgYuku7-w/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OHPgYuku7-w/sddefault.jpg"
+        },
+        {
+          "video_id": "iN5ITU9DZ8c",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.5-2 All about showing the company love!| 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1332,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e06",
+          "thumbnail_url": "https://i.ytimg.com/vi/iN5ITU9DZ8c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/iN5ITU9DZ8c/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e07",
+    "global_number": 7,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 7,
+    "air_date": "2021-04-23",
+    "title_ko": "웹툰 작가 특집 — 이말년·주호민·김풍 인물퀴즈",
+    "title_en": "The Game Caterers S1 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-05-webtoon",
+    "synopsis_ko": "《출장 십오야》 웹툰 작가 특집 (스튜디오). 파괴왕 주호민과 이말년의 대환장 속 터지는 그림·인물 퀴즈 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이말년",
+      "주호민",
+      "김풍",
+      "이종범"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e06",
+      "next_episode_id": "gc-s01-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/hBbQCLh2QuI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/hBbQCLh2QuI/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "웹툰 작가 특집 — 이말년·주호민·김풍 인물퀴즈",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "hBbQCLh2QuI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.6-1 King of Destruction and the starters of the webtoon world! | 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 711,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e07",
+          "thumbnail_url": "https://i.ytimg.com/vi/hBbQCLh2QuI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/hBbQCLh2QuI/sddefault.jpg"
+        },
+        {
+          "video_id": "ODERLQ5Xb4g",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.6-2 Warning! You might die of frustration while watching! | 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 929,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e07",
+          "thumbnail_url": "https://i.ytimg.com/vi/ODERLQ5Xb4g/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ODERLQ5Xb4g/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e08",
+    "global_number": 8,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 8,
+    "air_date": "2021-05-02",
+    "title_ko": "빈센조 특집 — 송중기·전여빈 최다 인원 출장",
+    "title_en": "The Game Caterers S1 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-06-vincenzo",
+    "synopsis_ko": "《출장 십오야》 빈센조 스페셜 (드라마 세트장). 출장 십오야 사상 최다 게스트! 금가프라자 식구들과 송중기의 마피아·퀴즈 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "드라마 세트장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송중기",
+      "전여빈",
+      "김여진",
+      "조한철",
+      "곽동연",
+      "양경원"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "mafia_mindgame",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e07",
+      "next_episode_id": "gc-s01-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ML9E33z2jJ0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ML9E33z2jJ0/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "mafia_mindgame",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "빈센조 특집 — 송중기·전여빈 최다 인원 출장",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ML9E33z2jJ0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳Special (1) Most number of guests x shortest amount of time 🧳The Game Caterers x Vincenzo Special",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1587,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e08",
+          "thumbnail_url": "https://i.ytimg.com/vi/ML9E33z2jJ0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ML9E33z2jJ0/sddefault.jpg"
+        },
+        {
+          "video_id": "MwA0qe_JkhI",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳Special (2) The thumbnail is intriguing enough! 🧳 The Game Caterers x Vincenzo Special",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1133,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e08",
+          "thumbnail_url": "https://i.ytimg.com/vi/MwA0qe_JkhI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MwA0qe_JkhI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e09",
+    "global_number": 9,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 9,
+    "air_date": "2021-05-07",
+    "title_ko": "출장방탄 (1) — 나PD 마피아와 레전드 예능 대란",
+    "title_en": "The Game Caterers S1 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-07-bts",
+    "synopsis_ko": "《출장 십오야》 출장방탄 (방탄소년단 X 달려라 방탄) (서울 촬영장). 달려라 방탄과 출장 십오야의 역사적 콜라보! 땡! 소리가 멈추지 않는 방탄소년단 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "RM",
+      "진",
+      "슈가",
+      "제이홉",
+      "지민",
+      "뷔",
+      "정국"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "mafia_mindgame",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e08",
+      "next_episode_id": "gc-s01-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/oK7LiJxmL84/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/oK7LiJxmL84/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "mafia_mindgame",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "출장방탄 (1) — 나PD 마피아와 레전드 예능 대란",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "oK7LiJxmL84",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳💜2-1 Mafia NA visits to remind BTS what it was like back then|🧳The Game CaterersX💜Run BTS",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1016,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e09",
+          "thumbnail_url": "https://i.ytimg.com/vi/oK7LiJxmL84/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/oK7LiJxmL84/sddefault.jpg"
+        },
+        {
+          "video_id": "JbtQ30iXV_Y",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳💜2-2 Of course, the hottest mess of a game in BTS history| 🧳The Game CaterersX💜Run BTS",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1331,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e09",
+          "thumbnail_url": "https://i.ytimg.com/vi/JbtQ30iXV_Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/JbtQ30iXV_Y/sddefault.jpg"
+        },
+        {
+          "video_id": "DEuV1XkNljg",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳💜2-3 What were their missions? Dominoes, quail eggs, and kimchi...|🧳The Game CaterersX💜Run BTS",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1318,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e09",
+          "thumbnail_url": "https://i.ytimg.com/vi/DEuV1XkNljg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/DEuV1XkNljg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e10",
+    "global_number": 10,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 10,
+    "air_date": "2021-05-14",
+    "title_ko": "출장방탄 (2) — 훈민정음 & 드래곤볼 대방출",
+    "title_en": "The Game Caterers S1 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-07-bts",
+    "synopsis_ko": "《출장 십오야》 출장방탄 (방탄소년단 X 달려라 방탄) (서울 촬영장). 영어 금지 훈민정음 미션과 슈가 모자 찾기까지 방탄소년단 7인의 풀버전 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "RM",
+      "진",
+      "슈가",
+      "제이홉",
+      "지민",
+      "뷔",
+      "정국"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e09",
+      "next_episode_id": "gc-s01-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/nSBpA8KHeB0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/nSBpA8KHeB0/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "출장방탄 (2) — 훈민정음 & 드래곤볼 대방출",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "nSBpA8KHeB0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳💜4-1 BTS has faltered?! Hunminjeongeum game full with English! | 🧳The Game CaterersX💜Run BTS",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1203,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e10",
+          "thumbnail_url": "https://i.ytimg.com/vi/nSBpA8KHeB0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/nSBpA8KHeB0/sddefault.jpg"
+        },
+        {
+          "video_id": "u6J2yAxmj7Y",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳💜4-2 Whatever BTS wants! Dragon balls are the genie here! | 🧳The Game CaterersX💜Run BTS",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1647,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e10",
+          "thumbnail_url": "https://i.ytimg.com/vi/u6J2yAxmj7Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/u6J2yAxmj7Y/sddefault.jpg"
+        },
+        {
+          "video_id": "7gJ861razww",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "[sub]🧳💜4-3 The final mission..?! Finding SUGA with a party hat | 🧳The Game CaterersX💜Run BTS",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 985,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e10",
+          "thumbnail_url": "https://i.ytimg.com/vi/7gJ861razww/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/7gJ861razww/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e11",
+    "global_number": 11,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 11,
+    "air_date": "2021-05-21",
+    "title_ko": "BH엔터테인먼트 (1) — 이병헌·김고은 딸기 게임",
+    "title_en": "The Game Caterers S1 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-08-bh",
+    "synopsis_ko": "《출장 십오야》 BH엔터테인먼트 특집 (BH 워크숍장). 영화보다 손에 땀을 쥐게 만든 배우들의 딸기 게임과 인물퀴즈 개막전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "BH 워크숍장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이병헌",
+      "한효주",
+      "김고은",
+      "박보영",
+      "한지민",
+      "추자현",
+      "이진욱"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e10",
+      "next_episode_id": "gc-s01-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/QUPTfY3SpfA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/QUPTfY3SpfA/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "BH엔터테인먼트 (1) — 이병헌·김고은 딸기 게임",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "QUPTfY3SpfA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳Ep.10-1 The Sketchbook Guy(?) recommended us to come to BH for final trip | 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 863,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e11",
+          "thumbnail_url": "https://i.ytimg.com/vi/QUPTfY3SpfA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/QUPTfY3SpfA/sddefault.jpg"
+        },
+        {
+          "video_id": "RMiX5vG4lR4",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.10-2 Strawberry Game more nerve-wrecking than filming a movie(?) | 🧳 The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1143,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e11",
+          "thumbnail_url": "https://i.ytimg.com/vi/RMiX5vG4lR4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/RMiX5vG4lR4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e12",
+    "global_number": 12,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 12,
+    "air_date": "2021-05-28",
+    "title_ko": "BH엔터테인먼트 (2) — 이어 말하기와 팀워크",
+    "title_en": "The Game Caterers S1 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-08-bh",
+    "synopsis_ko": "《출장 십오야》 BH엔터테인먼트 특집 (BH 워크숍장). 이어 말하기 약점(?)에도 훈훈한 팀워크로 뭉친 BH 배우들의 예능감 폭발 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "BH 워크숍장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이병헌",
+      "한효주",
+      "김고은",
+      "박보영",
+      "한지민",
+      "이진욱",
+      "안소희"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e11",
+      "next_episode_id": "gc-s01-e13",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_LdJLoQcj_g/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_LdJLoQcj_g/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "BH엔터테인먼트 (2) — 이어 말하기와 팀워크",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_LdJLoQcj_g",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.11 BH Special) Not Good at Word Continuation Game But Has Good Teamwork | 🧳The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1471,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e12",
+          "thumbnail_url": "https://i.ytimg.com/vi/_LdJLoQcj_g/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_LdJLoQcj_g/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e13",
+    "global_number": 13,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 13,
+    "air_date": "2021-06-04",
+    "title_ko": "BH엔터테인먼트 (3) — 몸으로 말해요 & 고요 속의 외침",
+    "title_en": "The Game Caterers S1 Ep.13",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-08-bh",
+    "synopsis_ko": "《출장 십오야》 BH엔터테인먼트 특집 (BH 워크숍장). 몸으로 말해요와 고요 속의 외침으로 시즌 1 피날레를 장식합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "BH 워크숍장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이병헌",
+      "한효주",
+      "김고은",
+      "박보영",
+      "한지민",
+      "추자현"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e12",
+      "next_episode_id": "gc-s01-e14",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/rg3gHJWPUPA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/rg3gHJWPUPA/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "BH엔터테인먼트 (3) — 몸으로 말해요 & 고요 속의 외침",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "rg3gHJWPUPA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "ep.12-1 Body Language Game by actors wanting to give everything nice(?) | 🧳 The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1091,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e13",
+          "thumbnail_url": "https://i.ytimg.com/vi/rg3gHJWPUPA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/rg3gHJWPUPA/sddefault.jpg"
+        },
+        {
+          "video_id": "Lfsx7W7acDE",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳 Final ep. Silent Scream Game with BH's peace(?) on the line | 🧳 The Game Caterers",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1293,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e13",
+          "thumbnail_url": "https://i.ytimg.com/vi/Lfsx7W7acDE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Lfsx7W7acDE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s01-e14",
+    "global_number": 14,
+    "era_id": "gc-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (2021)",
+    "episode_number": 14,
+    "air_date": "2021-08-06",
+    "title_ko": "싱크홀 특집 — 차승원·김성균·이광수 인물퀴즈",
+    "title_en": "The Game Caterers S1 Ep.14",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-09-sinkhole",
+    "synopsis_ko": "《출장 십오야》 영화 싱크홀 스페셜 (스튜디오). 재난 영화 팀의 유쾌한 뒷담화와 인물 퀴즈 대혼란 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "차승원",
+      "김성균",
+      "이광수",
+      "김혜준",
+      "남다름"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e13",
+      "next_episode_id": "gc-s02-e15",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/IriQIkcJSUc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/IriQIkcJSUc/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "싱크홀 특집 — 차승원·김성균·이광수 인물퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "IriQIkcJSUc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳 Special 1 | Professional snooping and false rumors goes wild on set | 🧳 The Game Caterers special",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1331,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e14",
+          "thumbnail_url": "https://i.ytimg.com/vi/IriQIkcJSUc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/IriQIkcJSUc/sddefault.jpg"
+        },
+        {
+          "video_id": "HrlFwbz222E",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳 Special 2 | It’s a disaster here, anxious minds playing Guess Who | 🧳 The Game Caterers special",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1181,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s01-e14",
+          "thumbnail_url": "https://i.ytimg.com/vi/HrlFwbz222E/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HrlFwbz222E/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e15",
+    "global_number": 15,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 15,
+    "air_date": "2021-12-26",
+    "title_ko": "슬의생2 스페셜 — 이어 말하기 & 올인 음악퀴즈",
+    "title_en": "The Game Caterers S2 Ep.15",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-10-hosplay2",
+    "synopsis_ko": "《출장 십오야》 슬기로운 의사생활 시즌 2 스페셜 (상암동 스튜디오). 모든 것을 내건 음악 퀴즈 올인과 99즈의 여전한 티키타카가 빛나는 시즌 2 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "상암동 스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "조정석",
+      "유연석",
+      "정경호",
+      "김대명",
+      "전미도"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s01-e14",
+      "next_episode_id": "gc-s02-e16",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/HlKSO9_TbEE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HlKSO9_TbEE/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "슬의생2 스페셜 — 이어 말하기 & 올인 음악퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "HlKSO9_TbEE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳Special-1 | Word Continuation With The Hospital Fam (feat.Chaos, Deja vu) | 🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1074,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e15",
+          "thumbnail_url": "https://i.ytimg.com/vi/HlKSO9_TbEE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HlKSO9_TbEE/sddefault.jpg"
+        },
+        {
+          "video_id": "p1RfvdpJyqY",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳Special-2 | Bet On Everything! All-In is What You Hear In This Music Quiz | 🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1788,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e15",
+          "thumbnail_url": "https://i.ytimg.com/vi/p1RfvdpJyqY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/p1RfvdpJyqY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e16",
+    "global_number": 16,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 16,
+    "air_date": "2022-01-07",
+    "title_ko": "아티스트컴퍼니 (1) — 정우성·이정재·염정아 출격",
+    "title_en": "The Game Caterers S2 Ep.16",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-11-artist",
+    "synopsis_ko": "《출장 십오야》 아티스트컴퍼니 특집 (아티스트컴퍼니 사옥). 충무로 레전드 대표 배우들이 한자리에 모여 인물 퀴즈 최고 빌런(?)을 가립니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "아티스트컴퍼니 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "정우성",
+      "이정재",
+      "염정아",
+      "고아라",
+      "김예원",
+      "박소담",
+      "표지훈"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e15",
+      "next_episode_id": "gc-s02-e17",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/7Cowzfdal3c/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/7Cowzfdal3c/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "아티스트컴퍼니 (1) — 정우성·이정재·염정아 출격",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "7Cowzfdal3c",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.1-1｜Rough Seflies And Unstable Temperature, Sudden Representative.. Chaos｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 935,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e16",
+          "thumbnail_url": "https://i.ytimg.com/vi/7Cowzfdal3c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/7Cowzfdal3c/sddefault.jpg"
+        },
+        {
+          "video_id": "whjJcz-Gc8g",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.1-2｜The Cheekiest(?) Clients We’ve Met During Guess Who｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1871,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e16",
+          "thumbnail_url": "https://i.ytimg.com/vi/whjJcz-Gc8g/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/whjJcz-Gc8g/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e17",
+    "global_number": 17,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 17,
+    "air_date": "2022-01-14",
+    "title_ko": "아티스트컴퍼니 (2) — 명대사 재연과 흑마법 퀴즈",
+    "title_en": "The Game Caterers S2 Ep.17",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-11-artist",
+    "synopsis_ko": "《출장 십오야》 아티스트컴퍼니 특집 (아티스트컴퍼니 사옥). 배우 본인들의 명대사 연기와 각종 반칙이 난무하는 폭소 게임 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "아티스트컴퍼니 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "정우성",
+      "이정재",
+      "염정아",
+      "고아라",
+      "표지훈",
+      "조이현"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e16",
+      "next_episode_id": "gc-s02-e18",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/maj9oWmy3ls/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/maj9oWmy3ls/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "아티스트컴퍼니 (2) — 명대사 재연과 흑마법 퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "maj9oWmy3ls",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.2-1｜The original actors act out their famous lines in famous scenes｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1352,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e17",
+          "thumbnail_url": "https://i.ytimg.com/vi/maj9oWmy3ls/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/maj9oWmy3ls/sddefault.jpg"
+        },
+        {
+          "video_id": "G9_5jwmTMYQ",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.2-2｜Quizzes full of cheating, featuring, ventriloquism, and black magic｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1596,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e17",
+          "thumbnail_url": "https://i.ytimg.com/vi/G9_5jwmTMYQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/G9_5jwmTMYQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e18",
+    "global_number": 18,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 18,
+    "air_date": "2022-01-21",
+    "title_ko": "해적2 특집 — 강하늘·한효주·이광수·세훈",
+    "title_en": "The Game Caterers S2 Ep.18",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-12-pirates",
+    "synopsis_ko": "《출장 십오야》 해적: 도깨비 깃발 특집 (스튜디오). 경품 하나도 못 챙긴 해적단의 대환장 연속 실패와 이광수 케미 폭발 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "강하늘",
+      "한효주",
+      "이광수",
+      "권상우",
+      "채수빈",
+      "세훈",
+      "김성오"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e17",
+      "next_episode_id": "gc-s02-e19",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Gz0dwiftvPY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Gz0dwiftvPY/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "해적2 특집 — 강하늘·한효주·이광수·세훈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Gz0dwiftvPY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "A business trip to the pirate ship filled with adventure, comedy and romance but no treasure(?)｜",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1764,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e18",
+          "thumbnail_url": "https://i.ytimg.com/vi/Gz0dwiftvPY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Gz0dwiftvPY/sddefault.jpg"
+        },
+        {
+          "video_id": "jCvj3xhY4Bo",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.3-2｜They fail to win prizes twice in a row.....(feat. 💩🤚)｜🧳The Game Caterers2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1519,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e18",
+          "thumbnail_url": "https://i.ytimg.com/vi/jCvj3xhY4Bo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/jCvj3xhY4Bo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e19",
+    "global_number": 19,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 19,
+    "air_date": "2022-01-28",
+    "title_ko": "영화팀 특집 (1) — 강동원·송강호·아이유 감정 바다",
+    "title_en": "The Game Caterers S2 Ep.19",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-13-broker",
+    "synopsis_ko": "《출장 십오야》 영화 브로커 & 배두나 특집 (스튜디오). 웃다가 울다가 삐지는 대배우들과 나PD의 예측 불가 미션 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송강호",
+      "강동원",
+      "아이유",
+      "이주영"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e18",
+      "next_episode_id": "gc-s02-e20",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/JPb5GOy-fRE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/JPb5GOy-fRE/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "영화팀 특집 (1) — 강동원·송강호·아이유 감정 바다",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "JPb5GOy-fRE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.4-1｜They laugh, then cry, then pout,^^  The emotional, but not so silent sea｜The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1051,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e19",
+          "thumbnail_url": "https://i.ytimg.com/vi/JPb5GOy-fRE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/JPb5GOy-fRE/sddefault.jpg"
+        },
+        {
+          "video_id": "kBe28441dgc",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.4-2｜Slap me... The catastrophic missions｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1465,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e19",
+          "thumbnail_url": "https://i.ytimg.com/vi/kBe28441dgc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/kBe28441dgc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e20",
+    "global_number": 20,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 20,
+    "air_date": "2022-02-04",
+    "title_ko": "영화팀 특집 (2) — 배두나 고요 속의 외침",
+    "title_en": "The Game Caterers S2 Ep.20",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-13-broker",
+    "synopsis_ko": "《출장 십오야》 영화 브로커 & 배두나 특집 (스튜디오). 고요 속의 외침 중 치킨을 시켜 먹는 여유(?)와 배두나의 폭풍 예능감입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "배두나",
+      "유재명",
+      "윤여정"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e19",
+      "next_episode_id": "gc-s02-e21",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/pUPYG4CVp9M/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/pUPYG4CVp9M/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "영화팀 특집 (2) — 배두나 고요 속의 외침",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "pUPYG4CVp9M",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep.5-1｜[Exclusive] Bae Doona asks a friend to slap her to hear 000.｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1062,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e20",
+          "thumbnail_url": "https://i.ytimg.com/vi/pUPYG4CVp9M/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/pUPYG4CVp9M/sddefault.jpg"
+        },
+        {
+          "video_id": "vUXED-cQiqI",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.5-2｜Is it okay to order fried food while playing 'Scream in Silence'? 🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 737,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e20",
+          "thumbnail_url": "https://i.ytimg.com/vi/vUXED-cQiqI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/vUXED-cQiqI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e21",
+    "global_number": 21,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 21,
+    "air_date": "2022-02-25",
+    "title_ko": "YG 패밀리 (1) — 은지원·악뮤·위너·블랙핑크 제니",
+    "title_en": "The Game Caterers S2 Ep.21",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-14-yg",
+    "synopsis_ko": "《출장 십오야》 YG엔터테인먼트 패밀리 특집 (YG 신사옥). YG 선후배들이 총출동해 사옥 TMI와 신상 나PD 게임에 도전합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "YG 신사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "은지원",
+      "이찬혁",
+      "송민호",
+      "김진우",
+      "제니",
+      "김진환",
+      "송윤형",
+      "최현석"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e20",
+      "next_episode_id": "gc-s02-e22",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/hcWgWyoXBks/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/hcWgWyoXBks/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "YG 패밀리 (1) — 은지원·악뮤·위너·블랙핑크 제니",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "hcWgWyoXBks",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep. 6-1｜The Dictionary of Useless tvN PD TMI Specials｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 904,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e21",
+          "thumbnail_url": "https://i.ytimg.com/vi/hcWgWyoXBks/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/hcWgWyoXBks/sddefault.jpg"
+        },
+        {
+          "video_id": "E9CkCwKKVDk",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep. 6-2｜Guess Who, what will become of you? The biggest crisis in their career｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1937,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e21",
+          "thumbnail_url": "https://i.ytimg.com/vi/E9CkCwKKVDk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/E9CkCwKKVDk/sddefault.jpg"
+        },
+        {
+          "video_id": "og-vF8E39Q8",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳 ep. 7-1｜YG's entertainment monsters who relax the industry are here｜🧳The Game Caterers2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1556,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e21",
+          "thumbnail_url": "https://i.ytimg.com/vi/og-vF8E39Q8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/og-vF8E39Q8/sddefault.jpg"
+        },
+        {
+          "video_id": "0Feuchkg5nM",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳ep.7-2｜New game from the Fullmoon Game Lab is out!｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 880,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e21",
+          "thumbnail_url": "https://i.ytimg.com/vi/0Feuchkg5nM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0Feuchkg5nM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e22",
+    "global_number": 22,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 22,
+    "air_date": "2022-03-04",
+    "title_ko": "YG 패밀리 (2) — 대리 인물퀴즈 & 랜덤 플레이 댄스",
+    "title_en": "The Game Caterers S2 Ep.22",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-14-yg",
+    "synopsis_ko": "《출장 십오야》 YG엔터테인먼트 패밀리 특집 (YG 신사옥). 정답보다 춤에 진심인 YG 아티스트들의 광란의 음악 퀴즈 파티입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "YG 신사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "은지원",
+      "이찬혁",
+      "송민호",
+      "김진우",
+      "제니",
+      "최현석",
+      "지훈"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e21",
+      "next_episode_id": "gc-s02-e23",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_BREVYFSS8Y/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_BREVYFSS8Y/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "YG 패밀리 (2) — 대리 인물퀴즈 & 랜덤 플레이 댄스",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_BREVYFSS8Y",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳ep. 8-1｜The first substitute OO incident happens in the history of Guess Who!!｜🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 783,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e22",
+          "thumbnail_url": "https://i.ytimg.com/vi/_BREVYFSS8Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_BREVYFSS8Y/sddefault.jpg"
+        },
+        {
+          "video_id": "bEcIRqQdtzA",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳ep.8-2｜A strange YG music quiz....Where the dance has become more important than the answer",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1910,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e22",
+          "thumbnail_url": "https://i.ytimg.com/vi/bEcIRqQdtzA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/bEcIRqQdtzA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e23",
+    "global_number": 23,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 23,
+    "air_date": "2022-07-15",
+    "title_ko": "하이브 야유회 (1) — K-POP 36인 전격 집결",
+    "title_en": "The Game Caterers S2 Ep.23",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-15-hybe",
+    "synopsis_ko": "《출장 십오야》 하이브(HYBE) 야유회 (경기도 야유회장). 방시혁 사단 36인이 총출동해 두뇌와 체력을 겨루는 역대급 K-POP 야유회 1화입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경기도 야유회장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이현",
+      "백호",
+      "황민현",
+      "세븐틴",
+      "TXT",
+      "엔하이픈",
+      "르세라핌",
+      "프로미스나인"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e22",
+      "next_episode_id": "gc-s02-e24",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/z1ZIWJaKWGY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/z1ZIWJaKWGY/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "하이브 야유회 (1) — K-POP 36인 전격 집결",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "z1ZIWJaKWGY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-1ㅣHYBE! We'll put the music on. Come on in on your own ㅣ🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1368,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e23",
+          "thumbnail_url": "https://i.ytimg.com/vi/z1ZIWJaKWGY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/z1ZIWJaKWGY/sddefault.jpg"
+        },
+        {
+          "video_id": "3MZft88fChY",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-2ㅣA chatty and werid green light is on in HYBE ㅣ🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1290,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e23",
+          "thumbnail_url": "https://i.ytimg.com/vi/3MZft88fChY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/3MZft88fChY/sddefault.jpg"
+        },
+        {
+          "video_id": "o1HzQfvaIXE",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-3ㅣStrength and intelligence required in the second unpredictable game",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1707,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e23",
+          "thumbnail_url": "https://i.ytimg.com/vi/o1HzQfvaIXE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/o1HzQfvaIXE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e24",
+    "global_number": 24,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 24,
+    "air_date": "2022-07-22",
+    "title_ko": "하이브 야유회 (2) — 나나 도시락과 끝없는 릴레이",
+    "title_en": "The Game Caterers S2 Ep.24",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-15-hybe",
+    "synopsis_ko": "《출장 십오야》 하이브(HYBE) 야유회 (경기도 야유회장). 틀리면 줄 맨 뒤로! 짝꿍 레이스와 나나 도시락 쟁탈전이 이어집니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경기도 야유회장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이현",
+      "백호",
+      "황민현",
+      "세븐틴",
+      "TXT",
+      "엔하이픈",
+      "르세라핌",
+      "프로미스나인"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e23",
+      "next_episode_id": "gc-s02-e25",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/w8_19jUMqW0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/w8_19jUMqW0/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "하이브 야유회 (2) — 나나 도시락과 끝없는 릴레이",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "w8_19jUMqW0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-1 | Combinatinon of talented HYBE artists.. Ruthless Partner Race Part 2! | 🧳 HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1563,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e24",
+          "thumbnail_url": "https://i.ytimg.com/vi/w8_19jUMqW0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/w8_19jUMqW0/sddefault.jpg"
+        },
+        {
+          "video_id": "Jo-oDAUDQxY",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-2 | Nana Lunch box Cafeteria opens! When wrong, to the end of the line | 🧳 HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1628,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e24",
+          "thumbnail_url": "https://i.ytimg.com/vi/Jo-oDAUDQxY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Jo-oDAUDQxY/sddefault.jpg"
+        },
+        {
+          "video_id": "eXuC0VpJtu8",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-3 | Peaceful Lunch Time and Suspicious Dessert Man | 🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1037,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e24",
+          "thumbnail_url": "https://i.ytimg.com/vi/eXuC0VpJtu8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/eXuC0VpJtu8/sddefault.jpg"
+        },
+        {
+          "video_id": "XmLrNxXzPDo",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-4ㅣAre All Global Famous Groups Funny? You Got It Sure Why Not? | 🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 921,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e24",
+          "thumbnail_url": "https://i.ytimg.com/vi/XmLrNxXzPDo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/XmLrNxXzPDo/sddefault.jpg"
+        },
+        {
+          "video_id": "XrL97YTEztI",
+          "part_index": 5,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-5ㅣLast Spiteful Dessert Match | 🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 982,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e24",
+          "thumbnail_url": "https://i.ytimg.com/vi/XrL97YTEztI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/XrL97YTEztI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e25",
+    "global_number": 25,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 25,
+    "air_date": "2022-07-29",
+    "title_ko": "하이브 야유회 (3) — 최종 랜덤 댄스 최후의 생존자",
+    "title_en": "The Game Caterers S2 Ep.25",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-15-hybe",
+    "synopsis_ko": "《출장 십오야》 하이브(HYBE) 야유회 (경기도 야유회장). 36인 중 최후의 랜덤 플레이 댄스 우승자를 가리는 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경기도 야유회장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이현",
+      "백호",
+      "황민현",
+      "세븐틴",
+      "TXT",
+      "엔하이픈",
+      "르세라핌",
+      "프로미스나인"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e24",
+      "next_episode_id": "gc-s02-e26",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/VpIqkBngoo4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/VpIqkBngoo4/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "하이브 야유회 (3) — 최종 랜덤 댄스 최후의 생존자",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "VpIqkBngoo4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.3-1ㅣWatch this and you'll become a fan | 🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2081,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e25",
+          "thumbnail_url": "https://i.ytimg.com/vi/VpIqkBngoo4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/VpIqkBngoo4/sddefault.jpg"
+        },
+        {
+          "video_id": "lIOPeOyh_oo",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.3-2ㅣ8 survivors.. It's getting dark!! Who's the last survivor?!| 🧳The Game Caterers 2 x HYBE",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1773,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e25",
+          "thumbnail_url": "https://i.ytimg.com/vi/lIOPeOyh_oo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/lIOPeOyh_oo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e26",
+    "global_number": 26,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 26,
+    "air_date": "2022-08-05",
+    "title_ko": "소녀시대 (1) — 15년 차 완전체 예능 기강 잡기",
+    "title_en": "The Game Caterers S2 Ep.26",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-16-snsd",
+    "synopsis_ko": "《출장 십오야》 소녀시대 15주년 특집 (서울 촬영장). 데뷔 15주년을 맞은 소녀시대 8인의 거침없는 입담과 나PD 사단 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "태연",
+      "써니",
+      "티파니",
+      "효연",
+      "유리",
+      "수영",
+      "윤아",
+      "서현"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e25",
+      "next_episode_id": "gc-s02-e27",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MCS-pubmivk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MCS-pubmivk/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "소녀시대 (1) — 15년 차 완전체 예능 기강 잡기",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MCS-pubmivk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-1ㅣGame Caterers here to take over the girls | 🧳The Game Caterers 2 x SNSD",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1129,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e26",
+          "thumbnail_url": "https://i.ytimg.com/vi/MCS-pubmivk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MCS-pubmivk/sddefault.jpg"
+        },
+        {
+          "video_id": "PK_3HuGcVqc",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-2ㅣWe thought they would be good at all after 15 years | 🧳The Game Caterers 2 x SNSD",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1285,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e26",
+          "thumbnail_url": "https://i.ytimg.com/vi/PK_3HuGcVqc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/PK_3HuGcVqc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e27",
+    "global_number": 27,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 27,
+    "air_date": "2022-08-12",
+    "title_ko": "소녀시대 (2) — 인물퀴즈 피해자와 텐션 폭발",
+    "title_en": "The Game Caterers S2 Ep.27",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-16-snsd",
+    "synopsis_ko": "《출장 십오야》 소녀시대 15주년 특집 (서울 촬영장). 평범한 퀴즈마저 레전드로 만들어버린 소녀시대 완전체 2화입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "태연",
+      "써니",
+      "티파니",
+      "효연",
+      "유리",
+      "수영",
+      "윤아",
+      "서현"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e26",
+      "next_episode_id": "gc-s02-e28",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CvfwGNzx2uU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CvfwGNzx2uU/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "소녀시대 (2) — 인물퀴즈 피해자와 텐션 폭발",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CvfwGNzx2uU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-1ㅣVictims occurred from Guess Whoㅣ🧳The Game Caterers 2 x SNSD",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1450,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e27",
+          "thumbnail_url": "https://i.ytimg.com/vi/CvfwGNzx2uU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CvfwGNzx2uU/sddefault.jpg"
+        },
+        {
+          "video_id": "OECcMjRg9fM",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-2ㅣSNSD Too Excited for Just Another Ordinary Quizㅣ🧳The Game Caterers 2 x SNSD",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1548,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e27",
+          "thumbnail_url": "https://i.ytimg.com/vi/OECcMjRg9fM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OECcMjRg9fM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e28",
+    "global_number": 28,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 28,
+    "air_date": "2022-09-09",
+    "title_ko": "공조2 특집 — 현빈·유해진·임윤아·진선규·다니엘 헤니",
+    "title_en": "The Game Caterers S2 Ep.28",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-17-confidential2",
+    "synopsis_ko": "《출장 십오야》 공조2: 인터내셔날 특집 (서울 스튜디오). 만만치 않은 공조2 주연들과 파산 위기에 몰린 출장 십오야 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "현빈",
+      "유해진",
+      "임윤아",
+      "진선규",
+      "다니엘 헤니"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e27",
+      "next_episode_id": "gc-s02-e29",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/jF6R8qe6bmg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/jF6R8qe6bmg/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "공조2 특집 — 현빈·유해진·임윤아·진선규·다니엘 헤니",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "jF6R8qe6bmg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1 | Business Trip to Work in Conjunction Internationally | 🧳Confidential Assignment 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1095,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e28",
+          "thumbnail_url": "https://i.ytimg.com/vi/jF6R8qe6bmg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/jF6R8qe6bmg/sddefault.jpg"
+        },
+        {
+          "video_id": "SsVxcUfe1Ao",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.2 | The Game Caterers Going Broke?! These Clients Are Never Easy | 🧳Confidential Assignment 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1289,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e28",
+          "thumbnail_url": "https://i.ytimg.com/vi/SsVxcUfe1Ao/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/SsVxcUfe1Ao/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e29",
+    "global_number": 29,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 29,
+    "air_date": "2022-11-06",
+    "title_ko": "스타쉽 야유회 (1) — 킹콩 X 아이브(안유진) X 몬스타엑스 합류",
+    "title_en": "The Game Caterers S2 Ep.29",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-18-starship22",
+    "synopsis_ko": "《출장 십오야》 스타쉽 가을 야유회 (2022) (강원도 야유회장). 배우팀과 아이돌팀 31명이 한 버스에 올라탄 역대급 가을 야유회 1화입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "강원도 야유회장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송승헌",
+      "이동욱",
+      "유연석",
+      "이광수",
+      "김범",
+      "채수빈",
+      "몬스타엑스",
+      "우주소녀",
+      "아이브",
+      "안유진",
+      "크래비티"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e28",
+      "next_episode_id": "gc-s02-e30",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/1S-bwNEZTlE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1S-bwNEZTlE/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "스타쉽 야유회 (1) — 킹콩 X 아이브(안유진) X 몬스타엑스 합류",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "1S-bwNEZTlE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-1ㅣThe strangest check-in everㅣ🧳The Game Caterers2 X Starship: Fall Outing",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1892,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e29",
+          "thumbnail_url": "https://i.ytimg.com/vi/1S-bwNEZTlE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1S-bwNEZTlE/sddefault.jpg"
+        },
+        {
+          "video_id": "sw7pBi_UaYA",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "P.1-2ㅣOn the way to the outing and first lunch together ...Or is it?ㅣ🧳The Game Caterers2 X Starship",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1946,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e29",
+          "thumbnail_url": "https://i.ytimg.com/vi/sw7pBi_UaYA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sw7pBi_UaYA/sddefault.jpg"
+        },
+        {
+          "video_id": "Px3RZk_LIqU",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-3ㅣCaptains organize their teams based on OO?ㅣ🧳The Game Caterers2 X Starship: Autumn Outing",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2248,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e29",
+          "thumbnail_url": "https://i.ytimg.com/vi/Px3RZk_LIqU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Px3RZk_LIqU/sddefault.jpg"
+        },
+        {
+          "video_id": "GL8M2I1qVZ8",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-4ㅣWasn't Music Quiz just about song guessing?ㅣ🧳The Game Caterers 2 X Starship: Autumn Outing",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1322,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e29",
+          "thumbnail_url": "https://i.ytimg.com/vi/GL8M2I1qVZ8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/GL8M2I1qVZ8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e30",
+    "global_number": 30,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 30,
+    "air_date": "2022-11-13",
+    "title_ko": "스타쉽 야유회 (2) — 야식 쟁탈전과 콘서트 음악퀴즈",
+    "title_en": "The Game Caterers S2 Ep.30",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-18-starship22",
+    "synopsis_ko": "《출장 십오야》 스타쉽 가을 야유회 (2022) (강원도 야유회장). 야식을 건 이어 말하기·인물 퀴즈와 콘서트급 음악 퀴즈 결승전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "강원도 야유회장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송승헌",
+      "이동욱",
+      "유연석",
+      "이광수",
+      "몬스타엑스",
+      "우주소녀",
+      "아이브",
+      "안유진",
+      "크래비티"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e29",
+      "next_episode_id": "gc-s02-e31",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0qT349AqlUY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0qT349AqlUY/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "스타쉽 야유회 (2) — 야식 쟁탈전과 콘서트 음악퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0qT349AqlUY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-1ㅣIs This Starship’s Concert? The Music Quiz Final is Full of Fun!",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1908,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e30",
+          "thumbnail_url": "https://i.ytimg.com/vi/0qT349AqlUY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0qT349AqlUY/sddefault.jpg"
+        },
+        {
+          "video_id": "aCJ2FyEMjLU",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-2ㅣTime to rest~ The time given from God~ But nobody knows what's coming up next",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1957,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e30",
+          "thumbnail_url": "https://i.ytimg.com/vi/aCJ2FyEMjLU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/aCJ2FyEMjLU/sddefault.jpg"
+        },
+        {
+          "video_id": "Uz86czWp6Ik",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-3ㅣPlay ‘Word Relay’ and ‘Character Quiz’ for Your Favorite Late Night Snack!",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1431,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e30",
+          "thumbnail_url": "https://i.ytimg.com/vi/Uz86czWp6Ik/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Uz86czWp6Ik/sddefault.jpg"
+        },
+        {
+          "video_id": "V0WhP36roFw",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-4ㅣWhat started as a game ended with allegations! A quiz over midnight snacks",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2120,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e30",
+          "thumbnail_url": "https://i.ytimg.com/vi/V0WhP36roFw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/V0WhP36roFw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e31",
+    "global_number": 31,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 31,
+    "air_date": "2022-11-20",
+    "title_ko": "스타쉽 야유회 (3) — 보물찾기와 광란의 랜덤 댄스",
+    "title_en": "The Game Caterers S2 Ep.31",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-18-starship22",
+    "synopsis_ko": "《출장 십오야》 스타쉽 가을 야유회 (2022) (강원도 야유회장). 가을 소풍 2일차 승부욕 폭발 게임과 스타쉽 전 아티스트 랜덤 댄스입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "강원도 야유회장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송승헌",
+      "이동욱",
+      "유연석",
+      "이광수",
+      "채수빈",
+      "몬스타엑스",
+      "우주소녀",
+      "아이브",
+      "안유진",
+      "크래비티"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e30",
+      "next_episode_id": "gc-s02-e32",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Mg7iuVU9MOI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Mg7iuVU9MOI/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "스타쉽 야유회 (3) — 보물찾기와 광란의 랜덤 댄스",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Mg7iuVU9MOI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.3-1ㅣ Starship's Character Quiz is Full of Kindness and Unexpected Events(?)ㅣ🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1304,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e31",
+          "thumbnail_url": "https://i.ytimg.com/vi/Mg7iuVU9MOI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Mg7iuVU9MOI/sddefault.jpg"
+        },
+        {
+          "video_id": "wUhSbcP_UMY",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.3-2ㅣOn the Second Day of Fall Outing, This Game Makes Starship Competitive!ㅣ🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1911,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e31",
+          "thumbnail_url": "https://i.ytimg.com/vi/wUhSbcP_UMY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wUhSbcP_UMY/sddefault.jpg"
+        },
+        {
+          "video_id": "tO-1UszgXvc",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳EP.3-3ㅣFantastic teamwork that answers at lightning speedㅣ🧳The Game Caterers 2 X Starship",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1315,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e31",
+          "thumbnail_url": "https://i.ytimg.com/vi/tO-1UszgXvc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/tO-1UszgXvc/sddefault.jpg"
+        },
+        {
+          "video_id": "jRVMZp8Iy9M",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳EP.3-4ㅣPassion, passion, paaassion! Exciting dance party with Starship artistsㅣ🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2438,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e31",
+          "thumbnail_url": "https://i.ytimg.com/vi/jRVMZp8Iy9M/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/jRVMZp8Iy9M/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e32",
+    "global_number": 32,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 32,
+    "air_date": "2022-12-09",
+    "title_ko": "코미디빅리그 특집 — 대한민국 웃음 본진의 매운맛",
+    "title_en": "The Game Caterers S2 Ep.32",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-19-kobig",
+    "synopsis_ko": "《출장 십오야》 코미디빅리그 특집 (상암동 녹화장). 출장 십오야 사상 가장 예측 불가한 개그맨들과의 정면 승부입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "상암동 녹화장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "황제성",
+      "양세찬",
+      "이용진",
+      "이진호",
+      "이은지",
+      "이상준"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "skit_office",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e31",
+      "next_episode_id": "gc-s02-e33",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/uKfdWZEjs88/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/uKfdWZEjs88/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "코미디빅리그 특집 — 대한민국 웃음 본진의 매운맛",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "uKfdWZEjs88",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-1ㅣTrip to the center of Korea's laughterㅣ🧳The Game Caterers 2 X Comedy Big League",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1198,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e32",
+          "thumbnail_url": "https://i.ytimg.com/vi/uKfdWZEjs88/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/uKfdWZEjs88/sddefault.jpg"
+        },
+        {
+          "video_id": "-wGYzhUoI0s",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-2 | The dirtiest... in the history of Fullmoon | 🧳The Game Caterers 2 X Comedy Big League",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1692,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e32",
+          "thumbnail_url": "https://i.ytimg.com/vi/-wGYzhUoI0s/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/-wGYzhUoI0s/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e33",
+    "global_number": 33,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 33,
+    "air_date": "2023-01-06",
+    "title_ko": "카지노 특집 (1) — 최민식·손석구·이동휘의 예능 도전",
+    "title_en": "The Game Caterers S2 Ep.33",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-20-bigbet",
+    "synopsis_ko": "《출장 십오야》 카지노 · 유령 · 길복순 · 드림 영화 스페셜 (스튜디오). 예능 입성 선언! 카지노 팀 배우들의 엉뚱하고 거친 팀워크가 터집니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "최민식",
+      "손석구",
+      "이동휘",
+      "허성태",
+      "김주령",
+      "류현경"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e32",
+      "next_episode_id": "gc-s02-e34",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/gFpXonyZB88/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/gFpXonyZB88/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "카지노 특집 (1) — 최민식·손석구·이동휘의 예능 도전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "gFpXonyZB88",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1ㅣFunny and Messy Team Big Bet, About to Get Rejected by Variety Showsㅣ🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1621,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e33",
+          "thumbnail_url": "https://i.ytimg.com/vi/gFpXonyZB88/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/gFpXonyZB88/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e34",
+    "global_number": 34,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 34,
+    "air_date": "2023-02-17",
+    "title_ko": "카지노 시즌2 특집 — 인물퀴즈 에이스 등극",
+    "title_en": "The Game Caterers S2 Ep.34",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-20-bigbet",
+    "synopsis_ko": "《출장 십오야》 카지노 · 유령 · 길복순 · 드림 영화 스페셜 (스튜디오). 시즌2로 돌아온 카지노 팀의 쫄깃한 베팅과 미친 인물 퀴즈 활약상입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "이동휘",
+      "류현경",
+      "허성태",
+      "김주령",
+      "손은서"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e33",
+      "next_episode_id": "gc-s02-e35",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/WZF4Gxlaipw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/WZF4Gxlaipw/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "카지노 시즌2 특집 — 인물퀴즈 에이스 등극",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "WZF4Gxlaipw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-1ㅣCrazy Teamwork and the unexpected Character Quiz Heroㅣ🧳The Game Caterers 2 X Big Bet 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1229,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e34",
+          "thumbnail_url": "https://i.ytimg.com/vi/WZF4Gxlaipw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/WZF4Gxlaipw/sddefault.jpg"
+        },
+        {
+          "video_id": "RDUs-lhtqqM",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.2-2ㅣHis Feity Bet and His Colleagues Watchingㅣ🧳The Game Caterers 2 X Big Bet 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1239,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e34",
+          "thumbnail_url": "https://i.ytimg.com/vi/RDUs-lhtqqM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/RDUs-lhtqqM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e35",
+    "global_number": 35,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 35,
+    "air_date": "2023-01-20",
+    "title_ko": "영화 유령 특집 — 설경구·이하늬·박소담·박해수",
+    "title_en": "The Game Caterers S2 Ep.35",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-20-bigbet",
+    "synopsis_ko": "《출장 십오야》 카지노 · 유령 · 길복순 · 드림 영화 스페셜 (스튜디오). 노사 갈등(?)을 이어 말하기로 해결한 유령 배우들의 유쾌한 게임 현장입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "설경구",
+      "이하늬",
+      "박소담",
+      "박해수",
+      "서현우"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e34",
+      "next_episode_id": "gc-s02-e36",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0cWKAJFnBVA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0cWKAJFnBVA/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "영화 유령 특집 — 설경구·이하늬·박소담·박해수",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0cWKAJFnBVA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳 EP.1-1ㅣWelcome^^ We recommend Word Relay to relieve labor disputeㅣ🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1554,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e35",
+          "thumbnail_url": "https://i.ytimg.com/vi/0cWKAJFnBVA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0cWKAJFnBVA/sddefault.jpg"
+        },
+        {
+          "video_id": "O-mqRaOulGE",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳 EP.1-2ㅣCharacter Quiz made the youngest look humane and the boss foolishㅣ🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1060,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e35",
+          "thumbnail_url": "https://i.ytimg.com/vi/O-mqRaOulGE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/O-mqRaOulGE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e36",
+    "global_number": 36,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 36,
+    "air_date": "2023-03-31",
+    "title_ko": "영화 길복순 · 드림 특집 — 전도연·아이유·박서준",
+    "title_en": "The Game Caterers S2 Ep.36",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-20-bigbet",
+    "synopsis_ko": "《출장 십오야》 카지노 · 유령 · 길복순 · 드림 영화 스페셜 (스튜디오). 킬러 맞춤형 신상 게임에 당황한 길복순 팀과 99초 미션에 도전한 드림 팀 합본입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "전도연",
+      "설경구",
+      "김시아",
+      "이솜",
+      "박서준",
+      "아이유"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e35",
+      "next_episode_id": "gc-s02-e37",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/LsrJNUT0eTk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/LsrJNUT0eTk/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "영화 길복순 · 드림 특집 — 전도연·아이유·박서준",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "LsrJNUT0eTk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-1ㅣThe buisness trip that makes brutal killers nervousㅣ🧳The Game Caterers 2 X Kill Boksoon",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1294,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e36",
+          "thumbnail_url": "https://i.ytimg.com/vi/LsrJNUT0eTk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/LsrJNUT0eTk/sddefault.jpg"
+        },
+        {
+          "video_id": "U6z9qdx538s",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-2ㅣKiller customized 'new game' knocks killers outㅣ🧳The Game Caterers 2 X Kill Boksoon",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 995,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e36",
+          "thumbnail_url": "https://i.ytimg.com/vi/U6z9qdx538s/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/U6z9qdx538s/sddefault.jpg"
+        },
+        {
+          "video_id": "6UoDF8l7K8c",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-1ㅣTeam Dream's fearless comments on Director Lee's excessive loveㅣ🧳The Game Caterers 2 X Dream",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1507,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e36",
+          "thumbnail_url": "https://i.ytimg.com/vi/6UoDF8l7K8c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/6UoDF8l7K8c/sddefault.jpg"
+        },
+        {
+          "video_id": "KfCpXA3e-zg",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳EP.1-2ㅣThe chaotic and crazy 99 second missionㅣ🧳The Game Caterers 2 X Dream",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 920,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e36",
+          "thumbnail_url": "https://i.ytimg.com/vi/KfCpXA3e-zg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/KfCpXA3e-zg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e37",
+    "global_number": 37,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 37,
+    "air_date": "2023-05-05",
+    "title_ko": "출장 세븐틴 (1) — 13인 완전체 호응·인물 퀴즈 대란",
+    "title_en": "The Game Caterers S2 Ep.37",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-21-svt",
+    "synopsis_ko": "《출장 십오야》 출장 세븐틴 (SEVENTEEN) (서울 촬영장). 데뷔 8주년을 맞은 세븐틴 13인이 한자리에 모여 오디오 빌 틈 없는 파티를 엽니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "에스쿱스",
+      "정한",
+      "조슈아",
+      "준",
+      "호시",
+      "원우",
+      "우지",
+      "디에잇",
+      "민규",
+      "도겸",
+      "승관",
+      "버논",
+      "디노"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e36",
+      "next_episode_id": "gc-s02-e38",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Jz6i2gIoPNc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Jz6i2gIoPNc/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "출장 세븐틴 (1) — 13인 완전체 호응·인물 퀴즈 대란",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Jz6i2gIoPNc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.1-1ㅣHere comes all complete SEVENTEEN🎉 It's a party for The Game Caterers~",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1367,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e37",
+          "thumbnail_url": "https://i.ytimg.com/vi/Jz6i2gIoPNc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Jz6i2gIoPNc/sddefault.jpg"
+        },
+        {
+          "video_id": "wGt_bZO-yLw",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.1-2ㅣWhy are you so funny..? Noisy attention seeking conversation | 🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1213,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e37",
+          "thumbnail_url": "https://i.ytimg.com/vi/wGt_bZO-yLw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wGt_bZO-yLw/sddefault.jpg"
+        },
+        {
+          "video_id": "0WeAk-zWGqw",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.1-3ㅣDon't worry, they aren't fighting^^ (Loud) Character Quiz (Loud) | 🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1525,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e37",
+          "thumbnail_url": "https://i.ytimg.com/vi/0WeAk-zWGqw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0WeAk-zWGqw/sddefault.jpg"
+        },
+        {
+          "video_id": "z88eEva0_EQ",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.1-4ㅣYou're seriously addicted to SEVENTEEN like,, CARAT | 🧳The Game Caterers 2 X SEVENTEEN",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1460,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e37",
+          "thumbnail_url": "https://i.ytimg.com/vi/z88eEva0_EQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/z88eEva0_EQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e38",
+    "global_number": 38,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 38,
+    "air_date": "2023-05-12",
+    "title_ko": "출장 세븐틴 (2) — 슈가 매점 오픈 & 끝없는 퀴즈",
+    "title_en": "The Game Caterers S2 Ep.38",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-21-svt",
+    "synopsis_ko": "《출장 십오야》 출장 세븐틴 (SEVENTEEN) (서울 촬영장). 열자마자 털리는 슈가 매점과 나나 투어(꽃청춘) 당첨의 서사가 시작됩니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "에스쿱스",
+      "정한",
+      "조슈아",
+      "호시",
+      "원우",
+      "우지",
+      "민규",
+      "도겸",
+      "승관",
+      "버논",
+      "디노"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e37",
+      "next_episode_id": "gc-s02-e39",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Mv2q0JAw0dA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Mv2q0JAw0dA/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "출장 세븐틴 (2) — 슈가 매점 오픈 & 끝없는 퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Mv2q0JAw0dA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.2-1ㅣIt just opened,, but 'Super' Store empties out in no time | 🧳The Game Caterers 2",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2364,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e38",
+          "thumbnail_url": "https://i.ytimg.com/vi/Mv2q0JAw0dA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Mv2q0JAw0dA/sddefault.jpg"
+        },
+        {
+          "video_id": "F3ofAovTw20",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.2-2ㅣTheir strength never run out, the quiz never ends. | 🧳The Game Caterers 2 X SEVENTEEN",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2684,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e38",
+          "thumbnail_url": "https://i.ytimg.com/vi/F3ofAovTw20/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/F3ofAovTw20/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s02-e39",
+    "global_number": 39,
+    "era_id": "gc-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (2021–2023)",
+    "episode_number": 39,
+    "air_date": "2023-05-19",
+    "title_ko": "출장 세븐틴 (3) — 훈민정음 지배자 & 나PD 멘붕",
+    "title_en": "The Game Caterers S2 Ep.39",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-21-svt",
+    "synopsis_ko": "《출장 십오야》 출장 세븐틴 (SEVENTEEN) (서울 촬영장). 역대급 훈민정음 대결과 드래곤볼 대역전으로 나나 투어까지 따낸 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "에스쿱스",
+      "정한",
+      "조슈아",
+      "호시",
+      "원우",
+      "우지",
+      "민규",
+      "도겸",
+      "승관",
+      "버논",
+      "디노"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e38",
+      "next_episode_id": "gc-s03-e40",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/UF0JiR3oTH8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/UF0JiR3oTH8/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "creator_chemistry"
+    ],
+    "signature_moment_ko": "출장 세븐틴 (3) — 훈민정음 지배자 & 나PD 멘붕",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "UF0JiR3oTH8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.3-1 | SVT gives Producer Nah mental breakdown | 🧳The Game Caterers 2 X SEVENTEEN",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2284,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e39",
+          "thumbnail_url": "https://i.ytimg.com/vi/UF0JiR3oTH8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/UF0JiR3oTH8/sddefault.jpg"
+        },
+        {
+          "video_id": "B1lar7PmD3w",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳💎EP.3-2 | The one who overpowers Hunminjeongeum wins | 🧳The Game Caterers 2 X SEVENTEEN",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2018,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s02-e39",
+          "thumbnail_url": "https://i.ytimg.com/vi/B1lar7PmD3w/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/B1lar7PmD3w/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e40",
+    "global_number": 40,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 40,
+    "air_date": "2024-11-29",
+    "title_ko": "SM 특집 (1) — 1세대 강타부터 5세대 라이즈까지 대통합",
+    "title_en": "The Game Caterers S3 Ep.40",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-22-sm",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X SM엔터테인먼트 (SM 성수 사옥). SM 1~5세대 대표 주자 10인이 모여 선후배 세대 통합 토크와 첫 게임을 시작합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "SM 성수 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "강타",
+      "최강창민",
+      "이특",
+      "효연",
+      "키",
+      "수호",
+      "슬기",
+      "도영",
+      "카리나",
+      "원빈"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s02-e39",
+      "next_episode_id": "gc-s03-e41",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/JY59paT_Jik/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/JY59paT_Jik/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "SM 특집 (1) — 1세대 강타부터 5세대 라이즈까지 대통합",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "JY59paT_Jik",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳SM.1 FULLㅣA grand reunion of SM generations, from 1st to 5thㅣ🧳🩷 The Game Caterers X SM",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1575,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e40",
+          "thumbnail_url": "https://i.ytimg.com/vi/JY59paT_Jik/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/JY59paT_Jik/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e41",
+    "global_number": 41,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 41,
+    "air_date": "2024-12-06",
+    "title_ko": "SM 특집 (2) — 44분 풀버전 광란의 SM 음악 퀴즈",
+    "title_en": "The Game Caterers S3 Ep.41",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-22-sm",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X SM엔터테인먼트 (SM 성수 사옥). SM 명곡 퍼레이드와 칼군무로 콘서트장을 방불케 한 44분 풀버전 음악 퀴즈입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "SM 성수 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "강타",
+      "최강창민",
+      "이특",
+      "효연",
+      "키",
+      "수호",
+      "슬기",
+      "도영",
+      "카리나",
+      "원빈"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e40",
+      "next_episode_id": "gc-s03-e42",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/z-NP_16EoFk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/z-NP_16EoFk/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "SM 특집 (2) — 44분 풀버전 광란의 SM 음악 퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_single_full",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "z-NP_16EoFk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳SM.2 FULLㅣSM-style chaotic music quizㅣ🧳🩷 The Game Caterers X SM",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2630,
+          "tier": "original_single_full",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e41",
+          "thumbnail_url": "https://i.ytimg.com/vi/z-NP_16EoFk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/z-NP_16EoFk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e42",
+    "global_number": 42,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 42,
+    "air_date": "2024-12-13",
+    "title_ko": "SM 특집 (3) — 비상사태! 인물 퀴즈 대참사",
+    "title_en": "The Game Caterers S3 Ep.42",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-22-sm",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X SM엔터테인먼트 (SM 성수 사옥). 소속사 선후배 얼굴마저 헷갈려 비상사태가 터진 SM 인물 퀴즈 완결편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "SM 성수 사옥"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "강타",
+      "최강창민",
+      "이특",
+      "효연",
+      "키",
+      "수호",
+      "슬기",
+      "도영",
+      "카리나",
+      "원빈"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e41",
+      "next_episode_id": "gc-s03-e43",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/H9nkQgL7tp0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/H9nkQgL7tp0/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "SM 특집 (3) — 비상사태! 인물 퀴즈 대참사",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "H9nkQgL7tp0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳SM.3 FULLㅣChaos erupting in the character quiz show... Emergency...ㅣ🧳🩷 The Game Caterers X SM",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1772,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e42",
+          "thumbnail_url": "https://i.ytimg.com/vi/H9nkQgL7tp0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/H9nkQgL7tp0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e43",
+    "global_number": 43,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 43,
+    "air_date": "2025-10-22",
+    "title_ko": "JYP 스카우트 (1) — 기본기 댄스와 카라반 경품 전쟁",
+    "title_en": "The Game Caterers S3 Ep.43",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-23-jyp",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X JYP 스카우트 (JYP 촬영장). 세계 최초 아이돌 스카우트! JYP 40여 명의 아티스트가 총출동한 80분 풀버전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JYP 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "박진영",
+      "2PM",
+      "DAY6",
+      "TWICE",
+      "Stray Kids",
+      "ITZY",
+      "NMIXX"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e42",
+      "next_episode_id": "gc-s03-e44",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/if6zIc9pgKM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/if6zIc9pgKM/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "actor_ensemble"
+    ],
+    "signature_moment_ko": "JYP 스카우트 (1) — 기본기 댄스와 카라반 경품 전쟁",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "if6zIc9pgKM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP 1-1 FULL | Let's warm up with some basic dance moves | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2409,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e43",
+          "thumbnail_url": "https://i.ytimg.com/vi/if6zIc9pgKM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/if6zIc9pgKM/sddefault.jpg"
+        },
+        {
+          "video_id": "rM4F_0fYadg",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP 1-2 FULL | JYP Scouts go wild (?) over the caravan prize | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2456,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e43",
+          "thumbnail_url": "https://i.ytimg.com/vi/rM4F_0fYadg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/rM4F_0fYadg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e44",
+    "global_number": 44,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 44,
+    "air_date": "2025-10-29",
+    "title_ko": "JYP 스카우트 (2) — JYP에 인터넷 없나요? 대혼란 인물퀴즈",
+    "title_en": "The Game Caterers S3 Ep.44",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-23-jyp",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X JYP 스카우트 (JYP 촬영장). 섹시 푸들(?) 오답부터 JYP 40인의 자존심을 건 릴레이 인물 퀴즈가 펼쳐집니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JYP 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "박진영",
+      "2PM",
+      "DAY6",
+      "TWICE",
+      "Stray Kids",
+      "ITZY",
+      "NMIXX"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e43",
+      "next_episode_id": "gc-s03-e45",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/lz7hosa5niQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/lz7hosa5niQ/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "JYP 스카우트 (2) — JYP에 인터넷 없나요? 대혼란 인물퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "lz7hosa5niQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳EP 1-3 FULL | Producer Nah! Please give me a good person (?) | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1359,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e44",
+          "thumbnail_url": "https://i.ytimg.com/vi/lz7hosa5niQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/lz7hosa5niQ/sddefault.jpg"
+        },
+        {
+          "video_id": "P7t8fQfjUyg",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳EP 1-4 FULL | Sexy Poodle? Do you not have internet at JYP...? | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1653,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e44",
+          "thumbnail_url": "https://i.ytimg.com/vi/P7t8fQfjUyg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/P7t8fQfjUyg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e45",
+    "global_number": 45,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 45,
+    "air_date": "2025-11-05",
+    "title_ko": "JYP 스카우트 (3) — 박진영 맹활약 & JYP 퀴즈",
+    "title_en": "The Game Caterers S3 Ep.45",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-23-jyp",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X JYP 스카우트 (JYP 촬영장). 틀리면 JYP가 아니다! 수장 박진영의 끝없는 열정과 팀 대항 퀴즈전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JYP 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "박진영",
+      "2PM",
+      "DAY6",
+      "TWICE",
+      "Stray Kids",
+      "ITZY",
+      "NMIXX"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e44",
+      "next_episode_id": "gc-s03-e46",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/FSDw3jX2tvE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/FSDw3jX2tvE/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "JYP 스카우트 (3) — 박진영 맹활약 & JYP 퀴즈",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "FSDw3jX2tvE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳JYP 2-1 FULL | If you get this wrong, you're not JYP | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1312,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e45",
+          "thumbnail_url": "https://i.ytimg.com/vi/FSDw3jX2tvE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/FSDw3jX2tvE/sddefault.jpg"
+        },
+        {
+          "video_id": "_16Zx1sfU0I",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳JYP FULL 2-2 | Why are you going this far, J.Y. Park...? | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1830,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e45",
+          "thumbnail_url": "https://i.ytimg.com/vi/_16Zx1sfU0I/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_16Zx1sfU0I/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e46",
+    "global_number": 46,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 46,
+    "air_date": "2025-11-12",
+    "title_ko": "JYP 스카우트 (4) — 밴드까지 춤춘 역대급 랜덤 플레이 댄스",
+    "title_en": "The Game Caterers S3 Ep.46",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-23-jyp",
+    "synopsis_ko": "《출장 십오야》 출장 십오야 X JYP 스카우트 (JYP 촬영장). 데이식스·엑스디너리 히어로즈 밴드까지 출격한 74분 풀버전 JYP 랜덤 댄스 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JYP 촬영장"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "박진영",
+      "2PM",
+      "DAY6",
+      "TWICE",
+      "Stray Kids",
+      "ITZY",
+      "NMIXX"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e45",
+      "next_episode_id": "gc-s03-e47",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/cZWJDtzfq8s/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/cZWJDtzfq8s/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance"
+    ],
+    "signature_moment_ko": "JYP 스카우트 (4) — 밴드까지 춤춘 역대급 랜덤 플레이 댄스",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "cZWJDtzfq8s",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳JYP 2-3 FULL | How are the bands still alive?! Random Play Dance | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1905,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e46",
+          "thumbnail_url": "https://i.ytimg.com/vi/cZWJDtzfq8s/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/cZWJDtzfq8s/sddefault.jpg"
+        },
+        {
+          "video_id": "NkibNXbcSbo",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳JYP 2-4 FULL | It feels like home at JYP | 🧳💙The Game Caterers X JYP",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2524,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e46",
+          "thumbnail_url": "https://i.ytimg.com/vi/NkibNXbcSbo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NkibNXbcSbo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e47",
+    "global_number": 47,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 47,
+    "air_date": "2025-11-19",
+    "title_ko": "스타쉽 전국체전 (1) — 3년 만의 귀환! 71분 피구 대혈투",
+    "title_en": "The Game Caterers S3 Ep.47",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-24-starship25",
+    "synopsis_ko": "《출장 십오야》 스타쉽 전국체전 (2025) (체육관). 3년 만에 다시 모인 스타쉽 대식구! 2시간 10분 분량의 전국체전 개막 피구전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "체육관"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송승헌",
+      "이동욱",
+      "유연석",
+      "이광수",
+      "김범",
+      "채수빈",
+      "몬스타엑스",
+      "우주소녀",
+      "아이브",
+      "안유진",
+      "크래비티"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e46",
+      "next_episode_id": "gc-s03-e48",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CUoWY7CUqrw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CUoWY7CUqrw/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "스타쉽 전국체전 (1) — 3년 만의 귀환! 71분 피구 대혈투",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CUoWY7CUqrw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 1-1 FULL | Starship comes every 3 years | 🧳🚀 The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 4268,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e47",
+          "thumbnail_url": "https://i.ytimg.com/vi/CUoWY7CUqrw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CUoWY7CUqrw/sddefault.jpg"
+        },
+        {
+          "video_id": "6wJGpi1nkCg",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 1-2 FULL | Dodgeball is all about the head | 🧳🚀 The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 3607,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e47",
+          "thumbnail_url": "https://i.ytimg.com/vi/6wJGpi1nkCg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/6wJGpi1nkCg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e48",
+    "global_number": 48,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 48,
+    "air_date": "2025-11-26",
+    "title_ko": "스타쉽 전국체전 (2) — 배우팀 vs 아이브 · 우주소녀 vs 크래비티",
+    "title_en": "The Game Caterers S3 Ep.48",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-24-starship25",
+    "synopsis_ko": "《출장 십오야》 스타쉽 전국체전 (2025) (체육관). 고요 속의 외침·단체 딸기게임·인물퀴즈·훈민정음까지 4대 종목이 몰아칩니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "체육관"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송승헌",
+      "이동욱",
+      "이광수",
+      "아이브",
+      "안유진",
+      "우주소녀",
+      "크래비티",
+      "몬스타엑스",
+      "키키",
+      "아이딧"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e47",
+      "next_episode_id": "gc-s03-e49",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/vkAeqC-AGyg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/vkAeqC-AGyg/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "스타쉽 전국체전 (2) — 배우팀 vs 아이브 · 우주소녀 vs 크래비티",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "vkAeqC-AGyg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 2-1 | Actor 1 vs IVE, Charades | 🧳🚀 The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1766,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e48",
+          "thumbnail_url": "https://i.ytimg.com/vi/vkAeqC-AGyg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/vkAeqC-AGyg/sddefault.jpg"
+        },
+        {
+          "video_id": "NAyhyvSHiLo",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 2-2 | WJSN vs CRAVITY, Team Strawberry Game | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1628,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e48",
+          "thumbnail_url": "https://i.ytimg.com/vi/NAyhyvSHiLo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NAyhyvSHiLo/sddefault.jpg"
+        },
+        {
+          "video_id": "lQFY8qy6U_Q",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 2-3 | Actor 2 vs KiiiKiii, Character Quiz | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1580,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e48",
+          "thumbnail_url": "https://i.ytimg.com/vi/lQFY8qy6U_Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/lQFY8qy6U_Q/sddefault.jpg"
+        },
+        {
+          "video_id": "1VDs84wQLZw",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 2-4 | MONSTA X vs IDID, Hunminjeongeum Game | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1438,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e48",
+          "thumbnail_url": "https://i.ytimg.com/vi/1VDs84wQLZw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1VDs84wQLZw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "game_caterers",
+    "episode_id": "gc-s03-e49",
+    "global_number": 49,
+    "era_id": "gc-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (2024–2025)",
+    "episode_number": 49,
+    "air_date": "2025-12-03",
+    "title_ko": "스타쉽 전국체전 (3) — 음악 퀴즈 & 혼성 계주 결승전",
+    "title_en": "The Game Caterers S3 Ep.49",
+    "ko_source": "curated_ko",
+    "special_id": "gc-sp-24-starship25",
+    "synopsis_ko": "《출장 십오야》 스타쉽 전국체전 (2025) (체육관). 금지어·손키스 미션과 대망의 혼성 계주 우승팀을 가리는 스타쉽 전국체전 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "체육관"
+    ],
+    "cast_members": [
+      "나영석 PD",
+      "신효정 PD"
+    ],
+    "guests": [
+      "송승헌",
+      "이동욱",
+      "유연석",
+      "이광수",
+      "아이브",
+      "안유진",
+      "몬스타엑스",
+      "우주소녀",
+      "크래비티"
+    ],
+    "runtime_min_est": 50,
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "gc-s03-e48",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Bi_s9QS8Trg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Bi_s9QS8Trg/sddefault.jpg",
+    "sub_themes": [
+      "character_quiz",
+      "random_dance",
+      "retreat_olympics"
+    ],
+    "signature_moment_ko": "스타쉽 전국체전 (3) — 음악 퀴즈 & 혼성 계주 결승전",
+    "youtube": {
+      "availability_status": "full_available",
+      "canonical_tier": "original_full_part",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Bi_s9QS8Trg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 3-1 | Stop dancing and guess the song!!! | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 2362,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e49",
+          "thumbnail_url": "https://i.ytimg.com/vi/Bi_s9QS8Trg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Bi_s9QS8Trg/sddefault.jpg"
+        },
+        {
+          "video_id": "hj49ksH3agY",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 3-2 | No! You CAN'T say it!!! Why...? | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1541,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e49",
+          "thumbnail_url": "https://i.ytimg.com/vi/hj49ksH3agY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/hj49ksH3agY/sddefault.jpg"
+        },
+        {
+          "video_id": "vqgWyr6OAhs",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 3-3 | You need to blow a kiss (?) first! | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1599,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e49",
+          "thumbnail_url": "https://i.ytimg.com/vi/vqgWyr6OAhs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/vqgWyr6OAhs/sddefault.jpg"
+        },
+        {
+          "video_id": "hhheQSgpJS0",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "🧳🚀EP 3-4 | Who is the winner of Mixed Relay Race? | 🧳🚀The Game Caterers X STARSHIP Sports Festival",
+          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
+          "channel_name": "채널십오야",
+          "duration_sec": 1303,
+          "tier": "original_full_part",
+          "match_confidence": 0.99,
+          "match_reason": "channel_15ya_verified_ep:gc-s03-e49",
+          "thumbnail_url": "https://i.ytimg.com/vi/hhheQSgpJS0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/hhheQSgpJS0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

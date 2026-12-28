@@ -2,25 +2,37 @@ import { useMemo, useRef, useState } from 'react';
 import { Dices, Info, Play, Shuffle, Tv } from 'lucide-react';
 import type {
   ActiveShowFilter,
+  ActiveUniverseFilter,
   AvailabilityStatus,
   CrossFormatId,
   HubIndex,
   HubRandomCard,
+  RelationshipCatalog,
   SeriesEntryUnit,
   ShowDataset,
   ShowId,
   ShowMeta,
+  UniverseId,
   YouTubeLinkPlan,
   YouTubeUrlMode,
 } from '../types/archive';
 import { createShuffleBag, type RandomPickable, type ShuffleBag } from '../lib/randomPicker';
-import { buildSeriesEntryUnits, buildUnitLinkPlan, isAnyPlayableStatus, isOriginalFullPlayable } from '../lib/seriesEntry';
+import {
+  buildSeriesEntryUnits,
+  buildUnitLinkPlan,
+  isAnyPlayableStatus,
+  isOriginalFullPlayable,
+} from '../lib/seriesEntry';
 import { buildPartWatchUrl } from '../lib/youtubeLinker';
 import {
   AvailabilityBadge,
   CROSS_FORMAT_META,
+  ORDERED_SHOW_IDS,
+  ORDERED_UNIVERSE_IDS,
   SHOW_FALLBACK_META,
+  getShowIdsInUniverse,
   resolveShowShortTitle,
+  resolveUniverseMeta,
 } from '../lib/formatters';
 import { CrossFormatBadge, ShowBadgePill } from './BrandAssets';
 import { ThumbnailImage, getEpisodeThumbnailUrls, getSpecialPreviewThumbnails } from './ThumbnailImage';
@@ -29,8 +41,10 @@ import type { DetailTarget } from './DetailModal';
 export interface InstantRandomViewProps {
   shows: ShowMeta[];
   hub: HubIndex;
+  relationships?: RelationshipCatalog | null;
   loadedShows: Partial<Record<ShowId, ShowDataset>>;
   activeShow: ActiveShowFilter;
+  activeUniverse?: ActiveUniverseFilter;
   urlMode: YouTubeUrlMode;
   onOpenDetail: (target: DetailTarget) => void;
   onOpenQueueSheet: (plan: YouTubeLinkPlan, title: string) => void;
@@ -38,14 +52,12 @@ export interface InstantRandomViewProps {
 
 const PICKS_PER_SHUFFLE = 6;
 
-const ALL_SHOW_ORDER: readonly ShowId[] = [
-  'mudo',
-  '1n2d',
-  'njttw',
-  'great_escape',
-  'earth_arcade',
-  'running_man',
-];
+const UNIVERSE_PRESET_LABELS: Record<UniverseId, string> = {
+  terrestrial_legends: '지상파 레전드',
+  brain_mystery: '두뇌·추리 몰아보기',
+  na_pd_universe: '나영석 유니버스',
+  talk_classroom: '밥친구 토크·교실',
+};
 
 interface RandomFormatPreset {
   id: string;
@@ -85,15 +97,19 @@ function getItemCrossFormats(item: RandomPickable): CrossFormatId[] {
 export function InstantRandomView({
   shows,
   hub,
+  relationships = null,
   loadedShows,
   activeShow,
+  activeUniverse = 'all',
   urlMode,
   onOpenDetail,
   onOpenQueueSheet,
 }: InstantRandomViewProps) {
-  const [selectedShows, setSelectedShows] = useState<ShowId[]>(() =>
-    activeShow === 'all' ? [...ALL_SHOW_ORDER] : [activeShow]
-  );
+  const [selectedShows, setSelectedShows] = useState<ShowId[]>(() => {
+    if (activeShow !== 'all') return [activeShow];
+    if (activeUniverse !== 'all') return getShowIdsInUniverse(activeUniverse, shows, relationships);
+    return [...ORDERED_SHOW_IDS];
+  });
   const [presetId, setPresetId] = useState<string>('all');
   const [onlyOriginalFull, setOnlyOriginalFull] = useState<boolean>(false);
   const [shuffleTick, setShuffleTick] = useState<number>(0);
@@ -148,7 +164,6 @@ export function InstantRandomView({
   }, [loadedShows, onlyOriginalFull, presetId, selectedShows]);
 
   const recommendations = useMemo(() => {
-    // shuffleTick dependency ensures reshuffle draws the next batch
     void shuffleTick;
     let bag = bagCacheRef.current.get(bagKey);
     if (!bag) {
@@ -159,7 +174,13 @@ export function InstantRandomView({
   }, [bagKey, filteredPool, shuffleTick]);
 
   const handleToggleAllShows = () => {
-    setSelectedShows([...ALL_SHOW_ORDER]);
+    setSelectedShows([...ORDERED_SHOW_IDS]);
+    setShuffleTick((t) => t + 1);
+  };
+
+  const handleSelectUniversePreset = (universeId: UniverseId) => {
+    const ids = getShowIdsInUniverse(universeId, shows, relationships);
+    setSelectedShows(ids);
     setShuffleTick((t) => t + 1);
   };
 
@@ -174,7 +195,7 @@ export function InstantRandomView({
     setShuffleTick((t) => t + 1);
   };
 
-  const isAllSelected = selectedShows.length === ALL_SHOW_ORDER.length;
+  const isAllSelected = selectedShows.length === ORDERED_SHOW_IDS.length;
   const activePreset = RANDOM_FORMAT_PRESETS.find((p) => p.id === presetId);
   const drawnCount = Math.min(PICKS_PER_SHUFFLE, recommendations.length);
 
@@ -193,7 +214,7 @@ export function InstantRandomView({
             지금 바로 1클릭 랜덤
           </h1>
           <p className="text-[13px] text-[#B3B3B3]">
-            원하는 예능과 포맷만 골라 섞어보세요. 프로그램과 연작이 한쪽에 쏠리지 않게 중복 없이 뽑아 1화부터 연결합니다.
+            4개 유니버스 프리셋이나 12대 예능 중 원하는 조합만 골라 섞어보세요. 프로그램과 연작이 한쪽에 쏠리지 않게 중복 없이 뽑아 1화부터 연결합니다.
           </p>
         </div>
 
@@ -227,11 +248,11 @@ export function InstantRandomView({
         </div>
       </div>
 
-      {/* Multi-show toggle pills */}
+      {/* 4 Universe quick-select presets + 12-show multi-select pills */}
       <div className="space-y-3">
         <div
           role="group"
-          aria-label="랜덤 대상 예능 다중 선택"
+          aria-label="유니버스 빠른 조합"
           className="flex flex-wrap items-center gap-1.5"
         >
           <button
@@ -239,15 +260,57 @@ export function InstantRandomView({
             onClick={handleToggleAllShows}
             data-testid="random-show-toggle-all"
             aria-pressed={isAllSelected}
-            className={`min-h-[34px] px-3.5 rounded-full text-[12px] font-bold transition-colors cursor-pointer ${
+            className={`min-h-[34px] px-3.5 rounded-full text-[12px] font-extrabold transition-colors cursor-pointer ${
               isAllSelected
                 ? 'bg-[#E50914] text-white'
                 : 'bg-[#1B1B1B] text-[#D2D2D2] hover:bg-[#282828] hover:text-white'
             }`}
           >
-            전체 6예능
+            전체 12예능
           </button>
-          {ALL_SHOW_ORDER.map((showId) => {
+
+          {ORDERED_UNIVERSE_IDS.map((uId) => {
+            const meta = resolveUniverseMeta(uId, relationships);
+            const uShows = getShowIdsInUniverse(uId, shows, relationships);
+            const isExactUniverse =
+              selectedShows.length === uShows.length &&
+              uShows.every((s) => selectedShows.includes(s));
+
+            return (
+              <button
+                key={uId}
+                type="button"
+                onClick={() => handleSelectUniversePreset(uId)}
+                data-testid={`random-universe-preset-${uId}`}
+                aria-pressed={isExactUniverse}
+                style={
+                  isExactUniverse
+                    ? { borderColor: meta.accent_color, backgroundColor: '#252525' }
+                    : undefined
+                }
+                className={`min-h-[34px] px-3.5 rounded-full text-[12px] font-bold inline-flex items-center gap-1.5 border transition-colors cursor-pointer ${
+                  isExactUniverse
+                    ? 'text-white'
+                    : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#242424] hover:text-white'
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className="w-2 h-2 rounded-full shrink-0"
+                  style={{ backgroundColor: meta.accent_color }}
+                />
+                <span>{UNIVERSE_PRESET_LABELS[uId]}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div
+          role="group"
+          aria-label="랜덤 대상 예능 개별 선택"
+          className="flex flex-wrap items-center gap-1.5"
+        >
+          {ORDERED_SHOW_IDS.map((showId) => {
             const meta = shows.find((s) => s.show_id === showId);
             const fb = SHOW_FALLBACK_META[showId];
             const active = selectedShows.includes(showId);
@@ -258,7 +321,7 @@ export function InstantRandomView({
                 onClick={() => handleToggleSingleShow(showId)}
                 data-testid={`random-show-toggle-${showId}`}
                 aria-pressed={active}
-                className={`min-h-[34px] px-3.5 rounded-full text-[12px] font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer border ${
+                className={`min-h-[32px] px-3 rounded-full text-[11.5px] font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer border ${
                   active
                     ? 'bg-[#232323] text-[#F5F2EB] border-white/30'
                     : 'bg-[#161616] text-[#787878] border-white/8 hover:text-[#D2D2D2]'
@@ -385,7 +448,8 @@ export function InstantRandomView({
                 !epThumb.thumbnailUrl && item.special
                   ? getSpecialPreviewThumbnails(item.special, item.orderedArc)[0]
                   : undefined;
-              thumbnailUrl = epThumb.thumbnailUrl ?? item.special?.thumbnail_url ?? fallback?.thumbnailUrl;
+              thumbnailUrl =
+                epThumb.thumbnailUrl ?? item.special?.thumbnail_url ?? fallback?.thumbnailUrl;
               hqThumbnailUrl = epThumb.hqThumbnailUrl ?? fallback?.hqThumbnailUrl;
               plan = buildUnitLinkPlan(item, urlMode, ds);
               directPlayUrl = plan.primaryUrl;
@@ -437,7 +501,7 @@ export function InstantRandomView({
                     crossFormatId={primaryCross}
                   />
                   <div className="pointer-events-none absolute top-2 left-2 flex items-center gap-1.5">
-                    <ShowBadgePill showId={showId} label={showShort} size="sm" />
+                    <ShowBadgePill showId={showId} label={showShort} size="sm" onMedia />
                     {isMultiEpisodeSpecial && (
                       <span className="px-1.5 py-0.5 rounded-[2px] bg-black/75 text-[10px] font-bold text-[#F5F2EB] tabular-nums">
                         {isSeriesUnit(item) ? `${episodeCount}부작` : '특집 1화부터'}

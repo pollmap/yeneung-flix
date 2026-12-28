@@ -1,16 +1,26 @@
 import type {
+  ActiveUniverseFilter,
   AvailabilityStatus,
   CrossFormatId,
   Episode,
   HubAtlasOverview,
   HubIndex,
   HubSummaryUnit,
+  RelationshipCatalog,
+  RelationshipType,
   ShowDataset,
   ShowId,
   ShowMeta,
+  ShowRelationship,
   Special,
+  UniverseId,
 } from '../types/archive';
-import { CROSS_FORMAT_META, SHOW_FALLBACK_META, resolveShowShortTitle } from './formatters';
+import {
+  ORDERED_SHOW_IDS,
+  SHOW_FALLBACK_META,
+  SHOW_UNIVERSE_BY_ID,
+  getShowIdsInUniverse,
+} from './formatters';
 import { resolveSpecialEntry } from './seriesEntry';
 import { getEpisodesForSpecial } from './unifiedDataLoader';
 import { PLAYABLE_STATUSES } from './youtubeLinker';
@@ -21,14 +31,7 @@ const TIMELINE_START_MS = Date.UTC(2005, 0, 1);
 const TIMELINE_END_MS = Date.UTC(2027, 0, 1);
 const TIMELINE_SPAN_MS = TIMELINE_END_MS - TIMELINE_START_MS;
 
-export const ALL_SHOW_IDS: readonly ShowId[] = [
-  'mudo',
-  '1n2d',
-  'njttw',
-  'great_escape',
-  'earth_arcade',
-  'running_man',
-];
+export const ALL_SHOW_IDS: readonly ShowId[] = ORDERED_SHOW_IDS;
 
 export const ALL_CROSS_FORMAT_IDS: readonly CrossFormatId[] = [
   'chase_mystery',
@@ -90,30 +93,6 @@ export interface UnifiedExplorerDatum {
   specialId?: string;
 }
 
-export interface UnifiedLineageMilestone {
-  id: string;
-  showId: ShowId;
-  titleKo: string;
-  year: number;
-  airDate: string;
-  positionPct: number;
-  lane: 0 | 1;
-  entryEpisodeId: string;
-  specialId?: string | null;
-  availabilityStatus: AvailabilityStatus;
-  episodeCount: number;
-  noteKo?: string;
-}
-
-export interface UnifiedLineageTrack {
-  trackId: string;
-  showId: ShowId;
-  labelKo: string;
-  descriptionKo: string;
-  color: string;
-  milestones: UnifiedLineageMilestone[];
-}
-
 export interface UnifiedContactItem {
   id: string;
   showId: ShowId;
@@ -128,11 +107,6 @@ export interface UnifiedContactItem {
   thumbnailUrl?: string | null;
   hqThumbnailUrl?: string | null;
   episode?: Episode;
-}
-
-export interface UnifiedLineageAndContactSheet {
-  lineageTracks: UnifiedLineageTrack[];
-  contactSheet: UnifiedContactItem[];
 }
 
 export const SINGLE_SHOW_RADAR_AXES: ReadonlyArray<{ key: string; labelKo: string }> = [
@@ -158,14 +132,11 @@ export function isAtlasPlayableStatus(status: AvailabilityStatus): boolean {
 }
 
 function emptyShowCounts(): Record<ShowId, number> {
-  return {
-    mudo: 0,
-    '1n2d': 0,
-    njttw: 0,
-    great_escape: 0,
-    earth_arcade: 0,
-    running_man: 0,
-  };
+  const counts = {} as Record<ShowId, number>;
+  for (const id of ALL_SHOW_IDS) {
+    counts[id] = 0;
+  }
+  return counts;
 }
 
 function parseDateToXPct(dateStr?: string | null): number {
@@ -188,8 +159,21 @@ function parseDateToXPct(dateStr?: string | null): number {
   return Number.isFinite(rawPct) ? Math.max(0, Math.min(100, Math.round(rawPct * 100) / 100)) : 0;
 }
 
-function getEpisodeDurationMin(ep: Episode): number {
+/**
+ * Normalizes episode runtime in minutes.
+ * Multi-episode season compilations (`official_compilation` with > 4h partSec or explicit
+ * `compilation_scope_ko`) are capped to `runtime_min_est` so 12–32h season videos
+ * never flatten Y-axis scaling in MultidimExplorerViz.
+ */
+export function getEpisodeDurationMin(ep: Episode): number {
   const partSec = ep.youtube.parts.reduce((sum, p) => sum + (p.duration_sec || 0), 0);
+  const isSeasonCompilation =
+    Boolean(ep.youtube.compilation_scope_ko) ||
+    (ep.youtube.availability_status === 'official_compilation' && partSec > 14400);
+
+  if (isSeasonCompilation) {
+    return ep.runtime_min_est > 0 ? ep.runtime_min_est : 75;
+  }
   if (partSec > 0) {
     return Math.round((partSec / 60) * 10) / 10;
   }
@@ -205,18 +189,30 @@ function computeEpisodeIntensityScore(ep: Episode): number {
   const base =
     o.intensity === 'high_focus' ? 82 : o.intensity === 'medium_engage' ? 56 : 32;
   const mod =
-    (moods.has('high_tension') || moods.has('mystery_thrill') ? 8 : 0) +
+    (moods.has('high_tension') || moods.has('mystery_thrill') || moods.has('brain_thrill') ? 8 : 0) +
     (cross.has('chase_mystery') ? 6 : 0) +
     (vcs.has('binge_arc') ? 4 : 0) +
-    (themes.has('ice_water_penalty') || themes.has('puzzle_deduction') ? 4 : 0) -
+    (themes.has('ice_water_penalty') || themes.has('puzzle_deduction') || themes.has('clue_cross_exam') ? 4 : 0) -
     (moods.has('comfort_laugh') ? 6 : 0) -
     (vcs.has('meal_companion') ? 5 : 0);
   return Math.max(12, Math.min(98, base + mod));
 }
 
+function getAllowedShowSet(
+  activeUniverse?: ActiveUniverseFilter,
+  shows?: readonly ShowMeta[],
+  relationships?: RelationshipCatalog | null
+): Set<ShowId> | null {
+  if (!activeUniverse || activeUniverse === 'all') return null;
+  return new Set(getShowIdsInUniverse(activeUniverse, shows, relationships));
+}
+
 export function buildUnifiedStreamData(
   hub?: HubIndex | null,
-  loadedShow?: ShowDataset | null
+  loadedShow?: ShowDataset | null,
+  activeUniverse: ActiveUniverseFilter = 'all',
+  shows?: readonly ShowMeta[],
+  relationships?: RelationshipCatalog | null
 ): UnifiedStreamPoint[] {
   const pointsByYear = new Map<number, UnifiedStreamPoint>();
   for (let y = UNIFIED_START_YEAR; y <= UNIFIED_END_YEAR; y += 1) {
@@ -245,8 +241,10 @@ export function buildUnifiedStreamData(
     return Array.from(pointsByYear.values());
   }
 
+  const allowedShows = getAllowedShowSet(activeUniverse, shows, relationships);
   const cells = hub?.atlas_overview?.year_show_matrix ?? [];
   for (const cell of cells) {
+    if (allowedShows && !allowedShows.has(cell.show_id)) continue;
     const pt = pointsByYear.get(cell.year);
     if (!pt) continue;
     pt.totalEpisodes += cell.episode_count;
@@ -286,7 +284,9 @@ export function buildShowComparisonRadarSeries(
       id: showId,
       showId,
       labelKo: meta?.short_title ?? fallback?.shortTitle ?? showId,
-      subtitleKo: meta ? `${meta.network} · ${meta.years_label}` : `${fallback.network} · ${fallback.yearsLabel}`,
+      subtitleKo: meta
+        ? `${meta.network} · ${meta.years_label}`
+        : `${fallback?.network ?? ''} · ${fallback?.yearsLabel ?? ''}`,
       color: meta?.accent_color ?? fallback?.accentColor ?? SERIES_PALETTE[idx % SERIES_PALETTE.length],
       availabilityStatus: profile.availability_status,
       representativeEpisodeId: profile.representative_episode_id,
@@ -305,12 +305,11 @@ export function buildShowComparisonRadarSeries(
           ? Math.max(0, Math.min(100, Math.round(numScore)))
           : 0;
         const numCount = Number(raw.count);
-        const rawLabel =
-          Number.isFinite(numCount)
-            ? `${numCount}편`
-            : typeof raw.raw_label === 'string' && raw.raw_label
-              ? raw.raw_label
-              : `${value}점`;
+        const rawLabel = Number.isFinite(numCount)
+          ? `${numCount}편`
+          : typeof raw.raw_label === 'string' && raw.raw_label
+            ? raw.raw_label
+            : `${value}점`;
         return {
           key,
           labelKo,
@@ -354,8 +353,8 @@ function computeDnaAxesForShowGroup(
 
     chaseSum +=
       (cf.has('chase_mystery') ? 76 : 16) +
-      (moods.has('high_tension') || moods.has('mystery_thrill') ? 14 : 0) +
-      (themes.has('betrayal_mindgame') || themes.has('puzzle_deduction') ? 8 : 0);
+      (moods.has('high_tension') || moods.has('mystery_thrill') || moods.has('brain_thrill') ? 14 : 0) +
+      (themes.has('betrayal_mindgame') || themes.has('puzzle_deduction') || themes.has('clue_cross_exam') ? 8 : 0);
 
     travelSum +=
       (cf.has('travel_survival') ? 78 : 14) +
@@ -392,11 +391,12 @@ function computeDnaAxesForShowGroup(
   let arcVal: number;
   let arcRaw: string;
   if (special) {
-    const durMin =
+    const rawDurMin =
       special.total_duration_sec > 0
         ? Math.round((special.total_duration_sec / 60) * 10) / 10
         : Math.round(totalDurationMin * 10) / 10;
     const epCount = Math.max(1, special.episode_count || episodes.length);
+    const durMin = rawDurMin > epCount * 240 ? Math.round(totalDurationMin * 10) / 10 : rawDurMin;
     arcVal = Math.max(
       0,
       Math.min(
@@ -587,9 +587,13 @@ function computeHubUnitIntensity(unit: HubSummaryUnit): number {
 export function buildUnifiedExplorerData(
   hub: HubIndex,
   loadedShow?: ShowDataset | null,
-  mode: 'specials' | 'episodes' = 'specials'
+  mode: 'specials' | 'episodes' = 'specials',
+  activeUniverse: ActiveUniverseFilter = 'all',
+  shows?: readonly ShowMeta[],
+  relationships?: RelationshipCatalog | null
 ): UnifiedExplorerDatum[] {
   if (!loadedShow) {
+    const allowedShows = getAllowedShowSet(activeUniverse, shows, relationships);
     const seen = new Set<string>();
     const rawUnits: HubSummaryUnit[] = [];
     const sources = [
@@ -600,6 +604,7 @@ export function buildUnifiedExplorerData(
     ];
 
     for (const unit of sources) {
+      if (allowedShows && !allowedShows.has(unit.show_id)) continue;
       const key = `${unit.show_id}:${unit.id}`;
       if (seen.has(key)) continue;
       seen.add(key);
@@ -614,12 +619,22 @@ export function buildUnifiedExplorerData(
 
     const items: UnifiedExplorerDatum[] = working.map((u) => {
       const yearPrefix = (u.year_label || '').slice(0, 4);
-      const dateStr = (u.air_date && u.air_date.trim()) || (yearPrefix ? `${yearPrefix}-06-01` : '2010-06-01');
+      const dateStr =
+        (u.air_date && u.air_date.trim()) ||
+        (yearPrefix ? `${yearPrefix}-06-01` : '2010-06-01');
       const year = Number(dateStr.slice(0, 4)) || 2010;
-      const durationMin =
-        u.total_duration_sec > 0
+      const epCount = Math.max(1, u.episode_count);
+      const avgSecPerEp = u.total_duration_sec / epCount;
+      const isGiantCompilation =
+        avgSecPerEp > 10800 ||
+        u.total_duration_sec > 54000 ||
+        (u.availability_status === 'official_compilation' &&
+          u.total_duration_sec > Math.max(14400, epCount * 14400));
+      const durationMin = isGiantCompilation
+        ? Math.min(Math.round(u.total_duration_sec / 60), Math.max(90, epCount * 75))
+        : u.total_duration_sec > 0
           ? Math.max(10, Math.round((u.total_duration_sec / 60) * 10) / 10)
-          : Math.max(30, u.episode_count * 65);
+          : Math.max(30, epCount * 65);
 
       return {
         id: u.id,
@@ -683,8 +698,14 @@ export function buildUnifiedExplorerData(
     const dateStr = sp.start_date || entryEp?.air_date || '2010-01-01';
     const year = Number(dateStr.slice(0, 4)) || 2010;
     const fallbackDurationMin = spEps.reduce((sum, ep) => sum + getEpisodeDurationMin(ep), 0);
-    const durationMin =
-      sp.total_duration_sec > 0
+    const hasScopedCompilation = spEps.some(
+      (ep) =>
+        Boolean(ep.youtube.compilation_scope_ko) ||
+        (ep.youtube.availability_status === 'official_compilation' &&
+          ep.youtube.parts.reduce((s, p) => s + (p.duration_sec || 0), 0) > 14400)
+    );
+    const rawDurationMin =
+      sp.total_duration_sec > 0 && !hasScopedCompilation
         ? Math.round((sp.total_duration_sec / 60) * 10) / 10
         : Math.max(15, Math.round(fallbackDurationMin * 10) / 10);
 
@@ -713,7 +734,7 @@ export function buildUnifiedExplorerData(
       xPct: parseDateToXPct(dateStr),
       jitterX: 0,
       jitterY: 0,
-      durationMin,
+      durationMin: rawDurationMin,
       episodeCount,
       partsCount,
       intensityScore,
@@ -729,36 +750,23 @@ export function buildUnifiedExplorerData(
   return applyDeterministicJitter(items);
 }
 
-function assignMilestoneLanes<
-  T extends { airDate: string; positionPct: number }
->(items: T[]): Array<T & { lane: 0 | 1 }> {
-  const sorted = [...items].sort((a, b) => a.airDate.localeCompare(b.airDate));
-  let lastLane0 = -999;
-  let lastLane1 = -999;
-
-  return sorted.map((item) => {
-    const gap0 = item.positionPct - lastLane0;
-    const gap1 = item.positionPct - lastLane1;
-    const lane: 0 | 1 = gap0 >= 6 ? 0 : gap1 >= 6 ? 1 : gap0 >= gap1 ? 0 : 1;
-    if (lane === 0) lastLane0 = item.positionPct;
-    else lastLane1 = item.positionPct;
-    return { ...item, lane };
-  });
-}
-
 function buildHubContactSheet(
   atlasOverview: HubAtlasOverview,
   hub: HubIndex,
-  limit: number
+  limit: number,
+  targetShowIds: readonly ShowId[]
 ): UnifiedContactItem[] {
   const rawPool: HubSummaryUnit[] = [
     ...(atlasOverview.contact_sheet ?? []),
     ...(hub.top10_units ?? []),
+    ...(hub.hero_candidates ?? []),
     ...(hub.themed_rails ?? []).flatMap((r) => r.items),
   ];
 
+  const allowedSet = new Set<ShowId>(targetShowIds);
   const uniqueById = new Map<string, HubSummaryUnit>();
   for (const item of rawPool) {
+    if (!allowedSet.has(item.show_id)) continue;
     if (!item.thumbnail_url || !isAtlasPlayableStatus(item.availability_status)) continue;
     const key = `${item.show_id}:${item.id}`;
     if (!uniqueById.has(key)) {
@@ -766,9 +774,9 @@ function buildHubContactSheet(
     }
   }
 
-  // Round-robin pick across the 6 shows up to `limit` (default 12 -> 2 per show)
+  // Round-robin pick across targetShowIds (for 12 shows with limit=12 => 1 still per show!)
   const byShow = new Map<ShowId, HubSummaryUnit[]>();
-  for (const id of ALL_SHOW_IDS) byShow.set(id, []);
+  for (const id of targetShowIds) byShow.set(id, []);
   for (const unit of uniqueById.values()) {
     byShow.get(unit.show_id)?.push(unit);
   }
@@ -778,7 +786,7 @@ function buildHubContactSheet(
   let round = 0;
   while (picked.length < limit && round < 10) {
     let addedInRound = false;
-    for (const showId of ALL_SHOW_IDS) {
+    for (const showId of targetShowIds) {
       if (picked.length >= limit) break;
       const list = byShow.get(showId) ?? [];
       if (round < list.length) {
@@ -811,126 +819,26 @@ function buildHubContactSheet(
   return picked;
 }
 
-export function buildUnifiedLineageAndContactSheet(
+export function buildUnifiedContactSheet(
   hub: HubIndex,
   loadedShow?: ShowDataset | null,
-  options: { eraId?: string; limit?: number } = {}
-): UnifiedLineageAndContactSheet {
+  options: {
+    eraId?: string;
+    limit?: number;
+    activeUniverse?: ActiveUniverseFilter;
+    shows?: readonly ShowMeta[];
+    relationships?: RelationshipCatalog | null;
+  } = {}
+): UnifiedContactItem[] {
   const safeLimit = Math.max(0, Math.floor(options.limit ?? 12));
 
   if (!loadedShow) {
-    const lineageTracks: UnifiedLineageTrack[] = (hub.atlas_overview?.lineage_tracks ?? []).map(
-      (track) => {
-        const rawTrack = track as unknown as Record<string, unknown>;
-        const labelKo =
-          (typeof rawTrack.title_ko === 'string' && rawTrack.title_ko) ||
-          (typeof rawTrack.label_ko === 'string' && rawTrack.label_ko) ||
-          resolveShowShortTitle(track.show_id);
-        const descriptionKo =
-          (typeof rawTrack.subtitle_ko === 'string' && rawTrack.subtitle_ko) ||
-          (typeof rawTrack.description_ko === 'string' && rawTrack.description_ko) ||
-          '';
-
-        const rawMilestones = (track.milestones ?? []).map((m) => {
-          const rawM = m as unknown as Record<string, unknown>;
-          const yearNum = Number.isFinite(Number(m.year)) ? Number(m.year) : 2010;
-          const airDate =
-            typeof rawM.air_date === 'string' && rawM.air_date.trim()
-              ? rawM.air_date.trim()
-              : `${yearNum}-06-01`;
-          const entryEpisodeId =
-            (typeof rawM.episode_id === 'string' && rawM.episode_id) ||
-            (typeof rawM.entry_episode_id === 'string' && rawM.entry_episode_id) ||
-            m.id;
-          const episodeCount =
-            Number.isFinite(Number(rawM.episode_count)) && Number(rawM.episode_count) > 0
-              ? Number(rawM.episode_count)
-              : 1;
-          const noteKo = typeof rawM.note_ko === 'string' ? rawM.note_ko : undefined;
-
-          return {
-            id: m.id,
-            showId: (typeof rawM.show_id === 'string' ? rawM.show_id : track.show_id) as ShowId,
-            titleKo: m.title_ko,
-            year: yearNum,
-            airDate,
-            positionPct: parseDateToXPct(airDate),
-            entryEpisodeId,
-            specialId: m.special_id ?? null,
-            availabilityStatus: m.availability_status,
-            episodeCount,
-            noteKo,
-          };
-        });
-        return {
-          trackId: track.track_id,
-          showId: track.show_id,
-          labelKo,
-          descriptionKo,
-          color: SHOW_FALLBACK_META[track.show_id]?.accentColor ?? '#E50914',
-          milestones: assignMilestoneLanes(rawMilestones),
-        };
-      }
-    );
-
-    const contactSheet = buildHubContactSheet(hub.atlas_overview, hub, safeLimit);
-    return { lineageTracks, contactSheet };
+    const targetShowIds =
+      options.activeUniverse && options.activeUniverse !== 'all'
+        ? getShowIdsInUniverse(options.activeUniverse, options.shows, options.relationships)
+        : [...ALL_SHOW_IDS];
+    return buildHubContactSheet(hub.atlas_overview, hub, safeLimit, targetShowIds);
   }
-
-  // Single-show mode: group specials by cross_formats (up to 4 richest format tracks)
-  const formatBuckets = new Map<CrossFormatId, Special[]>();
-  for (const sp of loadedShow.specials) {
-    const cf = sp.cross_formats[0] ?? 'talk_special';
-    const arr = formatBuckets.get(cf);
-    if (arr) arr.push(sp);
-    else formatBuckets.set(cf, [sp]);
-  }
-
-  const topFormats = Array.from(formatBuckets.entries())
-    .sort((a, b) => b[1].length - a[1].length)
-    .slice(0, 4);
-
-  const showShort = resolveShowShortTitle(loadedShow.show_id);
-  const lineageTracks: UnifiedLineageTrack[] = topFormats.map(([cf, specials]) => {
-    const cfMeta = CROSS_FORMAT_META[cf];
-    const sortedSpecials = [...specials]
-      .sort(
-        (a, b) =>
-          b.episode_count - a.episode_count || a.start_date.localeCompare(b.start_date)
-      )
-      .slice(0, 12);
-
-    const rawMilestones = sortedSpecials
-      .map((sp) => {
-        const spEps = getEpisodesForSpecial(sp.special_id, loadedShow);
-        const res = resolveSpecialEntry(sp, spEps, loadedShow);
-        const entryEp = res.entryEpisode ?? spEps[0];
-        if (!entryEp) return null;
-        const airDate = sp.start_date || entryEp.air_date;
-        return {
-          id: sp.special_id,
-          showId: loadedShow.show_id,
-          titleKo: sp.title_ko,
-          year: Number(airDate.slice(0, 4)) || 2010,
-          airDate,
-          positionPct: parseDateToXPct(airDate),
-          entryEpisodeId: entryEp.episode_id,
-          specialId: sp.special_id,
-          availabilityStatus: sp.availability_status,
-          episodeCount: Math.max(1, sp.episode_count),
-        };
-      })
-      .filter((m): m is NonNullable<typeof m> => Boolean(m));
-
-    return {
-      trackId: `${loadedShow.show_id}:${cf}`,
-      showId: loadedShow.show_id,
-      labelKo: `${showShort} · ${cfMeta.shortKo}`,
-      descriptionKo: cfMeta.labelKo,
-      color: cfMeta.color,
-      milestones: assignMilestoneLanes(rawMilestones),
-    };
-  });
 
   // Single-show 12-cut contact sheet
   const candidates = loadedShow.episodes
@@ -969,7 +877,7 @@ export function buildUnifiedLineageAndContactSheet(
     }
   }
 
-  const contactSheet: UnifiedContactItem[] = selectedEps.map((ep) => ({
+  return selectedEps.map((ep) => ({
     id: ep.episode_id,
     showId: ep.show_id || loadedShow.show_id,
     kind: 'episode',
@@ -984,6 +892,59 @@ export function buildUnifiedLineageAndContactSheet(
     hqThumbnailUrl: ep.hq_thumbnail_url,
     episode: ep,
   }));
+}
 
-  return { lineageTracks, contactSheet };
+export function filterShowRelationships(
+  catalog: RelationshipCatalog | null | undefined,
+  options: {
+    relationType?: RelationshipType | 'all';
+    showId?: ShowId | null;
+    universeId?: UniverseId | 'all';
+  } = {}
+): ShowRelationship[] {
+  const list = catalog?.relationships ?? [];
+  const relationType = options.relationType ?? 'all';
+  const showId = options.showId ?? null;
+  const universeId = options.universeId ?? 'all';
+
+  return list.filter((rel) => {
+    if (relationType !== 'all' && rel.relation_type !== relationType) return false;
+    if (showId && rel.from_show_id !== showId && rel.to_show_id !== showId) return false;
+    if (universeId !== 'all') {
+      const fromU = SHOW_UNIVERSE_BY_ID[rel.from_show_id];
+      const toU = SHOW_UNIVERSE_BY_ID[rel.to_show_id];
+      if (fromU !== universeId && toU !== universeId) return false;
+    }
+    return true;
+  });
+}
+
+export function getConnectedPartnerShowIds(
+  catalog: RelationshipCatalog | null | undefined,
+  showId: ShowId
+): ShowId[] {
+  const partners = new Set<ShowId>();
+  for (const rel of catalog?.relationships ?? []) {
+    if (rel.from_show_id === showId) partners.add(rel.to_show_id);
+    else if (rel.to_show_id === showId) partners.add(rel.from_show_id);
+  }
+  return ALL_SHOW_IDS.filter((id) => partners.has(id));
+}
+
+export function getRelationshipCountByType(
+  catalog: RelationshipCatalog | null | undefined
+): Record<RelationshipType, number> {
+  const counts: Record<RelationshipType, number> = {
+    spinoff_direct: 0,
+    pd_lineage: 0,
+    genre_twin: 0,
+    cast_bridge: 0,
+    format_dna: 0,
+  };
+  for (const rel of catalog?.relationships ?? []) {
+    if (rel.relation_type in counts) {
+      counts[rel.relation_type] += 1;
+    }
+  }
+  return counts;
 }

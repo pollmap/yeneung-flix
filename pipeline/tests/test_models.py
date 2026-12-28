@@ -4,11 +4,16 @@ import pytest
 from pydantic import ValidationError
 
 from pipeline.models import (
+    ANY_EPISODE_ID_RE,
     BANNED_BULK_PLAYLIST_IDS,
     CANONICAL_SLOT_TIERS,
+    CROSS_FORMAT_DEFINITIONS,
     EXCLUDED_TIERS,
     OFFICIAL_CHANNEL_IDS_BY_SHOW,
+    SHOW_IDS,
+    SHOW_UNIVERSE_BY_ID,
     AvailabilityStatus,
+    BridgeEpisodeRef,
     CanonicalTier,
     CrossFormatId,
     Episode,
@@ -16,9 +21,13 @@ from pipeline.models import (
     EpisodeYouTubeInfo,
     KoSource,
     OntologyTags,
+    RelationshipCatalog,
+    SearchIndexEntry,
     ShowMeta,
+    ShowRelationship,
     Special,
     ThumbnailProbeStats,
+    UniverseMeta,
     YouTubeCatalogItem,
     YouTubePart,
 )
@@ -118,6 +127,18 @@ def _make_episode(
         ("earth_arcade", "ea-s01-e01", "2022-06-24"),
         ("earth_arcade", "ea-sp-e05", "2024-06-21"),
         ("running_man", "rm-s01-e074", "2011-12-25"),
+        ("the_genius", "tg-s01-e01", "2013-04-26"),
+        ("the_genius", "tg-s04-e12", "2015-09-12"),
+        ("crime_scene", "cs-s01-e01", "2014-05-10"),
+        ("crime_scene", "cs-s03-e12", "2017-07-14"),
+        ("kangs_kitchen", "kk-s01-e01", "2017-12-05"),
+        ("kangs_kitchen", "kk-s03-e05", "2019-08-02"),
+        ("game_caterers", "gc-s01-e01", "2021-03-12"),
+        ("game_caterers", "gc-s02-e102", "2025-11-28"),
+        ("you_quiz", "yq-s01-e001", "2018-08-29"),
+        ("you_quiz", "yq-s01-e250", "2024-07-03"),
+        ("knowing_bros", "kb-s01-e001", "2015-12-05"),
+        ("knowing_bros", "kb-s01-e450", "2024-09-14"),
     ],
 )
 def test_valid_show_episode_ids_and_air_date_bounds(
@@ -126,6 +147,7 @@ def test_valid_show_episode_ids_and_air_date_bounds(
     ep = _make_episode(show_id=show_id, episode_id=valid_id, air_date=valid_date)
     assert ep.episode_id == valid_id
     assert ep.air_date == valid_date
+    assert ANY_EPISODE_ID_RE.match(valid_id)
 
 
 @pytest.mark.parametrize(
@@ -412,3 +434,141 @@ def test_show_meta_contract() -> None:
         theme_labels={"torongi": "토롱이 추격"},
     )
     assert meta.logo_path == "brand/earth_arcade.png"
+    assert meta.universe_id == "na_pd_universe"
+
+
+def test_12_shows_universes_relationships_and_search_index_models() -> None:
+    assert len(SHOW_IDS) == 12
+    assert set(SHOW_UNIVERSE_BY_ID.keys()) == set(SHOW_IDS)
+    assert all(cf.meaning_ko for cf in CROSS_FORMAT_DEFINITIONS)
+
+    # SearchIndexEntry rejects mqdefault.jpg
+    entry = SearchIndexEntry(
+        id="tg-s01-e01",
+        kind="episode",
+        show_id="the_genius",
+        special_id="tg-sp-s01",
+        title_ko="1회 1·2·3 게임",
+        episode_number=1,
+        air_date="2013-04-26",
+        availability_status=AvailabilityStatus.OFFICIAL_COMPILATION,
+        duration_sec=5200,
+        cross_formats=[CrossFormatId.CHASE_MYSTERY, CrossFormatId.GAME_QUIZ],
+        cast_members=["홍진호", "이상민"],
+        guests=[],
+        themes=["mindgame"],
+        locations=["스튜디오"],
+        primary_video_id="abc123def45",
+        thumbnail_url="https://i.ytimg.com/vi/abc123def45/hqdefault.jpg",
+        hq_thumbnail_url="https://i.ytimg.com/vi/abc123def45/hqdefault.jpg",
+    )
+    assert entry.show_id == "the_genius"
+
+    with pytest.raises(ValidationError, match="mqdefault"):
+        SearchIndexEntry(
+            id="tg-s01-e01",
+            kind="episode",
+            show_id="the_genius",
+            title_ko="1회",
+            episode_number=1,
+            air_date="2013-04-26",
+            availability_status=AvailabilityStatus.OFFICIAL_COMPILATION,
+            duration_sec=5200,
+            cross_formats=[CrossFormatId.CHASE_MYSTERY],
+            thumbnail_url="https://i.ytimg.com/vi/abc123def45/mqdefault.jpg",
+        )
+
+    # Self-loop relationship rejected
+    with pytest.raises(ValidationError):
+        ShowRelationship(
+            id="rel-bad-self",
+            from_show_id="the_genius",
+            to_show_id="the_genius",
+            relation_type="pd_lineage",
+            relation_label_ko="PD 계보",
+            bidirectional=True,
+            strength=5,
+            title_ko="잘못된 자기 연결",
+            meaning_ko="같은 프로그램은 연결할 수 없습니다.",
+            shared_people=["정종연 PD"],
+            bridge_episodes=[
+                BridgeEpisodeRef(
+                    show_id="the_genius",
+                    episode_id="tg-s01-e01",
+                    title_ko="1·2·3 게임",
+                    role_ko="출발점",
+                )
+            ],
+        )
+
+    # RelationshipCatalog validates disjoint partition across all 12 shows
+    rel = ShowRelationship(
+        id="rel-the_genius-great_escape-pd",
+        from_show_id="the_genius",
+        to_show_id="great_escape",
+        relation_type="pd_lineage",
+        relation_label_ko="PD 계보",
+        bidirectional=True,
+        strength=5,
+        title_ko="정종연 PD 두뇌·방탈출 계보",
+        meaning_ko="스튜디오 두뇌 게임에서 초대형 물리 세트 어드벤처로 확장된 흐름입니다.",
+        shared_people=["정종연 PD"],
+        bridge_episodes=[
+            BridgeEpisodeRef(
+                show_id="the_genius",
+                episode_id="tg-s01-e01",
+                title_ko="1·2·3 게임",
+                role_ko="정종연 게임 서사의 시발점",
+            )
+        ],
+    )
+    universes = [
+        UniverseMeta(
+            universe_id="terrestrial_legends",
+            title_ko="지상파 레전드",
+            short_title="지상파 레전드",
+            accent_color="#E50914",
+            show_ids=["mudo", "1n2d", "running_man"],
+            meaning_ko="토요일·일요일 황금시간대를 이끈 지상파 3사 대표 버라이어티입니다.",
+            core_dna="현장 추격·야생 복불복·대형 특집",
+            signature_traits=["지상파 3사", "야외 로케이션", "국민 예능"],
+        ),
+        UniverseMeta(
+            universe_id="brain_mystery",
+            title_ko="두뇌 · 추리 유니버스",
+            short_title="두뇌 · 추리",
+            accent_color="#F5C518",
+            show_ids=["great_escape", "the_genius", "crime_scene"],
+            meaning_ko="심리전·추리·밀실 탈출이 맞물리는 고밀도 두뇌 서사 계보입니다.",
+            core_dna="추리·데스매치·초대형 세트",
+            signature_traits=["두뇌 심리전", "살인 추리", "밀실 탈출"],
+        ),
+        UniverseMeta(
+            universe_id="na_pd_universe",
+            title_ko="나영석 유니버스",
+            short_title="나영석 유니버스",
+            accent_color="#FB923C",
+            show_ids=["njttw", "kangs_kitchen", "earth_arcade", "game_caterers"],
+            meaning_ko="나영석 PD 사단의 복불복·외전·출장 포맷이 확장된 세계관입니다.",
+            core_dna="드래곤볼·인물퀴즈·직계 외전",
+            signature_traits=["인물퀴즈", "외전 확장", "제작진 케미"],
+        ),
+        UniverseMeta(
+            universe_id="talk_classroom",
+            title_ko="토크 · 교실 스페셜",
+            short_title="토크 · 교실",
+            accent_color="#60A5FA",
+            show_ids=["you_quiz", "knowing_bros"],
+            meaning_ko="사람의 이야기와 교실 콩트·게스트 토크가 빛나는 계보입니다.",
+            core_dna="게스트 토크·교실 콩트·퀴즈",
+            signature_traits=["인터뷰 토크", "형님학교", "게스트 퀴즈"],
+        ),
+    ]
+    cat = RelationshipCatalog(
+        generated_at="2026-12-28T00:00:00Z",
+        universes=universes,
+        relationships=[rel] * 14,
+        cross_formats=CROSS_FORMAT_DEFINITIONS,
+    )
+    assert len(cat.universes) == 4
+    assert len(cat.relationships) == 14

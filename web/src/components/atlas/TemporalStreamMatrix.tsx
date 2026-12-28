@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, Info, Play, Tv } from 'lucide-react';
 import type {
+  ActiveUniverseFilter,
   AvailabilityStatus,
   CrossFormatId,
   Episode,
   HubIndex,
+  RelationshipCatalog,
   ShowDataset,
   ShowId,
   ShowMeta,
@@ -24,8 +26,11 @@ import {
 import {
   AvailabilityBadge,
   CROSS_FORMAT_META,
+  ORDERED_UNIVERSE_IDS,
   SHOW_FALLBACK_META,
+  getShowIdsInUniverse,
   resolveShowShortTitle,
+  resolveUniverseMeta,
 } from '../../lib/formatters';
 import { buildEpisodeLinkPlan } from '../../lib/youtubeLinker';
 import { ShowBadgePill } from '../BrandAssets';
@@ -36,13 +41,15 @@ export interface TemporalStreamMatrixProps {
   hub: HubIndex;
   shows: ShowMeta[];
   loadedShow: ShowDataset | null;
+  activeUniverse?: ActiveUniverseFilter;
+  relationships?: RelationshipCatalog | null;
   urlMode: YouTubeUrlMode;
   onOpenDetail: (target: DetailTarget) => void;
   onOpenQueueSheet: (plan: YouTubeLinkPlan, title: string) => void;
   onSelectYearFilter: (showId: ShowId, year: number) => void;
 }
 
-type StreamViewMode = 'show' | 'format' | 'coverage';
+type StreamViewMode = 'show' | 'universe' | 'format' | 'coverage';
 type MatrixColorMode = 'format' | 'status';
 
 const STATUS_ATLAS_PALETTE: Record<
@@ -139,6 +146,8 @@ export function TemporalStreamMatrix({
   hub,
   shows,
   loadedShow,
+  activeUniverse = 'all',
+  relationships = null,
   urlMode,
   onOpenDetail,
   onOpenQueueSheet,
@@ -156,8 +165,8 @@ export function TemporalStreamMatrix({
   }, [loadedShow?.show_id]);
 
   const rawStreamData = useMemo(
-    () => buildUnifiedStreamData(hub, loadedShow),
-    [hub, loadedShow]
+    () => buildUnifiedStreamData(hub, loadedShow, activeUniverse, shows, relationships),
+    [activeUniverse, hub, loadedShow, relationships, shows]
   );
 
   // In single-show mode, trim streamData to active broadcast years for crisp focus; in unified mode show 2005-2026
@@ -180,10 +189,29 @@ export function TemporalStreamMatrix({
     }
   }, [streamData, focusedYear]);
 
-  // Show layers vs Cross-format layers
+  // Show layers vs Universe layers vs Cross-format layers
   const activeLayers = useMemo(() => {
+    if (streamMode === 'universe' && !loadedShow) {
+      const targetUniverses =
+        activeUniverse !== 'all' ? [activeUniverse] : ORDERED_UNIVERSE_IDS;
+      return targetUniverses.map((uId) => {
+        const uMeta = resolveUniverseMeta(uId, relationships);
+        const memberIds = getShowIdsInUniverse(uId, shows, relationships);
+        return {
+          id: uId,
+          labelKo: uMeta.short_title,
+          color: uMeta.accent_color,
+          getValue: (pt: UnifiedStreamPoint) =>
+            memberIds.reduce((sum, sid) => sum + (pt.showCounts[sid] ?? 0), 0),
+        };
+      });
+    }
     if (streamMode === 'show' && !loadedShow) {
-      return ALL_SHOW_IDS.map((id) => {
+      const targetShowIds =
+        activeUniverse !== 'all'
+          ? getShowIdsInUniverse(activeUniverse, shows, relationships)
+          : ALL_SHOW_IDS;
+      return targetShowIds.map((id) => {
         const meta = shows.find((s) => s.show_id === id);
         const fb = SHOW_FALLBACK_META[id];
         return {
@@ -203,7 +231,7 @@ export function TemporalStreamMatrix({
         getValue: (pt: UnifiedStreamPoint) => pt.formatCounts[cfId] ?? 0,
       };
     });
-  }, [loadedShow, shows, streamMode]);
+  }, [activeUniverse, loadedShow, relationships, shows, streamMode]);
 
   const maxYearTotal = useMemo(
     () => Math.max(20, ...streamData.map((d) => d.totalEpisodes)),
@@ -381,7 +409,15 @@ export function TemporalStreamMatrix({
     streamData.findIndex((p) => p.year === focusedYear)
   );
   const focusedX = xForIdx(focusedIdx);
-  const yTicks = [20, 40, 60, 80, 100, 120].filter((t) => t <= yMax);
+  const yTicks = useMemo(() => {
+    const rawStep = Math.max(10, Math.ceil(yMax / 4 / 10) * 10);
+    const ticks: number[] = [];
+    for (let v = rawStep; v <= yMax; v += rawStep) {
+      ticks.push(v);
+    }
+    if (ticks.length === 0) ticks.push(yMax);
+    return ticks;
+  }, [yMax]);
 
   return (
     <div className="space-y-10">
@@ -399,31 +435,48 @@ export function TemporalStreamMatrix({
             <p className="text-[13px] text-[#B3B3B3] leading-relaxed break-keep">
               {loadedShow
                 ? '포맷 범례를 눌러 특정 성격의 비중을 분리하고, 아래 전체 편성 매트릭스에서 회차별 상세와 재생으로 바로 이어집니다.'
-                : '2005년 무한도전 출범부터 2026년 런닝맨·지구오락실까지 21년간 한국 예능의 세대 교체와 포맷 진화를 겹쳐 살핍니다.'}
+                : '2005년 무한도전 출범부터 2026년 런닝맨·유 퀴즈·아는 형님까지 21년간 한국 예능의 세대 교체와 4개 유니버스 확장을 겹쳐 살핍니다.'}
             </p>
           </div>
 
           <div
             role="group"
             aria-label="연대기 그래프 보기 방식"
-            className="inline-flex items-center self-start md:self-auto border border-[rgba(245,242,235,0.16)] rounded-[3px] p-0.5 shrink-0"
+            className="inline-flex items-center self-start md:self-auto border border-[rgba(245,242,235,0.16)] rounded-[3px] p-0.5 shrink-0 overflow-x-auto no-scrollbar max-w-full"
           >
             {!loadedShow && (
-              <button
-                type="button"
-                aria-pressed={streamMode === 'show'}
-                onClick={() => {
-                  setStreamMode('show');
-                  setFocusedLayerId(null);
-                }}
-                className={`px-3 py-1.5 rounded-[2px] text-[12px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
-                  streamMode === 'show'
-                    ? 'bg-[#F5F2EB] text-[#141414]'
-                    : 'text-[#B3B3B3] hover:text-[#F5F2EB]'
-                }`}
-              >
-                프로그램별
-              </button>
+              <>
+                <button
+                  type="button"
+                  aria-pressed={streamMode === 'show'}
+                  onClick={() => {
+                    setStreamMode('show');
+                    setFocusedLayerId(null);
+                  }}
+                  className={`px-3 py-1.5 rounded-[2px] text-[12px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                    streamMode === 'show'
+                      ? 'bg-[#F5F2EB] text-[#141414]'
+                      : 'text-[#B3B3B3] hover:text-[#F5F2EB]'
+                  }`}
+                >
+                  프로그램별
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={streamMode === 'universe'}
+                  onClick={() => {
+                    setStreamMode('universe');
+                    setFocusedLayerId(null);
+                  }}
+                  className={`px-3 py-1.5 rounded-[2px] text-[12px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                    streamMode === 'universe'
+                      ? 'bg-[#F5F2EB] text-[#141414]'
+                      : 'text-[#B3B3B3] hover:text-[#F5F2EB]'
+                  }`}
+                >
+                  유니버스별
+                </button>
+              </>
             )}
             <button
               type="button"

@@ -1,0 +1,1633 @@
+[
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-01-hosplay",
+    "title_ko": "슬기로운 의사생활 캠핑 편",
+    "summary_ko": "《출장 십오야》 슬기로운 의사생활 캠핑 편 (경기도 캠핑장). 99즈와 함께한 출장 십오야 대망의 첫 회! 저녁 식사를 건 릴레이 미션이 펼쳐집니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e01",
+      "gc-s01-e02"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-03-12",
+    "end_date": "2021-03-19",
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "retreat_olympics",
+        "mafia_mindgame"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd",
+        "high_energy_chaos"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 4,
+    "total_duration_sec": 4945,
+    "thumbnail_url": "https://i.ytimg.com/vi/KwtjHDydwHc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/KwtjHDydwHc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5I1D_YKYV1A/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/KJYzjwCbeyI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/NHGfwb2yVgM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/KwtjHDydwHc/sddefault.jpg",
+      "https://i.ytimg.com/vi/5I1D_YKYV1A/sddefault.jpg",
+      "https://i.ytimg.com/vi/KJYzjwCbeyI/sddefault.jpg",
+      "https://i.ytimg.com/vi/NHGfwb2yVgM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s01-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-02-njttw",
+    "title_ko": "신서유기 오답노트 특집",
+    "summary_ko": "《출장 십오야》 신서유기 오답노트 특집 (채널십오야 스튜디오). 신서유기 게임의 원조 멤버들과 함께 고요 속의 외침·음악 퀴즈를 복습합니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e03"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-03-26",
+    "end_date": "2021-03-26",
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "team_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1771,
+    "thumbnail_url": "https://i.ytimg.com/vi/DyMxVidatBo/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/DyMxVidatBo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/VjaOSteH5zA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/DyMxVidatBo/sddefault.jpg",
+      "https://i.ytimg.com/vi/VjaOSteH5zA/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s01-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-03-antenna",
+    "title_ko": "안테나 특집",
+    "summary_ko": "《출장 십오야》 안테나 특집 (안테나 사옥). 음악 천재들이 예능 게임 앞에서는 속수무책! 안테나 사옥을 뒤집어 놓은 게임 배달입니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e04",
+      "gc-s01-e05"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-04-02",
+    "end_date": "2021-04-09",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 4,
+    "total_duration_sec": 4489,
+    "thumbnail_url": "https://i.ytimg.com/vi/2e7288MuB3M/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/2e7288MuB3M/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/hJEBGbamzdA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/dNPSI-cASuQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/qUuP92qlbJg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/2e7288MuB3M/sddefault.jpg",
+      "https://i.ytimg.com/vi/hJEBGbamzdA/sddefault.jpg",
+      "https://i.ytimg.com/vi/dNPSI-cASuQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/qUuP92qlbJg/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s01-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-04-tvnpd",
+    "title_ko": "tvN PD 특집",
+    "summary_ko": "《출장 십오야》 tvN PD 특집 (상암동 회의실). 나영석 사단의 찐 동료 tvN PD·작가들이 총출동해 방송사 비하인드를 방출합니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e06"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-04-16",
+    "end_date": "2021-04-16",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 2254,
+    "thumbnail_url": "https://i.ytimg.com/vi/OHPgYuku7-w/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/OHPgYuku7-w/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/iN5ITU9DZ8c/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/OHPgYuku7-w/sddefault.jpg",
+      "https://i.ytimg.com/vi/iN5ITU9DZ8c/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s01-e06",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-05-webtoon",
+    "title_ko": "웹툰 작가 특집",
+    "summary_ko": "《출장 십오야》 웹툰 작가 특집 (스튜디오). 파괴왕 주호민과 이말년의 대환장 속 터지는 그림·인물 퀴즈 대결입니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e07"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-04-23",
+    "end_date": "2021-04-23",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1640,
+    "thumbnail_url": "https://i.ytimg.com/vi/hBbQCLh2QuI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/hBbQCLh2QuI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ODERLQ5Xb4g/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/hBbQCLh2QuI/sddefault.jpg",
+      "https://i.ytimg.com/vi/ODERLQ5Xb4g/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s01-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-06-vincenzo",
+    "title_ko": "빈센조 스페셜",
+    "summary_ko": "《출장 십오야》 빈센조 스페셜 (드라마 세트장). 출장 십오야 사상 최다 게스트! 금가프라자 식구들과 송중기의 마피아·퀴즈 대결입니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e08"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-05-02",
+    "end_date": "2021-05-02",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "mafia_mindgame",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 2720,
+    "thumbnail_url": "https://i.ytimg.com/vi/ML9E33z2jJ0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/ML9E33z2jJ0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/MwA0qe_JkhI/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/ML9E33z2jJ0/sddefault.jpg",
+      "https://i.ytimg.com/vi/MwA0qe_JkhI/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s01-e08",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-07-bts",
+    "title_ko": "출장방탄 (방탄소년단 X 달려라 방탄)",
+    "summary_ko": "《출장 십오야》 출장방탄 (방탄소년단 X 달려라 방탄) (서울 촬영장). 달려라 방탄과 출장 십오야의 역사적 콜라보! 땡! 소리가 멈추지 않는 방탄소년단 편입니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e09",
+      "gc-s01-e10"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-05-07",
+    "end_date": "2021-05-14",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "mafia_mindgame",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh",
+        "festival_hype"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 6,
+    "total_duration_sec": 7500,
+    "thumbnail_url": "https://i.ytimg.com/vi/oK7LiJxmL84/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/oK7LiJxmL84/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/JbtQ30iXV_Y/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/DEuV1XkNljg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/nSBpA8KHeB0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/oK7LiJxmL84/sddefault.jpg",
+      "https://i.ytimg.com/vi/JbtQ30iXV_Y/sddefault.jpg",
+      "https://i.ytimg.com/vi/DEuV1XkNljg/sddefault.jpg",
+      "https://i.ytimg.com/vi/nSBpA8KHeB0/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s01-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-08-bh",
+    "title_ko": "BH엔터테인먼트 특집",
+    "summary_ko": "《출장 십오야》 BH엔터테인먼트 특집 (BH 워크숍장). 영화보다 손에 땀을 쥐게 만든 배우들의 딸기 게임과 인물퀴즈 개막전입니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e11",
+      "gc-s01-e12",
+      "gc-s01-e13"
+    ],
+    "episode_count": 3,
+    "start_date": "2021-05-21",
+    "end_date": "2021-06-04",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 5,
+    "total_duration_sec": 5861,
+    "thumbnail_url": "https://i.ytimg.com/vi/QUPTfY3SpfA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/QUPTfY3SpfA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/RMiX5vG4lR4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/_LdJLoQcj_g/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/rg3gHJWPUPA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/QUPTfY3SpfA/sddefault.jpg",
+      "https://i.ytimg.com/vi/RMiX5vG4lR4/sddefault.jpg",
+      "https://i.ytimg.com/vi/_LdJLoQcj_g/sddefault.jpg",
+      "https://i.ytimg.com/vi/rg3gHJWPUPA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s01-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-09-sinkhole",
+    "title_ko": "영화 싱크홀 스페셜",
+    "summary_ko": "《출장 십오야》 영화 싱크홀 스페셜 (스튜디오). 재난 영화 팀의 유쾌한 뒷담화와 인물 퀴즈 대혼란 스페셜입니다.",
+    "era_id": "gc-s1",
+    "episode_ids": [
+      "gc-s01-e14"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-08-06",
+    "end_date": "2021-08-06",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 2512,
+    "thumbnail_url": "https://i.ytimg.com/vi/IriQIkcJSUc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/IriQIkcJSUc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/HrlFwbz222E/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/IriQIkcJSUc/sddefault.jpg",
+      "https://i.ytimg.com/vi/HrlFwbz222E/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s01-e14",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-10-hosplay2",
+    "title_ko": "슬기로운 의사생활 시즌 2 스페셜",
+    "summary_ko": "《출장 십오야》 슬기로운 의사생활 시즌 2 스페셜 (상암동 스튜디오). 모든 것을 내건 음악 퀴즈 올인과 99즈의 여전한 티키타카가 빛나는 시즌 2 스페셜입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e15"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-12-26",
+    "end_date": "2021-12-26",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 2862,
+    "thumbnail_url": "https://i.ytimg.com/vi/HlKSO9_TbEE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/HlKSO9_TbEE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/p1RfvdpJyqY/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/HlKSO9_TbEE/sddefault.jpg",
+      "https://i.ytimg.com/vi/p1RfvdpJyqY/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s02-e15",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-11-artist",
+    "title_ko": "아티스트컴퍼니 특집",
+    "summary_ko": "《출장 십오야》 아티스트컴퍼니 특집 (아티스트컴퍼니 사옥). 충무로 레전드 대표 배우들이 한자리에 모여 인물 퀴즈 최고 빌런(?)을 가립니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e16",
+      "gc-s02-e17"
+    ],
+    "episode_count": 2,
+    "start_date": "2022-01-07",
+    "end_date": "2022-01-14",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 4,
+    "total_duration_sec": 5754,
+    "thumbnail_url": "https://i.ytimg.com/vi/7Cowzfdal3c/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/7Cowzfdal3c/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/whjJcz-Gc8g/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/maj9oWmy3ls/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/G9_5jwmTMYQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/7Cowzfdal3c/sddefault.jpg",
+      "https://i.ytimg.com/vi/whjJcz-Gc8g/sddefault.jpg",
+      "https://i.ytimg.com/vi/maj9oWmy3ls/sddefault.jpg",
+      "https://i.ytimg.com/vi/G9_5jwmTMYQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e16",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-12-pirates",
+    "title_ko": "해적: 도깨비 깃발 특집",
+    "summary_ko": "《출장 십오야》 해적: 도깨비 깃발 특집 (스튜디오). 경품 하나도 못 챙긴 해적단의 대환장 연속 실패와 이광수 케미 폭발 편입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e18"
+    ],
+    "episode_count": 1,
+    "start_date": "2022-01-21",
+    "end_date": "2022-01-21",
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 3283,
+    "thumbnail_url": "https://i.ytimg.com/vi/Gz0dwiftvPY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Gz0dwiftvPY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/jCvj3xhY4Bo/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Gz0dwiftvPY/sddefault.jpg",
+      "https://i.ytimg.com/vi/jCvj3xhY4Bo/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s02-e18",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-13-broker",
+    "title_ko": "영화 브로커 & 배두나 특집",
+    "summary_ko": "《출장 십오야》 영화 브로커 & 배두나 특집 (스튜디오). 웃다가 울다가 삐지는 대배우들과 나PD의 예측 불가 미션 대결입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e19",
+      "gc-s02-e20"
+    ],
+    "episode_count": 2,
+    "start_date": "2022-01-28",
+    "end_date": "2022-02-04",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 4,
+    "total_duration_sec": 4315,
+    "thumbnail_url": "https://i.ytimg.com/vi/JPb5GOy-fRE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/JPb5GOy-fRE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/kBe28441dgc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/pUPYG4CVp9M/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/vUXED-cQiqI/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/JPb5GOy-fRE/sddefault.jpg",
+      "https://i.ytimg.com/vi/kBe28441dgc/sddefault.jpg",
+      "https://i.ytimg.com/vi/pUPYG4CVp9M/sddefault.jpg",
+      "https://i.ytimg.com/vi/vUXED-cQiqI/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e19",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-14-yg",
+    "title_ko": "YG엔터테인먼트 패밀리 특집",
+    "summary_ko": "《출장 십오야》 YG엔터테인먼트 패밀리 특집 (YG 신사옥). YG 선후배들이 총출동해 사옥 TMI와 신상 나PD 게임에 도전합니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e21",
+      "gc-s02-e22"
+    ],
+    "episode_count": 2,
+    "start_date": "2022-02-25",
+    "end_date": "2022-03-04",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "creator_chemistry",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 6,
+    "total_duration_sec": 7970,
+    "thumbnail_url": "https://i.ytimg.com/vi/hcWgWyoXBks/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/hcWgWyoXBks/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/E9CkCwKKVDk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/og-vF8E39Q8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/0Feuchkg5nM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/hcWgWyoXBks/sddefault.jpg",
+      "https://i.ytimg.com/vi/E9CkCwKKVDk/sddefault.jpg",
+      "https://i.ytimg.com/vi/og-vF8E39Q8/sddefault.jpg",
+      "https://i.ytimg.com/vi/0Feuchkg5nM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e21",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-15-hybe",
+    "title_ko": "하이브(HYBE) 야유회",
+    "summary_ko": "《출장 십오야》 하이브(HYBE) 야유회 (경기도 야유회장). 방시혁 사단 36인이 총출동해 두뇌와 체력을 겨루는 역대급 K-POP 야유회 1화입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e23",
+      "gc-s02-e24",
+      "gc-s02-e25"
+    ],
+    "episode_count": 3,
+    "start_date": "2022-07-15",
+    "end_date": "2022-07-29",
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 10,
+    "total_duration_sec": 14350,
+    "thumbnail_url": "https://i.ytimg.com/vi/z1ZIWJaKWGY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/z1ZIWJaKWGY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/3MZft88fChY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/o1HzQfvaIXE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/w8_19jUMqW0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/z1ZIWJaKWGY/sddefault.jpg",
+      "https://i.ytimg.com/vi/3MZft88fChY/sddefault.jpg",
+      "https://i.ytimg.com/vi/o1HzQfvaIXE/sddefault.jpg",
+      "https://i.ytimg.com/vi/w8_19jUMqW0/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e23",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-16-snsd",
+    "title_ko": "소녀시대 15주년 특집",
+    "summary_ko": "《출장 십오야》 소녀시대 15주년 특집 (서울 촬영장). 데뷔 15주년을 맞은 소녀시대 8인의 거침없는 입담과 나PD 사단 대결입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e26",
+      "gc-s02-e27"
+    ],
+    "episode_count": 2,
+    "start_date": "2022-08-05",
+    "end_date": "2022-08-12",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 4,
+    "total_duration_sec": 5412,
+    "thumbnail_url": "https://i.ytimg.com/vi/MCS-pubmivk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/MCS-pubmivk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/PK_3HuGcVqc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/CvfwGNzx2uU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OECcMjRg9fM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/MCS-pubmivk/sddefault.jpg",
+      "https://i.ytimg.com/vi/PK_3HuGcVqc/sddefault.jpg",
+      "https://i.ytimg.com/vi/CvfwGNzx2uU/sddefault.jpg",
+      "https://i.ytimg.com/vi/OECcMjRg9fM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e26",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-17-confidential2",
+    "title_ko": "공조2: 인터내셔날 특집",
+    "summary_ko": "《출장 십오야》 공조2: 인터내셔날 특집 (서울 스튜디오). 만만치 않은 공조2 주연들과 파산 위기에 몰린 출장 십오야 대결입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e28"
+    ],
+    "episode_count": 1,
+    "start_date": "2022-09-09",
+    "end_date": "2022-09-09",
+    "ontology": {
+      "format": [
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 2384,
+    "thumbnail_url": "https://i.ytimg.com/vi/jF6R8qe6bmg/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/jF6R8qe6bmg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/SsVxcUfe1Ao/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/jF6R8qe6bmg/sddefault.jpg",
+      "https://i.ytimg.com/vi/SsVxcUfe1Ao/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s02-e28",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-18-starship22",
+    "title_ko": "스타쉽 가을 야유회 (2022)",
+    "summary_ko": "《출장 십오야》 스타쉽 가을 야유회 (2022) (강원도 야유회장). 배우팀과 아이돌팀 31명이 한 버스에 올라탄 역대급 가을 야유회 1화입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e29",
+      "gc-s02-e30",
+      "gc-s02-e31"
+    ],
+    "episode_count": 3,
+    "start_date": "2022-11-06",
+    "end_date": "2022-11-20",
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival",
+      "music_festival",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 12,
+    "total_duration_sec": 21792,
+    "thumbnail_url": "https://i.ytimg.com/vi/1S-bwNEZTlE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/1S-bwNEZTlE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/sw7pBi_UaYA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Px3RZk_LIqU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/GL8M2I1qVZ8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/1S-bwNEZTlE/sddefault.jpg",
+      "https://i.ytimg.com/vi/sw7pBi_UaYA/sddefault.jpg",
+      "https://i.ytimg.com/vi/Px3RZk_LIqU/sddefault.jpg",
+      "https://i.ytimg.com/vi/GL8M2I1qVZ8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e29",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-19-kobig",
+    "title_ko": "코미디빅리그 특집",
+    "summary_ko": "《출장 십오야》 코미디빅리그 특집 (상암동 녹화장). 출장 십오야 사상 가장 예측 불가한 개그맨들과의 정면 승부입니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e32"
+    ],
+    "episode_count": 1,
+    "start_date": "2022-12-09",
+    "end_date": "2022-12-09",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "skit_office",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 2,
+    "total_duration_sec": 2890,
+    "thumbnail_url": "https://i.ytimg.com/vi/uKfdWZEjs88/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/uKfdWZEjs88/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/-wGYzhUoI0s/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/uKfdWZEjs88/sddefault.jpg",
+      "https://i.ytimg.com/vi/-wGYzhUoI0s/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "gc-s02-e32",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-20-bigbet",
+    "title_ko": "카지노 · 유령 · 길복순 · 드림 영화 스페셜",
+    "summary_ko": "《출장 십오야》 카지노 · 유령 · 길복순 · 드림 영화 스페셜 (스튜디오). 예능 입성 선언! 카지노 팀 배우들의 엉뚱하고 거친 팀워크가 터집니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e33",
+      "gc-s02-e34",
+      "gc-s02-e35",
+      "gc-s02-e36"
+    ],
+    "episode_count": 4,
+    "start_date": "2023-01-06",
+    "end_date": "2023-03-31",
+    "ontology": {
+      "format": [
+        "crew_talk_game",
+        "game_delivery"
+      ],
+      "themes": [
+        "character_quiz",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 9,
+    "total_duration_sec": 11419,
+    "thumbnail_url": "https://i.ytimg.com/vi/gFpXonyZB88/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/gFpXonyZB88/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/WZF4Gxlaipw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/RDUs-lhtqqM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/0cWKAJFnBVA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/gFpXonyZB88/sddefault.jpg",
+      "https://i.ytimg.com/vi/WZF4Gxlaipw/sddefault.jpg",
+      "https://i.ytimg.com/vi/RDUs-lhtqqM/sddefault.jpg",
+      "https://i.ytimg.com/vi/0cWKAJFnBVA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e33",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-21-svt",
+    "title_ko": "출장 세븐틴 (SEVENTEEN)",
+    "summary_ko": "《출장 십오야》 출장 세븐틴 (SEVENTEEN) (서울 촬영장). 데뷔 8주년을 맞은 세븐틴 13인이 한자리에 모여 오디오 빌 틈 없는 파티를 엽니다.",
+    "era_id": "gc-s2",
+    "episode_ids": [
+      "gc-s02-e37",
+      "gc-s02-e38",
+      "gc-s02-e39"
+    ],
+    "episode_count": 3,
+    "start_date": "2023-05-05",
+    "end_date": "2023-05-19",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "creator_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 8,
+    "total_duration_sec": 14915,
+    "thumbnail_url": "https://i.ytimg.com/vi/Jz6i2gIoPNc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Jz6i2gIoPNc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/wGt_bZO-yLw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/0WeAk-zWGqw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/z88eEva0_EQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Jz6i2gIoPNc/sddefault.jpg",
+      "https://i.ytimg.com/vi/wGt_bZO-yLw/sddefault.jpg",
+      "https://i.ytimg.com/vi/0WeAk-zWGqw/sddefault.jpg",
+      "https://i.ytimg.com/vi/z88eEva0_EQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s02-e37",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-22-sm",
+    "title_ko": "출장 십오야 X SM엔터테인먼트",
+    "summary_ko": "《출장 십오야》 출장 십오야 X SM엔터테인먼트 (SM 성수 사옥). SM 1~5세대 대표 주자 10인이 모여 선후배 세대 통합 토크와 첫 게임을 시작합니다.",
+    "era_id": "gc-s3",
+    "episode_ids": [
+      "gc-s03-e40",
+      "gc-s03-e41",
+      "gc-s03-e42"
+    ],
+    "episode_count": 3,
+    "start_date": "2024-11-29",
+    "end_date": "2024-12-13",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd",
+        "high_energy_chaos"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 3,
+    "total_duration_sec": 5977,
+    "thumbnail_url": "https://i.ytimg.com/vi/JY59paT_Jik/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/JY59paT_Jik/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/z-NP_16EoFk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/H9nkQgL7tp0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/JY59paT_Jik/sddefault.jpg",
+      "https://i.ytimg.com/vi/z-NP_16EoFk/sddefault.jpg",
+      "https://i.ytimg.com/vi/H9nkQgL7tp0/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s03-e40",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-23-jyp",
+    "title_ko": "출장 십오야 X JYP 스카우트",
+    "summary_ko": "《출장 십오야》 출장 십오야 X JYP 스카우트 (JYP 촬영장). 세계 최초 아이돌 스카우트! JYP 40여 명의 아티스트가 총출동한 80분 풀버전입니다.",
+    "era_id": "gc-s3",
+    "episode_ids": [
+      "gc-s03-e43",
+      "gc-s03-e44",
+      "gc-s03-e45",
+      "gc-s03-e46"
+    ],
+    "episode_count": 4,
+    "start_date": "2025-10-22",
+    "end_date": "2025-11-12",
+    "ontology": {
+      "format": [
+        "kpop_field_day",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "actor_ensemble"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 8,
+    "total_duration_sec": 15448,
+    "thumbnail_url": "https://i.ytimg.com/vi/if6zIc9pgKM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/if6zIc9pgKM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/rM4F_0fYadg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/lz7hosa5niQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/P7t8fQfjUyg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/if6zIc9pgKM/sddefault.jpg",
+      "https://i.ytimg.com/vi/rM4F_0fYadg/sddefault.jpg",
+      "https://i.ytimg.com/vi/lz7hosa5niQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/P7t8fQfjUyg/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s03-e43",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "game_caterers",
+    "special_id": "gc-sp-24-starship25",
+    "title_ko": "스타쉽 전국체전 (2025)",
+    "summary_ko": "《출장 십오야》 스타쉽 전국체전 (2025) (체육관). 3년 만에 다시 모인 스타쉽 대식구! 2시간 10분 분량의 전국체전 개막 피구전입니다.",
+    "era_id": "gc-s3",
+    "episode_ids": [
+      "gc-s03-e47",
+      "gc-s03-e48",
+      "gc-s03-e49"
+    ],
+    "episode_count": 3,
+    "start_date": "2025-11-19",
+    "end_date": "2025-12-03",
+    "ontology": {
+      "format": [
+        "retreat_field_trip",
+        "game_delivery",
+        "agency_special"
+      ],
+      "themes": [
+        "character_quiz",
+        "random_dance",
+        "retreat_olympics"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "high_energy_chaos",
+        "comfort_laugh",
+        "festival_hype"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival",
+      "long_challenge",
+      "talk_special",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 10,
+    "total_duration_sec": 21092,
+    "thumbnail_url": "https://i.ytimg.com/vi/CUoWY7CUqrw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/CUoWY7CUqrw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/6wJGpi1nkCg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/vkAeqC-AGyg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/NAyhyvSHiLo/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/CUoWY7CUqrw/sddefault.jpg",
+      "https://i.ytimg.com/vi/6wJGpi1nkCg/sddefault.jpg",
+      "https://i.ytimg.com/vi/vkAeqC-AGyg/sddefault.jpg",
+      "https://i.ytimg.com/vi/NAyhyvSHiLo/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "gc-s03-e47",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

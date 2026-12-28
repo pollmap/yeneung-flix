@@ -7,7 +7,13 @@ import sys
 from pathlib import Path
 
 from pipeline.models import (
+    PLAYABLE_STATUSES,
+    SHOW_IDS,
+    UNIVERSE_IDS,
+    Episode,
     HubIndex,
+    RelationshipCatalog,
+    SearchIndexEntry,
     ShowMeta,
     UnifiedCoverageReport,
 )
@@ -16,14 +22,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 DATA_DIR = ROOT_DIR / "data"
 PUBLIC_DATA_DIR = ROOT_DIR / "web" / "public" / "data"
 
-EXPECTED_SHOW_IDS = {
-    "mudo",
-    "1n2d",
-    "great_escape",
-    "earth_arcade",
-    "njttw",
-    "running_man",
-}
+EXPECTED_SHOW_IDS = set(SHOW_IDS)
 SHOW_FILES = (
     "episodes.json",
     "specials.json",
@@ -31,7 +30,7 @@ SHOW_FILES = (
     "playlists.json",
     "coverage_report.json",
 )
-TIER1_BUDGET_BYTES = 358_400
+TIER1_BUDGET_BYTES = 450_000
 
 
 def _sha256(path: Path) -> str:
@@ -41,21 +40,25 @@ def _sha256(path: Path) -> str:
 def test_unified_catalog_tier1_schema_size_budget_and_coverage() -> None:
     shows_path = DATA_DIR / "shows.json"
     hub_path = DATA_DIR / "hub_index.json"
+    rel_path = DATA_DIR / "relationships.json"
+    search_path = DATA_DIR / "search_index.json"
     cov_path = DATA_DIR / "unified_coverage.json"
 
-    assert shows_path.exists(), f"Missing {shows_path}"
-    assert hub_path.exists(), f"Missing {hub_path}"
-    assert cov_path.exists(), f"Missing {cov_path}"
+    for p in (shows_path, hub_path, rel_path, search_path, cov_path):
+        assert p.exists(), f"Missing {p}"
 
-    total_tier1_bytes = shows_path.stat().st_size + hub_path.stat().st_size
+    total_tier1_bytes = (
+        shows_path.stat().st_size + hub_path.stat().st_size + rel_path.stat().st_size
+    )
     assert total_tier1_bytes < TIER1_BUDGET_BYTES, (
         f"Tier 1 bundle size {total_tier1_bytes} bytes >= {TIER1_BUDGET_BYTES} bytes limit"
     )
 
     shows = [ShowMeta.model_validate(x) for x in json.loads(shows_path.read_text(encoding="utf-8"))]
-    assert len(shows) == 6
+    assert len(shows) == 12
     assert {s.show_id for s in shows} == EXPECTED_SHOW_IDS
     for show in shows:
+        assert show.universe_id in UNIVERSE_IDS
         assert show.logo_path == f"brand/{show.show_id}.png"
         assert show.episode_count > 0
         assert show.special_count > 0
@@ -63,18 +66,63 @@ def test_unified_catalog_tier1_schema_size_budget_and_coverage() -> None:
 
     hub = HubIndex.model_validate(json.loads(hub_path.read_text(encoding="utf-8")))
     assert len(hub.cross_formats) == 7
-    assert len(hub.hero_candidates) >= 1
-    assert 1 <= len(hub.top10_units) <= 10
-    assert len(hub.themed_rails) >= 10
+    assert all(cf.meaning_ko for cf in hub.cross_formats)
+    assert len(hub.hero_candidates) >= 6
+    assert 12 <= len(hub.top10_units) <= 60
+    assert {u.show_id for u in hub.top10_units} == EXPECTED_SHOW_IDS
+    assert len(hub.themed_rails) >= 16
     assert all(len(rail.items) >= 6 for rail in hub.themed_rails)
-    assert 1 <= len(hub.random_pool) <= 360
+    assert 12 <= len(hub.random_pool) <= 720
     assert {card.show_id for card in hub.random_pool} == EXPECTED_SHOW_IDS
     assert {p.show_id for p in hub.atlas_overview.show_dna_profiles} == EXPECTED_SHOW_IDS
-    assert {t.show_id for t in hub.atlas_overview.lineage_tracks} == EXPECTED_SHOW_IDS
     assert len(hub.atlas_overview.contact_sheet) == 12
+    assert {u.show_id for u in hub.atlas_overview.contact_sheet} == EXPECTED_SHOW_IDS
+
+    rel = RelationshipCatalog.model_validate(json.loads(rel_path.read_text(encoding="utf-8")))
+    assert [u.universe_id for u in rel.universes] == list(UNIVERSE_IDS)
+    assert len(rel.relationships) >= 14
+    ep_playable_map: dict[tuple[str, str], bool] = {}
+    for sid in EXPECTED_SHOW_IDS:
+        eps = [
+            Episode.model_validate(x)
+            for x in json.loads((DATA_DIR / "shows" / sid / "episodes.json").read_text(encoding="utf-8"))
+        ]
+        for ep in eps:
+            ep_playable_map[(sid, ep.episode_id)] = ep.youtube.availability_status.value in PLAYABLE_STATUSES
+
+    for r in rel.relationships:
+        assert len(r.bridge_episodes) >= 1
+        for br in r.bridge_episodes:
+            assert ep_playable_map.get((br.show_id, br.episode_id)) is True, (
+                f"Bridge episode {br.show_id}/{br.episode_id} in {r.id} missing or unplayable"
+            )
+
+    search_entries = [
+        SearchIndexEntry.model_validate(x)
+        for x in json.loads(search_path.read_text(encoding="utf-8"))
+    ]
+    assert {e.show_id for e in search_entries} == EXPECTED_SHOW_IDS
+    assert {e.kind for e in search_entries} == {"episode", "special"}
+    assert sum(1 for e in search_entries if e.kind == "episode") >= 1400
+    assert sum(1 for e in search_entries if e.kind == "special") >= 500
+    playable_sp_entries = [
+        e for e in search_entries
+        if e.kind == "special" and e.availability_status.value in PLAYABLE_STATUSES
+    ]
+    assert all(e.primary_video_id for e in playable_sp_entries)
+
+    rails_by_id = {r.rail_id: r for r in hub.themed_rails}
+    assert {"you_quiz", "knowing_bros"} <= {u.show_id for u in rails_by_id["rail-talk-classroom"].items}
+    assert {"game_caterers", "earth_arcade", "you_quiz", "knowing_bros"} <= {
+        u.show_id for u in rails_by_id["rail-meal-friend"].items
+    }
+    assert {"game_caterers", "knowing_bros"} <= {u.show_id for u in rails_by_id["rail-music-long"].items}
+    assert {"njttw", "kangs_kitchen", "earth_arcade", "game_caterers"} <= {
+        u.show_id for u in rails_by_id["rail-na-universe"].items
+    }
 
     cov = UnifiedCoverageReport.model_validate(json.loads(cov_path.read_text(encoding="utf-8")))
-    assert cov.total_shows == 6
+    assert cov.total_shows == 12
     assert set(cov.shows.keys()) == EXPECTED_SHOW_IDS
     assert cov.overall_thumbnail_probe.mq_count == 0
     assert cov.overall_thumbnail_probe.optimistic_fallback_count == 0
@@ -88,6 +136,8 @@ def test_data_and_public_data_exact_sha256_parity_and_no_mqdefault() -> None:
     rel_paths: list[Path] = [
         Path("shows.json"),
         Path("hub_index.json"),
+        Path("relationships.json"),
+        Path("search_index.json"),
         Path("unified_coverage.json"),
     ]
     for show_id in sorted(EXPECTED_SHOW_IDS):

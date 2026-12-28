@@ -1,0 +1,44 @@
+[
+  {
+    "show_id": "game_caterers",
+    "era_id": "gc-s1",
+    "name_ko": "시즌 1 · 출장 십오야 출범 (2021)",
+    "short_label": "시즌 1 (2021)",
+    "start_date": "2021-03-12",
+    "end_date": "2021-08-06",
+    "episode_count": 14,
+    "summary_ko": "나영석 PD가 예능 배달 서비스로 출발해 슬의생·안테나·빈센조·방탄소년단·BH엔터테인먼트를 찾아간 시즌 1입니다.",
+    "core_cast": [
+      "나영석 PD",
+      "신효정 PD"
+    ]
+  },
+  {
+    "show_id": "game_caterers",
+    "era_id": "gc-s2",
+    "name_ko": "시즌 2 · K-엔터 대형 연합 (2021–2023)",
+    "short_label": "시즌 2 (2021–2023)",
+    "start_date": "2021-12-26",
+    "end_date": "2023-05-19",
+    "episode_count": 25,
+    "summary_ko": "아티스트컴퍼니·YG·하이브·소녀시대·스타쉽 야유회·세븐틴까지 초호화 라인업이 총출동한 시즌 2입니다.",
+    "core_cast": [
+      "나영석 PD",
+      "신효정 PD"
+    ]
+  },
+  {
+    "show_id": "game_caterers",
+    "era_id": "gc-s3",
+    "name_ko": "시즌 3 · 글로벌 K-POP 스페셜 (2024–2025)",
+    "short_label": "시즌 3 (2024–2025)",
+    "start_date": "2024-11-29",
+    "end_date": "2025-12-03",
+    "episode_count": 10,
+    "summary_ko": "SM·JYP 30주년 연합 특집과 3년 만에 돌아온 스타쉽 전국체전 등 초대형 풀버전 특집 시즌입니다.",
+    "core_cast": [
+      "나영석 PD",
+      "신효정 PD"
+    ]
+  }
+]

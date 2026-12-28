@@ -4,6 +4,7 @@ import {
   createShuffleBag,
   fisherYatesShuffle,
 } from '../lib/randomPicker';
+import { ORDERED_SHOW_IDS } from '../lib/formatters';
 import type { CrossFormatId, HubRandomCard, ShowId } from '../types/archive';
 
 function makeRandomCard(
@@ -31,7 +32,7 @@ function makeRandomCard(
   };
 }
 
-describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () => {
+describe('randomPicker (12-show cross-show diversity & non-repeating ShuffleBag)', () => {
   it('fisherYatesShuffle preserves all items without mutating the source array', () => {
     const source = [1, 2, 3, 4, 5, 6];
     const snapshot = [...source];
@@ -40,8 +41,7 @@ describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () =>
     expect([...shuffled].sort((a, b) => a - b)).toEqual(source);
   });
 
-  it('prevents consecutive showId, specialId, and crossFormat collisions across 6 shows', () => {
-    const shows: ShowId[] = ['mudo', '1n2d', 'njttw', 'great_escape', 'earth_arcade', 'running_man'];
+  it('prevents consecutive showId, specialId, and crossFormat collisions across all 12 shows', () => {
     const formats: CrossFormatId[] = [
       'chase_mystery',
       'travel_survival',
@@ -49,17 +49,18 @@ describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () =>
       'skit_office',
       'game_quiz',
       'long_challenge',
+      'talk_special',
     ];
 
     // Intentionally grouped by showId first
     const groupedPool: HubRandomCard[] = [];
-    for (let s = 0; s < shows.length; s += 1) {
-      for (let i = 0; i < 3; i += 1) {
+    for (let s = 0; s < ORDERED_SHOW_IDS.length; s += 1) {
+      for (let i = 0; i < 2; i += 1) {
         groupedPool.push(
           makeRandomCard(
             `c-${s}-${i}`,
-            shows[s],
-            `sp-${shows[s]}-${i}`,
+            ORDERED_SHOW_IDS[s],
+            `sp-${ORDERED_SHOW_IDS[s]}-${i}`,
             formats[(s + i) % formats.length],
             2010 + s + i
           )
@@ -70,7 +71,7 @@ describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () =>
     const spaced = applyDiversitySpacing(groupedPool);
     expect(spaced).toHaveLength(groupedPool.length);
 
-    // First 6-card chunk should contain all 6 distinct shows
+    // First 6-card chunk should contain 6 distinct shows
     const firstChunkShows = new Set(spaced.slice(0, 6).map((c) => c.show_id));
     expect(firstChunkShows.size).toBe(6);
 
@@ -81,10 +82,9 @@ describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () =>
     }
   });
 
-  it('createShuffleBag draws batches without repeats and prevents immediate batch overlap', () => {
-    const shows: ShowId[] = ['mudo', '1n2d', 'njttw', 'great_escape', 'earth_arcade', 'running_man'];
-    const pool: HubRandomCard[] = shows.flatMap((showId, sIdx) =>
-      [1, 2, 3, 4].map((idx) =>
+  it('createShuffleBag draws batches without repeats and prevents immediate batch overlap across 12 shows', () => {
+    const pool: HubRandomCard[] = ORDERED_SHOW_IDS.flatMap((showId, sIdx) =>
+      [1, 2, 3].map((idx) =>
         makeRandomCard(
           `${showId}-${idx}`,
           showId,
@@ -120,7 +120,6 @@ describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () =>
       expect(ids3.has(id)).toBe(false);
     }
 
-    // Even after exhausting the 24-card pool and triggering refill, consecutive batch4 != batch3
     const batch4 = bag.drawMany(6);
     const batch5 = bag.drawMany(6);
     const ids4 = new Set(batch4.map((c) => c.id));
@@ -131,5 +130,30 @@ describe('randomPicker (cross-show diversity & non-repeating ShuffleBag)', () =>
 
     bag.reset();
     expect(bag.remaining()).toBe(pool.length);
+  });
+
+  it('guarantees fair cross-show representation even when one show has 20x more episodes than others', () => {
+    const skewedPool: HubRandomCard[] = [
+      ...Array.from({ length: 120 }, (_, i) =>
+        makeRandomCard(`mudo-${i}`, 'mudo', `sp-mudo-${i}`, 'music_festival', 2010 + (i % 8))
+      ),
+      ...ORDERED_SHOW_IDS.filter((id) => id !== 'mudo').flatMap((showId, sIdx) =>
+        [1, 2, 3].map((idx) =>
+          makeRandomCard(
+            `${showId}-${idx}`,
+            showId,
+            `sp-${showId}-${idx}`,
+            'game_quiz',
+            2015 + (sIdx % 6)
+          )
+        )
+      ),
+    ];
+
+    const bag = createShuffleBag(skewedPool, () => 0.29);
+    const batch1 = bag.drawMany(6);
+    const batch2 = bag.drawMany(6);
+    const distinctShows = new Set([...batch1, ...batch2].map((c) => c.show_id));
+    expect(distinctShows.size).toBeGreaterThanOrEqual(10);
   });
 });

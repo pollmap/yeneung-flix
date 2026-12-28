@@ -94,7 +94,7 @@ export function NetflixHeader({
             >
               <YeneungFlixLogo
                 height={36}
-                className="h-7 sm:h-8 md:h-7 lg:h-9 w-auto max-w-[144px] min-[360px]:max-w-[168px] min-[375px]:max-w-[205px] md:max-w-[190px] lg:max-w-[250px] xl:max-w-[280px] object-contain transition-transform duration-200 group-hover:scale-[1.03]"
+                className="h-8 sm:h-9 md:h-8 lg:h-10 w-auto max-w-[136px] min-[360px]:max-w-[152px] min-[390px]:max-w-[168px] sm:max-w-[200px] md:max-w-[150px] lg:max-w-[200px] xl:max-w-[240px] object-contain transition-transform duration-200 group-hover:scale-[1.03]"
               />
             </button>
 

@@ -19,6 +19,7 @@ import {
 } from '../lib/formatters';
 import { buildUnitLinkPlan } from '../lib/seriesEntry';
 import {
+  BANNED_BULK_PLAYLIST_IDS,
   applyYouTubeUrlMode,
   buildPartWatchUrl,
   buildWatchVideosHttpsUrl,
@@ -80,15 +81,20 @@ export function buildHubSummaryLinkPlan(
     };
   }
 
-  if (unit.playlist_id) {
-    const httpsUrl = `https://www.youtube.com/playlist?list=${encodeURIComponent(unit.playlist_id)}`;
+  const validPlaylistId =
+    unit.playlist_id && !BANNED_BULK_PLAYLIST_IDS.has(unit.playlist_id)
+      ? unit.playlist_id
+      : null;
+
+  if (validPlaylistId) {
+    const httpsUrl = `https://www.youtube.com/playlist?list=${encodeURIComponent(validPlaylistId)}`;
     return {
       isAvailable: true,
       level: 1,
       strategyLabel: '공식 재생목록 (PL)',
       primaryHttpsUrl: httpsUrl,
       primaryUrl: applyYouTubeUrlMode(httpsUrl, urlMode),
-      playlistId: unit.playlist_id,
+      playlistId: validPlaylistId,
       batches: [],
       partLinks: [],
       totalVideos: Math.max(1, unit.video_ids.length),

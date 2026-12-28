@@ -1,0 +1,5248 @@
+[
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e001",
+    "global_number": 1,
+    "era_id": "yq-era-1-street",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 1,
+    "air_date": "2018-08-29",
+    "title_ko": "1화 — 큰 자기·아기자기의 첫 거리 로드 토크",
+    "title_en": "You Quiz on the Block Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-01-street",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 1화(서울 종로구). 유 퀴즈 온 더 블럭의 역사적 첫 방송! 거리의 시민들과 유재석·조세호의 첫 만남입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 종로구"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "street_road_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "street_citizen"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "yq-s01-e010",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/O04E3y_vbOM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/O04E3y_vbOM/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "street_citizen"
+    ],
+    "signature_moment_ko": "1화 — 큰 자기·아기자기의 첫 거리 로드 토크",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "O04E3y_vbOM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "⭐ tvN 유튜브 멤버십⭐유 퀴즈 온 더 블럭 1화 #10분미리보기",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 621,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:1",
+          "thumbnail_url": "https://i.ytimg.com/vi/O04E3y_vbOM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/O04E3y_vbOM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e010",
+    "global_number": 2,
+    "era_id": "yq-era-1-street",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 10,
+    "air_date": "2018-10-31",
+    "title_ko": "10화 — 잔소리와 조언의 차이를 묻던 레전드 시민",
+    "title_en": "You Quiz on the Block Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-01-street",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 10화(서울 강남구). 유퀴즈 초기 최고 명대사를 남긴 시민 자기님과 따뜻한 길 위 토크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 강남구"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "street_road_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "street_citizen"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e001",
+      "next_episode_id": "yq-s01-e023",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/3xXziwVAGmc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/3xXziwVAGmc/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "street_citizen"
+    ],
+    "signature_moment_ko": "10화 — 잔소리와 조언의 차이를 묻던 레전드 시민",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "3xXziwVAGmc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "띵언 탄생의 그 순간! 그 감동을 다시! '잔소리와 조언의 차이는?' | 유 퀴즈 온 더 블럭 YOU QUIZ ON THE BLOCK 181031 EP.10",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 611,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:10",
+          "thumbnail_url": "https://i.ytimg.com/vi/3xXziwVAGmc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/3xXziwVAGmc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e023",
+    "global_number": 3,
+    "era_id": "yq-era-1-street",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 23,
+    "air_date": "2019-06-25",
+    "title_ko": "23화 — 이름만 남은 오빠를 그리는 사연 (초기 명작)",
+    "title_en": "You Quiz on the Block Ep.23",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-01-street",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 23화(서울 종로구). 거리에서 우연히 만난 시민의 먹먹한 가족 이야기가 큰 울림을 준 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 종로구"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "street_road_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "street_citizen",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e010",
+      "next_episode_id": "yq-s01-e055",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/KMZKl8mqXpk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/KMZKl8mqXpk/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "street_citizen",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "23화 — 이름만 남은 오빠를 그리는 사연 (초기 명작)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "KMZKl8mqXpk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "이름만 남은 나의 오빠... 꿈에서라도 만날 수 있을까? | 유 퀴즈 온 더 블럭 YOU QUIZ ON THE BLOCK 190625 EP.23",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 615,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:23",
+          "thumbnail_url": "https://i.ytimg.com/vi/KMZKl8mqXpk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/KMZKl8mqXpk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e055",
+    "global_number": 4,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 55,
+    "air_date": "2020-05-20",
+    "title_ko": "55화 — 다비이모 김신영과 방탄소년단 뷔 인연",
+    "title_en": "You Quiz on the Block Ep.55",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 55화(tvN 스튜디오). 둘째이모 김다비의 찰진 입담과 뷔 덕분에 화제가 된 에피소드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "tvN 스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김신영"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "music_festival"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e023",
+      "next_episode_id": "yq-s01-e082",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/tPMdinWR8dI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/tPMdinWR8dI/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "55화 — 다비이모 김신영과 방탄소년단 뷔 인연",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "tPMdinWR8dI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 방탄소년단 뷔(BTS V) 덕분에 조회수 800만 명 기록한 다비이모😆 뷔 조카~ 둘째이모가 보라해💜 EP55│#디글",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 606,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:55",
+          "thumbnail_url": "https://i.ytimg.com/vi/tPMdinWR8dI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/tPMdinWR8dI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e082",
+    "global_number": 5,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 82,
+    "air_date": "2020-11-25",
+    "title_ko": "82화 — 공유 특집 (어떻게 사느냐의 문제)",
+    "title_en": "You Quiz on the Block Ep.82",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 82화(스튜디오). 유퀴즈 최초로 퀴즈 번복을 시도한(?) 공유의 인간적 매력과 솔직 토크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "공유"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e055",
+      "next_episode_id": "yq-s01-e089",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/5pc6SRrO-7s/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5pc6SRrO-7s/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "82화 — 공유 특집 (어떻게 사느냐의 문제)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "5pc6SRrO-7s",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 공유, 유퀴즈 최초로 중간 번복?! \"치열했던 나의 20대..\" 멋진 대사 날리자마자 공유 장꾸모드 ON!! EP82│#디글 | CJ ENM 201125 방송",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 748,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:82",
+          "thumbnail_url": "https://i.ytimg.com/vi/5pc6SRrO-7s/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5pc6SRrO-7s/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e089",
+    "global_number": 6,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 89,
+    "air_date": "2021-01-13",
+    "title_ko": "89화 — 세계를 누빈 월클 자기님들",
+    "title_en": "You Quiz on the Block Ep.89",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-04-variety-pd",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 89화(스튜디오). 세계 무대에서 활약하는 한국인 자기님들의 치열한 도전과 퀴즈쇼입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e082",
+      "next_episode_id": "yq-s01-e099",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/H1WrKxjJTJQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/H1WrKxjJTJQ/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "89화 — 세계를 누빈 월클 자기님들",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "H1WrKxjJTJQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[유퀴즈XBTS 기념] 세계에서 활약 중인 월클 자기님들 모음 #highlight#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.89",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1660,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:89",
+          "thumbnail_url": "https://i.ytimg.com/vi/H1WrKxjJTJQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/H1WrKxjJTJQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e099",
+    "global_number": 7,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 99,
+    "air_date": "2021-03-24",
+    "title_ko": "99화 — 방탄소년단(BTS) 완전체 100분 단독 특집",
+    "title_en": "You Quiz on the Block Ep.99",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 99화(서울 촬영장). 방탄소년단 7인 전원이 출연해 연습생 시절부터 글로벌 1위까지의 속내를 나눈 레전드 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "서울 촬영장"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "RM",
+      "진",
+      "슈가",
+      "제이홉",
+      "지민",
+      "뷔",
+      "정국"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e089",
+      "next_episode_id": "yq-s01-e100",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/6xz1bay-6dQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/6xz1bay-6dQ/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "99화 — 방탄소년단(BTS) 완전체 100분 단독 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "6xz1bay-6dQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#하이라이트#]드디어 만남 성사! 진짜 BTS와 BTS 여고생의 만남! 살아계세요?#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.99",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 797,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:99",
+          "thumbnail_url": "https://i.ytimg.com/vi/6xz1bay-6dQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/6xz1bay-6dQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e100",
+    "global_number": 8,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 100,
+    "air_date": "2021-03-31",
+    "title_ko": "100화 — 아이유(IU) 100회 특집",
+    "title_en": "You Quiz on the Block Ep.100",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 100화(스튜디오). 100회를 빛낸 국민 가수 아이유의 20대·30대 인생 철학과 어록이 담긴 명작입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "아이유"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "music_festival",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e099",
+      "next_episode_id": "yq-s01-e103",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/xs6hl6WR1tY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/xs6hl6WR1tY/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "100화 — 아이유(IU) 100회 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "xs6hl6WR1tY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#인기급상승] (풀버전) 💜아이유(IU)가 유퀴즈 100회에 등판했다💜 모든 말이 띵언이라 시간순삭되는 아이유 30분 풀버전 | #유퀴즈온더블럭 #디글",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 2351,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:100",
+          "thumbnail_url": "https://i.ytimg.com/vi/xs6hl6WR1tY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/xs6hl6WR1tY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e103",
+    "global_number": 9,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 103,
+    "air_date": "2021-04-21",
+    "title_ko": "103화 — SG워너비 완전체 라이브 신드롬",
+    "title_en": "You Quiz on the Block Ep.103",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-05-music-live",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 103화(스튜디오). 역주행 신드롬을 일으킨 SG워너비의 소름 돋는 3인 하모니 풀버전 라이브입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김용준",
+      "김진호",
+      "이석훈"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e100",
+      "next_episode_id": "yq-s01-e116",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/EZ2oEQWFdKs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/EZ2oEQWFdKs/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "103화 — SG워너비 완전체 라이브 신드롬",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "EZ2oEQWFdKs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 물 들어올 때 노 내려 놓은(?) SG워너비ㅋㅋㅋ 광고, 행사만 50개 넘게 들어왔지만 고민하는 이유",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1157,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:103",
+          "thumbnail_url": "https://i.ytimg.com/vi/EZ2oEQWFdKs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/EZ2oEQWFdKs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e116",
+    "global_number": 10,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 116,
+    "air_date": "2021-07-21",
+    "title_ko": "116화 — 소녀시대 14주년 완전체 특집",
+    "title_en": "You Quiz on the Block Ep.116",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 116화(스튜디오). 유재석·조세호와 소녀시대 8인이 오랜 우정과 눈물을 나눈 14주년 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "태연",
+      "써니",
+      "티파니",
+      "효연",
+      "유리",
+      "수영",
+      "윤아",
+      "서현"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e103",
+      "next_episode_id": "yq-s01-e138",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/rcAM8CjUqhM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/rcAM8CjUqhM/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "116화 — 소녀시대 14주년 완전체 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "rcAM8CjUqhM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 유퀴즈 나온다고 화상회의까지 했다는 소녀시대ㅋㅋㅋ 고민이 있거나 좋은 일이 있으면 망설임 없이 달려가 줄 수 있다는 여덟 멤버❤️ 영원히 소녀시대❤️",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1182,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:116",
+          "thumbnail_url": "https://i.ytimg.com/vi/rcAM8CjUqhM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/rcAM8CjUqhM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e138",
+    "global_number": 11,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 138,
+    "air_date": "2022-01-12",
+    "title_ko": "138화 — 정종연 PD (더 지니어스·대탈출 두뇌 예능 장인)",
+    "title_en": "You Quiz on the Block Ep.138",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-04-variety-pd",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 138화(스튜디오). 더 지니어스·대탈출·여고추리반을 만든 정종연 PD의 두뇌 서바이벌 설계 비화입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "정종연 PD"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e116",
+      "next_episode_id": "yq-s01-e145",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/rkjQAdt82Yc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/rkjQAdt82Yc/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "138화 — 정종연 PD (더 지니어스·대탈출 두뇌 예능 장인)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "rkjQAdt82Yc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 정종연 하고 싶은 게임 다 해~❗ 〈더 지니어스〉부터 〈데블스플랜〉까지 두뇌 서바이벌 장인 정종연PD✨",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1040,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:138",
+          "thumbnail_url": "https://i.ytimg.com/vi/rkjQAdt82Yc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/rkjQAdt82Yc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e145",
+    "global_number": 12,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 145,
+    "air_date": "2022-03-09",
+    "title_ko": "145화 — 김혜자 선생님의 우아한 인생 이야기",
+    "title_en": "You Quiz on the Block Ep.145",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 145화(스튜디오). 한국 드라마의 살아있는 전설 김혜자 선생님이 들려주는 삶과 연기의 본질입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김혜자"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e138",
+      "next_episode_id": "yq-s01-e155",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/UMMSpztS41U/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/UMMSpztS41U/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "145화 — 김혜자 선생님의 우아한 인생 이야기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "UMMSpztS41U",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "아버지가 재무부 장관이었던 김혜자 선생님의 어린 시절✨에둘러서는 절대 얘기하지 않는 솔직한 우아함 | 유퀴즈온더블럭",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1118,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:145",
+          "thumbnail_url": "https://i.ytimg.com/vi/UMMSpztS41U/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/UMMSpztS41U/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e155",
+    "global_number": 13,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 155,
+    "air_date": "2022-05-25",
+    "title_ko": "155화 — 손웅정 감독이 전하는 손흥민의 탄생",
+    "title_en": "You Quiz on the Block Ep.155",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-06-sports-heroes",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 155화(스튜디오). 슈퍼스타 손흥민을 키워낸 아버지 손웅정 감독의 묵직한 훈련 철학입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "손웅정"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e145",
+      "next_episode_id": "yq-s01-e161",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/HGO0oX0X3X4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HGO0oX0X3X4/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit"
+    ],
+    "signature_moment_ko": "155화 — 손웅정 감독이 전하는 손흥민의 탄생",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "HGO0oX0X3X4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 손웅정 감독이 알려주는 '손흥민 존(zone)'의 탄생 스토리⚽🔥 매일 아침 8시 웨이트.. 슈팅 1,000개? 월클 소니 쉽지 않네...😇",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1135,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:155",
+          "thumbnail_url": "https://i.ytimg.com/vi/HGO0oX0X3X4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HGO0oX0X3X4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e161",
+    "global_number": 14,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 161,
+    "air_date": "2022-07-13",
+    "title_ko": "161화 — 정우성·이정재 청담부부 특집",
+    "title_en": "You Quiz on the Block Ep.161",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 161화(스튜디오). 오징어 게임과 헌트로 세계를 흔든 절친 정우성·이정재의 입담 폭발 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "정우성",
+      "이정재"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e155",
+      "next_episode_id": "yq-s01-e165",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/eDD322yxwOA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/eDD322yxwOA/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "161화 — 정우성·이정재 청담부부 특집",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "eDD322yxwOA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#YouQuizOnTheBlock] Jung Woo-sung X Lee Jung-jae, whose bond is basically a common-law marriage,...",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 2708,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:161",
+          "thumbnail_url": "https://i.ytimg.com/vi/eDD322yxwOA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/eDD322yxwOA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e165",
+    "global_number": 15,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 165,
+    "air_date": "2022-08-17",
+    "title_ko": "165화 — 황정민 (수리남·인생과 우정)",
+    "title_en": "You Quiz on the Block Ep.165",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 165화(스튜디오). 연기 국가대표 황정민의 '드루와' 애드리브 비화와 뜨거운 연기론입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "황정민"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e161",
+      "next_episode_id": "yq-s01-e168",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/fy8wIZTSO8Q/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/fy8wIZTSO8Q/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "165화 — 황정민 (수리남·인생과 우정)",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "fy8wIZTSO8Q",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "넷플 1위! ‹수리남› 황정민의 미친 연기력😲💦 노숙자부터 자비없는 마약왕이 되기까지...☆ #유퀴즈온더블럭 #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3211,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:165",
+          "thumbnail_url": "https://i.ytimg.com/vi/fy8wIZTSO8Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/fy8wIZTSO8Q/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e168",
+    "global_number": 16,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 168,
+    "air_date": "2022-09-14",
+    "title_ko": "168화 — 나영석 PD의 삼시세끼·예능 설계 비화",
+    "title_en": "You Quiz on the Block Ep.168",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-04-variety-pd",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 168화(스튜디오). 유해진과의 삼시세끼 탄생 배경부터 나영석 사단 예능 철학을 듣습니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "나영석 PD"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e165",
+      "next_episode_id": "yq-s01-e172",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZeCzNklxmME/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZeCzNklxmME/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "168화 — 나영석 PD의 삼시세끼·예능 설계 비화",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZeCzNklxmME",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 유해진 X 나영석의 콜라보 〈삼시세끼〉가 성사될 수 있었던 배경?? 역시 나PD 예능 설계는 한 치의 오차도 없었다..❤",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1219,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:168",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZeCzNklxmME/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZeCzNklxmME/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e172",
+    "global_number": 17,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 172,
+    "air_date": "2022-12-14",
+    "title_ko": "172화 — 뉴진스(NewJeans) & 민희진 특집",
+    "title_en": "You Quiz on the Block Ep.172",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 172화(스튜디오). 데뷔 2개월 만에 정산받은 뉴진스와 신드롬을 설계한 민희진 대표의 스토리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "민지",
+      "하니",
+      "다니엘",
+      "해린",
+      "혜인",
+      "민희진"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e168",
+      "next_episode_id": "yq-s01-e175",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/bnnzgnKvMBU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/bnnzgnKvMBU/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "172화 — 뉴진스(NewJeans) & 민희진 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "bnnzgnKvMBU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 모두 Attention🎵 데뷔 2개월 만에 정산받은 갓기 뉴진스 & 아이돌 콘셉트 장인 민희진 대표💕 | #나중에또볼동영상",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 2192,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:172",
+          "thumbnail_url": "https://i.ytimg.com/vi/bnnzgnKvMBU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/bnnzgnKvMBU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e175",
+    "global_number": 18,
+    "era_id": "yq-era-2-legend",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 175,
+    "air_date": "2022-12-28",
+    "title_ko": "175화 — 황희찬 & 축구 국가대표 손흥민 비화",
+    "title_en": "You Quiz on the Block Ep.175",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-06-sports-heroes",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 175화(스튜디오). 월드컵 16강 주역 황희찬이 밝히는 국가대표팀 라커룸과 손흥민 일화입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "황희찬"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e172",
+      "next_episode_id": "yq-s01-e181",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/soDuGszBkT4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/soDuGszBkT4/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit"
+    ],
+    "signature_moment_ko": "175화 — 황희찬 & 축구 국가대표 손흥민 비화",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "soDuGszBkT4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 황희찬 휴일 루틴) 손흥민에게 연락했다가 까이기😂 황희찬도 3년째 못 잡은 월클 쏘니와의 데이트💔",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1052,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:175",
+          "thumbnail_url": "https://i.ytimg.com/vi/soDuGszBkT4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/soDuGszBkT4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e181",
+    "global_number": 19,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 181,
+    "air_date": "2023-02-15",
+    "title_ko": "181화 — 임시완 (오징어게임2·이병헌 자택 방문기)",
+    "title_en": "You Quiz on the Block Ep.181",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 181화(스튜디오). 한다면 진짜 하는 배우 임시완의 진솔한 연기 열정과 유쾌한 에피소드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "임시완"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e175",
+      "next_episode_id": "yq-s01-e194",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/nhfMvPE8ZUs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/nhfMvPE8ZUs/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "181화 — 임시완 (오징어게임2·이병헌 자택 방문기)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "nhfMvPE8ZUs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 하기로 하면 진짜 하는 임시완! 이번에는 오징어 게임 시즌2에?!🥳 너무 웃긴 이병헌 자택에 놀러 간 썰ㅋㅋㅋ",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1102,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:181",
+          "thumbnail_url": "https://i.ytimg.com/vi/nhfMvPE8ZUs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/nhfMvPE8ZUs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e194",
+    "global_number": 20,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 194,
+    "air_date": "2023-05-17",
+    "title_ko": "194화 — 식빵언니 김연경 특집",
+    "title_en": "You Quiz on the Block Ep.194",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-06-sports-heroes",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 194화(스튜디오). 배구 황제 김연경이 세계 무대 텃세를 실력과 카리스마로 꺾은 이야기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김연경"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e181",
+      "next_episode_id": "yq-s01-e195",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/V5addhYhN54/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/V5addhYhN54/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit"
+    ],
+    "signature_moment_ko": "194화 — 식빵언니 김연경 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "V5addhYhN54",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#YouQuizOnTheBlock] Bread Sister Won't Hold It Back💢 Kim Yeon-kyung's Way of Dealing with Bullyi...",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1093,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:194",
+          "thumbnail_url": "https://i.ytimg.com/vi/V5addhYhN54/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/V5addhYhN54/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e195",
+    "global_number": 21,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 195,
+    "air_date": "2023-05-24",
+    "title_ko": "195화 — 푸바오 할부지 강철원 사육사",
+    "title_en": "You Quiz on the Block Ep.195",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-07-special-guests",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 195화(스튜디오). 국민 판다 푸바오를 키워낸 강철원 사육사의 눈물겨운 사랑과 이별 준비기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "강철원"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e194",
+      "next_episode_id": "yq-s01-e197",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/BJfTEYa-7aE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/BJfTEYa-7aE/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "195화 — 푸바오 할부지 강철원 사육사",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "BJfTEYa-7aE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 유퀴즈 제작진한테 냅다 공주님 자랑하는 푸바오 할부지 강철원 사육사님🐼❤️ 푸바오를 키운 매 순간이 감동😭",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1199,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:195",
+          "thumbnail_url": "https://i.ytimg.com/vi/BJfTEYa-7aE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/BJfTEYa-7aE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e197",
+    "global_number": 22,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 197,
+    "air_date": "2023-06-07",
+    "title_ko": "197화 — 200회 앞둔 태연 & 가요계 전설",
+    "title_en": "You Quiz on the Block Ep.197",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 197화(스튜디오). 소녀시대·솔로 아티스트 태연이 자신의 마음을 솔직하게 돌보기 시작한 이야기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "태연"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e195",
+      "next_episode_id": "yq-s01-e200",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CjCC6r4Cfsk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CjCC6r4Cfsk/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "197화 — 200회 앞둔 태연 & 가요계 전설",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CjCC6r4Cfsk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "I cried my heart out the moment I realized I was hurting: Taeyeon decides to be more honest with ...",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 961,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:197",
+          "thumbnail_url": "https://i.ytimg.com/vi/CjCC6r4Cfsk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CjCC6r4Cfsk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e200",
+    "global_number": 23,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 200,
+    "air_date": "2023-06-28",
+    "title_ko": "200화 — 피겨 퀸 김연아 200회 특집",
+    "title_en": "You Quiz on the Block Ep.200",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-06-sports-heroes",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 200화(스튜디오). 유 퀴즈 200회를 장식한 영원한 피겨 여왕 김연아의 선수 시절과 현재의 일상입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김연아"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e197",
+      "next_episode_id": "yq-s01-e218",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/OAXoVh8H0yk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OAXoVh8H0yk/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit"
+    ],
+    "signature_moment_ko": "200화 — 피겨 퀸 김연아 200회 특집",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "OAXoVh8H0yk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] (1시간)🎉“기쁘다 연느 오셨다”🎉 동반 출연 케미 기대하게 만드는 커플 1위 김연아X고우림 러브 스토리💗",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3644,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:200",
+          "thumbnail_url": "https://i.ytimg.com/vi/OAXoVh8H0yk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OAXoVh8H0yk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e218",
+    "global_number": 24,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 218,
+    "air_date": "2023-11-08",
+    "title_ko": "218화 — 박진영 X 방시혁 K-POP 두 거장",
+    "title_en": "You Quiz on the Block Ep.218",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-04-variety-pd",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 218화(스튜디오). JYP와 HYBE 수장이 함께 출연해 BTS 재계약과 K-POP 세계 전략을 밝힌 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "박진영",
+      "방시혁"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e200",
+      "next_episode_id": "yq-s01-e225",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TkCJkQSYMRk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TkCJkQSYMRk/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage",
+      "career_craft"
+    ],
+    "signature_moment_ko": "218화 — 박진영 X 방시혁 K-POP 두 거장",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TkCJkQSYMRk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 방시혁 의장이 직접 푸는 BTS 전원 재계약 SSUL💥 세계 시장 진출에 성공할 수 있었던 BANG의 월클 전략은?!ㄷㄷ #박진영 #방시혁",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1039,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:218",
+          "thumbnail_url": "https://i.ytimg.com/vi/TkCJkQSYMRk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TkCJkQSYMRk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e225",
+    "global_number": 25,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 225,
+    "air_date": "2023-12-27",
+    "title_ko": "225화 — 과학 커뮤니케이터 궤도 (데블스 플랜 비화)",
+    "title_en": "You Quiz on the Block Ep.225",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-04-variety-pd",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 225화(스튜디오). 맑은 눈의 과학 광인 궤도가 들려주는 과학 이야기와 서바이벌 비하인드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "궤도"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e218",
+      "next_episode_id": "yq-s01-e226",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/mezo6WWcn0Y/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/mezo6WWcn0Y/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "225화 — 과학 커뮤니케이터 궤도 (데블스 플랜 비화)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "mezo6WWcn0Y",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 〈데블스플랜〉에서 궤도 왜 이럼? ㄴ 과학 얘기 좋아해서 그래요..😅 맑은 눈의 과학 광인 궤도ㅋㅋㅋ",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1173,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:225",
+          "thumbnail_url": "https://i.ytimg.com/vi/mezo6WWcn0Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/mezo6WWcn0Y/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e226",
+    "global_number": 26,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 226,
+    "air_date": "2024-01-03",
+    "title_ko": "226화 — 배우 이동욱 & 새해 특집",
+    "title_en": "You Quiz on the Block Ep.226",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 226화(스튜디오). 유재석과의 찐친 케미로 큰 웃음을 선사한 이동욱의 토크쇼 활약상입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "이동욱"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e225",
+      "next_episode_id": "yq-s01-e227",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ExI-_TvMICI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ExI-_TvMICI/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "226화 — 배우 이동욱 & 새해 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ExI-_TvMICI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 대한민국에서 제일 잘생긴 싱글, 이동욱이 솔로들에게 추천하는 크리스마스 노래는?🎄 커플 얘기할 때 유난히 차가워지는(?) 따뜻한 남자 이동욱ㅋㅋㅋ🤣",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1183,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:226",
+          "thumbnail_url": "https://i.ytimg.com/vi/ExI-_TvMICI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ExI-_TvMICI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e227",
+    "global_number": 27,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 227,
+    "air_date": "2024-01-10",
+    "title_ko": "227화 — 조정석 (아빠 연기 아닌 실제 육아 썰)",
+    "title_en": "You Quiz on the Block Ep.227",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-03-actors-gold",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 227화(스튜디오). 시트콤 같은 현실 육아와 유재석의 웃음 버튼 조정석의 입담입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "조정석"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e226",
+      "next_episode_id": "yq-s01-e232",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/-eNgtK6AoJ8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/-eNgtK6AoJ8/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "227화 — 조정석 (아빠 연기 아닌 실제 육아 썰)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "-eNgtK6AoJ8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 조정석 아빠 연기 왤케 잘함? 연기가 아니고 실제입니다😹 시트콤 같은 조정석의 현실 육아 썰ㅋㅋㅋ",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1197,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:227",
+          "thumbnail_url": "https://i.ytimg.com/vi/-eNgtK6AoJ8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/-eNgtK6AoJ8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e232",
+    "global_number": 28,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 232,
+    "air_date": "2024-02-14",
+    "title_ko": "232화 — 대배우 최민식 (파묘·올드보이 비하인드)",
+    "title_en": "You Quiz on the Block Ep.232",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-08-cinema-masters",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 232화(스튜디오). 한국 영화의 상징 최민식이 직접 푸는 올드보이와 파묘 촬영장 뒷이야기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "최민식"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e227",
+      "next_episode_id": "yq-s01-e240",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/YHgdzEA7sJI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/YHgdzEA7sJI/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "232화 — 대배우 최민식 (파묘·올드보이 비하인드)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "YHgdzEA7sJI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 최민식이 말아주는 〈올드보이〉 비하인드 SSUL😎 한국 영화에 대한 평가를 뒤집은 올 타임 레전드 명작ㄷㄷ #최민식",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 903,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:232",
+          "thumbnail_url": "https://i.ytimg.com/vi/YHgdzEA7sJI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/YHgdzEA7sJI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e240",
+    "global_number": 29,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 240,
+    "air_date": "2024-04-17",
+    "title_ko": "240화 — 홍진호 (2인자의 미학과 프로게이머·포커)",
+    "title_en": "You Quiz on the Block Ep.240",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-04-variety-pd",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 240화(스튜디오). 2인자 밈과 더 지니어스 우승, 포커 챔피언으로 거듭난 홍진호의 진솔한 고백입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "홍진호"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e232",
+      "next_episode_id": "yq-s01-e245",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/swdIx9c75xU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/swdIx9c75xU/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "240화 — 홍진호 (2인자의 미학과 프로게이머·포커)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "swdIx9c75xU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 2인자를 유지하기 위해 일부러 결승에서 진다? 항간의 소문에 대한 홍진호의 진솔한 대답 | #MENIA",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 968,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:240",
+          "thumbnail_url": "https://i.ytimg.com/vi/swdIx9c75xU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/swdIx9c75xU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e245",
+    "global_number": 30,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 245,
+    "air_date": "2024-05-22",
+    "title_ko": "245화 — 회장님 이성민의 무명 시절 버스비 사연",
+    "title_en": "You Quiz on the Block Ep.245",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-08-cinema-masters",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 245화(스튜디오). 재벌집 막내아들 진양철 회장으로 정점에 선 배우 이성민의 뭉클한 무명 시절입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "이성민"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e240",
+      "next_episode_id": "yq-s01-e253",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/AXR4F2Nb5u4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/AXR4F2Nb5u4/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "245화 — 회장님 이성민의 무명 시절 버스비 사연",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "AXR4F2Nb5u4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] (1시간) 배-우? 그게 돈이 되나?🤨 재벌집 회장님 이성민의 무명시절... 버스비가 없어서 걸어 다녔던 날들...🥺",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 4490,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:245",
+          "thumbnail_url": "https://i.ytimg.com/vi/AXR4F2Nb5u4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/AXR4F2Nb5u4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e253",
+    "global_number": 31,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 253,
+    "air_date": "2024-07-17",
+    "title_ko": "253화 — 배우 염정아의 현실 자녀 토크",
+    "title_en": "You Quiz on the Block Ep.253",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-08-cinema-masters",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 253화(스튜디오). 유재석까지 폭소하게 만든 염정아의 사춘기 자녀 공감 토크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "염정아"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e245",
+      "next_episode_id": "yq-s01-e269",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/EPF1kV6zJh8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/EPF1kV6zJh8/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "253화 — 배우 염정아의 현실 자녀 토크",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "EPF1kV6zJh8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 전국 엄마들 공감 부르는 사춘기 아들 부를 때 특ㅋㅋㅋ 유재석도 빵 터지는 자녀 토크 하는 염정아🤣",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1135,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:253",
+          "thumbnail_url": "https://i.ytimg.com/vi/EPF1kV6zJh8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/EPF1kV6zJh8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e269",
+    "global_number": 32,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 269,
+    "air_date": "2024-11-20",
+    "title_ko": "269화 — 골프 영웅 박세리의 번아웃 극복기",
+    "title_en": "You Quiz on the Block Ep.269",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-06-sports-heroes",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 269화(스튜디오). 대한민국 골프의 개척자 박세리가 선수 시절 번아웃을 이겨낸 단단한 내면입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "박세리"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e253",
+      "next_episode_id": "yq-s01-e272",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/1cdp-pKQPS4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1cdp-pKQPS4/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit"
+    ],
+    "signature_moment_ko": "269화 — 골프 영웅 박세리의 번아웃 극복기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "1cdp-pKQPS4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] \"나 스스로를 다독이기 시작했어요\"  한국 골프 영웅 박세리⛳ 번아웃 왔을 때 멘탈 관리한 방법💪",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1181,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:269",
+          "thumbnail_url": "https://i.ytimg.com/vi/1cdp-pKQPS4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1cdp-pKQPS4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e272",
+    "global_number": 33,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 272,
+    "air_date": "2024-12-11",
+    "title_ko": "272화 — 블랙핑크 로제 (아파트 신드롬과 연습생 시절)",
+    "title_en": "You Quiz on the Block Ep.272",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-02-kpop-legends",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 272화(스튜디오). APT.로 글로벌 신드롬을 일으킨 로제가 연습생 시절을 돌아보며 들려주는 성장기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "로제"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e269",
+      "next_episode_id": "yq-s01-e273",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/XmxX0NNVOu0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/XmxX0NNVOu0/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "272화 — 블랙핑크 로제 (아파트 신드롬과 연습생 시절)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "XmxX0NNVOu0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#유퀴즈온더블럭] 블랙핑크 로제는 YG에서 제일 못하는 연습생이었다⁉ 이젠 월드 클래스가 된 로제의 연습생 시절 SSUL💦",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 836,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:272",
+          "thumbnail_url": "https://i.ytimg.com/vi/XmxX0NNVOu0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/XmxX0NNVOu0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e273",
+    "global_number": 34,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 273,
+    "air_date": "2024-12-18",
+    "title_ko": "273화 — 현빈 13년 만의 토크쇼 출연",
+    "title_en": "You Quiz on the Block Ep.273",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-08-cinema-masters",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 273화(스튜디오). 배우 현빈이 13년 만에 토크쇼에 출연해 가족과 작품 이야기를 전합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "현빈"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e272",
+      "next_episode_id": "yq-s01-e308",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/bgQZ-0gaqrw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/bgQZ-0gaqrw/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "273화 — 현빈 13년 만의 토크쇼 출연",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "bgQZ-0gaqrw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#YouQuizOnTheBlock] Hyun Bin makes his first talk show appearance in 13 years🥳 A word of advice ...",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1156,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:273",
+          "thumbnail_url": "https://i.ytimg.com/vi/bgQZ-0gaqrw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/bgQZ-0gaqrw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e308",
+    "global_number": 35,
+    "era_id": "yq-era-3-icons",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 308,
+    "air_date": "2025-08-27",
+    "title_ko": "308화 — 마이크로소프트 창업자 빌 게이츠 특집",
+    "title_en": "You Quiz on the Block Ep.308",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-07-special-guests",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 308화(스튜디오). AI 시대와 인류의 미래를 논하러 유퀴즈에 직접 출연한 빌 게이츠의 특별 대담입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "빌 게이츠"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "global_special_talk",
+        "interview_talk"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e273",
+      "next_episode_id": "yq-s01-e347",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/016HuRNPxLo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/016HuRNPxLo/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "308화 — 마이크로소프트 창업자 빌 게이츠 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "016HuRNPxLo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#YouQuizOnTheBlock] AI, it's not a video letter, it's the real Bill Gates😁 Yoo Jae-suk and Jo Se...",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1100,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:308",
+          "thumbnail_url": "https://i.ytimg.com/vi/016HuRNPxLo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/016HuRNPxLo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e347",
+    "global_number": 36,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 347,
+    "air_date": "2026-06-17",
+    "title_ko": "347화 — 임지연 · 한상진&박정은 부부",
+    "title_en": "You Quiz on the Block Ep.347",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 347화(스튜디오). 연기 차력쇼 임지연과 농구 레전드 부부 한상진·박정은이 펼치는 풍성한 에피소드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "임지연",
+      "한상진",
+      "박정은"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e308",
+      "next_episode_id": "yq-s01-e349",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/xKLHMzKuH_0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/xKLHMzKuH_0/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "347화 — 임지연 · 한상진&박정은 부부",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "xKLHMzKuH_0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "에피소드 보따리 한가득 풀고 간 한상진&박정은 부부와💰 연기 차력쇼로 멋진 신세계를 맞이한 배우 임지연✨#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.347",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1174,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:347",
+          "thumbnail_url": "https://i.ytimg.com/vi/xKLHMzKuH_0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/xKLHMzKuH_0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e349",
+    "global_number": 37,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 349,
+    "air_date": "2026-07-01",
+    "title_ko": "349화 — 김무열 교권보호국 장학관 변신",
+    "title_en": "You Quiz on the Block Ep.349",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 349화(스튜디오). 묵직한 카리스마와 반전 유머를 겸비한 배우 김무열의 연기 인생입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김무열"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e347",
+      "next_episode_id": "yq-s01-e350",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TeWVzgGF7SA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TeWVzgGF7SA/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "349화 — 김무열 교권보호국 장학관 변신",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TeWVzgGF7SA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Kim Moo-yeol from the Teachers' Rights Protection Bureau, here to teach You Quiz a lesson 🧑‍🏫 and...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1168,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:349",
+          "thumbnail_url": "https://i.ytimg.com/vi/TeWVzgGF7SA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TeWVzgGF7SA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e350",
+    "global_number": 38,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 350,
+    "air_date": "2026-07-08",
+    "title_ko": "350화 — 이준영 (입대 전 마지막 방송)",
+    "title_en": "You Quiz on the Block Ep.350",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 350화(스튜디오). 액션·연기·춤까지 섭렵한 배우 이준영의 입대 전 진솔한 인터뷰입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "이준영"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e349",
+      "next_episode_id": "yq-s01-e351",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/d8WZz6uAmt4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/d8WZz6uAmt4/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "350화 — 이준영 (입대 전 마지막 방송)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "d8WZz6uAmt4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Actor Lee Jun-young, who perfectly embodied a dual role in a stunt performance✨, and Director Lee...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1177,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:350",
+          "thumbnail_url": "https://i.ytimg.com/vi/d8WZz6uAmt4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/d8WZz6uAmt4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e351",
+    "global_number": 39,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 351,
+    "air_date": "2026-07-15",
+    "title_ko": "351화 — 정일영 교수 ('빠뜨롱' 인생 역전 토크)",
+    "title_en": "You Quiz on the Block Ep.351",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-07-special-guests",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 351화(스튜디오). 유재석도 감당하기 힘든 역대급 입담의 정일영 교수와 이창호 선수 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "정일영"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e350",
+      "next_episode_id": "yq-s01-e352",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/1rKgGkD0oss/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1rKgGkD0oss/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "351화 — 정일영 교수 ('빠뜨롱' 인생 역전 토크)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "1rKgGkD0oss",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Jung Il-young, a life mentor who became a visiting professor at his alma mater👨‍🏫, and singer Lee...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1184,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:351",
+          "thumbnail_url": "https://i.ytimg.com/vi/1rKgGkD0oss/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1rKgGkD0oss/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e352",
+    "global_number": 40,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 352,
+    "air_date": "2026-07-22",
+    "title_ko": "352화 — 기성용 X 김강우 동서 최초 동반 출연",
+    "title_en": "You Quiz on the Block Ep.352",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 352화(스튜디오). 축구 스타 기성용과 배우 김강우 동서지간의 유쾌한 가족 폭로전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "기성용",
+      "김강우"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e351",
+      "next_episode_id": "yq-s01-e353",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/iBYeovA_1KM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/iBYeovA_1KM/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "352화 — 기성용 X 김강우 동서 최초 동반 출연",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "iBYeovA_1KM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "프렌치 파파 이동준과 화제의 김부장 릴스 주인공 이동하❤️ 동서지간 방송 최초 출연한 기성용X김강우🔥#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.352",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1196,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:352",
+          "thumbnail_url": "https://i.ytimg.com/vi/iBYeovA_1KM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/iBYeovA_1KM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e353",
+    "global_number": 41,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 353,
+    "air_date": "2026-07-29",
+    "title_ko": "353화 — 박지성 (한국 축구의 현재를 말하다) & 김종국",
+    "title_en": "You Quiz on the Block Ep.353",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-06-sports-heroes",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 353화(스튜디오). 영원한 캡틴 박지성과 유재석의 25년 만의 단둘 토크 김종국이 함께한 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "박지성",
+      "김종국"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e352",
+      "next_episode_id": "yq-s01-e354",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/NFuxntuDRoc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/NFuxntuDRoc/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit"
+    ],
+    "signature_moment_ko": "353화 — 박지성 (한국 축구의 현재를 말하다) & 김종국",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "NFuxntuDRoc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "한국 축구의 현 상황을 말하는 박지성과⚽  대구 인기 스타 백사자 남매의 전근배 X 정상용 사육사님💫#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.353",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1142,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:353",
+          "thumbnail_url": "https://i.ytimg.com/vi/NFuxntuDRoc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NFuxntuDRoc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e354",
+    "global_number": 42,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 354,
+    "air_date": "2026-08-05",
+    "title_ko": "354화 — 보컬의 신 이승철 (네버 엔딩 스토리 비화)",
+    "title_en": "You Quiz on the Block Ep.354",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-05-music-live",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 354화(스튜디오). 라이브 황제 이승철이 전하는 명곡 탄생 비화와 후배들을 향한 조언입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "이승철"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e353",
+      "next_episode_id": "yq-s01-e355",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/wCkUOnTm8P0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/wCkUOnTm8P0/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "354화 — 보컬의 신 이승철 (네버 엔딩 스토리 비화)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "wCkUOnTm8P0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Lee Seung-chul reveals the behind-the-scenes story of his hit song \"Never Ending Story\" and the t...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1182,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:354",
+          "thumbnail_url": "https://i.ytimg.com/vi/wCkUOnTm8P0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wCkUOnTm8P0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e355",
+    "global_number": 43,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 355,
+    "air_date": "2026-08-12",
+    "title_ko": "355화 — 크리스토퍼 놀란 & 맷 데이먼 (오디세이)",
+    "title_en": "You Quiz on the Block Ep.355",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-10-hollywood",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 355화(스튜디오). 거장 크리스토퍼 놀란 감독과 맷 데이먼이 유퀴즈에서 최초로 밝힌 영화 비하인드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "크리스토퍼 놀란",
+      "맷 데이먼"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "global_special_talk",
+        "interview_talk"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e354",
+      "next_episode_id": "yq-s01-e356",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/42goKbw7ut0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/42goKbw7ut0/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "355화 — 크리스토퍼 놀란 & 맷 데이먼 (오디세이)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "42goKbw7ut0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Christopher Nolan & Matt Damon’s innermost thoughts that even they are hearing for the first time...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1205,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:355",
+          "thumbnail_url": "https://i.ytimg.com/vi/42goKbw7ut0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/42goKbw7ut0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e356",
+    "global_number": 44,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 356,
+    "air_date": "2026-08-19",
+    "title_ko": "356화 — 이연복·유방녕 중식 4대 문파 짜장 빅매치 & 모모스커피 전주연 대표",
+    "title_en": "You Quiz on the Block Ep.356",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-07-special-guests",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 356화(스튜디오). 중식 거장 이연복·유방녕 셰프의 짜장면 리벤지 매치와 월드 바리스타 챔피언 모모스커피 전주연 대표의 커피 철학이 담긴 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "이연복",
+      "유방녕",
+      "전주연"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e355",
+      "next_episode_id": "yq-s01-e357",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/jcbR59W6DFE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/jcbR59W6DFE/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "career_craft"
+    ],
+    "signature_moment_ko": "356화 — 이연복·유방녕 중식 4대 문파 짜장 빅매치 & 모모스커피 전주연 대표",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "jcbR59W6DFE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "중식 4대 문파 자존심을 건 역사적인 짜장 빅매치와🥊 부산을 세계적인 커피 도시로 이끈 모모★ 대표 전주연☕#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.356",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1207,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:356",
+          "thumbnail_url": "https://i.ytimg.com/vi/jcbR59W6DFE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/jcbR59W6DFE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e357",
+    "global_number": 45,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 357,
+    "air_date": "2026-08-26",
+    "title_ko": "357화 — 송강 · 샘킴 셰프 특집",
+    "title_en": "You Quiz on the Block Ep.357",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 357화(스튜디오). 군백기 없는 비주얼 송강과 요리사 꿈을 키운 샘킴 셰프가 출연합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "송강",
+      "샘킴"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e356",
+      "next_episode_id": "yq-s01-e358",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Alz4qWDW0Eo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Alz4qWDW0Eo/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "357화 — 송강 · 샘킴 셰프 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Alz4qWDW0Eo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "군대에서도 1일 1팩✨ 군백기 없는 비주얼의 송강과💓 하숙집 밥 지으며 요리사 꿈꾼 샘킴의 어린 시절🍚#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.357",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1164,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:357",
+          "thumbnail_url": "https://i.ytimg.com/vi/Alz4qWDW0Eo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Alz4qWDW0Eo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e358",
+    "global_number": 46,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 358,
+    "air_date": "2026-09-02",
+    "title_ko": "358화 — 하지원 · 임채무 & 노브레인 30주년 라이브",
+    "title_en": "You Quiz on the Block Ep.358",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-05-music-live",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 358화(스튜디오). 190억 빚에도 두리랜드를 지킨 임채무와 록 밴드 노브레인의 30년 열정 무대입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "하지원",
+      "임채무",
+      "노브레인"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e357",
+      "next_episode_id": "yq-s01-e359",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/7GbEn2_3Jhk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/7GbEn2_3Jhk/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "358화 — 하지원 · 임채무 & 노브레인 30주년 라이브",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "7GbEn2_3Jhk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "51세에도 美친 성량 노브레인의 히트곡 라이브와🎤 9만 명이 쓴 '그늘★' 개발자 유민준📱#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.358",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1166,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:358",
+          "thumbnail_url": "https://i.ytimg.com/vi/7GbEn2_3Jhk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/7GbEn2_3Jhk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e359",
+    "global_number": 47,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 359,
+    "air_date": "2026-09-09",
+    "title_ko": "359화 — 배우 이정은 (29년 무명 끝 50세의 전성기)",
+    "title_en": "You Quiz on the Block Ep.359",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 359화(스튜디오). 녹즙 배달을 하며 버틴 29년의 시간을 지나 국민 배우가 된 이정은의 이야기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "이정은"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e358",
+      "next_episode_id": "yq-s01-e360",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/BtJoRrwCEiw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/BtJoRrwCEiw/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "359화 — 배우 이정은 (29년 무명 끝 50세의 전성기)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "BtJoRrwCEiw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "From *When the Camellia Blooms* to *Journey to Gyeongju*! Lee Jung-eun in her prime✨ Lee Jun-seo,...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1176,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:359",
+          "thumbnail_url": "https://i.ytimg.com/vi/BtJoRrwCEiw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/BtJoRrwCEiw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e360",
+    "global_number": 48,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 360,
+    "air_date": "2026-09-16",
+    "title_ko": "360화 — 트리플 천만 배우 유해진 (장항준 성대모사)",
+    "title_en": "You Quiz on the Block Ep.360",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-08-cinema-masters",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 360화(스튜디오). 전 국민이 사랑하는 배우 유해진의 소탈한 일상과 나영석·장항준 일화입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "유해진"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e359",
+      "next_episode_id": "yq-s01-e362",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/f3dN2XSEhvQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/f3dN2XSEhvQ/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "360화 — 트리플 천만 배우 유해진 (장항준 성대모사)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "f3dN2XSEhvQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "The actor beloved by all 50 million, Yoo Hae-jin, who perfectly impersonates Director Jang Hang-j...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1181,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:360",
+          "thumbnail_url": "https://i.ytimg.com/vi/f3dN2XSEhvQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/f3dN2XSEhvQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e362",
+    "global_number": 49,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 362,
+    "air_date": "2026-09-30",
+    "title_ko": "362화 — 아모르 파티 김연자 특집",
+    "title_en": "You Quiz on the Block Ep.362",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-05-music-live",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 362화(스튜디오). 4년간의 공백 끝에 '아모르 파티'로 전 세대를 사로잡은 김연자의 인생 역전극입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김연자"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e360",
+      "next_episode_id": "yq-s01-e363",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/zuFEWreAJv4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/zuFEWreAJv4/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "362화 — 아모르 파티 김연자 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "zuFEWreAJv4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Kim Yeon-ja, who found success with \"Amor Fati\" after 4 years of near-quitting, and Kang Jun-kyu,...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1185,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:362",
+          "thumbnail_url": "https://i.ytimg.com/vi/zuFEWreAJv4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/zuFEWreAJv4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e363",
+    "global_number": 50,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 363,
+    "air_date": "2026-10-07",
+    "title_ko": "363화 — 배우 김지원 첫 단독 토크쇼 출연",
+    "title_en": "You Quiz on the Block Ep.363",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 363화(스튜디오). 눈물의 여왕 김지원이 첫 단독 예능 출연으로 보여준 사랑스러운 반전 매력입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김지원"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e362",
+      "next_episode_id": "yq-s01-e365",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/2GASQA_Qr4Y/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/2GASQA_Qr4Y/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "363화 — 배우 김지원 첫 단독 토크쇼 출연",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "2GASQA_Qr4Y",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Kim Ji-won, the homebody who actually loves playing rich girl roles(?), and Ha Hyun-seung, who ac...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1203,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:363",
+          "thumbnail_url": "https://i.ytimg.com/vi/2GASQA_Qr4Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/2GASQA_Qr4Y/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e365",
+    "global_number": 51,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 365,
+    "air_date": "2026-10-21",
+    "title_ko": "365화 — 강소라 무협 소설 공개 & 농구 슈터 이현중",
+    "title_en": "You Quiz on the Block Ep.365",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 365화(스튜디오). 중학교 때 직접 쓴 무협 소설을 공개한 강소라와 국가대표 슈터 이현중 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "강소라",
+      "이현중"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e363",
+      "next_episode_id": "yq-s01-e366",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/3bmkNFl5aRI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/3bmkNFl5aRI/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "sports_grit",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "365화 — 강소라 무협 소설 공개 & 농구 슈터 이현중",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "3bmkNFl5aRI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "최초 공개! 강소라가 초딩 때 직접 쓴 무협 소설과⚔️ 아시안게임 남자 농구 금메달을 이끈 슈터 이현중🏀#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.365",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1205,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:365",
+          "thumbnail_url": "https://i.ytimg.com/vi/3bmkNFl5aRI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/3bmkNFl5aRI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e366",
+    "global_number": 52,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 366,
+    "air_date": "2026-10-28",
+    "title_ko": "366화 — 러블리 신민아의 완벽한 토크 & 입담",
+    "title_en": "You Quiz on the Block Ep.366",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 366화(스튜디오). 유쾌한 웃음 센스와 따뜻한 매력을 한껏 발산한 배우 신민아 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "신민아"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e365",
+      "next_episode_id": "yq-s01-e367",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/v9ae_6VPU48/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/v9ae_6VPU48/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "366화 — 러블리 신민아의 완벽한 토크 & 입담",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "v9ae_6VPU48",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Lovely Shin Min-a’s perfect talk skills and a natural talent for being funny🤣 Psychiatrist Yoon H...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1147,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:366",
+          "thumbnail_url": "https://i.ytimg.com/vi/v9ae_6VPU48/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/v9ae_6VPU48/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e367",
+    "global_number": 53,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 367,
+    "air_date": "2026-11-04",
+    "title_ko": "367화 — 브로드웨이 아이비 & 정지선 중식 셰프",
+    "title_en": "You Quiz on the Block Ep.367",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-07-special-guests",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 367화(스튜디오). 한국인 최초 브로드웨이 록시 아이비와 24년 차 중식 셰프 정지선의 도전기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "아이비",
+      "정지선"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage",
+        "career_craft"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e366",
+      "next_episode_id": "yq-s01-e368",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/FPntVcd2FDs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/FPntVcd2FDs/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage",
+      "career_craft"
+    ],
+    "signature_moment_ko": "367화 — 브로드웨이 아이비 & 정지선 중식 셰프",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "FPntVcd2FDs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "한국 최장수 록시 아이비의 눈물겨운 브로드웨이 도전기와🥲 24년 차 중식 셰프 정지선이 마주한 차별의 벽💦#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.367",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1209,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:367",
+          "thumbnail_url": "https://i.ytimg.com/vi/FPntVcd2FDs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/FPntVcd2FDs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e368",
+    "global_number": 54,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 368,
+    "air_date": "2026-11-11",
+    "title_ko": "368화 — 배우 김윤석 (추격자 비하인드) & 배선영 대령",
+    "title_en": "You Quiz on the Block Ep.368",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-08-cinema-masters",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 368화(스튜디오). 나홍진 감독과의 추격자 비화를 직접 푼 김윤석과 아시아 최초 해군작전본부장 배선영 대령입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "김윤석",
+      "배선영"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e367",
+      "next_episode_id": "yq-s01-e370",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/VZOetc5wuMA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/VZOetc5wuMA/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "368화 — 배우 김윤석 (추격자 비하인드) & 배선영 대령",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "VZOetc5wuMA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Colonel Bae Seon-young, Asia's first Head of Maritime Operations Headquarters, and actor Kim Yoon...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1122,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:368",
+          "thumbnail_url": "https://i.ytimg.com/vi/VZOetc5wuMA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/VZOetc5wuMA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e370",
+    "global_number": 55,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 370,
+    "air_date": "2026-11-25",
+    "title_ko": "370화 — 플라이 투 더 스카이 7년 만의 재회 & 이연향 통역국장",
+    "title_en": "You Quiz on the Block Ep.370",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-05-music-live",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 370화(스튜디오). 27년 깨붙 케미 플라이 투 더 스카이와 미 국무부 수석 통역관 이연향 국장의 만남입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "환희",
+      "브라이언",
+      "이연향"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e368",
+      "next_episode_id": "yq-s01-e373",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/kOlFXiTbOls/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/kOlFXiTbOls/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage"
+    ],
+    "signature_moment_ko": "370화 — 플라이 투 더 스카이 7년 만의 재회 & 이연향 통역국장",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "kOlFXiTbOls",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "27년 깨붙 케미 플라이 투 더 스카이와🤣 미국 외교의 최전선에서 활약한 미 국무부 통역 국장 이연향✨#유퀴즈온더블럭 | YOU QUIZ ON THE BLOCK EP.370",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1176,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:370",
+          "thumbnail_url": "https://i.ytimg.com/vi/kOlFXiTbOls/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/kOlFXiTbOls/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e373",
+    "global_number": 56,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 373,
+    "air_date": "2026-12-16",
+    "title_ko": "373화 — 어벤져스 크리스 에반스 · 크리스 헴스워스 & 장기하",
+    "title_en": "You Quiz on the Block Ep.373",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-10-hollywood",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 373화(스튜디오). 7년 만에 돌아온 어벤져스 두 히어로와 장기하·배두나가 한 회차에 모인 글로벌 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "크리스 에반스",
+      "크리스 헴스워스",
+      "장기하",
+      "배두나"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e370",
+      "next_episode_id": "yq-s01-e374",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/c63nQ1CQpPs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/c63nQ1CQpPs/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage",
+      "cinema_acting"
+    ],
+    "signature_moment_ko": "373화 — 어벤져스 크리스 에반스 · 크리스 헴스워스 & 장기하",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "c63nQ1CQpPs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Two heroes from the Avengers return after 7 years🔥 and the eccentric musician Jang Kiha who insis...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1206,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:373",
+          "thumbnail_url": "https://i.ytimg.com/vi/c63nQ1CQpPs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/c63nQ1CQpPs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "you_quiz",
+    "episode_id": "yq-s01-e374",
+    "global_number": 57,
+    "era_id": "yq-era-4-global",
+    "season_number": 1,
+    "season_label": "정규 아카이브",
+    "episode_number": 374,
+    "air_date": "2026-12-23",
+    "title_ko": "374화 — 데뷔 17주년 국민 첫사랑 수지 특집",
+    "title_en": "You Quiz on the Block Ep.374",
+    "ko_source": "curated_ko",
+    "special_id": "yq-sp-09-2026-actors",
+    "synopsis_ko": "《유 퀴즈 온 더 블럭》 374화(스튜디오). 데뷔 17주년을 맞은 수지의 진솔한 이야기와 보신각종 장인의 장인정신이 담긴 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "스튜디오"
+    ],
+    "cast_members": [
+      "유재석",
+      "조세호"
+    ],
+    "guests": [
+      "수지"
+    ],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "yq-s01-e373",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/pMetsT9QzXA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/pMetsT9QzXA/sddefault.jpg",
+    "sub_themes": [
+      "life_story",
+      "music_stage",
+      "cinema_acting",
+      "human_empathy"
+    ],
+    "signature_moment_ko": "374화 — 데뷔 17주년 국민 첫사랑 수지 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "pMetsT9QzXA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "17 years since debut, the eternal Nation's First Love, Suzy🐰💕 and the 8-year-old whose romantic w...",
+          "channel_id": "UC920m3pMPH45qztdhppZhwA",
+          "channel_name": "유 퀴즈 온 더 튜브",
+          "duration_sec": 1143,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_you_quiz_verified:374",
+          "thumbnail_url": "https://i.ytimg.com/vi/pMetsT9QzXA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/pMetsT9QzXA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

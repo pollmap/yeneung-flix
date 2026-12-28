@@ -84,18 +84,18 @@ jobs:
       - name: Verify build output, data sync, bundle budget, brand assets, and zero SVGs
         run: |
           set -e
-          for f in shows.json hub_index.json unified_coverage.json; do
+          for f in shows.json hub_index.json relationships.json search_index.json unified_coverage.json; do
             test -s "web/dist/data/$f" || { echo "Missing web/dist/data/$f"; exit 1; }
           done
 
-          tier1_bytes=$(( $(wc -c < web/dist/data/shows.json) + $(wc -c < web/dist/data/hub_index.json) ))
+          tier1_bytes=$(( $(wc -c < web/dist/data/shows.json) + $(wc -c < web/dist/data/hub_index.json) + $(wc -c < web/dist/data/relationships.json) ))
           echo "Tier 1 payload bytes: $tier1_bytes"
-          if [ "$tier1_bytes" -ge 358400 ]; then
-            echo "Tier 1 payload exceeds 358,400 bytes limit: $tier1_bytes"
+          if [ "$tier1_bytes" -ge 450000 ]; then
+            echo "Tier 1 payload exceeds 450,000 bytes limit: $tier1_bytes"
             exit 1
           fi
 
-          for show_id in mudo 1n2d great_escape earth_arcade njttw running_man; do
+          for show_id in mudo 1n2d running_man great_escape the_genius crime_scene njttw kangs_kitchen earth_arcade game_caterers you_quiz knowing_bros; do
             for f in episodes.json specials.json eras.json playlists.json coverage_report.json; do
               test -s "web/dist/data/shows/$show_id/$f" || {
                 echo "Missing web/dist/data/shows/$show_id/$f"
@@ -113,7 +113,7 @@ jobs:
           test -s web/dist/icons/icon-192.png
           test -s web/dist/icons/icon-512.png
           test -s web/dist/brand/yeneungflix-logo.png
-          for show_id in mudo 1n2d njttw great_escape earth_arcade running_man; do
+          for show_id in mudo 1n2d running_man great_escape the_genius crime_scene njttw kangs_kitchen earth_arcade game_caterers you_quiz knowing_bros; do
             test -s "web/dist/brand/$show_id.png" || {
               echo "Missing web/dist/brand/$show_id.png"
               exit 1

@@ -1,0 +1,736 @@
+[
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-01-street",
+    "title_ko": "거리의 토크 원년 레전드",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 거리의 토크 원년 레전드.",
+    "era_id": "yq-era-1-street",
+    "episode_ids": [
+      "yq-s01-e001",
+      "yq-s01-e010",
+      "yq-s01-e023"
+    ],
+    "episode_count": 3,
+    "start_date": "2018-08-29",
+    "end_date": "2019-06-25",
+    "ontology": {
+      "format": [
+        "street_road_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "street_citizen",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 1847,
+    "thumbnail_url": "https://i.ytimg.com/vi/O04E3y_vbOM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/O04E3y_vbOM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/3xXziwVAGmc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/KMZKl8mqXpk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/O04E3y_vbOM/sddefault.jpg",
+      "https://i.ytimg.com/vi/3xXziwVAGmc/sddefault.jpg",
+      "https://i.ytimg.com/vi/KMZKl8mqXpk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e001",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-02-kpop-legends",
+    "title_ko": "K-POP 아이콘 (방탄소년단·아이유·소녀시대·뉴진스)",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — K-POP 아이콘 (방탄소년단·아이유·소녀시대·뉴진스).",
+    "era_id": "yq-era-2-legend",
+    "episode_ids": [
+      "yq-s01-e055",
+      "yq-s01-e099",
+      "yq-s01-e100",
+      "yq-s01-e116",
+      "yq-s01-e172",
+      "yq-s01-e197",
+      "yq-s01-e272"
+    ],
+    "episode_count": 7,
+    "start_date": "2020-05-20",
+    "end_date": "2024-12-11",
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "music_festival",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 7,
+    "total_duration_sec": 8925,
+    "thumbnail_url": "https://i.ytimg.com/vi/tPMdinWR8dI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/tPMdinWR8dI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/6xz1bay-6dQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xs6hl6WR1tY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/rcAM8CjUqhM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/tPMdinWR8dI/sddefault.jpg",
+      "https://i.ytimg.com/vi/6xz1bay-6dQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/xs6hl6WR1tY/sddefault.jpg",
+      "https://i.ytimg.com/vi/rcAM8CjUqhM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e055",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-03-actors-gold",
+    "title_ko": "대한민국 대표 배우 (공유·정우성·이정재·김혜자)",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 대한민국 대표 배우 (공유·정우성·이정재·김혜자).",
+    "era_id": "yq-era-2-legend",
+    "episode_ids": [
+      "yq-s01-e082",
+      "yq-s01-e145",
+      "yq-s01-e161",
+      "yq-s01-e165",
+      "yq-s01-e181",
+      "yq-s01-e226",
+      "yq-s01-e227"
+    ],
+    "episode_count": 7,
+    "start_date": "2020-11-25",
+    "end_date": "2024-01-10",
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 7,
+    "total_duration_sec": 11267,
+    "thumbnail_url": "https://i.ytimg.com/vi/5pc6SRrO-7s/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/5pc6SRrO-7s/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/UMMSpztS41U/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/eDD322yxwOA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/fy8wIZTSO8Q/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/5pc6SRrO-7s/sddefault.jpg",
+      "https://i.ytimg.com/vi/UMMSpztS41U/sddefault.jpg",
+      "https://i.ytimg.com/vi/eDD322yxwOA/sddefault.jpg",
+      "https://i.ytimg.com/vi/fy8wIZTSO8Q/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e082",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-04-variety-pd",
+    "title_ko": "예능·PD·크리에이터 (정종연·나영석·홍진호·궤도)",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 예능·PD·크리에이터 (정종연·나영석·홍진호·궤도).",
+    "era_id": "yq-era-2-legend",
+    "episode_ids": [
+      "yq-s01-e089",
+      "yq-s01-e138",
+      "yq-s01-e168",
+      "yq-s01-e218",
+      "yq-s01-e225",
+      "yq-s01-e240"
+    ],
+    "episode_count": 6,
+    "start_date": "2021-01-13",
+    "end_date": "2024-04-17",
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz",
+        "music_talk_live"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "witty_banter"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "chase_mystery",
+      "travel_survival",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 6,
+    "total_duration_sec": 7099,
+    "thumbnail_url": "https://i.ytimg.com/vi/H1WrKxjJTJQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/H1WrKxjJTJQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/rkjQAdt82Yc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ZeCzNklxmME/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/TkCJkQSYMRk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/H1WrKxjJTJQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/rkjQAdt82Yc/sddefault.jpg",
+      "https://i.ytimg.com/vi/ZeCzNklxmME/sddefault.jpg",
+      "https://i.ytimg.com/vi/TkCJkQSYMRk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e089",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-05-music-live",
+    "title_ko": "라이브 & 뮤지션 (SG워너비·이승철·장기하·노브레인)",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 라이브 & 뮤지션 (SG워너비·이승철·장기하·노브레인).",
+    "era_id": "yq-era-2-legend",
+    "episode_ids": [
+      "yq-s01-e103",
+      "yq-s01-e354",
+      "yq-s01-e358",
+      "yq-s01-e362",
+      "yq-s01-e370"
+    ],
+    "episode_count": 5,
+    "start_date": "2021-04-21",
+    "end_date": "2026-11-25",
+    "ontology": {
+      "format": [
+        "music_talk_live",
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "music_festival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 5,
+    "total_duration_sec": 5866,
+    "thumbnail_url": "https://i.ytimg.com/vi/EZ2oEQWFdKs/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/EZ2oEQWFdKs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/wCkUOnTm8P0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/7GbEn2_3Jhk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/zuFEWreAJv4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/EZ2oEQWFdKs/sddefault.jpg",
+      "https://i.ytimg.com/vi/wCkUOnTm8P0/sddefault.jpg",
+      "https://i.ytimg.com/vi/7GbEn2_3Jhk/sddefault.jpg",
+      "https://i.ytimg.com/vi/zuFEWreAJv4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e103",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-06-sports-heroes",
+    "title_ko": "스포츠 영웅 (김연아·손흥민·박지성·김연경·박세리)",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 스포츠 영웅 (김연아·손흥민·박지성·김연경·박세리).",
+    "era_id": "yq-era-2-legend",
+    "episode_ids": [
+      "yq-s01-e155",
+      "yq-s01-e175",
+      "yq-s01-e194",
+      "yq-s01-e200",
+      "yq-s01-e269",
+      "yq-s01-e353"
+    ],
+    "episode_count": 6,
+    "start_date": "2022-05-25",
+    "end_date": "2026-07-29",
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 6,
+    "total_duration_sec": 9247,
+    "thumbnail_url": "https://i.ytimg.com/vi/HGO0oX0X3X4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/HGO0oX0X3X4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/soDuGszBkT4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/V5addhYhN54/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OAXoVh8H0yk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/HGO0oX0X3X4/sddefault.jpg",
+      "https://i.ytimg.com/vi/soDuGszBkT4/sddefault.jpg",
+      "https://i.ytimg.com/vi/V5addhYhN54/sddefault.jpg",
+      "https://i.ytimg.com/vi/OAXoVh8H0yk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e155",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-07-special-guests",
+    "title_ko": "명인 · 전문가 · 글로벌 아이콘",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 명인 · 전문가 · 글로벌 아이콘.",
+    "era_id": "yq-era-3-icons",
+    "episode_ids": [
+      "yq-s01-e195",
+      "yq-s01-e308",
+      "yq-s01-e351",
+      "yq-s01-e356",
+      "yq-s01-e367"
+    ],
+    "episode_count": 5,
+    "start_date": "2023-05-24",
+    "end_date": "2026-11-04",
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz",
+        "global_special_talk"
+      ],
+      "themes": [
+        "life_story",
+        "career_craft",
+        "human_empathy",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "deep_reflection",
+        "inspiring_awe"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "travel_survival",
+      "long_challenge",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 5,
+    "total_duration_sec": 5899,
+    "thumbnail_url": "https://i.ytimg.com/vi/BJfTEYa-7aE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/BJfTEYa-7aE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/016HuRNPxLo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/1rKgGkD0oss/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/jcbR59W6DFE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/BJfTEYa-7aE/sddefault.jpg",
+      "https://i.ytimg.com/vi/016HuRNPxLo/sddefault.jpg",
+      "https://i.ytimg.com/vi/1rKgGkD0oss/sddefault.jpg",
+      "https://i.ytimg.com/vi/jcbR59W6DFE/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e195",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-08-cinema-masters",
+    "title_ko": "영화의 전설 (최민식·이성민·염정아·소지섭·현빈)",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 영화의 전설 (최민식·이성민·염정아·소지섭·현빈).",
+    "era_id": "yq-era-3-icons",
+    "episode_ids": [
+      "yq-s01-e232",
+      "yq-s01-e245",
+      "yq-s01-e253",
+      "yq-s01-e273",
+      "yq-s01-e360",
+      "yq-s01-e368"
+    ],
+    "episode_count": 6,
+    "start_date": "2024-02-14",
+    "end_date": "2026-11-11",
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 6,
+    "total_duration_sec": 9987,
+    "thumbnail_url": "https://i.ytimg.com/vi/YHgdzEA7sJI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/YHgdzEA7sJI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/AXR4F2Nb5u4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/EPF1kV6zJh8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/bgQZ-0gaqrw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/YHgdzEA7sJI/sddefault.jpg",
+      "https://i.ytimg.com/vi/AXR4F2Nb5u4/sddefault.jpg",
+      "https://i.ytimg.com/vi/EPF1kV6zJh8/sddefault.jpg",
+      "https://i.ytimg.com/vi/bgQZ-0gaqrw/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e232",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-09-2026-actors",
+    "title_ko": "2026 대세 배우 & 스포츠·예능 콤비",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 2026 대세 배우 & 스포츠·예능 콤비.",
+    "era_id": "yq-era-4-global",
+    "episode_ids": [
+      "yq-s01-e347",
+      "yq-s01-e349",
+      "yq-s01-e350",
+      "yq-s01-e352",
+      "yq-s01-e357",
+      "yq-s01-e359",
+      "yq-s01-e363",
+      "yq-s01-e365",
+      "yq-s01-e366",
+      "yq-s01-e374"
+    ],
+    "episode_count": 10,
+    "start_date": "2026-06-17",
+    "end_date": "2026-12-23",
+    "ontology": {
+      "format": [
+        "interview_talk",
+        "citizen_quiz",
+        "music_talk_live"
+      ],
+      "themes": [
+        "life_story",
+        "sports_grit",
+        "cinema_acting",
+        "human_empathy"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "touching_warm",
+        "comfort_laugh",
+        "deep_reflection"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 10,
+    "total_duration_sec": 11753,
+    "thumbnail_url": "https://i.ytimg.com/vi/xKLHMzKuH_0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/xKLHMzKuH_0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/TeWVzgGF7SA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/d8WZz6uAmt4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/iBYeovA_1KM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/xKLHMzKuH_0/sddefault.jpg",
+      "https://i.ytimg.com/vi/TeWVzgGF7SA/sddefault.jpg",
+      "https://i.ytimg.com/vi/d8WZz6uAmt4/sddefault.jpg",
+      "https://i.ytimg.com/vi/iBYeovA_1KM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e347",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "you_quiz",
+    "special_id": "yq-sp-10-hollywood",
+    "title_ko": "할리우드 거장 & 어벤져스 내한 특집",
+    "summary_ko": "유 퀴즈 온 더 블럭 큐레이션 컬렉션 — 할리우드 거장 & 어벤져스 내한 특집.",
+    "era_id": "yq-era-4-global",
+    "episode_ids": [
+      "yq-s01-e355",
+      "yq-s01-e373"
+    ],
+    "episode_count": 2,
+    "start_date": "2026-08-12",
+    "end_date": "2026-12-16",
+    "ontology": {
+      "format": [
+        "global_special_talk",
+        "interview_talk",
+        "music_talk_live"
+      ],
+      "themes": [
+        "life_story",
+        "cinema_acting",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "inspiring_awe",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz",
+      "long_challenge",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2411,
+    "thumbnail_url": "https://i.ytimg.com/vi/42goKbw7ut0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/42goKbw7ut0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/c63nQ1CQpPs/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/42goKbw7ut0/sddefault.jpg",
+      "https://i.ytimg.com/vi/c63nQ1CQpPs/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "yq-s01-e355",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

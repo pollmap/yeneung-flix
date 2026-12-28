@@ -1,6 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Play, Tv } from 'lucide-react';
 import type {
+  ActiveShowFilter,
+  ActiveUniverseFilter,
+  HubIndex,
+  RelationshipCatalog,
   ShowDataset,
   ShowId,
   ShowMeta,
@@ -8,6 +12,12 @@ import type {
   YouTubeUrlMode,
 } from '../types/archive';
 import { resolveShowShortTitle } from '../lib/formatters';
+import {
+  computeTop10Ranking,
+  type RankedTop10Item,
+  type Top10Mode,
+  type Top10Scope,
+} from '../lib/top10Engine';
 import { ShowBadgePill } from './BrandAssets';
 import { ThumbnailImage } from './ThumbnailImage';
 import { normalizeCinemaItem, type CinemaItem } from './TitleCard';
@@ -15,7 +25,11 @@ import type { DetailTarget } from './DetailModal';
 
 export interface Top10RailProps {
   title: string;
-  items: CinemaItem[];
+  items?: CinemaItem[];
+  hub?: HubIndex | null;
+  relationships?: RelationshipCatalog | null;
+  activeShow?: ActiveShowFilter;
+  activeUniverse?: ActiveUniverseFilter;
   loadedShows: Partial<Record<ShowId, ShowDataset>>;
   shows: ShowMeta[];
   urlMode: YouTubeUrlMode;
@@ -26,6 +40,10 @@ export interface Top10RailProps {
 export function Top10Rail({
   title,
   items,
+  hub,
+  relationships = null,
+  activeShow = 'all',
+  activeUniverse = 'all',
   loadedShows,
   shows,
   urlMode,
@@ -33,7 +51,32 @@ export function Top10Rail({
   onOpenQueueSheet,
 }: Top10RailProps) {
   const railRef = useRef<HTMLDivElement | null>(null);
-  const topItems = items.slice(0, 10);
+  const [mode, setMode] = useState<Top10Mode>('daily');
+
+  const scope: Top10Scope = useMemo(() => {
+    if (activeShow !== 'all') return { kind: 'show', showId: activeShow };
+    if (activeUniverse !== 'all') return { kind: 'universe', universeId: activeUniverse };
+    return { kind: 'all' };
+  }, [activeShow, activeUniverse]);
+
+  const rankedItems: RankedTop10Item[] = useMemo(() => {
+    if (hub) {
+      return computeTop10Ranking({
+        hub,
+        loadedShows,
+        relationships,
+        mode,
+        scope,
+      });
+    }
+    return (items ?? []).slice(0, 10).map((unit, idx) => ({
+      unit,
+      rank: idx + 1,
+      score: 100 - idx,
+      rank_reason_ko:
+        mode === 'daily' ? '오늘의 대표 아카이브 추천' : '역대 대표 에피소드·특집',
+    }));
+  }, [hub, items, loadedShows, mode, relationships, scope]);
 
   const [scrollState, setScrollState] = useState({
     canScrollLeft: false,
@@ -83,9 +126,9 @@ export function Top10Rail({
       observer?.disconnect();
       window.removeEventListener('resize', updateScrollState);
     };
-  }, [topItems.length, updateScrollState]);
+  }, [rankedItems.length, updateScrollState]);
 
-  if (topItems.length === 0) {
+  if (rankedItems.length === 0) {
     return null;
   }
 
@@ -102,7 +145,7 @@ export function Top10Rail({
       data-testid="top10-rail"
       className="relative z-10 space-y-2 min-w-0"
     >
-      <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 flex items-center justify-between gap-2">
+      <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
           <span className="inline-flex items-center px-1.5 py-0.5 rounded-[2px] bg-[#E50914] text-white text-[10px] font-black tracking-wider leading-none shrink-0">
             TOP 10
@@ -112,21 +155,56 @@ export function Top10Rail({
           </h2>
         </div>
 
-        {scrollState.totalPages > 1 && (
+        <div className="flex items-center gap-3 shrink-0">
           <div
-            aria-hidden="true"
-            className="hidden md:flex items-center gap-1 shrink-0"
+            role="group"
+            aria-label="TOP 10 정렬 기준"
+            className="inline-flex items-center rounded-[4px] bg-[#181818] border border-white/12 p-0.5"
           >
-            {Array.from({ length: Math.min(scrollState.totalPages, 6) }).map((_, idx) => (
-              <span
-                key={idx}
-                className={`h-[2px] w-3 rounded-full transition-colors ${
-                  idx === scrollState.activePage ? 'bg-[#E5E5E5]' : 'bg-[#4D4D4D]'
-                }`}
-              />
-            ))}
+            <button
+              type="button"
+              data-testid="top10-mode-daily"
+              aria-pressed={mode === 'daily'}
+              onClick={() => setMode('daily')}
+              className={`px-2.5 py-1 rounded-[3px] text-[11px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                mode === 'daily'
+                  ? 'bg-[#E50914] text-white'
+                  : 'text-[#B3B3B3] hover:text-white'
+              }`}
+            >
+              오늘의 TOP 10
+            </button>
+            <button
+              type="button"
+              data-testid="top10-mode-all_time"
+              aria-pressed={mode === 'all_time'}
+              onClick={() => setMode('all_time')}
+              className={`px-2.5 py-1 rounded-[3px] text-[11px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                mode === 'all_time'
+                  ? 'bg-[#F5F2EB] text-[#141414]'
+                  : 'text-[#B3B3B3] hover:text-white'
+              }`}
+            >
+              역대 대표 TOP 10
+            </button>
           </div>
-        )}
+
+          {scrollState.totalPages > 1 && (
+            <div
+              aria-hidden="true"
+              className="hidden md:flex items-center gap-1 shrink-0"
+            >
+              {Array.from({ length: Math.min(scrollState.totalPages, 6) }).map((_, idx) => (
+                <span
+                  key={idx}
+                  className={`h-[2px] w-3 rounded-full transition-colors ${
+                    idx === scrollState.activePage ? 'bg-[#E5E5E5]' : 'bg-[#4D4D4D]'
+                  }`}
+                />
+              ))}
+            </div>
+          )}
+        </div>
       </div>
 
       <div className="nf-rail-group relative max-w-[1440px] mx-auto">
@@ -146,9 +224,9 @@ export function Top10Rail({
           data-scroll-rail="true"
           className="w-full max-w-full overflow-x-auto no-scrollbar snap-x snap-mandatory flex items-start gap-4 sm:gap-6 px-3 sm:px-6 lg:px-10 py-5 -my-3"
         >
-          {topItems.map((item, idx) => {
-            const rank = idx + 1;
-            const norm = normalizeCinemaItem(item, loadedShows, urlMode);
+          {rankedItems.map((entry) => {
+            const { unit, rank, rank_reason_ko } = entry;
+            const norm = normalizeCinemaItem(unit, loadedShows, urlMode);
             const showShort = resolveShowShortTitle(norm.showId, shows);
             const isMultiEpisodeSpecial = norm.kind === 'special' && norm.episodeCount >= 2;
             const requiresBatchSheet = norm.plan.batches.length > 1;
@@ -223,7 +301,7 @@ export function Top10Rail({
                       </button>
 
                       <div className="pointer-events-none absolute top-1.5 left-1.5">
-                        <ShowBadgePill showId={norm.showId} label={showShort} size="sm" />
+                        <ShowBadgePill showId={norm.showId} label={showShort} size="sm" onMedia />
                       </div>
 
                       <div className="absolute bottom-1.5 right-1.5 z-10">
@@ -266,7 +344,7 @@ export function Top10Rail({
                 <button
                   type="button"
                   onClick={() => onOpenDetail(detailTarget)}
-                  className="w-[155px] sm:w-[195px] text-left mt-1.5 focus:outline-none cursor-pointer"
+                  className="w-[155px] sm:w-[195px] text-left mt-1.5 focus:outline-none cursor-pointer space-y-0.5"
                 >
                   <p className="text-[12px] sm:text-[13px] font-bold text-[#E5E5E5] group-hover:text-white line-clamp-1 transition-colors">
                     {norm.titleKo}
@@ -277,6 +355,12 @@ export function Top10Rail({
                       : norm.globalNumber
                         ? `${showShort} · ${norm.yearLabel} · ${norm.globalNumber}화`
                         : `${showShort} · ${norm.yearLabel}`}
+                  </p>
+                  <p
+                    data-testid={`top10-reason-${rank}`}
+                    className="text-[10px] font-semibold text-[#B3B3B3] line-clamp-1"
+                  >
+                    {rank_reason_ko}
                   </p>
                 </button>
               </article>

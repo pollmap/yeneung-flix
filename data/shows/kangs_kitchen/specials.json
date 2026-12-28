@@ -1,0 +1,236 @@
+[
+  {
+    "show_id": "kangs_kitchen",
+    "special_id": "kk-sp-s01",
+    "title_ko": "강식당 시즌 1 · 제주 월령리 강호동까스 (6부작)",
+    "summary_ko": "신서유기4 송가락 공약에서 탄생한 제주 월령리 강식당 시즌 1 전체 영업 아크입니다.",
+    "era_id": "kk-s1",
+    "episode_ids": [
+      "kk-s01-e01",
+      "kk-s01-e02",
+      "kk-s01-e03",
+      "kk-s01-e04",
+      "kk-s01-e05",
+      "kk-s01-e06"
+    ],
+    "episode_count": 6,
+    "start_date": "2017-12-05",
+    "end_date": "2018-01-09",
+    "ontology": {
+      "format": [
+        "chef_mentoring_show",
+        "restaurant_variety",
+        "cooking_business"
+      ],
+      "themes": [
+        "food_mukbang",
+        "teamwork_kitchen",
+        "spinoff_arc",
+        "jeju_island"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "healing_kitchen",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "long_challenge",
+      "skit_office",
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 6,
+    "total_duration_sec": 7559,
+    "thumbnail_url": "https://i.ytimg.com/vi/Ps9HccWlLm4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Ps9HccWlLm4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/PSEeF_klEnA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Rq2DWSxhed4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/jbnXrs8Wv2U/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Ps9HccWlLm4/sddefault.jpg",
+      "https://i.ytimg.com/vi/PSEeF_klEnA/sddefault.jpg",
+      "https://i.ytimg.com/vi/Rq2DWSxhed4/sddefault.jpg",
+      "https://i.ytimg.com/vi/jbnXrs8Wv2U/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kk-s01-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "kangs_kitchen",
+    "special_id": "kk-sp-s02",
+    "title_ko": "강식당 시즌 2 · 경주 강볶이 대작전 (6부작)",
+    "summary_ko": "피오 합류와 가락국수·짜장떡볶이·김치밥으로 경주 화랑교육원을 사로잡은 시즌 2입니다.",
+    "era_id": "kk-s2",
+    "episode_ids": [
+      "kk-s02-e01",
+      "kk-s02-e02",
+      "kk-s02-e03",
+      "kk-s02-e04",
+      "kk-s02-e05",
+      "kk-s02-e06"
+    ],
+    "episode_count": 6,
+    "start_date": "2019-05-31",
+    "end_date": "2019-07-05",
+    "ontology": {
+      "format": [
+        "chef_mentoring_show",
+        "restaurant_variety",
+        "cooking_business"
+      ],
+      "themes": [
+        "food_mukbang",
+        "teamwork_kitchen",
+        "spinoff_arc",
+        "gyeongju_hanok"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "healing_kitchen",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "long_challenge",
+      "skit_office",
+      "game_quiz",
+      "chase_mystery",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 6,
+    "total_duration_sec": 7298,
+    "thumbnail_url": "https://i.ytimg.com/vi/S_r55DP_w_8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/S_r55DP_w_8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/KJcRhfTGBy8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Bc912xt5XEg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/FpTITFmElos/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/S_r55DP_w_8/sddefault.jpg",
+      "https://i.ytimg.com/vi/KJcRhfTGBy8/sddefault.jpg",
+      "https://i.ytimg.com/vi/Bc912xt5XEg/sddefault.jpg",
+      "https://i.ytimg.com/vi/FpTITFmElos/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kk-s02-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "kangs_kitchen",
+    "special_id": "kk-sp-s03",
+    "title_ko": "강식당 시즌 3 · 조삐에로 규현의 강핏자 (5부작)",
+    "summary_ko": "규현 합류로 강핏자로 변신해 60cm 피자와 감동·웃음의 피날레를 장식한 시즌 3입니다.",
+    "era_id": "kk-s3",
+    "episode_ids": [
+      "kk-s03-e01",
+      "kk-s03-e02",
+      "kk-s03-e03",
+      "kk-s03-e04",
+      "kk-s03-e05"
+    ],
+    "episode_count": 5,
+    "start_date": "2019-07-05",
+    "end_date": "2019-08-02",
+    "ontology": {
+      "format": [
+        "restaurant_variety",
+        "cooking_business",
+        "settlement_special"
+      ],
+      "themes": [
+        "food_mukbang",
+        "teamwork_kitchen",
+        "spinoff_arc",
+        "gyeongju_hanok"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "healing_kitchen",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "binge_arc"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "long_challenge",
+      "skit_office",
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 5,
+    "total_duration_sec": 8610,
+    "thumbnail_url": "https://i.ytimg.com/vi/zWsoC4A7xEk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/zWsoC4A7xEk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/pvDLD-lued4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/F3h2MZv_nRk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/wWXBnh3kCwo/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/zWsoC4A7xEk/sddefault.jpg",
+      "https://i.ytimg.com/vi/pvDLD-lued4/sddefault.jpg",
+      "https://i.ytimg.com/vi/F3h2MZv_nRk/sddefault.jpg",
+      "https://i.ytimg.com/vi/wWXBnh3kCwo/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kk-s03-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

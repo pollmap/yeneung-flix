@@ -2,12 +2,14 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Loader2, RotateCcw, X } from 'lucide-react';
 import type {
   ActiveShowFilter,
+  ActiveUniverseFilter,
   AvailabilityStatus,
   BrowseFilterState,
   BrowseSortMode,
   CrossFormatId,
   Episode,
   Era,
+  RelationshipCatalog,
   ShowDataset,
   ShowId,
   ShowMeta,
@@ -17,8 +19,10 @@ import type {
 } from '../types/archive';
 import { isOriginalFullPlayable } from '../lib/seriesEntry';
 import {
+  ORDERED_SHOW_IDS,
   SHOW_FALLBACK_META,
   buildOntologyLabelMap,
+  getShowIdsInUniverse,
 } from '../lib/formatters';
 import { BrowseTimelineStrip } from './BrowseTimelineStrip';
 import { EpisodeGuideRow } from './EpisodeGuideRow';
@@ -29,7 +33,11 @@ export interface BrowseGridViewProps {
   shows: ShowMeta[];
   loadedShows: Partial<Record<ShowId, ShowDataset>>;
   activeShow: ActiveShowFilter;
+  activeUniverse?: ActiveUniverseFilter;
+  relationships?: RelationshipCatalog | null;
   loadingShowId?: ShowId | null;
+  errorShowId?: ShowId | null;
+  onRetryShow?: (showId: ShowId) => void;
   onSelectShow: (showId: ActiveShowFilter) => void;
   mode: 'specials' | 'episodes';
   filters: BrowseFilterState;
@@ -55,15 +63,6 @@ export const DEFAULT_BROWSE_FILTERS: BrowseFilterState = {
 };
 
 const PAGE_SIZE = 30;
-
-const SHOW_ORDER: readonly ShowId[] = [
-  'mudo',
-  '1n2d',
-  'njttw',
-  'great_escape',
-  'earth_arcade',
-  'running_man',
-];
 
 const CROSS_FORMAT_OPTIONS: ReadonlyArray<{ id: CrossFormatId | ''; label: string }> = [
   { id: '', label: '전체' },
@@ -129,7 +128,11 @@ export function EpisodesGuideView({
   shows,
   loadedShows,
   activeShow,
+  activeUniverse = 'all',
+  relationships = null,
   loadingShowId = null,
+  errorShowId = null,
+  onRetryShow,
   onSelectShow,
   filters,
   urlMode,
@@ -141,12 +144,17 @@ export function EpisodesGuideView({
 }: Omit<BrowseGridViewProps, 'mode'>) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
-  // In full-episode schedule mode, pick the active single show (or first loaded show, fallback 'mudo')
+  // In full-episode schedule mode, pick the active single show (respecting activeUniverse fallback)
   const effectiveShowId: ShowId = useMemo(() => {
     if (activeShow !== 'all') return activeShow;
-    const firstLoaded = SHOW_ORDER.find((id) => Boolean(loadedShows[id]));
+    if (activeUniverse !== 'all') {
+      const universeShows = getShowIdsInUniverse(activeUniverse, shows, relationships);
+      const firstLoadedInUniverse = universeShows.find((id) => Boolean(loadedShows[id]));
+      return firstLoadedInUniverse ?? universeShows[0] ?? 'mudo';
+    }
+    const firstLoaded = ORDERED_SHOW_IDS.find((id) => Boolean(loadedShows[id]));
     return firstLoaded ?? shows[0]?.show_id ?? 'mudo';
-  }, [activeShow, loadedShows, shows]);
+  }, [activeShow, activeUniverse, loadedShows, relationships, shows]);
 
   const dataset = loadedShows[effectiveShowId];
   const showMeta = useMemo(
@@ -154,12 +162,12 @@ export function EpisodesGuideView({
     [effectiveShowId, shows]
   );
 
-  // If user is on Episodes tab and effectiveShowId isn't loaded yet, trigger lazy load
+  // If user is on Episodes tab and effectiveShowId isn't loaded yet, trigger lazy load (stop retrying on error)
   useEffect(() => {
-    if (!dataset && loadingShowId !== effectiveShowId) {
+    if (!dataset && loadingShowId !== effectiveShowId && errorShowId !== effectiveShowId) {
       onSelectShow(effectiveShowId);
     }
-  }, [dataset, effectiveShowId, loadingShowId, onSelectShow]);
+  }, [dataset, effectiveShowId, errorShowId, loadingShowId, onSelectShow]);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
@@ -362,13 +370,16 @@ export function EpisodesGuideView({
         </div>
       </div>
 
-      {/* 6-Show switcher bar */}
+      {/* 12-Show switcher bar */}
       <div
         role="group"
         aria-label="편성표 프로그램 선택"
         className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"
       >
-        {SHOW_ORDER.map((id) => {
+        {(activeUniverse !== 'all'
+          ? getShowIdsInUniverse(activeUniverse, shows, relationships)
+          : ORDERED_SHOW_IDS
+        ).map((id) => {
           const meta = shows.find((s) => s.show_id === id);
           const fb = SHOW_FALLBACK_META[id];
           const active = effectiveShowId === id;
@@ -404,12 +415,28 @@ export function EpisodesGuideView({
       </div>
 
       {!dataset ? (
-        <div className="rounded-lg bg-[#181818] border border-[rgba(245,242,235,0.08)] p-12 text-center space-y-3">
-          <Loader2 className="w-6 h-6 text-[#E50914] animate-spin mx-auto" />
-          <p className="text-[14px] font-bold text-white">
-            {showMeta?.short_title ?? fallbackShow.shortTitle} 전체 회차 편성표를 불러오는 중입니다...
-          </p>
-        </div>
+        errorShowId === effectiveShowId ? (
+          <div className="rounded-lg bg-[#181818] border border-[rgba(245,242,235,0.08)] p-12 text-center space-y-3">
+            <p className="text-[14px] font-bold text-white">
+              {showMeta?.short_title ?? fallbackShow.shortTitle} 전체 회차 편성표를 불러오지 못했습니다.
+            </p>
+            <button
+              type="button"
+              onClick={() => (onRetryShow ? onRetryShow(effectiveShowId) : onSelectShow(effectiveShowId))}
+              className="min-h-[40px] px-4 rounded-[4px] bg-[#E50914] hover:bg-[#F6121D] text-white text-[13px] font-bold inline-flex items-center gap-1.5 cursor-pointer"
+            >
+              <RotateCcw className="w-4 h-4" />
+              <span>다시 불러오기</span>
+            </button>
+          </div>
+        ) : (
+          <div className="rounded-lg bg-[#181818] border border-[rgba(245,242,235,0.08)] p-12 text-center space-y-3">
+            <Loader2 className="w-6 h-6 text-[#E50914] animate-spin mx-auto" />
+            <p className="text-[14px] font-bold text-white">
+              {showMeta?.short_title ?? fallbackShow.shortTitle} 전체 회차 편성표를 불러오는 중입니다...
+            </p>
+          </div>
+        )
       ) : (
         <>
           <div className="space-y-2.5">
@@ -643,6 +670,8 @@ export function BrowseGridView(props: BrowseGridViewProps) {
         shows={props.shows}
         loadedShows={props.loadedShows}
         activeShow={props.activeShow}
+        activeUniverse={props.activeUniverse}
+        relationships={props.relationships}
         loadingShowId={props.loadingShowId}
         onSelectShow={props.onSelectShow}
         filters={props.filters}
@@ -661,7 +690,11 @@ export function BrowseGridView(props: BrowseGridViewProps) {
       shows={props.shows}
       loadedShows={props.loadedShows}
       activeShow={props.activeShow}
+      activeUniverse={props.activeUniverse}
+      relationships={props.relationships}
       loadingShowId={props.loadingShowId}
+      errorShowId={props.errorShowId}
+      onRetryShow={props.onRetryShow}
       onSelectShow={props.onSelectShow}
       filters={props.filters}
       urlMode={props.urlMode}

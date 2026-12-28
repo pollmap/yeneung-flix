@@ -2,8 +2,10 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, ChevronLeft, ChevronRight, Info, Play, Tv } from 'lucide-react';
 import type {
   ActiveShowFilter,
+  ActiveUniverseFilter,
   CrossFormatId,
   HubIndex,
+  RelationshipCatalog,
   ShowDataset,
   ShowMeta,
   YouTubeLinkPlan,
@@ -22,6 +24,9 @@ import {
   AvailabilityBadge,
   CROSS_FORMAT_META,
   SHOW_FALLBACK_META,
+  SHOW_UNIVERSE_BY_ID,
+  UNIVERSE_META,
+  getShowIdsInUniverse,
   resolveShowShortTitle,
 } from '../../lib/formatters';
 import { buildOrderedSpecialArc } from '../../lib/seriesEntry';
@@ -34,12 +39,15 @@ export interface MultidimExplorerVizProps {
   hub: HubIndex;
   shows: ShowMeta[];
   loadedShow: ShowDataset | null;
+  activeUniverse?: ActiveUniverseFilter;
+  relationships?: RelationshipCatalog | null;
   urlMode: YouTubeUrlMode;
   onOpenDetail: (target: DetailTarget) => void;
   onOpenQueueSheet: (plan: YouTubeLinkPlan, title: string) => void;
 }
 
 type ExplorerDatasetMode = 'specials' | 'episodes';
+type ExplorerColorMode = 'format' | 'show' | 'universe';
 
 const SVG_W = 880;
 const SVG_H = 386;
@@ -64,21 +72,24 @@ export function MultidimExplorerViz({
   hub,
   shows,
   loadedShow,
+  activeUniverse = 'all',
+  relationships = null,
   urlMode,
   onOpenDetail,
   onOpenQueueSheet,
 }: MultidimExplorerVizProps) {
   const specialsData = useMemo(
-    () => buildUnifiedExplorerData(hub, loadedShow, 'specials'),
-    [hub, loadedShow]
+    () => buildUnifiedExplorerData(hub, loadedShow, 'specials', activeUniverse, shows, relationships),
+    [activeUniverse, hub, loadedShow, relationships, shows]
   );
   const episodesData = useMemo(
-    () => buildUnifiedExplorerData(hub, loadedShow, 'episodes'),
-    [hub, loadedShow]
+    () => buildUnifiedExplorerData(hub, loadedShow, 'episodes', activeUniverse, shows, relationships),
+    [activeUniverse, hub, loadedShow, relationships, shows]
   );
 
   const [mode, setMode] = useState<ExplorerDatasetMode>('specials');
   const [yMetric, setYMetric] = useState<ExplorerYAxisMetric>('duration_min');
+  const [colorBy, setColorBy] = useState<ExplorerColorMode>('format');
   const [showFilter, setShowFilter] = useState<ActiveShowFilter>('all');
   const [formatFilter, setFormatFilter] = useState<CrossFormatId | 'all'>('all');
   const [selectedId, setSelectedId] = useState<string>(() => specialsData[0]?.id ?? '');
@@ -86,7 +97,7 @@ export function MultidimExplorerViz({
   useEffect(() => {
     setShowFilter('all');
     setFormatFilter('all');
-  }, [loadedShow?.show_id]);
+  }, [activeUniverse, loadedShow?.show_id]);
 
   const rawItems = mode === 'specials' ? specialsData : episodesData;
 
@@ -350,18 +361,25 @@ export function MultidimExplorerViz({
         : `${activeDatum.intensityScore}점`
     : '';
 
+  const visibleShowIds = useMemo(() => {
+    if (activeUniverse !== 'all') {
+      return getShowIdsInUniverse(activeUniverse, shows, relationships);
+    }
+    return [...ALL_SHOW_IDS];
+  }, [activeUniverse, relationships, shows]);
+
   return (
     <div data-testid="atlas-4d-explorer" className="space-y-5">
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div className="space-y-1.5 max-w-[740px]">
           <p className="text-[11px] font-bold tracking-[0.14em] uppercase text-[#808080] tabular-nums">
-            03 · ARCHIVE DISTRIBUTION · {filteredItems.length}
+            04 · ARCHIVE DISTRIBUTION · {filteredItems.length}
             {mode === 'specials' ? '편' : '화'}
           </p>
           <h3 className="text-[18px] sm:text-[22px] font-black text-[#F5F2EB] tracking-tight leading-snug break-keep">
             {loadedShow
               ? `${resolveShowShortTitle(loadedShow.show_id, shows)} 4차원 탐색기`
-              : '03 4차원 크로스쇼 탐색기'}
+              : '04 4차원 크로스쇼 탐색기'}
           </h3>
           <p className="text-[13px] text-[#B3B3B3] leading-relaxed break-keep">
             원의 가로 위치는 방영 연도(2005–2026), 세로 위치는 분량·화수·몰입 강도, 크기와 색상은 파트 수와 포맷을, 테두리는 공식 재생 상태를 뜻합니다.
@@ -431,6 +449,33 @@ export function MultidimExplorerViz({
           </div>
 
           {!loadedShow && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11.5px] font-bold text-[#808080] mr-1">색상:</span>
+              {(
+                [
+                  { id: 'format', label: '포맷' },
+                  { id: 'show', label: '프로그램' },
+                  { id: 'universe', label: '유니버스' },
+                ] as const
+              ).map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  aria-pressed={colorBy === opt.id}
+                  onClick={() => setColorBy(opt.id)}
+                  className={`px-2 py-1 rounded-[3px] text-[11px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                    colorBy === opt.id
+                      ? 'bg-[#F5F2EB] text-[#141414]'
+                      : 'border border-[rgba(245,242,235,0.12)] text-[#B3B3B3] hover:text-[#F5F2EB]'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+          )}
+
+          {!loadedShow && (
             <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
               <button
                 type="button"
@@ -442,9 +487,9 @@ export function MultidimExplorerViz({
                     : 'border border-[rgba(245,242,235,0.10)] text-[#B3B3B3] hover:text-[#F5F2EB]'
                 }`}
               >
-                전체 6예능
+                {activeUniverse !== 'all' ? '유니버스 전체' : '전체 12예능'}
               </button>
-              {ALL_SHOW_IDS.map((id) => {
+              {visibleShowIds.map((id) => {
                 const isSelected = showFilter === id;
                 const accent = SHOW_FALLBACK_META[id].accentColor;
                 return (
@@ -693,6 +738,15 @@ export function MultidimExplorerViz({
           {plottedBubbles.map(({ datum, x, y, r }) => {
             const isSelected = activeDatum?.id === datum.id;
             const fmtMeta = CROSS_FORMAT_META[datum.crossFormat] ?? CROSS_FORMAT_META.talk_special;
+            const showColor = SHOW_FALLBACK_META[datum.showId]?.accentColor ?? fmtMeta.color;
+            const uniColor =
+              UNIVERSE_META[SHOW_UNIVERSE_BY_ID[datum.showId]]?.accent_color ?? fmtMeta.color;
+            const bubbleFill =
+              colorBy === 'show'
+                ? showColor
+                : colorBy === 'universe'
+                  ? uniColor
+                  : fmtMeta.color;
             const playable = isAtlasPlayableStatus(datum.availabilityStatus);
 
             return (
@@ -702,7 +756,7 @@ export function MultidimExplorerViz({
                 cx={x}
                 cy={y}
                 r={isSelected ? r + 2.5 : r}
-                fill={fmtMeta.color}
+                fill={bubbleFill}
                 fillOpacity={isSelected ? 0.96 : 0.42}
                 stroke={isSelected ? '#FFFFFF' : playable ? '#F5F2EB' : '#808080'}
                 strokeOpacity={isSelected ? 1 : 0.45}

@@ -1,0 +1,3328 @@
+[
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e01",
+    "global_number": 1,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 1,
+    "air_date": "2014-05-10",
+    "title_ko": "이덕만 회장 살인사건 (1부)",
+    "title_en": "Crime Scene S1 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-01",
+    "synopsis_ko": "《크라임씬》 시즌 1 1화(이덕만 회장 자택). 수천억 자산가 이덕만 회장이 밀실에서 피살되며 크라임씬 첫 추리 게임이 시작됩니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "이덕만 회장 자택"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "임방글",
+      "헨리"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_premiere"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "cs-s01-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "season_premiere"
+    ],
+    "signature_moment_ko": "이덕만 회장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "EdkX6Xo2YIc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)집에서 피살된 수천억 원대 재력가! 범행시간 내 아무도 드나들지 않은 그의 방 문? 이덕만 회장 살인사건 | 크라임씬 | JTBC 140517 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3416,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:이덕만 회장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e02",
+    "global_number": 2,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 2,
+    "air_date": "2014-05-17",
+    "title_ko": "이덕만 회장 살인사건 (2부)",
+    "title_en": "Crime Scene S1 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-01",
+    "synopsis_ko": "《크라임씬》 시즌 1 2화(이덕만 회장 자택). CCTV 단서와 추가 브리핑을 통해 첫 번째 진범을 지목하는 2부 결말입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "이덕만 회장 자택"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "임방글",
+      "헨리"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e01",
+      "next_episode_id": "cs-s01-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "이덕만 회장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "EdkX6Xo2YIc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)집에서 피살된 수천억 원대 재력가! 범행시간 내 아무도 드나들지 않은 그의 방 문? 이덕만 회장 살인사건 | 크라임씬 | JTBC 140517 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3416,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:이덕만 회장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e03",
+    "global_number": 3,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 3,
+    "air_date": "2014-05-24",
+    "title_ko": "미술실 살인사건 (1부)",
+    "title_en": "Crime Scene S1 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-02",
+    "synopsis_ko": "《크라임씬》 시즌 1 3화(영국 고등학교 미술실). 방과 후 고등학교 미술실에서 깨진 석고상과 함께 발견된 학생 사망 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "영국 고등학교 미술실"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "임방글",
+      "강민혁"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e02",
+      "next_episode_id": "cs-s01-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "campus_mystery"
+    ],
+    "signature_moment_ko": "미술실 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_7x5YjnHBQM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)영국의 한 고등학교 방과 후 미술실, 깨진 석고상과 숨진 채 발견된 학생🏫 미술실 살인사건 | 크라임씬 | JTBC 140531 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3665,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:미술실 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e04",
+    "global_number": 4,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 4,
+    "air_date": "2014-05-31",
+    "title_ko": "미술실 살인사건 (2부)",
+    "title_en": "Crime Scene S1 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-02",
+    "synopsis_ko": "《크라임씬》 시즌 1 4화(영국 고등학교 미술실). 추가 현장 검증에서 드러난 혈흔과 반전의 진실을 추적하는 2부입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "영국 고등학교 미술실"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "임방글",
+      "강민혁"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e03",
+      "next_episode_id": "cs-s01-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "campus_mystery"
+    ],
+    "signature_moment_ko": "미술실 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_7x5YjnHBQM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)영국의 한 고등학교 방과 후 미술실, 깨진 석고상과 숨진 채 발견된 학생🏫 미술실 살인사건 | 크라임씬 | JTBC 140531 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3665,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:미술실 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e05",
+    "global_number": 5,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 5,
+    "air_date": "2014-06-07",
+    "title_ko": "이팀장 살인사건 (1부)",
+    "title_en": "Crime Scene S1 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-03",
+    "synopsis_ko": "《크라임씬》 시즌 1 5화(무역회사 사무실). 무역회사 최연소 팀장이 의문의 죽음을 맞으며 사내 암투가 수면 위로 떠오릅니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "무역회사 사무실"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "강용석",
+      "성규"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e04",
+      "next_episode_id": "cs-s01-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "이팀장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "RmzHpuJbEIU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)무역회사 최연소 팀장의 죽음💥 왜 용의자들은 범행시간에 전부 화장실에 있었을까? 이팀장 살인사건 | 크라임씬 | JTBC 140614 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3606,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:이팀장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e06",
+    "global_number": 6,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 6,
+    "air_date": "2014-06-14",
+    "title_ko": "이팀장 살인사건 (2부)",
+    "title_en": "Crime Scene S1 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-03",
+    "synopsis_ko": "《크라임씬》 시즌 1 6화(무역회사 사무실). 화재 경보와 라이터 단서, 박지윤의 열연이 빛난 이팀장 사건 최종장입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "무역회사 사무실"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "강용석",
+      "성규"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e05",
+      "next_episode_id": "cs-s01-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "이팀장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "RmzHpuJbEIU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)무역회사 최연소 팀장의 죽음💥 왜 용의자들은 범행시간에 전부 화장실에 있었을까? 이팀장 살인사건 | 크라임씬 | JTBC 140614 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3606,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:이팀장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e07",
+    "global_number": 7,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 7,
+    "air_date": "2014-06-21",
+    "title_ko": "교도소 살인사건",
+    "title_en": "Crime Scene S1 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-04",
+    "synopsis_ko": "《크라임씬》 시즌 1 7화(교도소 독방). 정전 중 교도소 독방에서 갱단 보스와 넘버2가 동시에 쓰러진 밀실 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "교도소 독방"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "강용석",
+      "키"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e06",
+      "next_episode_id": "cs-s01-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/YUXBPNAaMNQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/YUXBPNAaMNQ/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "locked_room"
+    ],
+    "signature_moment_ko": "교도소 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "YUXBPNAaMNQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)교도소 정전 중 독방에 나란히 쓰러진 갱단 보스와 교살된 채 발견된 No.2👨‍🎤 교도소 살인사건 | 크라임씬 | JTBC 140621 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3994,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:교도소 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/YUXBPNAaMNQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/YUXBPNAaMNQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e08",
+    "global_number": 8,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 8,
+    "air_date": "2014-06-28",
+    "title_ko": "고여사 살인사건",
+    "title_en": "Crime Scene S1 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-05",
+    "synopsis_ko": "《크라임씬》 시즌 1 8화(가정집). 스타 의사의 아내가 목욕가운을 입은 채 쓰러진 채 발견된 가정 내 미스터리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "가정집"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "강용석",
+      "소유"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e07",
+      "next_episode_id": "cs-s01-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/00H0PE9HsM4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/00H0PE9HsM4/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "고여사 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "00H0PE9HsM4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)스타 의사를 둔 부인의 비극?👨‍⚕️ 가정집에서 목욕가운을 입고 쓰러진 채 발견된 고여사 살인사건 | 크라임씬 | JTBC 140628 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3818,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:고여사 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/00H0PE9HsM4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/00H0PE9HsM4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e09",
+    "global_number": 9,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 9,
+    "air_date": "2014-07-05",
+    "title_ko": "축구장 살인사건",
+    "title_en": "Crime Scene S1 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-06",
+    "synopsis_ko": "《크라임씬》 시즌 1 9화(프로축구 경기장). 축구장 골대에 숨져 있는 프로축구 심판과 한 손에 쥐어진 부심기의 비밀을 파헤칩니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "프로축구 경기장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "강용석",
+      "하하"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "immersive_drama",
+        "comic_adlib"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e08",
+      "next_episode_id": "cs-s01-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sMl0r_xpF78/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sMl0r_xpF78/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "축구장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sMl0r_xpF78",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)축구장 골대에 숨져 있는 프로축구 심판과 한 손에 쥐어진 부심기?⚽ 축구장 살인사건 | 크라임씬 | JTBC 140705 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3912,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:축구장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/sMl0r_xpF78/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sMl0r_xpF78/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s01-e10",
+    "global_number": 10,
+    "era_id": "cs-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 10,
+    "air_date": "2014-07-12",
+    "title_ko": "여배우 살인사건",
+    "title_en": "Crime Scene S1 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s01-07",
+    "synopsis_ko": "《크라임씬》 시즌 1 10화(영화 촬영장). 촬영 현장에서 벌어진 여배우 사망 사건으로 시즌 1 대단원을 장식합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "영화 촬영장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "전현무",
+      "홍진호",
+      "NS윤지"
+    ],
+    "guests": [
+      "강용석",
+      "조갑경"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "finale_twist",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_finale",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e09",
+      "next_episode_id": "cs-s02-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/JzkpJeOfNHU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/JzkpJeOfNHU/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "season_finale"
+    ],
+    "signature_moment_ko": "여배우 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "JzkpJeOfNHU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)호러영화 촬영 현장 내 고문실에서 영화 대본대로 사망한 주인공?! 여배우 살인사건 | 크라임씬 | JTBC 140712 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4163,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s1_case_match:여배우 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/JzkpJeOfNHU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/JzkpJeOfNHU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e01",
+    "global_number": 11,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 1,
+    "air_date": "2015-04-08",
+    "title_ko": "갤러리 살인사건",
+    "title_en": "Crime Scene S2 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-01",
+    "synopsis_ko": "《크라임씬》 시즌 2 1화(갤러리 전시장). 결혼식 전날 핏빛 웨딩드레스와 함께 액자 프레임에 갇혀 발견된 신부 살인사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "갤러리 전시장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "김지훈"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_premiere",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s01-e10",
+      "next_episode_id": "cs-s02-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MpLMvAFNLgU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MpLMvAFNLgU/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "season_premiere"
+    ],
+    "signature_moment_ko": "갤러리 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MpLMvAFNLgU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) 결혼식 전날 핏빛 웨딩드레스와 함께 프레임에 갇힌 신부👰🩸 갤러리 살인사건 | 크라임씬2 | JTBC 150408 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3668,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:갤러리 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/MpLMvAFNLgU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MpLMvAFNLgU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e02",
+    "global_number": 12,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 2,
+    "air_date": "2015-04-15",
+    "title_ko": "통닭집 살인사건",
+    "title_en": "Crime Scene S2 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-02",
+    "synopsis_ko": "《크라임씬》 시즌 2 2화(통닭집 골목). 미라처럼 감긴 사체와 장진 감독의 소름 돋는 예언 추리가 빛난 통닭집 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "통닭집 골목"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "오현민"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e01",
+      "next_episode_id": "cs-s02-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/IVo9NGg4K-U/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/IVo9NGg4K-U/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "통닭집 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "IVo9NGg4K-U",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)넘쳐나는 증거와 추리, 하지만 돌아버린 연기력으로 모두를 속인ㅎ 통닭집 살인사건 | 크라임씬2 | JTBC 150415 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3881,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:통닭집 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/IVo9NGg4K-U/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/IVo9NGg4K-U/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e03",
+    "global_number": 13,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 3,
+    "air_date": "2015-04-22",
+    "title_ko": "미인대회 살인사건",
+    "title_en": "Crime Scene S2 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-03",
+    "synopsis_ko": "《크라임씬》 시즌 2 3화(미인대회 생방송 무대). 생방송 미인대회 도중 무대 뒤에서 벌어진 전설의 추리·메소드 연기 레전드 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "미인대회 생방송 무대"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "김지훈"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "immersive_drama",
+        "comic_adlib"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e02",
+      "next_episode_id": "cs-s02-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Katn_YDQbsU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Katn_YDQbsU/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "showbiz_backstage"
+    ],
+    "signature_moment_ko": "미인대회 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Katn_YDQbsU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) ⭐레.전.드⭐ 생방송 도중 벌어진 의문의 미인대회 살인사건 | 크라임씬2 | JTBC 150422 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3838,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:미인대회 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/Katn_YDQbsU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Katn_YDQbsU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e04",
+    "global_number": 14,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 4,
+    "air_date": "2015-04-29",
+    "title_ko": "재벌가 여대생 살인사건",
+    "title_en": "Crime Scene S2 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-04",
+    "synopsis_ko": "《크라임씬》 시즌 2 4화(재벌가 저택). 생일파티 다음날 목을 맨 채 발견된 재벌가 여대생과 얽힌 치정·유산 다툼 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "재벌가 저택"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "시우민"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e03",
+      "next_episode_id": "cs-s02-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/B430Q5u8Qvk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/B430Q5u8Qvk/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "family_secrets"
+    ],
+    "signature_moment_ko": "재벌가 여대생 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "B430Q5u8Qvk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) 생일파티 다음날 목을 맨 채 발견된 여자와 얽히고 섥힌 라부라부(?)💞 재벌가 여대생 살인사건 | 크라임씬2 | JTBC 150429 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3289,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:재벌가 여대생 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/B430Q5u8Qvk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/B430Q5u8Qvk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e05",
+    "global_number": 15,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 5,
+    "air_date": "2015-05-06",
+    "title_ko": "연예 기획사 살인사건",
+    "title_en": "Crime Scene S2 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-05",
+    "synopsis_ko": "《크라임씬》 시즌 2 5화(아이돌 기획사). 컴백 하루 전날 아이돌 리더와 기획사 대표가 동시에 사망한 최초의 이중 살인사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "아이돌 기획사"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "시우민"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e04",
+      "next_episode_id": "cs-s02-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/aP5w315VAys/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/aP5w315VAys/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "showbiz_backstage"
+    ],
+    "signature_moment_ko": "연예 기획사 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "aP5w315VAys",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)충격의 이중살인💥 쇼케이스를 하루 앞둔 아이돌 리더와 엔터 회사 대표의 죽음! 연예 기획사 살인사건 | 크라임씬2 | JTBC 150506 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3630,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:연예 기획사 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/aP5w315VAys/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/aP5w315VAys/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e06",
+    "global_number": 16,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 6,
+    "air_date": "2015-05-13",
+    "title_ko": "크루즈 살인사건 (1탄)",
+    "title_en": "Crime Scene S2 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-06",
+    "synopsis_ko": "《크라임씬》 시즌 2 6화(호화 크루즈 선상). 불꽃놀이 도중 총상으로 숨진 일등 항해사의 죽음을 둘러싼 선상 추리극입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "호화 크루즈 선상"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "시우민",
+      "NS윤지"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e05",
+      "next_episode_id": "cs-s02-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Tgkh1Ly_3q0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Tgkh1Ly_3q0/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "locked_room"
+    ],
+    "signature_moment_ko": "크루즈 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Tgkh1Ly_3q0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)초호화 크루즈의 부선장이 불꽃놀이 중 총을 맞고 사체로 발견됐다🚢 크루즈 살인사건① | 크라임씬2 | JTBC 150513 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3802,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:크루즈 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/Tgkh1Ly_3q0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Tgkh1Ly_3q0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e07",
+    "global_number": 17,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 7,
+    "air_date": "2015-05-20",
+    "title_ko": "크루즈 살인사건 II (2탄)",
+    "title_en": "Crime Scene S2 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-06",
+    "synopsis_ko": "《크라임씬》 시즌 2 7화(호화 크루즈 선상). 전원 앞에서 벌어진 홍선장의 두 번째 죽음, 크라임씬 최초의 연쇄 살인 서사입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "호화 크루즈 선상"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "강민혁",
+      "NS윤지"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e06",
+      "next_episode_id": "cs-s02-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZzSSUwxGMog/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZzSSUwxGMog/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "locked_room"
+    ],
+    "signature_moment_ko": "크루즈 살인사건 II 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZzSSUwxGMog",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)크씬 최초 연속 살인사건 발생?! 모두가 실시간으로 목격한 홍선장의 죽음😨 크루즈 살인사건② | 크라임씬2 | JTBC 150520 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3639,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:크루즈 살인사건 II",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZzSSUwxGMog/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZzSSUwxGMog/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e08",
+    "global_number": 18,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 8,
+    "air_date": "2015-05-27",
+    "title_ko": "804호 살인사건",
+    "title_en": "Crime Scene S2 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-07",
+    "synopsis_ko": "《크라임씬》 시즌 2 8화(아파트 804호 화단). 고층 아파트 화단에서 추락사한 채 발견된 피해자와 804호의 비밀을 밝힙니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "아파트 804호 화단"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "전현무"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e07",
+      "next_episode_id": "cs-s02-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/C2Usj1XBD0Q/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/C2Usj1XBD0Q/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "804호 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "C2Usj1XBD0Q",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) 아파트 화단에서 발견된 상흔을 입은 의심스러운 사체?!🏙 804호 살인사건 | 크라임씬2 | JTBC 150527 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3932,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:804호 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/C2Usj1XBD0Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/C2Usj1XBD0Q/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e09",
+    "global_number": 19,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 9,
+    "air_date": "2015-06-03",
+    "title_ko": "교차로 살인사건",
+    "title_en": "Crime Scene S2 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-08",
+    "synopsis_ko": "《크라임씬》 시즌 2 9화(새벽 교차로). 교통사고 현장에서 발견된 일간지 기자, 박지윤·홍진호·장동민의 치밀한 심리전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "새벽 교차로"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "보아"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e08",
+      "next_episode_id": "cs-s02-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/l0sQp4w-Cp0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/l0sQp4w-Cp0/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "교차로 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "l0sQp4w-Cp0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)재개발 마을 교통사고 현장 근처에서 발견된 유력 일간지 기자와 수상한 마을 사람들?! 교차로 살인사건 | 크라임씬2 | JTBC 150603 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3929,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:교차로 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/l0sQp4w-Cp0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/l0sQp4w-Cp0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e10",
+    "global_number": 20,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 10,
+    "air_date": "2015-06-10",
+    "title_ko": "산장 살인사건",
+    "title_en": "Crime Scene S2 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-09",
+    "synopsis_ko": "《크라임씬》 시즌 2 10화(고립된 산장). 폭우로 고립된 산장에서 공소시효를 앞두고 시체가 사라진 기묘한 연쇄 미스터리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "고립된 산장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "김지훈"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e09",
+      "next_episode_id": "cs-s02-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sB6zyD1uSew/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sB6zyD1uSew/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "locked_room"
+    ],
+    "signature_moment_ko": "산장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sB6zyD1uSew",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) 폭우로 고립된 상황 속 시체가 사라졌다?! 과거 사건의 공소시효를 앞두고 벌어진 또 다른 죽음! 산장 살인사건 | 크라임씬2 | JTBC 150610 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3796,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:산장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/sB6zyD1uSew/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sB6zyD1uSew/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e11",
+    "global_number": 21,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 11,
+    "air_date": "2015-06-17",
+    "title_ko": "크라임씬 PD 살인사건",
+    "title_en": "Crime Scene S2 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-10",
+    "synopsis_ko": "《크라임씬》 시즌 2 11화(JTBC 편집실). 녹화를 앞두고 편집실에서 살해된 PD! 프로파일러 표창원이 투입된 시즌 2 최종 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 편집실"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [
+      "표창원"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e10",
+      "next_episode_id": "cs-s02-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/c2z12W5u0QA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/c2z12W5u0QA/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "크라임씬 PD 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "c2z12W5u0QA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(80분 완결판)녹화를 앞두고 방송국 편집실에서 살해된 크라임씬 PD?! 프로파일러 표창원이 파헤치는 크라임씬 PD 살인사건 | 크라임씬2 | JTBC 150617 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 5151,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s2_case_match:크라임씬 PD 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/c2z12W5u0QA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/c2z12W5u0QA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s02-e12",
+    "global_number": 22,
+    "era_id": "cs-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 12,
+    "air_date": "2015-06-24",
+    "title_ko": "크라임씬 2 총결산 어워즈",
+    "title_en": "Crime Scene S2 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s02-11",
+    "synopsis_ko": "《크라임씬》 시즌 2 12화(JTBC 스튜디오). 베스트 클립상·연기왕·추리왕과 최종 상금 순위를 발표하는 시즌 2 총결산 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 스튜디오"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "홍진호",
+      "장동민",
+      "하니"
+    ],
+    "guests": [],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "finale_twist",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_finale"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e11",
+      "next_episode_id": "cs-s03-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/-aGLomT5SAk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/-aGLomT5SAk/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "season_finale"
+    ],
+    "signature_moment_ko": "크라임씬2 총결산 어워즈 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "-aGLomT5SAk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[크라임씬2][12-4] 크라임씬2 총 결산 l 베스트 클립상, 연기왕, 추리왕 그리고 최종 상금 순위 발표 (CRIME SCENE 2)",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1151,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.88,
+          "match_reason": "official_cs_s2_case_match:크라임씬2 총결산 어워즈",
+          "thumbnail_url": "https://i.ytimg.com/vi/-aGLomT5SAk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/-aGLomT5SAk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e01",
+    "global_number": 23,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 1,
+    "air_date": "2017-04-28",
+    "title_ko": "대선 후보 살인사건",
+    "title_en": "Crime Scene S3 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-01",
+    "synopsis_ko": "《크라임씬》 시즌 3 1화(선거 캠프). 대통령 선거 하루 전 유력 후보 피살! 정계를 뒤흔든 시즌 3의 강렬한 개막 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "선거 캠프"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "송재림"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_premiere"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s02-e12",
+      "next_episode_id": "cs-s03-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/S7duktmOZIg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/S7duktmOZIg/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "season_premiere"
+    ],
+    "signature_moment_ko": "대선 후보 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "S7duktmOZIg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)💥속보💥대통령 선거를 하루 앞두고 유력 후보 피살!? 정계를 혼란에 빠뜨린 대선 후보 살인사건 | 크라임씬3 | JTBC 170428 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4060,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:대선 후보 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/S7duktmOZIg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/S7duktmOZIg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e02",
+    "global_number": 24,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 2,
+    "air_date": "2017-05-05",
+    "title_ko": "스타 셰프 살인사건",
+    "title_en": "Crime Scene S3 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-02",
+    "synopsis_ko": "《크라임씬》 시즌 3 2화(고급 레스토랑 냉동고). 냉동고에 얼려져 사망 추정 시각조차 불명확한 스타 셰프 살인사건의 비밀을 풉니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "고급 레스토랑 냉동고"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "홍진호",
+      "하니"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e01",
+      "next_episode_id": "cs-s03-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/fxRou2Ds9nQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/fxRou2Ds9nQ/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "스타 셰프 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "fxRou2Ds9nQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)냉동고에 얼려져 사망추정시각을 가늠할 수 없는 상황.. 계속 울리는 피해자의 카드 알림? 스타셰프 살인사건👨‍🍳 | 크라임씬3 | JTBC 170505 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4177,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:스타 셰프 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/fxRou2Ds9nQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/fxRou2Ds9nQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e03",
+    "global_number": 25,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 3,
+    "air_date": "2017-05-12",
+    "title_ko": "경찰학교 살인사건",
+    "title_en": "Crime Scene S3 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-03",
+    "synopsis_ko": "《크라임씬》 시즌 3 3화(경찰학교 훈련장). 베테랑 형사 겸 교수가 경찰학교 훈련장에서 결박된 채 숨진 채 발견됩니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경찰학교 훈련장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "홍진호"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e02",
+      "next_episode_id": "cs-s03-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/F5UXpiQeDRc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/F5UXpiQeDRc/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "campus_mystery"
+    ],
+    "signature_moment_ko": "경찰학교 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "F5UXpiQeDRc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)경찰학교 실습실에 결박당해 숨진 베테랑 형사이자 교수👮‍♂️ 경찰학교 살인사건 | 크라임씬3 | JTBC 170512 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4053,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:경찰학교 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/F5UXpiQeDRc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/F5UXpiQeDRc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e04",
+    "global_number": 26,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 4,
+    "air_date": "2017-05-19",
+    "title_ko": "사기꾼 살인사건",
+    "title_en": "Crime Scene S3 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-04",
+    "synopsis_ko": "《크라임씬》 시즌 3 4화(사기단 아지트). 사체에서 나온 두 개의 신분증과 몽타주 일치! 김병옥의 압도적 연기가 빛난 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "사기단 아지트"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "김병옥",
+      "장동민"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e03",
+      "next_episode_id": "cs-s03-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0cY9UI3hfE4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0cY9UI3hfE4/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "guest_detective"
+    ],
+    "signature_moment_ko": "사기꾼 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0cY9UI3hfE4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)시체에서 나온 두 개의 신분증.. 그 중 한 개는 조선족 출신 용의자와 똑같은 얼굴!? 사기꾼 살인사건 | 크라임씬 3 | JTBC 170519 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3361,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:사기꾼 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/0cY9UI3hfE4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0cY9UI3hfE4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e05",
+    "global_number": 27,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 5,
+    "air_date": "2017-05-26",
+    "title_ko": "뮤지컬 배우 살인사건",
+    "title_en": "Crime Scene S3 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-05",
+    "synopsis_ko": "《크라임씬》 시즌 3 5화(뮤지컬 공연장). 공연 직후 로미오가 극 중 결말과 똑같은 방식으로 사망한 무대 위 미스터리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "뮤지컬 공연장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "차은우"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e04",
+      "next_episode_id": "cs-s03-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/HG7KtxY5dJ8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HG7KtxY5dJ8/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "showbiz_backstage"
+    ],
+    "signature_moment_ko": "뮤지컬 배우 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "HG7KtxY5dJ8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)공연이 끝나자마자 뮤지컬 엔딩 장면과 똑같은 모습으로 죽은 로미오🎭 뮤지컬 살인사건 | 크라임씬3 | JTBC 170526 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3974,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:뮤지컬 배우 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/HG7KtxY5dJ8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HG7KtxY5dJ8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e06",
+    "global_number": 28,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 6,
+    "air_date": "2017-06-02",
+    "title_ko": "숙다방 살인사건",
+    "title_en": "Crime Scene S3 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-06",
+    "synopsis_ko": "《크라임씬》 시즌 3 6화(80년대 음악다방). 80년대 음악다방을 배경으로 간첩 누명과 인신매매 배후가 얽힌 레전드 시대극 추리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "80년대 음악다방"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "소진"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "period_roleplay",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "period_drama"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e05",
+      "next_episode_id": "cs-s03-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/97tieGyJtMY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/97tieGyJtMY/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "period_drama"
+    ],
+    "signature_moment_ko": "숙다방 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "97tieGyJtMY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)간첩과 인신매매까지😨 컨셉,연기 레전드 찍은 80년대 음악다방 살인사건 | 크라임씬3 | JTBC 170602 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3793,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:숙다방 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/97tieGyJtMY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/97tieGyJtMY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e07",
+    "global_number": 29,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 7,
+    "air_date": "2017-06-09",
+    "title_ko": "캠핑장 살인사건",
+    "title_en": "Crime Scene S3 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-07",
+    "synopsis_ko": "《크라임씬》 시즌 3 7화(야외 캠핑장). 가족 캠핑장에서 벌어진 살인사건과 레전드 애드리브·치정 갈등을 다룬 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "야외 캠핑장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "차은우"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "immersive_drama",
+        "comic_adlib"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e06",
+      "next_episode_id": "cs-s03-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/FCYXsXwMMRM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/FCYXsXwMMRM/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "family_secrets"
+    ],
+    "signature_moment_ko": "캠핑장 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "FCYXsXwMMRM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂씨 없는(?) 수박이라니🍉＂ 크라임씬 레전드 💦무정자증 드립💦 ＜캠핑장 살인사건＞ 다시보기| 크라임씬3 | JTBC 170609 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4035,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:캠핑장 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/FCYXsXwMMRM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/FCYXsXwMMRM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e08",
+    "global_number": 30,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 8,
+    "air_date": "2017-06-16",
+    "title_ko": "과학고 살인사건",
+    "title_en": "Crime Scene S3 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-08",
+    "synopsis_ko": "《크라임씬》 시즌 3 8화(명문 과학고등학교). 1등만 하면 죽는 연쇄 살인범의 쪽지와 세 여고생의 미스터리한 죽음을 추적합니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "명문 과학고등학교"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "홍진호",
+      "표창원"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e07",
+      "next_episode_id": "cs-s03-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/7d8rFHzsu2Q/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/7d8rFHzsu2Q/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "campus_mystery"
+    ],
+    "signature_moment_ko": "과학고 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "7d8rFHzsu2Q",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)1등만 하면 죽는다? 연쇄 살인범이 남긴 쪽지와 세 여고생의 미스터리한 죽음! 과학고 살인사건 | 크라임씬3 | JTBC 170616 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3942,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:과학고 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/7d8rFHzsu2Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/7d8rFHzsu2Q/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e09",
+    "global_number": 31,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 9,
+    "air_date": "2017-06-23",
+    "title_ko": "대저택 살인사건",
+    "title_en": "Crime Scene S3 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-09",
+    "synopsis_ko": "《크라임씬》 시즌 3 9화(추리소설 거장의 대저택). 막대한 자산가이자 추리소설 거장이 욕실에서 사체로 발견된 막장 가족극 추리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "추리소설 거장의 대저택"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "장동민",
+      "홍진호"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e08",
+      "next_episode_id": "cs-s03-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/SRMqUT8IFms/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/SRMqUT8IFms/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "family_secrets"
+    ],
+    "signature_moment_ko": "대저택 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "SRMqUT8IFms",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)막장 드라마 뚝딱💥 막대한 자산가이자 추리 소설계 거장이 욕실에서 사체로 발견됐다?! 대저택 살인사건 | 크라임씬3 | JTBC 170623 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3945,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:대저택 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/SRMqUT8IFms/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/SRMqUT8IFms/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e10",
+    "global_number": 32,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 10,
+    "air_date": "2017-06-30",
+    "title_ko": "호텔 살인사건",
+    "title_en": "Crime Scene S3 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-10",
+    "synopsis_ko": "《크라임씬》 시즌 3 10화(신흥 제약회사 호텔). 폐쇄된 객실에서 발견된 도어맨의 사체와 오래된 호텔에 숨겨진 진실을 파헤칩니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "신흥 제약회사 호텔"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "장동민",
+      "홍진호"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e09",
+      "next_episode_id": "cs-s03-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/p9wxJIilSIA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/p9wxJIilSIA/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "locked_room"
+    ],
+    "signature_moment_ko": "호텔 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "p9wxJIilSIA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)폐쇄된 객실에서 발견된 도어맨의 사체! 모두가 정체를 숨기고 오래된 호텔에 온 진짜 이유?! 호텔 살인사건 | 크라임씬3 | JTBC 170630 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4144,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:호텔 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/p9wxJIilSIA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/p9wxJIilSIA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e11",
+    "global_number": 33,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 11,
+    "air_date": "2017-07-07",
+    "title_ko": "섬마을 살인사건",
+    "title_en": "Crime Scene S3 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-11",
+    "synopsis_ko": "《크라임씬》 시즌 3 11화(외딴 섬마을 팔뚝섬). 수호목의 저주와 그물에 걸린 팔 잘린 시체! 외딴 섬마을의 끔찍한 비밀을 밝힙니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "외딴 섬마을 팔뚝섬"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "홍진호",
+      "장동민"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e10",
+      "next_episode_id": "cs-s03-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/N5WF0K9xkJE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/N5WF0K9xkJE/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "locked_room"
+    ],
+    "signature_moment_ko": "섬마을 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "N5WF0K9xkJE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) 팔뚝섬의 전설로 내려오던 당나무의 저주? 그물에 걸린 팔이 잘린 사체😨 섬마을 살인사건 | 크라임씬3 | JTBC 170707 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3953,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:섬마을 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/N5WF0K9xkJE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/N5WF0K9xkJE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "crime_scene",
+    "episode_id": "cs-s03-e12",
+    "global_number": 34,
+    "era_id": "cs-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 12,
+    "air_date": "2017-07-14",
+    "title_ko": "크라임씬 작가 살인사건",
+    "title_en": "Crime Scene S3 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "cs-sp-s03-12",
+    "synopsis_ko": "《크라임씬》 시즌 3 12화(크라임씬 시상식장). 시상식 도중 크라임씬 메인 작가가 사망한 시리즈 사상 가장 메타적인 피날레 사건입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "크라임씬 시상식장"
+    ],
+    "cast_members": [
+      "박지윤",
+      "장진",
+      "김지훈",
+      "양세형",
+      "정은지"
+    ],
+    "guests": [
+      "홍진호",
+      "장동민"
+    ],
+    "runtime_min_est": 70,
+    "ontology": {
+      "format": [
+        "finale_twist",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_finale",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "high_focus_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "cs-s03-e11",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Fi9fxzwj-So/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Fi9fxzwj-So/sddefault.jpg",
+    "sub_themes": [
+      "murder_mystery",
+      "alibi_investigation",
+      "roleplay_acting",
+      "season_finale"
+    ],
+    "signature_moment_ko": "크라임씬 작가 살인사건 결정적 단서 추적 및 최종 범인 검거",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Fi9fxzwj-So",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분)시상식 중 사망한 크라임씬 메인작가! 현실보다 더 현실같은🔺사이코패스 살인극🔺 크라임씬 작가 살인사건 | 크라임씬3 | JTBC 170714 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3778,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.96,
+          "match_reason": "official_cs_s3_case_match:크라임씬 작가 살인사건",
+          "thumbnail_url": "https://i.ytimg.com/vi/Fi9fxzwj-So/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Fi9fxzwj-So/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

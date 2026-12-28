@@ -1,0 +1,1883 @@
+[
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-01",
+    "title_ko": "이덕만 회장 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 1화(이덕만 회장 자택). 수천억 자산가 이덕만 회장이 밀실에서 피살되며 크라임씬 첫 추리 게임이 시작됩니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e01",
+      "cs-s01-e02"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-05-10",
+    "end_date": "2014-05-17",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_premiere"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3416,
+    "thumbnail_url": "https://i.ytimg.com/vi/EdkX6Xo2YIc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/EdkX6Xo2YIc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/EdkX6Xo2YIc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "cs-s01-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-02",
+    "title_ko": "미술실 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 3화(영국 고등학교 미술실). 방과 후 고등학교 미술실에서 깨진 석고상과 함께 발견된 학생 사망 사건입니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e03",
+      "cs-s01-e04"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-05-24",
+    "end_date": "2014-05-31",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3665,
+    "thumbnail_url": "https://i.ytimg.com/vi/_7x5YjnHBQM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/_7x5YjnHBQM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/_7x5YjnHBQM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "cs-s01-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-03",
+    "title_ko": "이팀장 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 5화(무역회사 사무실). 무역회사 최연소 팀장이 의문의 죽음을 맞으며 사내 암투가 수면 위로 떠오릅니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e05",
+      "cs-s01-e06"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-06-07",
+    "end_date": "2014-06-14",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3606,
+    "thumbnail_url": "https://i.ytimg.com/vi/RmzHpuJbEIU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/RmzHpuJbEIU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/RmzHpuJbEIU/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "cs-s01-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-04",
+    "title_ko": "교도소 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 7화(교도소 독방). 정전 중 교도소 독방에서 갱단 보스와 넘버2가 동시에 쓰러진 밀실 사건입니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e07"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-06-21",
+    "end_date": "2014-06-21",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3994,
+    "thumbnail_url": "https://i.ytimg.com/vi/YUXBPNAaMNQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/YUXBPNAaMNQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/YUXBPNAaMNQ/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s01-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-05",
+    "title_ko": "고여사 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 8화(가정집). 스타 의사의 아내가 목욕가운을 입은 채 쓰러진 채 발견된 가정 내 미스터리입니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e08"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-06-28",
+    "end_date": "2014-06-28",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3818,
+    "thumbnail_url": "https://i.ytimg.com/vi/00H0PE9HsM4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/00H0PE9HsM4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/00H0PE9HsM4/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s01-e08",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-06",
+    "title_ko": "축구장 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 9화(프로축구 경기장). 축구장 골대에 숨져 있는 프로축구 심판과 한 손에 쥐어진 부심기의 비밀을 파헤칩니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e09"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-07-05",
+    "end_date": "2014-07-05",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "immersive_drama",
+        "comic_adlib"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3912,
+    "thumbnail_url": "https://i.ytimg.com/vi/sMl0r_xpF78/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/sMl0r_xpF78/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/sMl0r_xpF78/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s01-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s01-07",
+    "title_ko": "여배우 살인사건 (시즌 1)",
+    "summary_ko": "《크라임씬》 시즌 1 10화(영화 촬영장). 촬영 현장에서 벌어진 여배우 사망 사건으로 시즌 1 대단원을 장식합니다.",
+    "era_id": "cs-s1",
+    "episode_ids": [
+      "cs-s01-e10"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-07-12",
+    "end_date": "2014-07-12",
+    "ontology": {
+      "format": [
+        "finale_twist",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_finale"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4163,
+    "thumbnail_url": "https://i.ytimg.com/vi/JzkpJeOfNHU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/JzkpJeOfNHU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/JzkpJeOfNHU/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s01-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-01",
+    "title_ko": "갤러리 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 1화(갤러리 전시장). 결혼식 전날 핏빛 웨딩드레스와 함께 액자 프레임에 갇혀 발견된 신부 살인사건입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e01"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-04-08",
+    "end_date": "2015-04-08",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_premiere"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3668,
+    "thumbnail_url": "https://i.ytimg.com/vi/MpLMvAFNLgU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/MpLMvAFNLgU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/MpLMvAFNLgU/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-02",
+    "title_ko": "통닭집 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 2화(통닭집 골목). 미라처럼 감긴 사체와 장진 감독의 소름 돋는 예언 추리가 빛난 통닭집 사건입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e02"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-04-15",
+    "end_date": "2015-04-15",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3881,
+    "thumbnail_url": "https://i.ytimg.com/vi/IVo9NGg4K-U/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/IVo9NGg4K-U/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/IVo9NGg4K-U/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e02",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-03",
+    "title_ko": "미인대회 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 3화(미인대회 생방송 무대). 생방송 미인대회 도중 무대 뒤에서 벌어진 전설의 추리·메소드 연기 레전드 편입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e03"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-04-22",
+    "end_date": "2015-04-22",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "immersive_drama",
+        "comic_adlib"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3838,
+    "thumbnail_url": "https://i.ytimg.com/vi/Katn_YDQbsU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Katn_YDQbsU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Katn_YDQbsU/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-04",
+    "title_ko": "재벌가 여대생 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 4화(재벌가 저택). 생일파티 다음날 목을 맨 채 발견된 재벌가 여대생과 얽힌 치정·유산 다툼 사건입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e04"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-04-29",
+    "end_date": "2015-04-29",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3289,
+    "thumbnail_url": "https://i.ytimg.com/vi/B430Q5u8Qvk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/B430Q5u8Qvk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/B430Q5u8Qvk/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-05",
+    "title_ko": "연예 기획사 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 5화(아이돌 기획사). 컴백 하루 전날 아이돌 리더와 기획사 대표가 동시에 사망한 최초의 이중 살인사건입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e05"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-05-06",
+    "end_date": "2015-05-06",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3630,
+    "thumbnail_url": "https://i.ytimg.com/vi/aP5w315VAys/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/aP5w315VAys/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/aP5w315VAys/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-06",
+    "title_ko": "크루즈 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 6화(호화 크루즈 선상). 불꽃놀이 도중 총상으로 숨진 일등 항해사의 죽음을 둘러싼 선상 추리극입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e06",
+      "cs-s02-e07"
+    ],
+    "episode_count": 2,
+    "start_date": "2015-05-13",
+    "end_date": "2015-05-20",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama",
+        "chilling_suspense"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 2,
+    "total_duration_sec": 7441,
+    "thumbnail_url": "https://i.ytimg.com/vi/Tgkh1Ly_3q0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Tgkh1Ly_3q0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ZzSSUwxGMog/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Tgkh1Ly_3q0/sddefault.jpg",
+      "https://i.ytimg.com/vi/ZzSSUwxGMog/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "cs-s02-e06",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-07",
+    "title_ko": "804호 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 8화(아파트 804호 화단). 고층 아파트 화단에서 추락사한 채 발견된 피해자와 804호의 비밀을 밝힙니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e08"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-05-27",
+    "end_date": "2015-05-27",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3932,
+    "thumbnail_url": "https://i.ytimg.com/vi/C2Usj1XBD0Q/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/C2Usj1XBD0Q/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/C2Usj1XBD0Q/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e08",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-08",
+    "title_ko": "교차로 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 9화(새벽 교차로). 교통사고 현장에서 발견된 일간지 기자, 박지윤·홍진호·장동민의 치밀한 심리전입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e09"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-06-03",
+    "end_date": "2015-06-03",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3929,
+    "thumbnail_url": "https://i.ytimg.com/vi/l0sQp4w-Cp0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/l0sQp4w-Cp0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/l0sQp4w-Cp0/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-09",
+    "title_ko": "산장 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 10화(고립된 산장). 폭우로 고립된 산장에서 공소시효를 앞두고 시체가 사라진 기묘한 연쇄 미스터리입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e10"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-06-10",
+    "end_date": "2015-06-10",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3796,
+    "thumbnail_url": "https://i.ytimg.com/vi/sB6zyD1uSew/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/sB6zyD1uSew/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/sB6zyD1uSew/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-10",
+    "title_ko": "크라임씬 PD 살인사건 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 11화(JTBC 편집실). 녹화를 앞두고 편집실에서 살해된 PD! 프로파일러 표창원이 투입된 시즌 2 최종 사건입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e11"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-06-17",
+    "end_date": "2015-06-17",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 5151,
+    "thumbnail_url": "https://i.ytimg.com/vi/c2z12W5u0QA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/c2z12W5u0QA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/c2z12W5u0QA/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s02-11",
+    "title_ko": "크라임씬2 총결산 어워즈 (시즌 2)",
+    "summary_ko": "《크라임씬》 시즌 2 12화(JTBC 스튜디오). 베스트 클립상·연기왕·추리왕과 최종 상금 순위를 발표하는 시즌 2 총결산 특집입니다.",
+    "era_id": "cs-s2",
+    "episode_ids": [
+      "cs-s02-e12"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-06-24",
+    "end_date": "2015-06-24",
+    "ontology": {
+      "format": [
+        "finale_twist",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_finale"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1151,
+    "thumbnail_url": "https://i.ytimg.com/vi/-aGLomT5SAk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/-aGLomT5SAk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/-aGLomT5SAk/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s02-e12",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-01",
+    "title_ko": "대선 후보 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 1화(선거 캠프). 대통령 선거 하루 전 유력 후보 피살! 정계를 뒤흔든 시즌 3의 강렬한 개막 사건입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e01"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-04-28",
+    "end_date": "2017-04-28",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_premiere"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4060,
+    "thumbnail_url": "https://i.ytimg.com/vi/S7duktmOZIg/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/S7duktmOZIg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/S7duktmOZIg/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-02",
+    "title_ko": "스타 셰프 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 2화(고급 레스토랑 냉동고). 냉동고에 얼려져 사망 추정 시각조차 불명확한 스타 셰프 살인사건의 비밀을 풉니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e02"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-05-05",
+    "end_date": "2017-05-05",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4177,
+    "thumbnail_url": "https://i.ytimg.com/vi/fxRou2Ds9nQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/fxRou2Ds9nQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/fxRou2Ds9nQ/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e02",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-03",
+    "title_ko": "경찰학교 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 3화(경찰학교 훈련장). 베테랑 형사 겸 교수가 경찰학교 훈련장에서 결박된 채 숨진 채 발견됩니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e03"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-05-12",
+    "end_date": "2017-05-12",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4053,
+    "thumbnail_url": "https://i.ytimg.com/vi/F5UXpiQeDRc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/F5UXpiQeDRc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/F5UXpiQeDRc/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-04",
+    "title_ko": "사기꾼 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 4화(사기단 아지트). 사체에서 나온 두 개의 신분증과 몽타주 일치! 김병옥의 압도적 연기가 빛난 편입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e04"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-05-19",
+    "end_date": "2017-05-19",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "guest_detective"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3361,
+    "thumbnail_url": "https://i.ytimg.com/vi/0cY9UI3hfE4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/0cY9UI3hfE4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/0cY9UI3hfE4/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e04",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-05",
+    "title_ko": "뮤지컬 배우 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 5화(뮤지컬 공연장). 공연 직후 로미오가 극 중 결말과 똑같은 방식으로 사망한 무대 위 미스터리입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e05"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-05-26",
+    "end_date": "2017-05-26",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "showbiz_backstage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3974,
+    "thumbnail_url": "https://i.ytimg.com/vi/HG7KtxY5dJ8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/HG7KtxY5dJ8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/HG7KtxY5dJ8/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-06",
+    "title_ko": "숙다방 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 6화(80년대 음악다방). 80년대 음악다방을 배경으로 간첩 누명과 인신매매 배후가 얽힌 레전드 시대극 추리입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e06"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-06-02",
+    "end_date": "2017-06-02",
+    "ontology": {
+      "format": [
+        "period_roleplay",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "period_drama"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3793,
+    "thumbnail_url": "https://i.ytimg.com/vi/97tieGyJtMY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/97tieGyJtMY/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/97tieGyJtMY/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e06",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-07",
+    "title_ko": "캠핑장 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 7화(야외 캠핑장). 가족 캠핑장에서 벌어진 살인사건과 레전드 애드리브·치정 갈등을 다룬 편입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e07"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-06-09",
+    "end_date": "2017-06-09",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "immersive_drama",
+        "comic_adlib"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4035,
+    "thumbnail_url": "https://i.ytimg.com/vi/FCYXsXwMMRM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/FCYXsXwMMRM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/FCYXsXwMMRM/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-08",
+    "title_ko": "과학고 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 8화(명문 과학고등학교). 1등만 하면 죽는 연쇄 살인범의 쪽지와 세 여고생의 미스터리한 죽음을 추적합니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e08"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-06-16",
+    "end_date": "2017-06-16",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "campus_mystery"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3942,
+    "thumbnail_url": "https://i.ytimg.com/vi/7d8rFHzsu2Q/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/7d8rFHzsu2Q/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/7d8rFHzsu2Q/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e08",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-09",
+    "title_ko": "대저택 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 9화(추리소설 거장의 대저택). 막대한 자산가이자 추리소설 거장이 욕실에서 사체로 발견된 막장 가족극 추리입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e09"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-06-23",
+    "end_date": "2017-06-23",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "family_secrets"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3945,
+    "thumbnail_url": "https://i.ytimg.com/vi/SRMqUT8IFms/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/SRMqUT8IFms/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/SRMqUT8IFms/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-10",
+    "title_ko": "호텔 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 10화(신흥 제약회사 호텔). 폐쇄된 객실에서 발견된 도어맨의 사체와 오래된 호텔에 숨겨진 진실을 파헤칩니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e10"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-06-30",
+    "end_date": "2017-06-30",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4144,
+    "thumbnail_url": "https://i.ytimg.com/vi/p9wxJIilSIA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/p9wxJIilSIA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/p9wxJIilSIA/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e10",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-11",
+    "title_ko": "섬마을 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 11화(외딴 섬마을 팔뚝섬). 수호목의 저주와 그물에 걸린 팔 잘린 시체! 외딴 섬마을의 끔찍한 비밀을 밝힙니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e11"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-07-07",
+    "end_date": "2017-07-07",
+    "ontology": {
+      "format": [
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "locked_room"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chilling_suspense",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3953,
+    "thumbnail_url": "https://i.ytimg.com/vi/N5WF0K9xkJE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/N5WF0K9xkJE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/N5WF0K9xkJE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "crime_scene",
+    "special_id": "cs-sp-s03-12",
+    "title_ko": "크라임씬 작가 살인사건 (시즌 3)",
+    "summary_ko": "《크라임씬》 시즌 3 12화(크라임씬 시상식장). 시상식 도중 크라임씬 메인 작가가 사망한 시리즈 사상 가장 메타적인 피날레 사건입니다.",
+    "era_id": "cs-s3",
+    "episode_ids": [
+      "cs-s03-e12"
+    ],
+    "episode_count": 1,
+    "start_date": "2017-07-14",
+    "end_date": "2017-07-14",
+    "ontology": {
+      "format": [
+        "finale_twist",
+        "roleplay_mystery",
+        "deduction_show"
+      ],
+      "themes": [
+        "murder_mystery",
+        "alibi_investigation",
+        "roleplay_acting",
+        "season_finale"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "immersive_drama"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office",
+      "game_quiz",
+      "long_challenge",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3778,
+    "thumbnail_url": "https://i.ytimg.com/vi/Fi9fxzwj-So/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Fi9fxzwj-So/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Fi9fxzwj-So/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "cs-s03-e12",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

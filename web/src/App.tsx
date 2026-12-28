@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type {
   ActiveShowFilter,
+  ActiveUniverseFilter,
   BrowseFilterState,
   BrowseSortMode,
   CrossFormatId,
   HubIndex,
   NavTab,
+  RelationshipCatalog,
   SeriesEntryUnit,
   ShowDataset,
   ShowId,
@@ -31,7 +33,11 @@ import {
 } from './lib/seriesEntry';
 import {
   CROSS_FORMAT_META,
+  ORDERED_SHOW_IDS,
+  getShowIdsInUniverse,
   resolveShowShortTitle,
+  resolveShowUniverseId,
+  resolveUniverseMeta,
 } from './lib/formatters';
 import { YeneungFlixLogo, resolveBrandAssetUrl } from './components/BrandAssets';
 import { NetflixHeader } from './components/NetflixHeader';
@@ -49,6 +55,7 @@ import YouTubeGuideModal from './components/YouTubeGuideModal';
 import { UnifiedAtlasSection } from './components/atlas/UnifiedAtlasSection';
 
 const URL_MODE_STORAGE_KEY = 'yeneungflix_youtube_url_mode';
+const SPECIALS_PREFETCH_CONCURRENCY = 3;
 
 function loadSavedUrlMode(): YouTubeUrlMode {
   try {
@@ -74,12 +81,16 @@ export default function App() {
   const cachedInitial = getCachedHubSync();
   const [shows, setShows] = useState<ShowMeta[]>(() => cachedInitial?.shows ?? []);
   const [hub, setHub] = useState<HubIndex | null>(() => cachedInitial?.hub ?? null);
+  const [relationships, setRelationships] = useState<RelationshipCatalog | null>(
+    () => cachedInitial?.relationships ?? null
+  );
   const [loadError, setLoadError] = useState<string | null>(null);
   const [loadingHub, setLoadingHub] = useState<boolean>(() => !cachedInitial);
 
   const [loadedShows, setLoadedShows] = useState<Partial<Record<ShowId, ShowDataset>>>(
     () => getInitialLoadedShowsMap()
   );
+  const [activeUniverse, setActiveUniverse] = useState<ActiveUniverseFilter>('all');
   const [activeShow, setActiveShow] = useState<ActiveShowFilter>('all');
   const [loadingShowId, setLoadingShowId] = useState<ShowId | null>(null);
   const [errorShowId, setErrorShowId] = useState<ShowId | null>(null);
@@ -125,6 +136,7 @@ export default function App() {
       const initial = await loadInitialHub(force);
       setShows(initial.shows);
       setHub(initial.hub);
+      setRelationships(initial.relationships);
     } catch (err) {
       setLoadError(
         err instanceof Error ? err.message : '예능플릭스 허브 데이터를 불러오지 못했습니다.'
@@ -171,6 +183,8 @@ export default function App() {
         return;
       }
 
+      setActiveUniverse(resolveShowUniverseId(nextShow, shows));
+
       if (loadedShows[nextShow]) {
         showAbortRef.current?.abort();
         showAbortRef.current = null;
@@ -200,8 +214,24 @@ export default function App() {
           );
         });
     },
-    [loadedShows]
+    [loadedShows, shows]
   );
+
+  const handleSelectUniverse = useCallback((nextUniverse: ActiveUniverseFilter) => {
+    setActiveUniverse(nextUniverse);
+    setActiveShow('all');
+    setHeroShuffleIndex(0);
+    setSpecialEraId('');
+    setEpisodeEraId('');
+    setEpisodeYear(null);
+    setErrorShowId(null);
+    setShowErrorMessage(null);
+    setSpecialSort('balanced');
+    showAbortRef.current?.abort();
+    showAbortRef.current = null;
+    beginShowRequestGeneration();
+    setLoadingShowId(null);
+  }, []);
 
   const handleRetryShow = useCallback((showId: ShowId) => {
     showAbortRef.current?.abort();
@@ -228,30 +258,50 @@ export default function App() {
       });
   }, []);
 
-  // Lazily load all remaining unloaded shows on demand when user enters Specials tab in 'all' mode
+  // Lazily load unloaded shows in scope on demand with <=3 concurrency when user enters Specials tab
   useEffect(() => {
     if (activeTab !== 'specials' || activeShow !== 'all' || shows.length === 0) {
       return;
     }
-    const unloadedIds = shows
-      .map((s) => s.show_id)
-      .filter((id) => !loadedShows[id]);
+    const scopeIds =
+      activeUniverse !== 'all'
+        ? getShowIdsInUniverse(activeUniverse, shows, relationships)
+        : ORDERED_SHOW_IDS;
+    const unloadedIds = scopeIds.filter((id) => !loadedShows[id]);
     if (unloadedIds.length === 0) {
       return;
     }
+
     let cancelled = false;
-    void Promise.allSettled(
-      unloadedIds.map((id) => ensureShowLoaded(id))
-    ).then(() => {
-      if (cancelled) return;
-    });
+    let cursor = 0;
+
+    const runWorker = async () => {
+      while (!cancelled && cursor < unloadedIds.length) {
+        const nextId = unloadedIds[cursor];
+        cursor += 1;
+        try {
+          await ensureShowLoaded(nextId);
+        } catch {
+          // Non-fatal; individual show errors are handled when selected directly
+        }
+      }
+    };
+
+    const workerCount = Math.min(SPECIALS_PREFETCH_CONCURRENCY, unloadedIds.length);
+    void Promise.all(Array.from({ length: workerCount }, () => runWorker()));
+
     return () => {
       cancelled = true;
     };
-  }, [activeShow, activeTab, ensureShowLoaded, loadedShows, shows]);
+  }, [activeShow, activeTab, activeUniverse, ensureShowLoaded, loadedShows, relationships, shows]);
 
   const activeLoadedShow: ShowDataset | null =
     activeShow !== 'all' ? (loadedShows[activeShow] ?? null) : null;
+
+  const activeUniverseShowSet = useMemo(() => {
+    if (activeUniverse === 'all') return null;
+    return new Set(getShowIdsInUniverse(activeUniverse, shows, relationships));
+  }, [activeUniverse, relationships, shows]);
 
   // Compute single-show CinemaItems when a specific show is selected & loaded
   const singleShowUnits: SeriesEntryUnit[] = useMemo(() => {
@@ -267,37 +317,20 @@ export default function App() {
       return fisherYatesShuffle(singleShowUnits);
     }
     if (!hub) return [];
-    const base =
-      activeShow !== 'all'
-        ? hub.hero_candidates.filter((u) => u.show_id === activeShow)
-        : hub.hero_candidates;
+    let base = hub.hero_candidates;
+    if (activeShow !== 'all') {
+      base = hub.hero_candidates.filter((u) => u.show_id === activeShow);
+    } else if (activeUniverseShowSet) {
+      base = hub.hero_candidates.filter((u) => activeUniverseShowSet.has(u.show_id));
+    }
     const pool = base.length > 0 ? base : hub.hero_candidates;
     return fisherYatesShuffle(pool);
-  }, [activeLoadedShow, activeShow, hub, singleShowUnits]);
+  }, [activeLoadedShow, activeShow, activeUniverseShowSet, hub, singleShowUnits]);
 
   const activeHeroItem: CinemaItem | null =
     heroPool.length > 0 ? heroPool[heroShuffleIndex % heroPool.length] : null;
 
-  // Top 10 items
-  const top10Items: CinemaItem[] = useMemo(() => {
-    if (activeLoadedShow && singleShowUnits.length > 0) {
-      const multi = singleShowUnits.filter(
-        (u) => u.kind === 'special' && u.orderedArc.length >= 2
-      );
-      const rest = singleShowUnits.filter(
-        (u) => !(u.kind === 'special' && u.orderedArc.length >= 2)
-      );
-      return [...multi, ...rest].slice(0, 10);
-    }
-    if (!hub) return [];
-    if (activeShow !== 'all') {
-      const filtered = hub.top10_units.filter((u) => u.show_id === activeShow);
-      return filtered.length > 0 ? filtered : hub.top10_units.slice(0, 10);
-    }
-    return hub.top10_units.slice(0, 10);
-  }, [activeLoadedShow, activeShow, hub, singleShowUnits]);
-
-  // Home rails (unified vs single show)
+  // Home rails (single show vs activeUniverse vs unified 12-show hub)
   const homeRails = useMemo(() => {
     if (!hub) return [];
 
@@ -311,7 +344,7 @@ export default function App() {
         else formatGroups.set(cf, [unit]);
       }
 
-      const rails = Array.from(formatGroups.entries())
+      return Array.from(formatGroups.entries())
         .sort((a, b) => b[1].length - a[1].length)
         .slice(0, 5)
         .map(([cf, items]) => ({
@@ -332,8 +365,6 @@ export default function App() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
           },
         }));
-
-      return rails;
     }
 
     const themed = hub.themed_rails ?? [];
@@ -366,6 +397,35 @@ export default function App() {
       }
     }
 
+    if (activeUniverseShowSet) {
+      const scopedRails = themed
+        .map((r) => ({
+          ...r,
+          items: r.items.filter((it) => activeUniverseShowSet.has(it.show_id)),
+        }))
+        .filter((r) => r.items.length > 0);
+
+      if (scopedRails.length > 0) {
+        return scopedRails.map((r) => ({
+          testId: `rail-${r.rail_id}`,
+          title: r.title_ko,
+          subtitle: r.subtitle_ko,
+          items: r.items as CinemaItem[],
+          onSeeAll: () => {
+            setSharedQuery('');
+            setSharedCrossFormat(r.cross_format_filter ?? '');
+            setSharedFormat('');
+            setSharedMood('');
+            setSharedOnlyFullAvailable(false);
+            setSpecialScope('all');
+            setSpecialSort('balanced');
+            setActiveTab('specials');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          },
+        }));
+      }
+    }
+
     return themed.map((r) => ({
       testId: `rail-${r.rail_id}`,
       title: r.title_ko,
@@ -386,7 +446,7 @@ export default function App() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       },
     }));
-  }, [activeLoadedShow, activeShow, handleSelectShow, hub, shows, singleShowUnits]);
+  }, [activeLoadedShow, activeShow, activeUniverseShowSet, handleSelectShow, hub, shows, singleShowUnits]);
 
   const specialsFilters: BrowseFilterState = useMemo(
     () => ({
@@ -545,17 +605,17 @@ export default function App() {
   if (loadingHub) {
     return (
       <div className="min-h-screen bg-[#141414] flex items-center justify-center p-6">
-        <div className="w-full max-w-[380px] text-center space-y-4">
+        <div className="w-full max-w-[400px] text-center space-y-4">
           <img
             src={resolveBrandAssetUrl('brand/yeneungflix-logo.png')}
             alt="예능플릭스 로고"
             className="h-12 w-auto mx-auto object-contain"
           />
           <p className="text-[15px] font-extrabold text-white">
-            대한민국 6대 레전드 예능 아카이브를 불러오는 중입니다
+            대한민국 12대 레전드 예능 아카이브를 불러오는 중입니다
           </p>
           <p className="text-[12px] text-[#B3B3B3]">
-            무한도전·1박 2일 S1·신서유기·대탈출·지구오락실·런닝맨 통합 허브를 준비하고 있습니다.
+            4개 유니버스 · 12개 프로그램 통합 허브와 세계관 관계도를 준비하고 있습니다.
           </p>
         </div>
       </div>
@@ -569,7 +629,7 @@ export default function App() {
           <YeneungFlixLogo height={32} className="mx-auto" />
           <h1 className="text-[16px] font-extrabold text-white">데이터를 불러오지 못했습니다</h1>
           <p className="text-[12px] text-[#B3B3B3] leading-relaxed">
-            {loadError ?? 'shows.json 및 hub_index.json 파일을 확인해 주세요.'}
+            {loadError ?? 'shows.json, hub_index.json 및 relationships.json 파일을 확인해 주세요.'}
           </p>
           <button
             type="button"
@@ -585,6 +645,13 @@ export default function App() {
 
   const totalShowEpisodes = shows.reduce((sum, s) => sum + s.episode_count, 0);
   const totalShowSpecials = shows.reduce((sum, s) => sum + s.special_count, 0);
+
+  const top10Title =
+    activeShow !== 'all'
+      ? `${resolveShowShortTitle(activeShow, shows)} TOP 10`
+      : activeUniverse !== 'all'
+        ? `${resolveUniverseMeta(activeUniverse, relationships).short_title} TOP 10`
+        : '예능플릭스 TOP 10';
 
   return (
     <div className="min-h-screen bg-[#141414] text-white flex flex-col">
@@ -620,7 +687,10 @@ export default function App() {
               <ShowHubStrip
                 shows={shows}
                 activeShow={activeShow}
+                activeUniverse={activeUniverse}
+                relationships={relationships}
                 onSelectShow={handleSelectShow}
+                onSelectUniverse={handleSelectUniverse}
                 loadingShowId={loadingShowId}
                 errorShowId={errorShowId}
                 errorMessage={showErrorMessage}
@@ -628,21 +698,18 @@ export default function App() {
               />
             </div>
 
-            {top10Items.length > 0 && (
-              <Top10Rail
-                title={
-                  activeShow !== 'all'
-                    ? `${resolveShowShortTitle(activeShow, shows)} TOP 10`
-                    : '오늘의 예능플릭스 TOP 10'
-                }
-                items={top10Items}
-                loadedShows={loadedShows}
-                shows={shows}
-                urlMode={urlMode}
-                onOpenDetail={setDetailTarget}
-                onOpenQueueSheet={handleOpenQueueSheet}
-              />
-            )}
+            <Top10Rail
+              title={top10Title}
+              hub={hub}
+              relationships={relationships}
+              activeShow={activeShow}
+              activeUniverse={activeUniverse}
+              loadedShows={loadedShows}
+              shows={shows}
+              urlMode={urlMode}
+              onOpenDetail={setDetailTarget}
+              onOpenQueueSheet={handleOpenQueueSheet}
+            />
 
             <div className="space-y-8 sm:space-y-10">
               {homeRails.map((rail) => (
@@ -666,10 +733,13 @@ export default function App() {
             <UnifiedAtlasSection
               hub={hub}
               shows={shows}
+              relationships={relationships}
               loadedShow={activeLoadedShow}
+              activeUniverse={activeUniverse}
               urlMode={urlMode}
               onOpenDetail={setDetailTarget}
               onOpenQueueSheet={handleOpenQueueSheet}
+              onSelectShow={(sid) => handleSelectShow(sid)}
               onSelectYearFilter={(showId, year) => {
                 handleSelectShow(showId);
                 setSharedQuery('');
@@ -692,6 +762,8 @@ export default function App() {
             shows={shows}
             loadedShows={loadedShows}
             activeShow={activeShow}
+            activeUniverse={activeUniverse}
+            relationships={relationships}
             loadingShowId={loadingShowId}
             onSelectShow={handleSelectShow}
             mode="specials"
@@ -713,7 +785,11 @@ export default function App() {
             shows={shows}
             loadedShows={loadedShows}
             activeShow={activeShow}
+            activeUniverse={activeUniverse}
+            relationships={relationships}
             loadingShowId={loadingShowId}
+            errorShowId={errorShowId}
+            onRetryShow={handleRetryShow}
             onSelectShow={handleSelectShow}
             mode="episodes"
             filters={episodesFilters}
@@ -733,8 +809,10 @@ export default function App() {
           <InstantRandomView
             shows={shows}
             hub={hub}
+            relationships={relationships}
             loadedShows={loadedShows}
             activeShow={activeShow}
+            activeUniverse={activeUniverse}
             urlMode={urlMode}
             onOpenDetail={setDetailTarget}
             onOpenQueueSheet={handleOpenQueueSheet}
@@ -745,7 +823,7 @@ export default function App() {
       <footer className="px-4 sm:px-8 lg:px-12 py-8 border-t border-white/8 text-[#808080] text-[12px] pb-24 md:pb-10">
         <div className="max-w-[1600px] mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <p className="font-semibold text-[#B3B3B3]">
-            예능플릭스 · 대한민국 6대 레전드 예능 (2005–2026) 공식 YouTube 아카이브
+            예능플릭스 · 대한민국 12대 레전드 예능 (4개 유니버스 · 2005–2026) 공식 YouTube 아카이브
           </p>
           <p className="tabular-nums">
             {shows.length}개 프로그램 · 총 {totalShowEpisodes.toLocaleString()}화 ·{' '}
@@ -758,6 +836,8 @@ export default function App() {
         target={detailTarget}
         loadedShows={loadedShows}
         shows={shows}
+        hub={hub}
+        relationships={relationships}
         urlMode={urlMode}
         disableEscape={guideModalOpen || searchModalOpen}
         onEnsureShowLoaded={ensureShowLoaded}

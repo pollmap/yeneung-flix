@@ -1,0 +1,627 @@
+[
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-01-origins",
+    "title_ko": "형님학교 초기 레전드 (2016)",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 형님학교 초기 레전드 (2016).",
+    "era_id": "kb-era-1-school",
+    "episode_ids": [
+      "kb-s01-e014",
+      "kb-s01-e026",
+      "kb-s01-e035",
+      "kb-s01-e071"
+    ],
+    "episode_count": 4,
+    "start_date": "2016-03-05",
+    "end_date": "2017-04-15",
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme",
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 4,
+    "total_duration_sec": 9386,
+    "thumbnail_url": "https://i.ytimg.com/vi/kJjPGWtBPIw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/kJjPGWtBPIw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/48NP9Dt1WV8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5Xn1oB0Q-vA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/-J-zTs-PhyU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/kJjPGWtBPIw/sddefault.jpg",
+      "https://i.ytimg.com/vi/48NP9Dt1WV8/sddefault.jpg",
+      "https://i.ytimg.com/vi/5Xn1oB0Q-vA/sddefault.jpg",
+      "https://i.ytimg.com/vi/-J-zTs-PhyU/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e014",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "title_ko": "걸그룹 레전드 (소녀시대·트와이스·블랙핑크·레드벨벳)",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 걸그룹 레전드 (소녀시대·트와이스·블랙핑크·레드벨벳).",
+    "era_id": "kb-era-1-school",
+    "episode_ids": [
+      "kb-s01-e021",
+      "kb-s01-e027",
+      "kb-s01-e055",
+      "kb-s01-e068",
+      "kb-s01-e088",
+      "kb-s01-e130",
+      "kb-s01-e139",
+      "kb-s01-e207",
+      "kb-s01-e251",
+      "kb-s01-e346",
+      "kb-s01-e394"
+    ],
+    "episode_count": 11,
+    "start_date": "2016-04-23",
+    "end_date": "2023-07-29",
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 11,
+    "total_duration_sec": 106409,
+    "thumbnail_url": "https://i.ytimg.com/vi/xySs5XuonqY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/xySs5XuonqY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/6jxRFGQcroo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/m9bL-3xvTCg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/jvd_ERwCm5A/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/xySs5XuonqY/sddefault.jpg",
+      "https://i.ytimg.com/vi/6jxRFGQcroo/sddefault.jpg",
+      "https://i.ytimg.com/vi/m9bL-3xvTCg/sddefault.jpg",
+      "https://i.ytimg.com/vi/jvd_ERwCm5A/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e021",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-03-variety-brawls",
+    "title_ko": "예능계 최강 입담 & 형님 저격수",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 예능계 최강 입담 & 형님 저격수.",
+    "era_id": "kb-era-1-school",
+    "episode_ids": [
+      "kb-s01-e046",
+      "kb-s01-e100",
+      "kb-s01-e110",
+      "kb-s01-e123",
+      "kb-s01-e221",
+      "kb-s01-e409",
+      "kb-s01-e419"
+    ],
+    "episode_count": 7,
+    "start_date": "2016-10-15",
+    "end_date": "2024-01-27",
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz",
+      "long_challenge",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 7,
+    "total_duration_sec": 42916,
+    "thumbnail_url": "https://i.ytimg.com/vi/3jxaIMsgU00/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/3jxaIMsgU00/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OINVZT3tRNw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/fNpl_i5lavE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/sol5mAaxwwc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/3jxaIMsgU00/sddefault.jpg",
+      "https://i.ytimg.com/vi/OINVZT3tRNw/sddefault.jpg",
+      "https://i.ytimg.com/vi/fNpl_i5lavE/sddefault.jpg",
+      "https://i.ytimg.com/vi/sol5mAaxwwc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e046",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-04-kpop-kings",
+    "title_ko": "K-POP 제왕 (BTS·엑소·싸이·샤이니·슈주·세븐틴)",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — K-POP 제왕 (BTS·엑소·싸이·샤이니·슈주·세븐틴).",
+    "era_id": "kb-era-1-school",
+    "episode_ids": [
+      "kb-s01-e075",
+      "kb-s01-e085",
+      "kb-s01-e094",
+      "kb-s01-e095",
+      "kb-s01-e159",
+      "kb-s01-e192",
+      "kb-s01-e252",
+      "kb-s01-e307",
+      "kb-s01-e330",
+      "kb-s01-e364",
+      "kb-s01-e384",
+      "kb-s01-e446"
+    ],
+    "episode_count": 12,
+    "start_date": "2017-05-13",
+    "end_date": "2024-08-10",
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 12,
+    "total_duration_sec": 30860,
+    "thumbnail_url": "https://i.ytimg.com/vi/7vgKMs1RRuA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/7vgKMs1RRuA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/cz_ce12f2jY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Xr-La_B_dIo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ASTMg9uQlHQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/7vgKMs1RRuA/sddefault.jpg",
+      "https://i.ytimg.com/vi/cz_ce12f2jY/sddefault.jpg",
+      "https://i.ytimg.com/vi/Xr-La_B_dIo/sddefault.jpg",
+      "https://i.ytimg.com/vi/ASTMg9uQlHQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e075",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-05-solo-icons",
+    "title_ko": "국민 아티스트 · 스페셜 게스트 (아이유·임영웅·김연경)",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 국민 아티스트 · 스페셜 게스트 (아이유·임영웅·김연경).",
+    "era_id": "kb-era-2-peak",
+    "episode_ids": [
+      "kb-s01-e150",
+      "kb-s01-e183",
+      "kb-s01-e231",
+      "kb-s01-e239",
+      "kb-s01-e376",
+      "kb-s01-e481"
+    ],
+    "episode_count": 6,
+    "start_date": "2018-10-20",
+    "end_date": "2025-05-10",
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage",
+        "acting_variety",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "music_festival",
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 6,
+    "total_duration_sec": 11116,
+    "thumbnail_url": "https://i.ytimg.com/vi/NMJYa7d9jhU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/NMJYa7d9jhU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/k_3Z_qVe3IA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/B6B0mEvmDsY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/O9Nd4CGujLY/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/NMJYa7d9jhU/sddefault.jpg",
+      "https://i.ytimg.com/vi/k_3Z_qVe3IA/sddefault.jpg",
+      "https://i.ytimg.com/vi/B6B0mEvmDsY/sddefault.jpg",
+      "https://i.ytimg.com/vi/O9Nd4CGujLY/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e150",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "title_ko": "대세 아이돌 & 멀티 탤런트 (아이즈원·아이브·에이티즈·우즈)",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 대세 아이돌 & 멀티 탤런트 (아이즈원·아이브·에이티즈·우즈).",
+    "era_id": "kb-era-2-peak",
+    "episode_ids": [
+      "kb-s01-e178",
+      "kb-s01-e253",
+      "kb-s01-e347",
+      "kb-s01-e379",
+      "kb-s01-e531",
+      "kb-s01-e534",
+      "kb-s01-e544",
+      "kb-s01-e546"
+    ],
+    "episode_count": 8,
+    "start_date": "2019-05-04",
+    "end_date": "2026-11-14",
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 8,
+    "total_duration_sec": 12134,
+    "thumbnail_url": "https://i.ytimg.com/vi/_L0qVUC5vgQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/_L0qVUC5vgQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/0Kbq2pLbNhA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/vLBbe9UIW_E/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ER6XK4_Sqgk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/_L0qVUC5vgQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/0Kbq2pLbNhA/sddefault.jpg",
+      "https://i.ytimg.com/vi/vLBbe9UIW_E/sddefault.jpg",
+      "https://i.ytimg.com/vi/ER6XK4_Sqgk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e178",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-07-actor-guests",
+    "title_ko": "배우 · 예능인 전학생 특집 (이세영·이정은·장동민·곽범)",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 배우 · 예능인 전학생 특집 (이세영·이정은·장동민·곽범).",
+    "era_id": "kb-era-3-modern",
+    "episode_ids": [
+      "kb-s01-e265",
+      "kb-s01-e271",
+      "kb-s01-e320",
+      "kb-s01-e438",
+      "kb-s01-e440",
+      "kb-s01-e548"
+    ],
+    "episode_count": 6,
+    "start_date": "2021-01-23",
+    "end_date": "2026-11-28",
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "acting_variety",
+        "guess_me_quiz"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 6,
+    "total_duration_sec": 11723,
+    "thumbnail_url": "https://i.ytimg.com/vi/wSweBPR9fkw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/wSweBPR9fkw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/grg_pc9S5i4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/_VTA4ayQJXY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/hMKYm7WTlBE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/wSweBPR9fkw/sddefault.jpg",
+      "https://i.ytimg.com/vi/grg_pc9S5i4/sddefault.jpg",
+      "https://i.ytimg.com/vi/_VTA4ayQJXY/sddefault.jpg",
+      "https://i.ytimg.com/vi/hMKYm7WTlBE/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e265",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "knowing_bros",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "title_ko": "500회 돌파 · 2025–2026 최신 레전드",
+    "summary_ko": "아는 형님 레전드 테마 컬렉션 — 500회 돌파 · 2025–2026 최신 레전드.",
+    "era_id": "kb-era-4-500plus",
+    "episode_ids": [
+      "kb-s01-e459",
+      "kb-s01-e465",
+      "kb-s01-e477",
+      "kb-s01-e489",
+      "kb-s01-e501",
+      "kb-s01-e515",
+      "kb-s01-e521",
+      "kb-s01-e550"
+    ],
+    "episode_count": 8,
+    "start_date": "2024-11-16",
+    "end_date": "2026-12-12",
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "classroom_lecture",
+        "sports_physical",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 8,
+    "total_duration_sec": 12491,
+    "thumbnail_url": "https://i.ytimg.com/vi/5utFHnbOx9s/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/5utFHnbOx9s/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/MFS45HavBNQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/fUzu2LDpCqw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Lg0rXSsESbA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/5utFHnbOx9s/sddefault.jpg",
+      "https://i.ytimg.com/vi/MFS45HavBNQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/fUzu2LDpCqw/sddefault.jpg",
+      "https://i.ytimg.com/vi/Lg0rXSsESbA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "kb-s01-e459",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

@@ -1,13 +1,19 @@
-import type { CrossFormatId, ShowId } from '../types/archive';
-import { CROSS_FORMAT_META, SHOW_FALLBACK_META } from '../lib/formatters';
+import type { CrossFormatId, ShowId, UniverseId } from '../types/archive';
+import { CROSS_FORMAT_META, SHOW_FALLBACK_META, UNIVERSE_META } from '../lib/formatters';
 
 export const SHOW_LOGO_PATHS: Record<ShowId, string> = {
   mudo: 'brand/mudo.png',
   '1n2d': 'brand/1n2d.png',
-  njttw: 'brand/njttw.png',
-  great_escape: 'brand/great_escape.png',
-  earth_arcade: 'brand/earth_arcade.png',
   running_man: 'brand/running_man.png',
+  great_escape: 'brand/great_escape.png',
+  the_genius: 'brand/the_genius.png',
+  crime_scene: 'brand/crime_scene.png',
+  njttw: 'brand/njttw.png',
+  kangs_kitchen: 'brand/kangs_kitchen.png',
+  earth_arcade: 'brand/earth_arcade.png',
+  game_caterers: 'brand/game_caterers.png',
+  you_quiz: 'brand/you_quiz.png',
+  knowing_bros: 'brand/knowing_bros.png',
 };
 
 export function resolveBrandAssetUrl(relativePath: string): string {
@@ -28,9 +34,9 @@ export interface YeneungFlixLogoProps {
 }
 
 export function YeneungFlixLogo({
-  height = 34,
+  height = 36,
   className = '',
-  title = '예능플릭스 6대 예능 통합 로고',
+  title = '예능플릭스 12대 예능 통합 로고',
 }: YeneungFlixLogoProps) {
   const src = resolveBrandAssetUrl('brand/yeneungflix-logo.png');
   const hasExplicitHeightClass = /\bh-\S+/.test(className);
@@ -38,7 +44,7 @@ export function YeneungFlixLogo({
     <img
       src={src}
       alt={title}
-      width={Math.round(height * (760 / 136))}
+      width={Math.round(height * (840 / 200))}
       height={height}
       decoding="async"
       className={`object-contain select-none shrink-0 block ${className}`}
@@ -106,6 +112,36 @@ export function ShowBadgePill({
         aria-hidden="true"
       />
       <span>{label ?? meta?.shortTitle ?? showId}</span>
+    </span>
+  );
+}
+
+export interface UniverseBadgePillProps {
+  universeId: UniverseId;
+  label?: string;
+  size?: 'sm' | 'md';
+  className?: string;
+}
+
+export function UniverseBadgePill({
+  universeId,
+  label,
+  size = 'sm',
+  className = '',
+}: UniverseBadgePillProps) {
+  const meta = UNIVERSE_META[universeId];
+  return (
+    <span
+      className={`inline-flex items-center gap-1.5 rounded-[4px] bg-[#1E1E1E] border border-white/12 font-bold whitespace-nowrap text-[#F5F2EB] ${
+        size === 'sm' ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-[12px]'
+      } ${className}`}
+    >
+      <span
+        className="w-2 h-2 rounded-full shrink-0"
+        style={{ backgroundColor: meta.accent_color }}
+        aria-hidden="true"
+      />
+      <span>{label ?? meta.short_title}</span>
     </span>
   );
 }

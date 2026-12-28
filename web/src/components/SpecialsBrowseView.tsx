@@ -2,11 +2,13 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Loader2, RotateCcw, Sparkles, X } from 'lucide-react';
 import type {
   ActiveShowFilter,
+  ActiveUniverseFilter,
   AvailabilityStatus,
   BrowseFilterState,
   BrowseSortMode,
   CrossFormatId,
   Episode,
+  RelationshipCatalog,
   SeriesEntryUnit,
   ShowDataset,
   ShowId,
@@ -24,8 +26,11 @@ import {
 } from '../lib/seriesEntry';
 import {
   CROSS_FORMAT_META,
+  ORDERED_SHOW_IDS,
   SHOW_FALLBACK_META,
   buildOntologyLabelMap,
+  getShowIdsInUniverse,
+  resolveUniverseMeta,
 } from '../lib/formatters';
 import { SpecialSeriesCard } from './SpecialSeriesCard';
 import type { DetailTarget } from './DetailModal';
@@ -34,6 +39,8 @@ export interface SpecialsBrowseViewProps {
   shows: ShowMeta[];
   loadedShows: Partial<Record<ShowId, ShowDataset>>;
   activeShow: ActiveShowFilter;
+  activeUniverse?: ActiveUniverseFilter;
+  relationships?: RelationshipCatalog | null;
   loadingShowId?: ShowId | null;
   onSelectShow: (showId: ActiveShowFilter) => void;
   filters: BrowseFilterState;
@@ -46,15 +53,6 @@ export interface SpecialsBrowseViewProps {
 }
 
 const PAGE_SIZE = 24;
-
-const SHOW_ORDER: readonly ShowId[] = [
-  'mudo',
-  '1n2d',
-  'njttw',
-  'great_escape',
-  'earth_arcade',
-  'running_man',
-];
 
 const CROSS_FORMAT_PILLS: ReadonlyArray<{ id: CrossFormatId | ''; label: string }> = [
   { id: '', label: '전체 포맷' },
@@ -259,6 +257,8 @@ export function SpecialsBrowseView({
   shows,
   loadedShows,
   activeShow,
+  activeUniverse = 'all',
+  relationships = null,
   loadingShowId = null,
   onSelectShow,
   filters,
@@ -271,14 +271,23 @@ export function SpecialsBrowseView({
 }: SpecialsBrowseViewProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
+  const scopeShowIds: readonly ShowId[] = useMemo(() => {
+    if (activeUniverse !== 'all') {
+      return getShowIdsInUniverse(activeUniverse, shows, relationships);
+    }
+    return ORDERED_SHOW_IDS;
+  }, [activeUniverse, relationships, shows]);
+
   // Determine which loaded datasets contribute to the Specials view
   const activeDatasets: ShowDataset[] = useMemo(() => {
     if (activeShow !== 'all') {
       const ds = loadedShows[activeShow];
       return ds ? [ds] : [];
     }
-    return SHOW_ORDER.map((id) => loadedShows[id]).filter((ds): ds is ShowDataset => Boolean(ds));
-  }, [activeShow, loadedShows]);
+    return scopeShowIds
+      .map((id) => loadedShows[id])
+      .filter((ds): ds is ShowDataset => Boolean(ds));
+  }, [activeShow, loadedShows, scopeShowIds]);
 
   const singleActiveDataset = activeShow !== 'all' ? loadedShows[activeShow] : undefined;
   const activeShowMeta = useMemo(
@@ -351,7 +360,7 @@ export function SpecialsBrowseView({
 
     if (filters.sort === 'balanced') {
       const buckets = new Map<ShowId, typeof scored>();
-      for (const id of SHOW_ORDER) buckets.set(id, []);
+      for (const id of scopeShowIds) buckets.set(id, []);
       for (const item of scored) {
         const list = buckets.get(item.unit.showId);
         if (list) list.push(item);
@@ -368,7 +377,7 @@ export function SpecialsBrowseView({
       let round = 0;
       while (true) {
         let added = false;
-        for (const id of SHOW_ORDER) {
+        for (const id of scopeShowIds) {
           const list = buckets.get(id);
           if (list && round < list.length) {
             interleaved.push(list[round]);
@@ -407,6 +416,7 @@ export function SpecialsBrowseView({
     filters.year,
     formatTokens,
     normalizedQuery,
+    scopeShowIds,
   ]);
 
   const totalItems = filteredEntries.length;
@@ -474,7 +484,9 @@ export function SpecialsBrowseView({
         filters.eraId
     );
 
-  const loadedShowCount = Object.values(loadedShows).filter(Boolean).length;
+  const loadedShowCount = activeDatasets.length;
+  const activeUniverseMeta =
+    activeUniverse !== 'all' ? resolveUniverseMeta(activeUniverse, relationships) : null;
 
   return (
     <section
@@ -486,7 +498,9 @@ export function SpecialsBrowseView({
           <p className="text-[11px] font-extrabold tracking-[0.14em] text-[#E50914] uppercase">
             {activeShowMeta
               ? `${activeShowMeta.short_title} · ${activeShowMeta.years_label}`
-              : '6대 예능 연작 · 대형 아크'}
+              : activeUniverseMeta
+                ? `${activeUniverseMeta.short_title} 연작 · 대형 아크`
+                : '12대 예능 연작 · 대형 아크'}
           </p>
           <div className="flex flex-wrap items-baseline gap-2.5">
             <h1 className="text-xl sm:text-3xl font-black text-[#F5F2EB] tracking-tight">
@@ -554,7 +568,7 @@ export function SpecialsBrowseView({
               불러온 예능 전체 ({loadedShowCount})
             </button>
           )}
-          {SHOW_ORDER.map((id) => {
+          {scopeShowIds.map((id) => {
             const meta = shows.find((s) => s.show_id === id);
             const fb = SHOW_FALLBACK_META[id];
             const active = activeShow === id;
@@ -722,7 +736,7 @@ export function SpecialsBrowseView({
               onChange={(e) => updateFilter('sort', e.target.value as BrowseSortMode)}
               className="min-h-[34px] w-full sm:w-auto px-2.5 rounded-[4px] bg-[#1E1E1E] text-[#E5E5E5] text-[12px] font-semibold border-b border-[rgba(245,242,235,0.14)] focus:outline-none focus:border-[#F5F2EB]/60 cursor-pointer"
             >
-              <option value="balanced">6예능 균형순</option>
+              <option value="balanced">예능별 균형순</option>
               <option value="chronological">방영순</option>
               <option value="newest">최신순</option>
               <option value="episode_count">화수 많은 순</option>

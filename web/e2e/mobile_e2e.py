@@ -1,4 +1,4 @@
-"""Playwright multi-viewport & subpath E2E verification for YENEUNGFLIX (예능플릭스)."""
+"""Playwright multi-viewport & subpath E2E verification for YENEUNGFLIX V3 (12 Shows / 4 Universes)."""
 
 from __future__ import annotations
 
@@ -25,8 +25,37 @@ DEFAULT_SCREENSHOT_DIR = Path(
     r"C:\Users\lch68\.gemini\antigravity\scratch\teamwork_tmp\5a9a6df1-909e-4aa5-a576-e69bf3742b03\e2e_screenshots"
 )
 
-SHOW_IDS = ("mudo", "1n2d", "njttw", "great_escape", "earth_arcade", "running_man")
+UNIVERSE_IDS = (
+    "terrestrial_legends",
+    "brain_mystery",
+    "na_pd_universe",
+    "talk_classroom",
+)
+
+UNIVERSE_SHOWS = {
+    "terrestrial_legends": ("mudo", "1n2d", "running_man"),
+    "brain_mystery": ("great_escape", "the_genius", "crime_scene"),
+    "na_pd_universe": ("njttw", "kangs_kitchen", "earth_arcade", "game_caterers"),
+    "talk_classroom": ("you_quiz", "knowing_bros"),
+}
+
+SHOW_IDS = (
+    "mudo",
+    "1n2d",
+    "running_man",
+    "great_escape",
+    "the_genius",
+    "crime_scene",
+    "njttw",
+    "kangs_kitchen",
+    "earth_arcade",
+    "game_caterers",
+    "you_quiz",
+    "knowing_bros",
+)
+
 SUBPATH = "/yeneung-flix/"
+MAX_TIER1_BYTES = 450_000
 
 FORBIDDEN_TERMS = (
     "온톨로지",
@@ -178,13 +207,16 @@ def assert_dist_and_brand_contracts() -> None:
         ico_raw = ico_path.read_bytes()
         assert len(ico_raw) > 100 and ico_raw.startswith(ICO_MAGIC), f"Invalid ICO header: {ico_path}"
 
-    # Tier 1 payload budget & 6-show data sync in dist/data
+    # Tier 1 payload budget (< 450,000 bytes for shows + hub_index + relationships) & 12-show sync
     dist_data = dist_dir / "data"
     shows_bytes = (dist_data / "shows.json").stat().st_size
     hub_bytes = (dist_data / "hub_index.json").stat().st_size
-    assert shows_bytes + hub_bytes < 358_400, (
-        f"Tier 1 dist payload exceeds 358,400 bytes: {shows_bytes + hub_bytes}"
+    rel_bytes = (dist_data / "relationships.json").stat().st_size
+    tier1_total = shows_bytes + hub_bytes + rel_bytes
+    assert tier1_total < MAX_TIER1_BYTES, (
+        f"Tier 1 dist payload exceeds {MAX_TIER1_BYTES} bytes: {tier1_total}"
     )
+    assert (dist_data / "search_index.json").exists() and (dist_data / "search_index.json").stat().st_size > 1000
     assert (dist_data / "unified_coverage.json").exists()
     for sid in SHOW_IDS:
         for fname in ("episodes.json", "specials.json", "eras.json", "playlists.json", "coverage_report.json"):
@@ -208,11 +240,11 @@ def assert_dist_and_brand_contracts() -> None:
     )
     for needle in (
         '<meta name="theme-color" content="#141414"',
-        "./favicon.ico?v=20261229",
-        "./icons/favicon-16.png?v=20261229",
-        "./icons/favicon-32.png?v=20261229",
-        "./icons/apple-touch-icon-180.png?v=20261229",
-        "https://pollmap.github.io/yeneung-flix/og-image.png?v=20261229",
+        "./favicon.ico?v=20261230",
+        "./icons/favicon-16.png?v=20261230",
+        "./icons/favicon-32.png?v=20261230",
+        "./icons/apple-touch-icon-180.png?v=20261230",
+        "https://pollmap.github.io/yeneung-flix/og-image.png?v=20261230",
     ):
         assert needle in index_html, f"dist/index.html missing expected metadata: {needle}"
 
@@ -220,18 +252,20 @@ def assert_dist_and_brand_contracts() -> None:
 def assert_http_assets_ok(base_url: str) -> None:
     paths = [
         "",
-        "favicon.ico?v=20261229",
-        "og-image.png?v=20261229",
+        "favicon.ico?v=20261230",
+        "og-image.png?v=20261230",
         "brand/yeneungflix-logo.png",
         *(f"brand/{sid}.png" for sid in SHOW_IDS),
-        "icons/favicon-16.png?v=20261229",
-        "icons/favicon-32.png?v=20261229",
-        "icons/icon-192.png?v=20261229",
-        "icons/icon-512.png?v=20261229",
-        "icons/apple-touch-icon-180.png?v=20261229",
+        "icons/favicon-16.png?v=20261230",
+        "icons/favicon-32.png?v=20261230",
+        "icons/icon-192.png?v=20261230",
+        "icons/icon-512.png?v=20261230",
+        "icons/apple-touch-icon-180.png?v=20261230",
         "manifest.webmanifest",
         "data/shows.json",
         "data/hub_index.json",
+        "data/relationships.json",
+        "data/search_index.json",
         "data/unified_coverage.json",
     ]
     for rel in paths:
@@ -525,6 +559,9 @@ def assert_detail_modal_quality(page: Page, context_label: str) -> None:
             const launchLink = modal.querySelector('[data-testid="detail-youtube-launch-link"]');
             const launchHref = launchLink && launchLink.tagName === 'A' ? launchLink.getAttribute('href') : null;
 
+            const recSection = modal.querySelector('[data-testid="detail-recommendations"]');
+            const recCards = recSection ? recSection.querySelectorAll('[data-testid^="detail-rec-card-"]').length : 0;
+
             return {
                 found: true,
                 duplicateBadge,
@@ -532,6 +569,7 @@ def assert_detail_modal_quality(page: Page, context_label: str) -> None:
                 castRaw: castObj.raw,
                 overlappingPeople,
                 launchHref,
+                recCards,
             };
         }"""
     )
@@ -549,6 +587,9 @@ def assert_detail_modal_quality(page: Page, context_label: str) -> None:
     )
     assert not re.search(r"\+\s*\d+\s*명", cast_raw), (
         f"[{context_label}] '+N명' cast truncation in DetailModal: {cast_raw}"
+    )
+    assert metrics.get("recCards", 0) >= 3, (
+        f"[{context_label}] Expected >= 3 multi-signal recommendations in DetailModal, got {metrics.get('recCards')}"
     )
     if metrics.get("launchHref"):
         assert_valid_youtube_url(metrics["launchHref"], f"{context_label}-detail-launch")
@@ -620,13 +661,15 @@ def verify_unified_atlas(
     nav_buttons = atlas.get_by_role("navigation", name="아틀라스 장 이동").get_by_role("button")
     assert nav_buttons.count() == 4, f"[{context_label}] Expected 4 atlas chapters"
 
-    # 01 TemporalStreamMatrix
+    # 01 TemporalStreamMatrix (with 4-Universe view toggle)
     stream = page.get_by_test_id("atlas-streamgraph")
     stream.evaluate("node => node.scrollIntoView({ block: 'center', behavior: 'instant' })")
     page.wait_for_timeout(120)
     if capture_desktop_shot:
         saved_screenshots.append(save_screenshot(page, screenshot_dir, "atlas_desktop_1440.png"))
     assert "01 · TEMPORAL STREAM" in stream.inner_text()
+    scroll_center_and_click(stream.get_by_role("button", name="유니버스별"))
+    page.wait_for_timeout(80)
     scroll_center_and_click(stream.get_by_role("button", name="방영·재생 추이"))
     page.wait_for_timeout(80)
     scroll_center_and_click(stream.get_by_role("button", name="7대 포맷 흐름"))
@@ -650,27 +693,50 @@ def verify_unified_atlas(
         f"[{context_label}] Atlas 01 X-axis year ticks must span 2005–2026: {sorted(tick_labels)}"
     )
 
-    # 02 DnaRadarViz
+    # 02 DnaRadarViz (12 shows)
     radar = page.get_by_test_id("atlas-dna-radar")
     radar.evaluate("node => node.scrollIntoView({ block: 'center', behavior: 'instant' })")
     assert "02 · CONTENT DNA RADAR" in radar.inner_text()
-    mudo_text = radar.inner_text()
-    assert "게임·퀴즈" in mudo_text, f"[{context_label}] DNA Radar missing 게임·퀴즈 axis"
-    assert "(0편)" not in mudo_text, f"[{context_label}] DNA Radar still shows 0편 axis: {mudo_text}"
+    radar_text = radar.inner_text()
+    assert "게임·퀴즈" in radar_text, f"[{context_label}] DNA Radar missing 게임·퀴즈 axis"
+    assert "(0편)" not in radar_text, f"[{context_label}] DNA Radar still shows 0편 axis: {radar_text}"
     if capture_desktop_shot:
         radar.evaluate("node => node.scrollIntoView({ block: 'start', behavior: 'instant' })")
         page.wait_for_timeout(120)
         saved_screenshots.append(save_screenshot(page, screenshot_dir, "atlas_dna_radar_1440.png"))
-    ea_toggle = radar.get_by_test_id("radar-toggle-earth_arcade")
-    if ea_toggle.count() > 0:
-        scroll_center_and_click(ea_toggle)
+    tg_toggle = radar.get_by_test_id("radar-toggle-the_genius")
+    if tg_toggle.count() > 0:
+        scroll_center_and_click(tg_toggle)
         page.wait_for_timeout(80)
     assert_no_svg_text_overflow(page, "[data-testid='atlas-dna-radar']", f"{context_label}-radar")
 
-    # 03 MultidimExplorerViz
+    # 03 RelationshipExplorerViz (4 Universes & 12 Shows connection graph + bridge episodes)
+    rel_exp = page.get_by_test_id("atlas-relationship-explorer")
+    rel_exp.evaluate("node => node.scrollIntoView({ block: 'center', behavior: 'instant' })")
+    page.wait_for_timeout(120)
+    assert "03 · SHOW LINEAGE & UNIVERSE CONNECTIONS" in rel_exp.inner_text()
+    scroll_center_and_click(rel_exp.get_by_test_id("rel-filter-spinoff_direct"))
+    page.wait_for_timeout(80)
+    assert len(rel_exp.get_by_test_id("rel-meaning-ko").inner_text().strip()) > 10
+    scroll_center_and_click(rel_exp.get_by_test_id("rel-filter-all"))
+    page.wait_for_timeout(80)
+    assert_no_svg_text_overflow(page, "[data-testid='atlas-relationship-explorer']", f"{context_label}-relationships")
+    if capture_desktop_shot:
+        rel_exp.evaluate("node => node.scrollIntoView({ block: 'start', behavior: 'instant' })")
+        page.wait_for_timeout(120)
+        saved_screenshots.append(save_screenshot(page, screenshot_dir, "atlas_relationships_1440.png"))
+
+    # Click bridge episode inside inspector to verify DetailModal opens cleanly
+    bridge_btn = rel_exp.locator("[data-testid^='rel-bridge-']").first
+    scroll_center_and_click(bridge_btn)
+    page.get_by_test_id("detail-modal").wait_for(state="visible", timeout=10000)
+    page.keyboard.press("Escape")
+    page.get_by_test_id("detail-modal").wait_for(state="hidden")
+
+    # 04 MultidimExplorerViz & 35mm Contact Sheet
     explorer = page.get_by_test_id("atlas-4d-explorer")
     explorer.evaluate("node => node.scrollIntoView({ block: 'center', behavior: 'instant' })")
-    assert "03 · ARCHIVE DISTRIBUTION" in explorer.inner_text()
+    assert "04 · ARCHIVE DISTRIBUTION" in explorer.inner_text()
     assert "X축" not in explorer.inner_text()
     scroll_center_and_click(explorer.get_by_role("button", name="몰입 강도"))
     page.wait_for_timeout(80)
@@ -680,20 +746,12 @@ def verify_unified_atlas(
     scroll_center_and_click(first_bubble)
     assert_no_svg_text_overflow(page, "[data-testid='atlas-4d-explorer']", f"{context_label}-4d")
 
-    # 04 LineageContactAtlas
-    tracks = page.get_by_test_id("atlas-lineage-tracks")
-    assert "04 · SIGNATURE LINEAGES" in tracks.inner_text()
-    assert tracks.locator("[data-testid^='atlas-lineage-track-']").count() == 6
-    target_node = tracks.locator("[data-testid^='atlas-lineage-node-']").last
-    scroll_center_and_click(target_node)
-    page.wait_for_timeout(80)
-    assert len(page.get_by_test_id("atlas-lineage-detail").inner_text().strip()) > 10
-
     contact_sheet = page.get_by_test_id("atlas-contact-sheet")
     contact_sheet.scroll_into_view_if_needed()
     page.wait_for_timeout(150)
     assert contact_sheet.locator("article").count() == 12
     assert "#01" in contact_sheet.inner_text()
+    assert "#12" in contact_sheet.inner_text()
     assert_visible_thumbnails_healthy(
         page, f"{context_label}-contact-sheet", scope_selector="[data-testid='atlas-contact-sheet']"
     )
@@ -731,12 +789,16 @@ def run_e2e() -> None:
             attach_error_listeners(page, page_errors, console_errors)
 
             fetched_show_urls: list[str] = []
+            fetched_search_urls: list[str] = []
             failed_responses: list[str] = []
             page.on(
                 "response",
                 lambda res: (
                     fetched_show_urls.append(res.url)
                     if "/data/shows/" in res.url and res.status == 200
+                    else None,
+                    fetched_search_urls.append(res.url)
+                    if "/data/search_index.json" in res.url and res.status == 200
                     else None,
                     failed_responses.append(f"{res.status} {res.url}")
                     if res.status >= 400 and "127.0.0.1" in res.url
@@ -752,6 +814,7 @@ def run_e2e() -> None:
             assert page.locator("[data-testid='top10-rail'] [data-testid^='top10-item-']").count() == 10
             assert page.locator("[data-testid='top10-rail'] .grid-cols-2").count() == 0
             assert page.locator(".mudo-logo-sticker").count() == 0
+            assert len(page.get_by_test_id("top10-reason-1").inner_text().strip()) > 3
 
             assert_brand_logos_loaded(page, "mobile-home")
             assert_no_forbidden_terms(page, "mobile-home")
@@ -760,36 +823,49 @@ def run_e2e() -> None:
             assert_visible_thumbnails_healthy(page, "mobile-home-top10", scope_selector="[data-testid='top10-rail']")
             saved_screenshots.append(save_screenshot(page, screenshot_dir, "home_mobile_390.png"))
 
-            # Verify lazy show loading across all 6 shows
-            for sid in SHOW_IDS:
-                before_count = len(fetched_show_urls)
-                tile = page.get_by_test_id(f"show-hub-tile-{sid}")
-                scroll_center_and_click(tile)
-                page.wait_for_function(
-                    "(tid) => document.querySelector(`[data-testid='${tid}']`)?.getAttribute('aria-selected') === 'true'",
-                    arg=f"show-hub-tile-{sid}",
-                )
-                # Wait until episodes.json for this show completes
-                deadline = time.monotonic() + 10.0
-                while time.monotonic() < deadline:
-                    if any(f"/data/shows/{sid}/episodes.json" in u for u in fetched_show_urls[before_count:]):
-                        break
-                    page.wait_for_timeout(50)
-                assert any(f"/data/shows/{sid}/episodes.json" in u for u in fetched_show_urls), (
-                    f"Lazy fetch for /data/shows/{sid}/episodes.json did not occur"
-                )
-                assert_no_horizontal_overflow(page, f"mobile-switch-{sid}")
+            # Verify TOP 10 mode toggle (daily <-> all_time)
+            scroll_center_and_click(page.get_by_test_id("top10-mode-all_time"))
+            page.wait_for_timeout(80)
+            assert page.get_by_test_id("top10-mode-all_time").get_attribute("aria-pressed") == "true"
+            scroll_center_and_click(page.get_by_test_id("top10-mode-daily"))
+            page.wait_for_timeout(80)
 
-            # Switch back to unified 'all'
-            scroll_center_and_click(page.get_by_test_id("show-hub-tile-all"))
+            # Verify all 4 Universe switcher pills AND lazy show loading across all 12 shows
+            for uid in UNIVERSE_IDS:
+                scroll_center_and_click(page.get_by_test_id(f"universe-pill-{uid}"))
+                page.wait_for_timeout(80)
+                assert page.get_by_test_id(f"universe-pill-{uid}").get_attribute("aria-pressed") == "true"
+                assert len(page.get_by_test_id("universe-meaning-line").inner_text().strip()) > 10
+                assert_no_horizontal_overflow(page, f"mobile-universe-{uid}")
+
+                for sid in UNIVERSE_SHOWS[uid]:
+                    before_count = len(fetched_show_urls)
+                    tile = page.get_by_test_id(f"show-hub-tile-{sid}")
+                    scroll_center_and_click(tile)
+                    page.wait_for_function(
+                        "(tid) => document.querySelector(`[data-testid='${tid}']`)?.getAttribute('aria-selected') === 'true'",
+                        arg=f"show-hub-tile-{sid}",
+                    )
+                    deadline = time.monotonic() + 12.0
+                    while time.monotonic() < deadline:
+                        if any(f"/data/shows/{sid}/episodes.json" in u for u in fetched_show_urls[before_count:]):
+                            break
+                        page.wait_for_timeout(50)
+                    assert any(f"/data/shows/{sid}/episodes.json" in u for u in fetched_show_urls), (
+                        f"Lazy fetch for /data/shows/{sid}/episodes.json did not occur"
+                    )
+                    assert_no_horizontal_overflow(page, f"mobile-switch-{sid}")
+
+            # Switch back to unified 'all' (universe + show)
+            scroll_center_and_click(page.get_by_test_id("universe-pill-all"))
             page.wait_for_timeout(120)
 
-            # Unified Atlas check on mobile
+            # Unified Atlas check on mobile (all 4 chapters including Relationship Explorer)
             verify_unified_atlas(page, "mobile", screenshot_dir, saved_screenshots)
             page.evaluate("window.scrollTo(0, 0)")
             page.wait_for_timeout(100)
 
-            # DetailModal check
+            # DetailModal check + multi-signal recommendation click-through
             page.get_by_test_id("hero-detail-btn").click()
             page.get_by_test_id("detail-modal").wait_for(state="visible", timeout=10000)
             assert_no_forbidden_terms(page, "mobile-detail-modal")
@@ -797,19 +873,41 @@ def run_e2e() -> None:
             assert_detail_modal_quality(page, "mobile-detail-modal")
             assert_visible_thumbnails_healthy(page, "mobile-detail-modal", scope_selector="[data-testid='detail-modal']")
             saved_screenshots.append(save_screenshot(page, screenshot_dir, "detail_modal_390.png"))
+
+            # Click first recommendation card inside DetailModal
+            first_rec = page.locator("[data-testid='detail-recommendations'] [data-testid^='detail-rec-card-']").first
+            scroll_center_and_click(first_rec)
+            page.wait_for_timeout(200)
+            page.get_by_test_id("detail-modal").wait_for(state="visible", timeout=10000)
             page.keyboard.press("Escape")
             page.get_by_test_id("detail-modal").wait_for(state="hidden")
 
-            # SearchModal check
+            # SearchModal check (Tier-1.5 search_index.json across all 12 shows)
             page.get_by_test_id("header-search-btn").click()
             page.get_by_test_id("search-modal").wait_for(state="visible")
-            page.get_by_test_id("search-modal-input").fill("대탈출")
+            deadline = time.monotonic() + 8.0
+            while time.monotonic() < deadline and not fetched_search_urls:
+                page.wait_for_timeout(50)
+            assert len(fetched_search_urls) == 1, f"Expected single search_index.json fetch, got {fetched_search_urls}"
+
+            for q in ("더 지니어스", "강식당", "유 퀴즈"):
+                page.get_by_test_id("search-modal-input").fill(q)
+                page.wait_for_timeout(120)
+                assert page.locator("[data-testid^='search-result-']").count() >= 1, (
+                    f"No search results for '{q}'"
+                )
+            # Verify special entry in SearchModal renders 특집 badge without 'null화' and opens DetailModal
+            page.get_by_test_id("search-modal-input").fill("무모한 도전")
             page.wait_for_timeout(120)
-            assert page.locator("[data-testid^='search-result-']").count() >= 1
+            special_badges = page.locator("[data-testid^='search-special-badge-']")
+            assert special_badges.count() >= 1, "Expected special badge in SearchModal for '무모한 도전'"
+            assert "null화" not in page.get_by_test_id("search-modal").inner_text()
             assert_no_horizontal_overflow(page, "mobile-search-modal")
-            page.get_by_test_id("search-modal").get_by_role("button", name="검색어 지우기").click()
-            page.get_by_test_id("close-search-modal-btn").click()
-            page.get_by_test_id("search-modal").wait_for(state="hidden")
+            page.locator("[data-testid^='search-result-'][data-kind='special'] button").nth(1).click()
+            page.get_by_test_id("detail-modal").wait_for(state="visible", timeout=10000)
+            assert "무모한 도전" in page.get_by_test_id("detail-modal").inner_text()
+            page.keyboard.press("Escape")
+            page.get_by_test_id("detail-modal").wait_for(state="hidden")
 
             # Tab 2: Specials (특집) vs Tab 3: Episodes (전체 회차) differentiation
             page.get_by_test_id("mobile-nav-tab-specials").click()
@@ -830,12 +928,19 @@ def run_e2e() -> None:
             assert_visible_thumbnails_healthy(page, "mobile-episodes", scope_selector="[data-testid='browse-episodes-list']")
             saved_screenshots.append(save_screenshot(page, screenshot_dir, "episodes_mobile_390.png"))
 
-            # Tab 4: Random (랜덤) — 10+ spins without immediate batch repeat + multi-show diversity
+            # Tab 4: Random (랜덤) — 4 Universe presets + 12 shows + 10+ spins without repeat
             page.get_by_test_id("mobile-nav-tab-random").click()
             page.get_by_test_id("instant-random-view").wait_for(state="visible")
             assert_no_forbidden_terms(page, "mobile-random")
             assert_no_horizontal_overflow(page, "mobile-random")
             assert_visible_thumbnails_healthy(page, "mobile-random", scope_selector="[data-testid='instant-random-view']")
+
+            # Test Universe quick preset in Random
+            scroll_center_and_click(page.get_by_test_id("random-universe-preset-brain_mystery"))
+            page.wait_for_timeout(80)
+            assert page.get_by_test_id("random-show-toggle-the_genius").get_attribute("aria-pressed") == "true"
+            scroll_center_and_click(page.get_by_test_id("random-show-toggle-all"))
+            page.wait_for_timeout(80)
 
             def read_random_batch() -> tuple[list[str], list[str]]:
                 titles = []
@@ -848,7 +953,20 @@ def run_e2e() -> None:
 
             prev_titles: list[str] = []
             distinct_shows_across_spins: set[str] = set()
-            show_short_labels = ("무한도전", "1박 2일", "신서유기", "대탈출", "지구오락실", "런닝맨")
+            show_short_labels = (
+                "무한도전",
+                "1박 2일",
+                "런닝맨",
+                "대탈출",
+                "더 지니어스",
+                "크라임씬",
+                "신서유기",
+                "강식당",
+                "지구오락실",
+                "출장 십오야",
+                "유 퀴즈",
+                "아는 형님",
+            )
 
             for spin in range(11):
                 cur_titles, cur_texts = read_random_batch()
@@ -867,8 +985,8 @@ def run_e2e() -> None:
                 page.get_by_test_id("reshuffle-mood-btn").click()
                 page.wait_for_timeout(60)
 
-            assert len(distinct_shows_across_spins) >= 5, (
-                f"Expected cross-show random diversity across >=5 shows, got {distinct_shows_across_spins}"
+            assert len(distinct_shows_across_spins) >= 8, (
+                f"Expected cross-show random diversity across >=8 of 12 shows, got {distinct_shows_across_spins}"
             )
 
             # =================================================================
@@ -964,11 +1082,11 @@ def run_e2e() -> None:
                 capture_desktop_shot=True,
             )
 
-            # Switch to a single show (great_escape) on desktop and verify matrix + specials + episodes
+            # Switch to a single new show (the_genius) on desktop and verify matrix + specials + episodes
             desk_page.evaluate("window.scrollTo(0, 0)")
-            scroll_center_and_click(desk_page.get_by_test_id("show-hub-tile-great_escape"))
+            scroll_center_and_click(desk_page.get_by_test_id("show-hub-tile-the_genius"))
             desk_page.get_by_test_id("atlas-broadcast-matrix").wait_for(state="visible", timeout=10000)
-            assert desk_page.locator("[data-testid^='atlas-cell-']").count() == 52
+            assert desk_page.locator("[data-testid^='atlas-cell-']").count() == 48
 
             for nav_id, view_id in (
                 ("nav-tab-specials", "browse-specials-list"),
@@ -990,8 +1108,8 @@ def run_e2e() -> None:
         for shot in saved_screenshots:
             print(f"SCREENSHOT_SAVED: {shot}")
         print(
-            "YENEUNGFLIX E2E PASSED: 390x844, 320x568, 768x1024, 1440x900 + "
-            "/yeneung-flix/ subpath preview, 6 shows lazy-loaded, 4 tabs, 4 atlas charts, 0 errors, 0 overflow."
+            "YENEUNGFLIX V3 E2E PASSED: 390x844, 320x568, 768x1024, 1440x900 + "
+            "/yeneung-flix/ subpath preview, 4 universes, 12 shows lazy-loaded, 4 tabs, 4 atlas charts, 0 errors, 0 overflow."
         )
     finally:
         terminate_process_tree(preview_proc)

@@ -1,0 +1,6134 @@
+[
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e014",
+    "global_number": 1,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 14,
+    "air_date": "2016-03-05",
+    "title_ko": "14화 — 서장훈 극대노 시초 & 초기 콤비전",
+    "title_en": "Knowing Bros Ep.14",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-01-origins",
+    "synopsis_ko": "《아는 형님》 14화(형님학교). 초기 형님학교 시절 서장훈과 멤버들의 찐 반응과 티키타카 모음입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "kb-s01-e021",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/kJjPGWtBPIw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/kJjPGWtBPIw/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "14화 — 서장훈 극대노 시초 & 초기 콤비전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "kJjPGWtBPIw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "서장훈 극대노 모음 ｜아는 형님｜JTBC 160305 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3919,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:14",
+          "thumbnail_url": "https://i.ytimg.com/vi/kJjPGWtBPIw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/kJjPGWtBPIw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e021",
+    "global_number": 2,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 21,
+    "air_date": "2016-04-23",
+    "title_ko": "21화 — 레드벨벳(Red Velvet) 첫 출연 & 버즈 겁쟁이",
+    "title_en": "Knowing Bros Ep.21",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 21화(형님학교). 버즈 대표곡 '겁쟁이'를 모르는 막내 예리에게 분노한 민경훈과 레드벨벳의 찰떡 콩트입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "아이린",
+      "슬기",
+      "웬디",
+      "조이",
+      "예리"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e014",
+      "next_episode_id": "kb-s01-e026",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/xySs5XuonqY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/xySs5XuonqY/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "21화 — 레드벨벳(Red Velvet) 첫 출연 & 버즈 겁쟁이",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "xySs5XuonqY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! ＂버즈 노래 알지...(?)＂ 대명곡 ＜겁쟁이＞ 모르는 레드벨벳 예리에게 분노한 민경훈♨｜아는 형님｜JTBC 160423 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1670,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:21",
+          "thumbnail_url": "https://i.ytimg.com/vi/xySs5XuonqY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/xySs5XuonqY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e026",
+    "global_number": 3,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 26,
+    "air_date": "2016-05-28",
+    "title_ko": "26화 — god 박준형(쭈니형) 대체 불가 드립",
+    "title_en": "Knowing Bros Ep.26",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-01-origins",
+    "synopsis_ko": "《아는 형님》 26화(형님학교). 어디로 튈지 모르는 박준형의 사차원 입담이 교실을 초토화시킨 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "박준형"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e021",
+      "next_episode_id": "kb-s01-e027",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/48NP9Dt1WV8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/48NP9Dt1WV8/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "26화 — god 박준형(쭈니형) 대체 불가 드립",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "48NP9Dt1WV8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "오늘 점메추 : YO🤘 대체 불가능한 드립 던지는 싸갈쓰바갈쓰가루쓰 쭈니형 보실?🤤｜아는 형님｜JTBC 160528 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 2798,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:26",
+          "thumbnail_url": "https://i.ytimg.com/vi/48NP9Dt1WV8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/48NP9Dt1WV8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e027",
+    "global_number": 4,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 27,
+    "air_date": "2016-06-04",
+    "title_ko": "27화 — 트와이스(TWICE) 첫 전학 & 10주년 명장면",
+    "title_en": "Knowing Bros Ep.27",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 27화(형님학교). 트와이스의 풋풋한 첫 전학부터 전성기 레전드 장면을 모은 86분 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "나연",
+      "정연",
+      "모모",
+      "사나",
+      "지효",
+      "미나",
+      "다현",
+      "채영",
+      "쯔위"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e026",
+      "next_episode_id": "kb-s01-e035",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/6jxRFGQcroo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/6jxRFGQcroo/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "27화 — 트와이스(TWICE) 첫 전학 & 10주년 명장면",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "6jxRFGQcroo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "10년 동안 이렇게 사랑스러울 일이야?🥹 트둥이 10주년 기념🎉 예능 명장면으로 보는 트와이스(TWICE)의 성장 스토리✨｜아는 형님｜JTBC 160604 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 5169,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:27",
+          "thumbnail_url": "https://i.ytimg.com/vi/6jxRFGQcroo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/6jxRFGQcroo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e035",
+    "global_number": 5,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 35,
+    "air_date": "2016-07-30",
+    "title_ko": "35화 — 탁재훈 · 이수근 레전드 매운맛 드립",
+    "title_en": "Knowing Bros Ep.35",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-01-origins",
+    "synopsis_ko": "《아는 형님》 35화(형님학교). 악마의 입담 탁재훈과 이수근이 김영철을 집중 공략하며 폭소를 유발한 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "탁재훈"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e027",
+      "next_episode_id": "kb-s01-e046",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/5Xn1oB0Q-vA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5Xn1oB0Q-vA/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "35화 — 탁재훈 · 이수근 레전드 매운맛 드립",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "5Xn1oB0Q-vA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "진심으로 김영철 걱정하는 탁재훈｜아는 형님｜JTBC 160730 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1807,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:35",
+          "thumbnail_url": "https://i.ytimg.com/vi/5Xn1oB0Q-vA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5Xn1oB0Q-vA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e046",
+    "global_number": 6,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 46,
+    "air_date": "2016-10-15",
+    "title_ko": "46화 — 서장훈 2글자 '거품' 버튼 대폭발",
+    "title_en": "Knowing Bros Ep.46",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 46화(형님학교). 특정 단어만 나오면 발끈하는 서장훈과 김희철의 저격 티키타카 모음입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e035",
+      "next_episode_id": "kb-s01-e055",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/3jxaIMsgU00/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/3jxaIMsgU00/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "46화 — 서장훈 2글자 '거품' 버튼 대폭발",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "3jxaIMsgU00",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Two letters of 'Bubble' could make Seo Jang-hoon furious(?)🔥 | Knowing Bros | JTBC Broadcast 1610...",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1888,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:46",
+          "thumbnail_url": "https://i.ytimg.com/vi/3jxaIMsgU00/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/3jxaIMsgU00/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e055",
+    "global_number": 7,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 55,
+    "air_date": "2016-12-17",
+    "title_ko": "55화 — 마마무(MAMAMOO) 찐친 바이브 & 라이브",
+    "title_en": "Knowing Bros Ep.55",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 55화(형님학교). 거침없는 토크와 빈틈없는 보컬 라이브로 형님들을 압도한 마마무 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "솔라",
+      "문별",
+      "휘인",
+      "화사"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e046",
+      "next_episode_id": "kb-s01-e068",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/m9bL-3xvTCg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/m9bL-3xvTCg/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "55화 — 마마무(MAMAMOO) 찐친 바이브 & 라이브",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "m9bL-3xvTCg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂발로 차고 던지고💥＂ 몸으로 대화하는 걸그룹이 있다⁉️주먹다짐으로 다져진(?) 마마무 찐친 바이브 느끼기ㅋㅋㅋ | 아는 형님 | JTBC 161217 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 2800,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:55",
+          "thumbnail_url": "https://i.ytimg.com/vi/m9bL-3xvTCg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/m9bL-3xvTCg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e068",
+    "global_number": 8,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 68,
+    "air_date": "2017-03-25",
+    "title_ko": "68화 — 걸스데이 소진·민아·유라·혜리 전격 출연",
+    "title_en": "Knowing Bros Ep.68",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 68화(형님학교). 자기소개부터 김희철의 직구와 걸스데이의 시원한 반격이 이어진 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "소진",
+      "유라",
+      "민아",
+      "혜리"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e055",
+      "next_episode_id": "kb-s01-e071",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/jvd_ERwCm5A/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/jvd_ERwCm5A/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "68화 — 걸스데이 소진·민아·유라·혜리 전격 출연",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "jvd_ERwCm5A",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! ＂별명 이모잖아!🔥＂ 걸스데이 소진 자기소개 듣자마자 김희철이 던진 돌직구 ㄷㄷ｜아는 형님｜JTBC 170325 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1396,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:68",
+          "thumbnail_url": "https://i.ytimg.com/vi/jvd_ERwCm5A/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/jvd_ERwCm5A/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e071",
+    "global_number": 9,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 71,
+    "air_date": "2017-04-15",
+    "title_ko": "71화 — 아는 형님 교가 녹음 대환장 프로젝트",
+    "title_en": "Knowing Bros Ep.71",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-01-origins",
+    "synopsis_ko": "《아는 형님》 71화(형님학교). 박자 밀림과 음이탈 속에 완성된 형님학교 공식 교가 녹음 현장입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e068",
+      "next_episode_id": "kb-s01-e075",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/-J-zTs-PhyU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/-J-zTs-PhyU/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "71화 — 아는 형님 교가 녹음 대환장 프로젝트",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "-J-zTs-PhyU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂교가가 왜 이렇게 높아?＂ 박자 밀림+음이탈 그야말로 대환장인 교가 녹음 현장🎵ㅣ아는형님ㅣJTBC 170415 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 862,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:71",
+          "thumbnail_url": "https://i.ytimg.com/vi/-J-zTs-PhyU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/-J-zTs-PhyU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e075",
+    "global_number": 10,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 75,
+    "air_date": "2017-05-13",
+    "title_ko": "75화 — 싸이(PSY) 컴백 · 흠뻑쇼급 에너지 폭발",
+    "title_en": "Knowing Bros Ep.75",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 75화(형님학교). 물폭탄과 함께 형님학교를 대학 축제 무대로 만들어버린 월드스타 싸이 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "싸이"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e071",
+      "next_episode_id": "kb-s01-e085",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/7vgKMs1RRuA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/7vgKMs1RRuA/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "75화 — 싸이(PSY) 컴백 · 흠뻑쇼급 에너지 폭발",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "7vgKMs1RRuA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "WET PSY｜Knowing Bros｜JTBC Episode Broadcast on 05/13/2017",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1591,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:75",
+          "thumbnail_url": "https://i.ytimg.com/vi/7vgKMs1RRuA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/7vgKMs1RRuA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e085",
+    "global_number": 11,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 85,
+    "air_date": "2017-07-22",
+    "title_ko": "85화 — 엑소(EXO) 첫 출연 · 카이X디오 불화설(?) & 예능감",
+    "title_en": "Knowing Bros Ep.85",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 85화(형님학교). 나올 때마다 레전드 짤을 생성한 엑소 완전체 60분 하이라이트입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "수호",
+      "백현",
+      "찬열",
+      "디오",
+      "카이",
+      "세훈",
+      "시우민",
+      "첸"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e075",
+      "next_episode_id": "kb-s01-e088",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/cz_ce12f2jY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/cz_ce12f2jY/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "85화 — 엑소(EXO) 첫 출연 · 카이X디오 불화설(?) & 예능감",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "cz_ce12f2jY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60 mins) EXO, the chaotic yet super fun group that seems to go slightly crazy(?) whenever they a...",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3778,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:85",
+          "thumbnail_url": "https://i.ytimg.com/vi/cz_ce12f2jY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/cz_ce12f2jY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e088",
+    "global_number": 12,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 88,
+    "air_date": "2017-08-12",
+    "title_ko": "88화 — 소녀시대 10주년 무필터 저격 모음",
+    "title_en": "Knowing Bros Ep.88",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 88화(형님학교). 멤버 칭찬보다 디스가 자연스러운 10년 차 소녀시대의 폭소 토크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "태연",
+      "써니",
+      "티파니",
+      "효연",
+      "유리",
+      "수영",
+      "윤아",
+      "서현"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e085",
+      "next_episode_id": "kb-s01-e094",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ubXALUz22fg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ubXALUz22fg/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "88화 — 소녀시대 10주년 무필터 저격 모음",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ubXALUz22fg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(1시간) ＂진짜 꼴 보기 싫어＂ 멤버 칭찬보다 디스가 더 자연스러운 소녀시대 無필터 저격 모음ㅋㅋㅋ｜아는 형님｜JTBC 170812 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4134,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:88",
+          "thumbnail_url": "https://i.ytimg.com/vi/ubXALUz22fg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ubXALUz22fg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e094",
+    "global_number": 13,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 94,
+    "air_date": "2017-09-23",
+    "title_ko": "94화 — 방탄소년단(BTS) 전학! 잘생긴 또라이 진 & 민씨 대결",
+    "title_en": "Knowing Bros Ep.94",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 94화(형님학교). 방탄소년단 7인이 총출동해 뻔뻔한 토크와 사투리, 개인기를 대방출한 레전드 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "RM",
+      "진",
+      "슈가",
+      "제이홉",
+      "지민",
+      "뷔",
+      "정국"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e088",
+      "next_episode_id": "kb-s01-e095",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Xr-La_B_dIo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Xr-La_B_dIo/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "94화 — 방탄소년단(BTS) 전학! 잘생긴 또라이 진 & 민씨 대결",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Xr-La_B_dIo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! 🔥잘.또🔥 뻔뻔한 말투로 아형 멤버들 홀리고 간(?) 진(BTS Jin)｜아는 형님｜JTBC 170923 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1456,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:94",
+          "thumbnail_url": "https://i.ytimg.com/vi/Xr-La_B_dIo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Xr-La_B_dIo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e095",
+    "global_number": 14,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 95,
+    "air_date": "2017-09-23",
+    "title_ko": "95화 — 방탄소년단(BTS) vs 형님들 본게임 대격돌",
+    "title_en": "Knowing Bros Ep.95",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 95화(형님학교). 뷔의 사투리와 슈가·민경훈 민씨 집안 대결이 펼쳐지는 BTS 편 2부입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "RM",
+      "진",
+      "슈가",
+      "제이홉",
+      "지민",
+      "뷔",
+      "정국"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e094",
+      "next_episode_id": "kb-s01-e100",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ASTMg9uQlHQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ASTMg9uQlHQ/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "95화 — 방탄소년단(BTS) vs 형님들 본게임 대격돌",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ASTMg9uQlHQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂말하지 마라 입에서 때 나온다＂ 노빠꾸 사투리로 아형고 'FRI(END)S' 기강 잡은 뷔(BTS V) ｜아는 형님｜JTBC 170923 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1468,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:95",
+          "thumbnail_url": "https://i.ytimg.com/vi/ASTMg9uQlHQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ASTMg9uQlHQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e100",
+    "global_number": 15,
+    "era_id": "kb-era-1-school",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 100,
+    "air_date": "2017-11-04",
+    "title_ko": "100회 & 500회 맞이 형님들 10년 싸움 연대기 (131분 하이라이트)",
+    "title_en": "Knowing Bros Ep.100",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 100화(형님학교). 2017년 100회 전후 명장면부터 500회까지 형님들끼리 치고박고 싸우다 정든 10년 레전드 하이라이트 합본입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e095",
+      "next_episode_id": "kb-s01-e110",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/OINVZT3tRNw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OINVZT3tRNw/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "100회 & 500회 맞이 형님들 10년 싸움 연대기 (131분 하이라이트)",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "OINVZT3tRNw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂이렇게 싸울 바에는 그냥 하지 말자💢＂ 10년째 피 튀기게(?) 싸우다 결국 500회 맞이한 아는 형님 레전드 하이라이트🔥｜아는 형님｜JTBC 171104 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 7886,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:100",
+          "thumbnail_url": "https://i.ytimg.com/vi/OINVZT3tRNw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OINVZT3tRNw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e110",
+    "global_number": 16,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 110,
+    "air_date": "2018-01-13",
+    "title_ko": "110화 — 홍진영·서장훈 이혼 드립 총집합",
+    "title_en": "Knowing Bros Ep.110",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 110화(형님학교). 서장훈 놀릴 각만 나오면 한마음이 되는 형님들의 무적 토크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e100",
+      "next_episode_id": "kb-s01-e123",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/fNpl_i5lavE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/fNpl_i5lavE/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "110화 — 홍진영·서장훈 이혼 드립 총집합",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "fNpl_i5lavE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! ＂전처를 왜 死여!🔥＂ 서장훈 놀릴 각만 나오면 멤버들 한마음 한뜻 되는 무적의 이혼 드립ㅋㅋㅋ｜아는 형님｜JTBC 180113 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1664,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:110",
+          "thumbnail_url": "https://i.ytimg.com/vi/fNpl_i5lavE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/fNpl_i5lavE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e123",
+    "global_number": 17,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 123,
+    "air_date": "2018-04-14",
+    "title_ko": "123화 — 뚱땡이 최강자전 (문세윤·유민상 등)",
+    "title_en": "Knowing Bros Ep.123",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 123화(형님학교). 먹방과 100kg 이상 피지컬 개그로 스튜디오를 뒤집어 놓은 특집입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "문세윤",
+      "유민상"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e110",
+      "next_episode_id": "kb-s01-e130",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sol5mAaxwwc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sol5mAaxwwc/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "123화 — 뚱땡이 최강자전 (문세윤·유민상 등)",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sol5mAaxwwc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "이번 주말은 ＂너 쉰 거 못 먹어?🔥 100kg은 가뿐히 넘는(?) 뚱땡이 최강자전이다👑＂｜아는 형님｜JTBC 180414 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 6149,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:123",
+          "thumbnail_url": "https://i.ytimg.com/vi/sol5mAaxwwc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sol5mAaxwwc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e130",
+    "global_number": 18,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 130,
+    "air_date": "2018-06-02",
+    "title_ko": "130화 — 설현 & 김신영 제주도 찐친 에피소드",
+    "title_en": "Knowing Bros Ep.130",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 130화(형님학교). 김신영과 설현의 거침없는 제주도 여행 비화와 절친 케미입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "설현",
+      "김신영"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e123",
+      "next_episode_id": "kb-s01-e139",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/XAGuvlnsK44/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/XAGuvlnsK44/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "130화 — 설현 & 김신영 제주도 찐친 에피소드",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "XAGuvlnsK44",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! \"언니면 다야?!\" 《천천히 강렬하게》 설현이 언니 김신영과 💥제주도에서 살벌하게 싸운 사연?!💥 ｜아는 형님｜JTBC 180602 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1392,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:130",
+          "thumbnail_url": "https://i.ytimg.com/vi/XAGuvlnsK44/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/XAGuvlnsK44/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e139",
+    "global_number": 19,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 139,
+    "air_date": "2018-08-04",
+    "title_ko": "139화 — 레드벨벳(Red Velvet) 70분 예능 활약상",
+    "title_en": "Knowing Bros Ep.139",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 139화(형님학교). 콩트 '엄마' 시리즈부터 댄스 퀴즈까지 레드벨벳 명장면 총집합입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "아이린",
+      "슬기",
+      "웬디",
+      "조이",
+      "예리"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e130",
+      "next_episode_id": "kb-s01-e150",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/VuR0Jrfav24/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/VuR0Jrfav24/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "139화 — 레드벨벳(Red Velvet) 70분 예능 활약상",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "VuR0Jrfav24",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(70분) 나왔다 하면 명장면 제조하는 예능감💥 레드벨벳(Red Velvet) 아는형님 활약상🧡｜아는 형님｜JTBC 180804 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4142,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:139",
+          "thumbnail_url": "https://i.ytimg.com/vi/VuR0Jrfav24/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/VuR0Jrfav24/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e150",
+    "global_number": 20,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 150,
+    "air_date": "2018-10-20",
+    "title_ko": "150화 — 아이유(IU) & 이준기 특집 풀모음",
+    "title_en": "Knowing Bros Ep.150",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-05-solo-icons",
+    "synopsis_ko": "《아는 형님》 150화(형님학교). 데뷔 초 강호동과의 일화부터 감성 라이브 메들리까지 담은 아이유 레전드 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "아이유",
+      "이준기"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage",
+        "acting_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e139",
+      "next_episode_id": "kb-s01-e159",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/NMJYa7d9jhU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/NMJYa7d9jhU/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage",
+      "acting_variety"
+    ],
+    "signature_moment_ko": "150화 — 아이유(IU) & 이준기 특집 풀모음",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "NMJYa7d9jhU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "🎉17주년 축하해🎉 ＜바이, 썸머＞로 돌아온 아이유(IU)의 신인 때 썰부터 히트곡 메들리까지 유애나를 위한 선물❤️｜아는 형님｜JTBC 181020 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3461,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:150",
+          "thumbnail_url": "https://i.ytimg.com/vi/NMJYa7d9jhU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NMJYa7d9jhU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e159",
+    "global_number": 21,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 159,
+    "air_date": "2018-12-22",
+    "title_ko": "159화 — 엑소(EXO) 귀환 · 세훈·백현 레전드",
+    "title_en": "Knowing Bros Ep.159",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 159화(형님학교). 디오의 메소드 연기와 세훈의 예측 불가 예능감이 빛난 엑소 2차 방문입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "수호",
+      "백현",
+      "찬열",
+      "디오",
+      "카이",
+      "세훈"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e150",
+      "next_episode_id": "kb-s01-e178",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sfWxb0JV6dg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sfWxb0JV6dg/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "159화 — 엑소(EXO) 귀환 · 세훈·백현 레전드",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sfWxb0JV6dg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "\"Oh, that SOB...🔥\" Even EXO members are shocked by D.O.'s method acting(?) ♨｜Knowing Bros｜JTBC 18...",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1626,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:159",
+          "thumbnail_url": "https://i.ytimg.com/vi/sfWxb0JV6dg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sfWxb0JV6dg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e178",
+    "global_number": 22,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 178,
+    "air_date": "2019-05-04",
+    "title_ko": "178화 — 아이즈원(IZ*ONE) 1초 국적 바꾸기 레전드",
+    "title_en": "Knowing Bros Ep.178",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 178화(형님학교). 고요 속의 외침과 멤버 이름 맞히기에서 대폭소를 터뜨린 아이즈원 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "장원영",
+      "안유진",
+      "권은비",
+      "최예나",
+      "김채원",
+      "사쿠라"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e159",
+      "next_episode_id": "kb-s01-e183",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_L0qVUC5vgQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_L0qVUC5vgQ/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "178화 — 아이즈원(IZ*ONE) 1초 국적 바꾸기 레전드",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_L0qVUC5vgQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "이번 주말은 ＂1초 만에 국적을 바꿔버리는(?) 예능 천재 아이즈원 이름 맞히기다＂｜아는 형님｜JTBC 190504 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 2166,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:178",
+          "thumbnail_url": "https://i.ytimg.com/vi/_L0qVUC5vgQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_L0qVUC5vgQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e183",
+    "global_number": 23,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 183,
+    "air_date": "2019-06-08",
+    "title_ko": "183화 — 악뮤(AKMU) 이찬혁&이수현 현실 남매 30분",
+    "title_en": "Knowing Bros Ep.183",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-05-solo-icons",
+    "synopsis_ko": "《아는 형님》 183화(형님학교). 서로가 부끄러워 티격태격하다가도 노래만 시작하면 천재가 되는 악뮤 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "이찬혁",
+      "이수현"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e178",
+      "next_episode_id": "kb-s01-e192",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/k_3Z_qVe3IA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/k_3Z_qVe3IA/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "183화 — 악뮤(AKMU) 이찬혁&이수현 현실 남매 30분",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "k_3Z_qVe3IA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(30분) 우리 오빠지만 왜 저래; 서로가 부끄러운 AKMU 이찬혁&이수현 현실 남매 30분｜아는 형님｜JTBC 190608 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1969,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:183",
+          "thumbnail_url": "https://i.ytimg.com/vi/k_3Z_qVe3IA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/k_3Z_qVe3IA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e192",
+    "global_number": 24,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 192,
+    "air_date": "2019-08-10",
+    "title_ko": "192화 — 세븐틴(SEVENTEEN) 13인 단체 예능감 폭발",
+    "title_en": "Knowing Bros Ep.192",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 192화(형님학교). 승관·디노·디에잇 등 세븐틴의 빈틈없는 개인기와 단체 게임 활약입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "승관",
+      "디노",
+      "디에잇",
+      "에스쿱스",
+      "호시",
+      "민규"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e183",
+      "next_episode_id": "kb-s01-e207",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/542iZvAgMA8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/542iZvAgMA8/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "192화 — 세븐틴(SEVENTEEN) 13인 단체 예능감 폭발",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "542iZvAgMA8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! ＂잘못했어 뭐 어쩌라고💥＂ 부승관 혈압 높인 세븐틴 막내 디노의 반항ㅋㅋㅋ｜아는 형님｜JTBC 190810 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1527,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:192",
+          "thumbnail_url": "https://i.ytimg.com/vi/542iZvAgMA8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/542iZvAgMA8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e207",
+    "global_number": 25,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 207,
+    "air_date": "2019-11-30",
+    "title_ko": "207화 — 트와이스(TWICE) 나연·다현 레전드 퀴즈",
+    "title_en": "Knowing Bros Ep.207",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 207화(형님학교). 나연의 입담과 다현의 열정적 고요 속의 외침이 빛난 트와이스 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "나연",
+      "정연",
+      "모모",
+      "사나",
+      "지효",
+      "미나",
+      "다현",
+      "채영",
+      "쯔위"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e192",
+      "next_episode_id": "kb-s01-e221",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0c4PeU6xMzw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0c4PeU6xMzw/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "207화 — 트와이스(TWICE) 나연·다현 레전드 퀴즈",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0c4PeU6xMzw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "나연이 이수근 앞에서 건방진(?) 이유｜아는 형님｜JTBC 191130 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1689,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:207",
+          "thumbnail_url": "https://i.ytimg.com/vi/0c4PeU6xMzw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0c4PeU6xMzw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e221",
+    "global_number": 26,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 221,
+    "air_date": "2020-03-14",
+    "title_ko": "221화 — 런닝맨 vs 아는 형님 주말 예능인 기싸움",
+    "title_en": "Knowing Bros Ep.221",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 221화(형님학교). 지상파 런닝맨 팀과 JTBC 아는 형님 멤버들의 3시간 자존심 격돌입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "지석진",
+      "송지효",
+      "하하"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e207",
+      "next_episode_id": "kb-s01-e231",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/LwAbZxH-OaA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/LwAbZxH-OaA/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "221화 — 런닝맨 vs 아는 형님 주말 예능인 기싸움",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "LwAbZxH-OaA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(3시간) 🔥런닝맨 vs 아는형님🔥 교양있는 주말 예능인들의 기싸움｜아는 형님｜JTBC 200314 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 9867,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:221",
+          "thumbnail_url": "https://i.ytimg.com/vi/LwAbZxH-OaA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/LwAbZxH-OaA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e231",
+    "global_number": 27,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 231,
+    "air_date": "2020-05-23",
+    "title_ko": "231화 — 미스터트롯 임영웅 & TOP7 특집",
+    "title_en": "Knowing Bros Ep.231",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-05-solo-icons",
+    "synopsis_ko": "《아는 형님》 231화(형님학교). 국민 가수 임영웅과 미스터트롯 주역들이 예능감과 노래 실력을 뽐낸 역대급 시청률 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "임영웅",
+      "영탁",
+      "이찬원",
+      "정동원",
+      "장민호",
+      "김희재"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e221",
+      "next_episode_id": "kb-s01-e239",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/B6B0mEvmDsY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/B6B0mEvmDsY/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "231화 — 미스터트롯 임영웅 & TOP7 특집",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "B6B0mEvmDsY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(30분) 임영웅에게 호남평야 빌려주실 분..? 예능감도 빛나는 국민가수 임영웅 아형 모음💙｜아는 형님｜JTBC 200523 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1955,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:231",
+          "thumbnail_url": "https://i.ytimg.com/vi/B6B0mEvmDsY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/B6B0mEvmDsY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e239",
+    "global_number": 28,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 239,
+    "air_date": "2020-07-18",
+    "title_ko": "239화 — 배구 황제 김연경 vs 농구 전설 서장훈",
+    "title_en": "Knowing Bros Ep.239",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-05-solo-icons",
+    "synopsis_ko": "《아는 형님》 239화(형님학교). 김연경의 화끈한 입담과 서장훈과의 스포츠 종목 자존심 대결이 펼쳐집니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "김연경"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "sports_physical",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e231",
+      "next_episode_id": "kb-s01-e251",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/O9Nd4CGujLY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/O9Nd4CGujLY/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "sports_physical",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "239화 — 배구 황제 김연경 vs 농구 전설 서장훈",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "O9Nd4CGujLY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! 배구는 체력이 덜 들지! 김연경 배구 vs 서장훈 농구 자존심 싸움｜아는 형님｜JTBC 200718 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1382,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:239",
+          "thumbnail_url": "https://i.ytimg.com/vi/O9Nd4CGujLY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/O9Nd4CGujLY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e251",
+    "global_number": 29,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 251,
+    "air_date": "2020-10-17",
+    "title_ko": "251화 — 블랙핑크(BLACKPINK) 완전체 교실 습격",
+    "title_en": "Knowing Bros Ep.251",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 251화(형님학교). 글로벌 스타 블랙핑크 4인의 소탈한 폭로전과 댄스 퍼포먼스가 담긴 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "지수",
+      "제니",
+      "로제",
+      "리사"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e239",
+      "next_episode_id": "kb-s01-e252",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/NpNTc_9joBw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/NpNTc_9joBw/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "251화 — 블랙핑크(BLACKPINK) 완전체 교실 습격",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "NpNTc_9joBw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "악의 1%도 없이 블랙핑크 건드려버린(?) 민경훈｜아는 형님｜JTBC 201017 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1623,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:251",
+          "thumbnail_url": "https://i.ytimg.com/vi/NpNTc_9joBw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NpNTc_9joBw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e252",
+    "global_number": 30,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 252,
+    "air_date": "2020-10-24",
+    "title_ko": "252화 — 세븐틴(SEVENTEEN) 에스쿱스 삐짐 사태",
+    "title_en": "Knowing Bros Ep.252",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 252화(형님학교). 강호동이 본명을 불러 서운해진 에스쿱스와 세븐틴의 케미 폭발 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "에스쿱스",
+      "정한",
+      "호시",
+      "원우",
+      "우지",
+      "승관"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e251",
+      "next_episode_id": "kb-s01-e253",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZsE9oVh03Y0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZsE9oVh03Y0/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "252화 — 세븐틴(SEVENTEEN) 에스쿱스 삐짐 사태",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZsE9oVh03Y0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! 알겠어 강.호.동😠 최승철 또 삐졌다... 본명 불러서 서운한 세븐틴 에스쿱스(SEVENTEEN S.COUPS)｜아는 형님｜JTBC 201024 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1808,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:252",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZsE9oVh03Y0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZsE9oVh03Y0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e253",
+    "global_number": 31,
+    "era_id": "kb-era-2-peak",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 253,
+    "air_date": "2020-10-31",
+    "title_ko": "253화 — K-걸그룹 승부욕 특집 (여자친구·러블리즈·모모랜드 등)",
+    "title_en": "Knowing Bros Ep.253",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 253화(형님학교). 걸그룹 연합의 뜨거운 승부욕과 교실 게임 대결이 웃음을 안깁니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "은하",
+      "엄지",
+      "미주",
+      "주이"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e252",
+      "next_episode_id": "kb-s01-e265",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0Kbq2pLbNhA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0Kbq2pLbNhA/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "253화 — K-걸그룹 승부욕 특집 (여자친구·러블리즈·모모랜드 등)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0Kbq2pLbNhA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#오늘저녁은] 도전 의지 최고치↑ 자랑 욕구가 타오른다🔥 K-걸그룹의 핫한 승부욕으로 저녁 한 끼 뚝딱🍴｜아는형님｜JTBC 201031 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1336,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:253",
+          "thumbnail_url": "https://i.ytimg.com/vi/0Kbq2pLbNhA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0Kbq2pLbNhA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e265",
+    "global_number": 32,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 265,
+    "air_date": "2021-01-23",
+    "title_ko": "265화 — 명품 조연 박준면 · 이상이 · 이규형",
+    "title_en": "Knowing Bros Ep.265",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-07-actor-guests",
+    "synopsis_ko": "《아는 형님》 265화(형님학교). 선 결혼 후 연애(?) 박준면의 유쾌하고 솔직한 토크가 빛난 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "박준면"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "acting_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e253",
+      "next_episode_id": "kb-s01-e271",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/wSweBPR9fkw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/wSweBPR9fkw/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "acting_variety"
+    ],
+    "signature_moment_ko": "265화 — 명품 조연 박준면 · 이상이 · 이규형",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "wSweBPR9fkw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "Park Joon-myun, Marriage Before Dating? | Knowing Bros | JTBC 210123 Broadcast",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1228,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:265",
+          "thumbnail_url": "https://i.ytimg.com/vi/wSweBPR9fkw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wSweBPR9fkw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e271",
+    "global_number": 33,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 271,
+    "air_date": "2021-03-13",
+    "title_ko": "271화 — 두뇌 천재 장동민 vs 강호동 기선제압 65분",
+    "title_en": "Knowing Bros Ep.271",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-07-actor-guests",
+    "synopsis_ko": "《아는 형님》 271화(형님학교). 등장부터 강호동을 당황시킨 장동민의 뼈 있는 입담과 호통 개그 모음입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "장동민"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e265",
+      "next_episode_id": "kb-s01-e307",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/grg_pc9S5i4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/grg_pc9S5i4/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "271화 — 두뇌 천재 장동민 vs 강호동 기선제압 65분",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "grg_pc9S5i4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂아는 형님 그까이꺼 뭐 대~충🔥＂  등장부터 기선 제압💥 강호동도 당황하게 만드는 장동민 말빨 모음ㅋㅋ｜아는 형님｜JTBC 210313 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3927,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:271",
+          "thumbnail_url": "https://i.ytimg.com/vi/grg_pc9S5i4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/grg_pc9S5i4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e307",
+    "global_number": 34,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 307,
+    "air_date": "2021-11-20",
+    "title_ko": "307화 — 세븐틴(SEVENTEEN) 레전드 스페셜 & 외모서열",
+    "title_en": "Knowing Bros Ep.307",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 307화(형님학교). 세븐틴의 외모 서열 정리와 끝없는 예능감 대방출 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "에스쿱스",
+      "호시",
+      "원우",
+      "민규",
+      "승관",
+      "도겸"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e271",
+      "next_episode_id": "kb-s01-e320",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_UHnlJzLQzQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_UHnlJzLQzQ/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "307화 — 세븐틴(SEVENTEEN) 레전드 스페셜 & 외모서열",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_UHnlJzLQzQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "세븐틴 외모서열｜아는 형님｜JTBC 211120 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1789,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:307",
+          "thumbnail_url": "https://i.ytimg.com/vi/_UHnlJzLQzQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_UHnlJzLQzQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e320",
+    "global_number": 35,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 320,
+    "air_date": "2022-02-19",
+    "title_ko": "320화 — 옷소매 붉은 끝동 배우 이세영 단독 전학",
+    "title_en": "Knowing Bros Ep.320",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-07-actor-guests",
+    "synopsis_ko": "《아는 형님》 320화(형님학교). 사랑스러움과 엉뚱한 반전 매력을 아낌없이 보여준 이세영 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "이세영"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "acting_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e307",
+      "next_episode_id": "kb-s01-e330",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_VTA4ayQJXY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_VTA4ayQJXY/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "acting_variety"
+    ],
+    "signature_moment_ko": "320화 — 옷소매 붉은 끝동 배우 이세영 단독 전학",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_VTA4ayQJXY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂美치신 거옵니까...?＂ 요즘 대세 ＜재혼황후＞ 라스타 본체⁉️ 사랑스러움 폭발하는 이세영의 반전 매력🌸｜아는 형님｜JTBC 220219 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1528,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:320",
+          "thumbnail_url": "https://i.ytimg.com/vi/_VTA4ayQJXY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_VTA4ayQJXY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e330",
+    "global_number": 36,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 330,
+    "air_date": "2022-04-30",
+    "title_ko": "330화 — 월드스타 싸이 리턴즈 & 강호동 일침",
+    "title_en": "Knowing Bros Ep.330",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 330화(형님학교). 여전한 에너지로 교실을 장악한 싸이와 강호동의 찐친 티키타카입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "싸이"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e320",
+      "next_episode_id": "kb-s01-e346",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/pnO9r5C05fw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/pnO9r5C05fw/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "330화 — 월드스타 싸이 리턴즈 & 강호동 일침",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "pnO9r5C05fw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "월드스타 싸이에게 강호동이 날린 일침｜아는 형님｜JTBC 220430 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1343,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:330",
+          "thumbnail_url": "https://i.ytimg.com/vi/pnO9r5C05fw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/pnO9r5C05fw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e346",
+    "global_number": 37,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 346,
+    "air_date": "2022-08-20",
+    "title_ko": "346화 — 소녀시대 15주년 완전체 1대8 김희철 대전",
+    "title_en": "Knowing Bros Ep.346",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 346화(형님학교). 15주년을 맞아 완전체로 돌아온 소녀시대와 김희철의 폭소 대결입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "태연",
+      "써니",
+      "티파니",
+      "효연",
+      "유리",
+      "수영",
+      "윤아",
+      "서현"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e330",
+      "next_episode_id": "kb-s01-e347",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TwjERB6whmU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TwjERB6whmU/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "346화 — 소녀시대 15주년 완전체 1대8 김희철 대전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TwjERB6whmU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60분) ＂조금만 🐓쳐 줄래?＂ 1 대 8로 싸우는ㅋㅋㅋ 💥소녀시대 VS 김희철💥  l 아는 형님 l JTBC 220820 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 4164,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:346",
+          "thumbnail_url": "https://i.ytimg.com/vi/TwjERB6whmU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TwjERB6whmU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e347",
+    "global_number": 38,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 347,
+    "air_date": "2022-08-27",
+    "title_ko": "347화 — 아이브(IVE) 첫 완전체 vs 아형 기싸움",
+    "title_en": "Knowing Bros Ep.347",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 347화(형님학교). 장원영·안유진·레이 등 아이브의 당찬 입담과 무대가 폭발한 회차입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "안유진",
+      "가을",
+      "레이",
+      "장원영",
+      "리즈",
+      "이서"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e346",
+      "next_episode_id": "kb-s01-e364",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/vLBbe9UIW_E/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/vLBbe9UIW_E/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "347화 — 아이브(IVE) 첫 완전체 vs 아형 기싸움",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "vLBbe9UIW_E",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "아이브 VS 아형 멤버 기싸움｜아는 형님｜JTBC 220827 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1715,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:347",
+          "thumbnail_url": "https://i.ytimg.com/vi/vLBbe9UIW_E/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/vLBbe9UIW_E/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e364",
+    "global_number": 39,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 364,
+    "air_date": "2022-12-24",
+    "title_ko": "364화 — 슈퍼주니어(Super Junior) 60분 광란의 폭로 토크",
+    "title_en": "Knowing Bros Ep.364",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 364화(형님학교). 김희철의 본진 슈퍼주니어 완전체가 쏟아낸 쉴 틈 없는 폭로전입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "이특",
+      "예성",
+      "신동",
+      "은혁",
+      "동해",
+      "시원",
+      "려욱",
+      "규현"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e347",
+      "next_episode_id": "kb-s01-e376",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/GlE7f8AnbrA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/GlE7f8AnbrA/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "364화 — 슈퍼주니어(Super Junior) 60분 광란의 폭로 토크",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "GlE7f8AnbrA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[골라봐야지][슈퍼주니어 레전드 스페셜♨] 별별★ 얘기 다 하는 슈주 토크 무한 제공｜아는형님｜JTBC 221224 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3842,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:364",
+          "thumbnail_url": "https://i.ytimg.com/vi/GlE7f8AnbrA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/GlE7f8AnbrA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e376",
+    "global_number": 40,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 376,
+    "air_date": "2023-03-25",
+    "title_ko": "376화 — 추성훈 X 윤성빈 피지컬 최강자 & 스포츠 썰",
+    "title_en": "Knowing Bros Ep.376",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-05-solo-icons",
+    "synopsis_ko": "《아는 형님》 376화(형님학교). 피지컬 100 주역 추성훈·윤성빈의 파워와 이수근의 물렁 복근 개그가 맞붙습니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "추성훈",
+      "윤성빈"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "sports_physical"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e364",
+      "next_episode_id": "kb-s01-e379",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/QDgTOZ14rwM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/QDgTOZ14rwM/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "sports_physical"
+    ],
+    "signature_moment_ko": "376화 — 추성훈 X 윤성빈 피지컬 최강자 & 스포츠 썰",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "QDgTOZ14rwM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂너네 복근 있어?＂ 빨래판 추성훈, 윤성빈에게 물렁 복근으로 기선제압하는 수근♨ㅣ아는형님ㅣJTBC 230325 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 928,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:376",
+          "thumbnail_url": "https://i.ytimg.com/vi/QDgTOZ14rwM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/QDgTOZ14rwM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e379",
+    "global_number": 41,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 379,
+    "air_date": "2023-04-15",
+    "title_ko": "379화 — 아이브(IVE) 가을·리즈 숙소 대참사 & 안유진",
+    "title_en": "Knowing Bros Ep.379",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 379화(형님학교). 안유진·장원영·리즈의 폭소 숙소 에피소드와 물오른 예능감입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "안유진",
+      "가을",
+      "레이",
+      "장원영",
+      "리즈",
+      "이서"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e376",
+      "next_episode_id": "kb-s01-e384",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ER6XK4_Sqgk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ER6XK4_Sqgk/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "379화 — 아이브(IVE) 가을·리즈 숙소 대참사 & 안유진",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ER6XK4_Sqgk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! ＂너 보컬룸으로 따라와...💢＂ 맏언니 가을 🔥열받게 한🔥 아이브(IVE) 사고뭉치 리즈의 숙소 대참사 ㄷㄷ｜아는 형님｜JTBC 230415 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1511,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:379",
+          "thumbnail_url": "https://i.ytimg.com/vi/ER6XK4_Sqgk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ER6XK4_Sqgk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e384",
+    "global_number": 42,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 384,
+    "air_date": "2023-05-20",
+    "title_ko": "384화 — 샤이니(SHINee) 60분 예능 모음 · 17주년 이즈 백",
+    "title_en": "Knowing Bros Ep.384",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 384화(형님학교). 한 마디도 지지 않는 샤이니의 찰진 토크와 칼군무 메들리입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "온유",
+      "키",
+      "민호",
+      "태민"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e379",
+      "next_episode_id": "kb-s01-e394",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/XxICBp9Sqqg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/XxICBp9Sqqg/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "384화 — 샤이니(SHINee) 60분 예능 모음 · 17주년 이즈 백",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "XxICBp9Sqqg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(60 min) They never let a word go by. SHINee's hilarious variety show moments collection💎｜Knowing...",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3612,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:384",
+          "thumbnail_url": "https://i.ytimg.com/vi/XxICBp9Sqqg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/XxICBp9Sqqg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e394",
+    "global_number": 43,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 394,
+    "air_date": "2023-07-29",
+    "title_ko": "394화 — 1~3세대 레전드 아이돌 21시간 메가 스페셜",
+    "title_en": "Knowing Bros Ep.394",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-02-girlgroup-legend",
+    "synopsis_ko": "《아는 형님》 394화(형님학교). 역대 형님학교를 거쳐간 1~3세대 레전드 아이돌들의 하이라이트를 집대성했습니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "music_festival",
+      "skit_office",
+      "long_challenge"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e384",
+      "next_episode_id": "kb-s01-e409",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/VdO2ffczN-I/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/VdO2ffczN-I/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "394화 — 1~3세대 레전드 아이돌 21시간 메가 스페셜",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "VdO2ffczN-I",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "⭐21시간⭐ ≪아는 형님≫ 레전드 아이돌 1세대부터 3세대까지 몰아보기💨｜아는 형님｜JTBC 230729 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 78230,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:394",
+          "thumbnail_url": "https://i.ytimg.com/vi/VdO2ffczN-I/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/VdO2ffczN-I/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e409",
+    "global_number": 44,
+    "era_id": "kb-era-3-modern",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 409,
+    "air_date": "2023-11-11",
+    "title_ko": "409화 — 민경훈 쌈자신 헛소리(?) 레전드 3시간",
+    "title_en": "Knowing Bros Ep.409",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 409화(형님학교). 순진한 얼굴로 형님들을 당황시키는 민경훈의 4차원 활약 총집합입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e394",
+      "next_episode_id": "kb-s01-e419",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/qWJRSWoTOwY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/qWJRSWoTOwY/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "409화 — 민경훈 쌈자신 헛소리(?) 레전드 3시간",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "qWJRSWoTOwY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(3시간) 순진한 얼굴로 헛소리(?) 하는 ＜아는형님＞ 민경훈 레전드 모음🔥 | 아는 형님 | JTBC 231111 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 11733,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:409",
+          "thumbnail_url": "https://i.ytimg.com/vi/qWJRSWoTOwY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/qWJRSWoTOwY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e419",
+    "global_number": 45,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 419,
+    "air_date": "2024-01-27",
+    "title_ko": "419화 — 서장훈 재산 드립 60분 총집합",
+    "title_en": "Knowing Bros Ep.419",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-03-variety-brawls",
+    "synopsis_ko": "《아는 형님》 419화(형님학교). 아형 공식 밈 '서장훈 재산 드립'의 모든 순간을 60분으로 압축했습니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "cast_brawl_special",
+        "classroom_skit"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e409",
+      "next_episode_id": "kb-s01-e438",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Ou6VTHMR4Ac/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Ou6VTHMR4Ac/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "419화 — 서장훈 재산 드립 60분 총집합",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Ou6VTHMR4Ac",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "서장훈 재산 드립 모음｜아는 형님｜JTBC 240127 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3729,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:419",
+          "thumbnail_url": "https://i.ytimg.com/vi/Ou6VTHMR4Ac/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Ou6VTHMR4Ac/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e438",
+    "global_number": 46,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 438,
+    "air_date": "2024-06-15",
+    "title_ko": "438화 — 성동일 X 이정은 사투리 명품 연기 대결",
+    "title_en": "Knowing Bros Ep.438",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-07-actor-guests",
+    "synopsis_ko": "《아는 형님》 438화(형님학교). 수도권 출신인데도 충청·전라·경상 사투리를 완벽 구사하는 두 명배우의 연기력입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "성동일",
+      "이정은"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "acting_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e419",
+      "next_episode_id": "kb-s01-e440",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/hMKYm7WTlBE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/hMKYm7WTlBE/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "acting_variety"
+    ],
+    "signature_moment_ko": "438화 — 성동일 X 이정은 사투리 명품 연기 대결",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "hMKYm7WTlBE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "수도권 출신이었다고?;💦 수상할 정도로 사투리를 잘 하는 🔥성동일 VS 이정은🔥｜아는 형님｜JTBC 240615 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 2305,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:438",
+          "thumbnail_url": "https://i.ytimg.com/vi/hMKYm7WTlBE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/hMKYm7WTlBE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e440",
+    "global_number": 47,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 440,
+    "air_date": "2024-06-29",
+    "title_ko": "440화 — 지예은 수위 조절 불가 드립 & 2024 TOP10",
+    "title_en": "Knowing Bros Ep.440",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-07-actor-guests",
+    "synopsis_ko": "《아는 형님》 440화(형님학교). 이수근마저 당황시킨 대세 예능인 지예은의 거침없는 활약입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "지예은"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e438",
+      "next_episode_id": "kb-s01-e446",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/QhFF_d1exOo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/QhFF_d1exOo/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "440화 — 지예은 수위 조절 불가 드립 & 2024 TOP10",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "QhFF_d1exOo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! (지예은 욕설 주의) 수위 조절 못한 드립에 이수근이 🐶당황한 이유｜아는 형님｜JTBC 240629 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1515,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:440",
+          "thumbnail_url": "https://i.ytimg.com/vi/QhFF_d1exOo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/QhFF_d1exOo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e446",
+    "global_number": 48,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 446,
+    "air_date": "2024-08-10",
+    "title_ko": "446화 — 샤이니 17주년 이즈 백 (2시간 스페셜)",
+    "title_en": "Knowing Bros Ep.446",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-04-kpop-kings",
+    "synopsis_ko": "《아는 형님》 446화(형님학교). 17년 차 샤이니의 변치 않는 예능감과 히트곡 무대 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "온유",
+      "키",
+      "민호",
+      "태민"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e440",
+      "next_episode_id": "kb-s01-e459",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/9zODzqOUWKk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/9zODzqOUWKk/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "446화 — 샤이니 17주년 이즈 백 (2시간 스페셜)",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "9zODzqOUWKk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "💎17주년 샤이니 이즈 백💎｜아는 형님｜JTBC 240810 방송 외",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 7020,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:446",
+          "thumbnail_url": "https://i.ytimg.com/vi/9zODzqOUWKk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/9zODzqOUWKk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e459",
+    "global_number": 49,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 459,
+    "air_date": "2024-11-16",
+    "title_ko": "459화 — 미미미누 직관! 기적의 계산법(?) 대결",
+    "title_en": "Knowing Bros Ep.459",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 459화(형님학교). 입시 유튜버 미미미누가 형님학교에서 마주한 상상 초월 계산법과 퀴즈쇼입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "미미미누"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "classroom_lecture"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e446",
+      "next_episode_id": "kb-s01-e465",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/5utFHnbOx9s/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5utFHnbOx9s/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "classroom_lecture"
+    ],
+    "signature_moment_ko": "459화 — 미미미누 직관! 기적의 계산법(?) 대결",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "5utFHnbOx9s",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "기적의 계산법 직관한 미미미누 반응ㅋㅋㅋ｜아는 형님｜JTBC 241116 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1486,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:459",
+          "thumbnail_url": "https://i.ytimg.com/vi/5utFHnbOx9s/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5utFHnbOx9s/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e465",
+    "global_number": 50,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 465,
+    "air_date": "2025-01-11",
+    "title_ko": "465화 — 하승진 · 서장훈 최장신 키 배틀",
+    "title_en": "Knowing Bros Ep.465",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 465화(형님학교). 아형 최장신 서장훈을 키로 놀리는 하승진의 유쾌한 하극상입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "하승진"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "sports_physical",
+        "member_brawl_meme"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e459",
+      "next_episode_id": "kb-s01-e477",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MFS45HavBNQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MFS45HavBNQ/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "sports_physical",
+      "member_brawl_meme"
+    ],
+    "signature_moment_ko": "465화 — 하승진 · 서장훈 최장신 키 배틀",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MFS45HavBNQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "귀...귀하다..!✨ 아형 최장신 서장훈 키로 놀리며 하극상 제대로 찍고 간 하승진ㅋㅋㅋ🤣｜아는 형님｜JTBC 250111 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1255,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:465",
+          "thumbnail_url": "https://i.ytimg.com/vi/MFS45HavBNQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MFS45HavBNQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e477",
+    "global_number": 51,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 477,
+    "air_date": "2025-04-12",
+    "title_ko": "477화 — 육상계 카리나 김민지 운동신경 & 서전트 점프",
+    "title_en": "Knowing Bros Ep.477",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 477화(형님학교). 육상 스타 김민지의 압도적 점프력과 순수한 토크 매력입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "김민지"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "sports_physical"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "game_quiz",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e465",
+      "next_episode_id": "kb-s01-e481",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/fUzu2LDpCqw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/fUzu2LDpCqw/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "sports_physical"
+    ],
+    "signature_moment_ko": "477화 — 육상계 카리나 김민지 운동신경 & 서전트 점프",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "fUzu2LDpCqw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "⭐육상계 카리나 김민지⭐ 웬만한 남자들 다 이기는 서전트 점프 실력 최초 공개!?| 아는 형님｜JTBC 250412 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 999,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:477",
+          "thumbnail_url": "https://i.ytimg.com/vi/fUzu2LDpCqw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/fUzu2LDpCqw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e481",
+    "global_number": 52,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 481,
+    "air_date": "2025-05-10",
+    "title_ko": "481화 — 미스터트롯3 TOP7 열정 라이브 & 토크",
+    "title_en": "Knowing Bros Ep.481",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-05-solo-icons",
+    "synopsis_ko": "《아는 형님》 481화(형님학교). 뜨거운 팬심을 등에 업고 형님학교를 찾은 미스터트롯3 주역들입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "김용빈",
+      "손빈아",
+      "천록담",
+      "춘길"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e477",
+      "next_episode_id": "kb-s01-e489",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/go5xP4t65U4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/go5xP4t65U4/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "481화 — 미스터트롯3 TOP7 열정 라이브 & 토크",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "go5xP4t65U4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "팬들의 뜨거운 사랑 몸소 체험중인 미스터트롯3 TOP7｜아는 형님｜JTBC 250510 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1421,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:481",
+          "thumbnail_url": "https://i.ytimg.com/vi/go5xP4t65U4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/go5xP4t65U4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e489",
+    "global_number": 53,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 489,
+    "air_date": "2025-08-30",
+    "title_ko": "489화 — 과학 커뮤니케이터 궤도의 화성 이주 강의",
+    "title_en": "Knowing Bros Ep.489",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 489화(형님학교). 형님학교 교실에서 펼쳐진 궤도의 몰입도 100% 우주 과학 특별 수업입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "궤도"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "classroom_lecture"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e481",
+      "next_episode_id": "kb-s01-e501",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Lg0rXSsESbA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Lg0rXSsESbA/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "classroom_lecture"
+    ],
+    "signature_moment_ko": "489화 — 과학 커뮤니케이터 궤도의 화성 이주 강의",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Lg0rXSsESbA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "궤도가 말아주는 과학 이야기 🌏인간의 화성 이주 가능할까?🪐｜아는 형님｜JTBC 250830 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1439,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:489",
+          "thumbnail_url": "https://i.ytimg.com/vi/Lg0rXSsESbA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Lg0rXSsESbA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e501",
+    "global_number": 54,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 501,
+    "air_date": "2025-10-25",
+    "title_ko": "501화 — 숏박스 김원훈 · 강호동 야차룰 예능 도전",
+    "title_en": "Knowing Bros Ep.501",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 501화(형님학교). 대세 코미디언 김원훈이 강호동 앞에서 밝힌 야망 넘치는 토크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "김원훈"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "savage_roast"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e489",
+      "next_episode_id": "kb-s01-e515",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/gG5ShloroLM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/gG5ShloroLM/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "501화 — 숏박스 김원훈 · 강호동 야차룰 예능 도전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "gG5ShloroLM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "강호동이랑 야차룰 예능⁉️ 진짜 미친(p) 야망을 드러낸 김원훈ㅋㅋ｜아는 형님｜JTBC 251025 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1526,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:501",
+          "thumbnail_url": "https://i.ytimg.com/vi/gG5ShloroLM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/gG5ShloroLM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e515",
+    "global_number": 55,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 515,
+    "air_date": "2026-02-28",
+    "title_ko": "515화 — 김신영 아형 고정 합류기 & 이계인 성대모사",
+    "title_en": "Knowing Bros Ep.515",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 515화(형님학교). 형님들 틈에서도 서열 1위 기세를 뽐내는 김신영의 완벽 적응기입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "김신영"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e501",
+      "next_episode_id": "kb-s01-e521",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/V3UWzoumiy0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/V3UWzoumiy0/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "515화 — 김신영 아형 고정 합류기 & 이계인 성대모사",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "V3UWzoumiy0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "김신영이 아형 고정될 수 있었던 이유⁉️ 강호동이 사랑하는 이계인 성대모사✨ | 아는 형님 | JTBC 260228 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 3423,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:515",
+          "thumbnail_url": "https://i.ytimg.com/vi/V3UWzoumiy0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/V3UWzoumiy0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e521",
+    "global_number": 56,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 521,
+    "air_date": "2026-04-11",
+    "title_ko": "521화 — 설민석 역사 특강 (단종의 비극)",
+    "title_en": "Knowing Bros Ep.521",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 521화(형님학교). 교실을 숨죽이게 만든 설민석의 흡입력 넘치는 한국사 명강의입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "설민석"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "classroom_lecture"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e515",
+      "next_episode_id": "kb-s01-e531",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/xU1wRGyqOgU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/xU1wRGyqOgU/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "classroom_lecture"
+    ],
+    "signature_moment_ko": "521화 — 설민석 역사 특강 (단종의 비극)",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "xU1wRGyqOgU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "영화와 다른 단종 죽음의 진실?!💥 알고 보면 더 슬픈 설민석 표 ＜왕과 사는 남자＞ 특강｜아는형님｜JTBC 260411 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1162,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:521",
+          "thumbnail_url": "https://i.ytimg.com/vi/xU1wRGyqOgU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/xU1wRGyqOgU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e531",
+    "global_number": 57,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 531,
+    "air_date": "2026-06-20",
+    "title_ko": "531화 — 프로미스나인 백지헌 X 리센느 미나미",
+    "title_en": "Knowing Bros Ep.531",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 531화(형님학교). 9년 버틴 프로미스나인의 진솔한 고백과 리센느의 유쾌한 매력입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "백지헌",
+      "송하영",
+      "박지원",
+      "미나미"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e521",
+      "next_episode_id": "kb-s01-e534",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/GJgf8GKI_Vs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/GJgf8GKI_Vs/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "531화 — 프로미스나인 백지헌 X 리센느 미나미",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "GJgf8GKI_Vs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂정산도 못 받고 용돈으로 버텼어...＂ 9년을 버틴 프로미스나인의 눈물 젖은 고생 썰 ｜아는 형님｜JTBC 260620 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1305,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:531",
+          "thumbnail_url": "https://i.ytimg.com/vi/GJgf8GKI_Vs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/GJgf8GKI_Vs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e534",
+    "global_number": 58,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 534,
+    "air_date": "2026-07-11",
+    "title_ko": "534화 — 아이들(i-dle) 미연·우기 폭소 폭로전",
+    "title_en": "Knowing Bros Ep.534",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 534화(형님학교). 전소연에게 장문의 문자를 보낸 미연과 대륙의 입담 우기의 활약입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "미연",
+      "우기"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e531",
+      "next_episode_id": "kb-s01-e544",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Hwyu8b_QQzE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Hwyu8b_QQzE/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "534화 — 아이들(i-dle) 미연·우기 폭소 폭로전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Hwyu8b_QQzE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂이건 진짜 아닌 것 같아!＂ 나도 메인보컬인데💦 전소연에게 처음으로 장문의 X톡을 보낸 미연?!ㄷㄷ｜아는 형님｜JTBC 260711 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1151,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:534",
+          "thumbnail_url": "https://i.ytimg.com/vi/Hwyu8b_QQzE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Hwyu8b_QQzE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e544",
+    "global_number": 59,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 544,
+    "air_date": "2026-10-31",
+    "title_ko": "544화 — 우즈(WOODZ) 드라우닝 역주행 신화와 저작권료",
+    "title_en": "Knowing Bros Ep.544",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 544화(형님학교). 역주행 신화의 주인공 우즈의 무대 이야기와 솔직한 입담입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "우즈"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "talk_special"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e534",
+      "next_episode_id": "kb-s01-e546",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/abd_Ux9xrL4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/abd_Ux9xrL4/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "music_stage"
+    ],
+    "signature_moment_ko": "544화 — 우즈(WOODZ) 드라우닝 역주행 신화와 저작권료",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "abd_Ux9xrL4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂10배 이상 차이 나😎＂ ＜드라우닝(Drowning)＞ 역주행 신화🏆 우즈(WOODZ)의 저작권료 공개?!💥｜아는 형님｜JTBC 261031 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1211,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:544",
+          "thumbnail_url": "https://i.ytimg.com/vi/abd_Ux9xrL4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/abd_Ux9xrL4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e546",
+    "global_number": 60,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 546,
+    "air_date": "2026-11-14",
+    "title_ko": "546화 — 에이티즈(ATEEZ) 최산 남해 사투리 & 대상 메들리",
+    "title_en": "Knowing Bros Ep.546",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-06-4thgen-stars",
+    "synopsis_ko": "《아는 형님》 546화(형님학교). 첫 등장부터 남해 사투리로 형님들을 사로잡은 에이티즈 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "최산",
+      "홍중",
+      "성화",
+      "우영"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "idol_stage_skit",
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "music_stage"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "festival_hype",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "music_festival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e544",
+      "next_episode_id": "kb-s01-e548",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Hmu-HgZ54ck/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Hmu-HgZ54ck/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "music_stage"
+    ],
+    "signature_moment_ko": "546화 — 에이티즈(ATEEZ) 최산 남해 사투리 & 대상 메들리",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Hmu-HgZ54ck",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "앗! ＂산입니데이🔥＂ 경상도 남해 사투리 + 악수로 첫 등장부터 남달랐던 에이티즈 최산ㅋㅋ｜아는 형님｜JTBC 261114 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1739,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:546",
+          "thumbnail_url": "https://i.ytimg.com/vi/Hmu-HgZ54ck/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Hmu-HgZ54ck/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e548",
+    "global_number": 61,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 548,
+    "air_date": "2026-11-28",
+    "title_ko": "548화 — 정준하 (무한도전 시절 광고 비하인드) & 김병만",
+    "title_en": "Knowing Bros Ep.548",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-07-actor-guests",
+    "synopsis_ko": "《아는 형님》 548화(형님학교). 무한도전 시절 정준하의 비화와 족장 김병만의 정글 생존 썰입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "정준하",
+      "김병만"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "guest_talk",
+        "special_lecture_skit"
+      ],
+      "themes": [
+        "banmal_chemistry",
+        "acting_variety"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "guest_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "travel_survival"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e546",
+      "next_episode_id": "kb-s01-e550",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Ws9c9I8bkvM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Ws9c9I8bkvM/sddefault.jpg",
+    "sub_themes": [
+      "banmal_chemistry",
+      "acting_variety"
+    ],
+    "signature_moment_ko": "548화 — 정준하 (무한도전 시절 광고 비하인드) & 김병만",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Ws9c9I8bkvM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "“무한도전 멤버들 다 찍었는데…!” 이미지 이슈💦로 제외됐던 정준하가 3년 간 콜라 광고 찍을 수 있었던 이유｜아는형님｜JTBC 261128 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1220,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:548",
+          "thumbnail_url": "https://i.ytimg.com/vi/Ws9c9I8bkvM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Ws9c9I8bkvM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "knowing_bros",
+    "episode_id": "kb-s01-e550",
+    "global_number": 62,
+    "era_id": "kb-era-4-500plus",
+    "season_number": 1,
+    "season_label": "형님학교 아카이브",
+    "episode_number": 550,
+    "air_date": "2026-12-12",
+    "title_ko": "550화 — 이승기 전학! 1박 2일 시절 강호동 피해 현장 폭로",
+    "title_en": "Knowing Bros Ep.550",
+    "ko_source": "curated_ko",
+    "special_id": "kb-sp-08-2025-2026-new",
+    "synopsis_ko": "《아는 형님》 550화(형님학교). 1박 2일 막내 시절 강호동과 나영석 PD 사이에서의 일화를 폭로한 이승기 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "JTBC 일산 스튜디오 (형님학교)"
+    ],
+    "cast_members": [
+      "강호동",
+      "서장훈",
+      "김영철",
+      "이수근",
+      "김희철",
+      "민경훈",
+      "이상민"
+    ],
+    "guests": [
+      "이승기"
+    ],
+    "runtime_min_est": 85,
+    "ontology": {
+      "format": [
+        "classroom_skit",
+        "guest_talk"
+      ],
+      "themes": [
+        "guess_me_quiz",
+        "banmal_chemistry"
+      ],
+      "members_focus": [
+        "guest_spotlight"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "meal_companion",
+        "comfort_watch",
+        "first_timer_pick"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "skit_office",
+      "talk_special",
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "kb-s01-e548",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/OSNZD_XZTRw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OSNZD_XZTRw/sddefault.jpg",
+    "sub_themes": [
+      "guess_me_quiz",
+      "banmal_chemistry"
+    ],
+    "signature_moment_ko": "550화 — 이승기 전학! 1박 2일 시절 강호동 피해 현장 폭로",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "OSNZD_XZTRw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "＂짱돌 들고 쫓아왔다던데⁉️＂ 방송 살리기 위한 강호동의 협박(?)ㄷㄷ ＜1박 2일＞ 피해 현장 목격한 이승기🤣｜아는 형님｜JTBC 261212 방송",
+          "channel_id": "UCF3UEVPt5zZTlBVJwDG317g",
+          "channel_name": "JTBC Voyage",
+          "duration_sec": 1201,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_knowing_bros_verified:550",
+          "thumbnail_url": "https://i.ytimg.com/vi/OSNZD_XZTRw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OSNZD_XZTRw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

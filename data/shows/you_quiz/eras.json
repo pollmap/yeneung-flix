@@ -1,0 +1,58 @@
+[
+  {
+    "show_id": "you_quiz",
+    "era_id": "yq-era-1-street",
+    "name_ko": "거리 토크 · 길 위의 자기님들 (2018–2019)",
+    "short_label": "거리 토크 (2018–2019)",
+    "start_date": "2018-08-29",
+    "end_date": "2019-06-25",
+    "episode_count": 3,
+    "summary_ko": "유재석·조세호가 직접 거리로 나가 시민 '자기님'들을 만나 즉석 토크와 퀴즈를 펼친 유 퀴즈의 원년 시기입니다.",
+    "core_cast": [
+      "유재석",
+      "조세호"
+    ]
+  },
+  {
+    "show_id": "you_quiz",
+    "era_id": "yq-era-2-legend",
+    "name_ko": "레전드 스튜디오 확장 · 월클 특집 (2020–2022)",
+    "short_label": "황금기 (2020–2022)",
+    "start_date": "2020-05-20",
+    "end_date": "2022-12-28",
+    "episode_count": 15,
+    "summary_ko": "방탄소년단·아이유 100회·소녀시대·뉴진스·손웅정·김혜자·정우성 등 대한민국 최고 인물들이 총출동한 시기입니다.",
+    "core_cast": [
+      "유재석",
+      "조세호"
+    ]
+  },
+  {
+    "show_id": "you_quiz",
+    "era_id": "yq-era-3-icons",
+    "name_ko": "시대의 아이콘 · 문화·스포츠 명인 (2023–2025)",
+    "short_label": "명인 특집 (2023–2025)",
+    "start_date": "2023-02-15",
+    "end_date": "2025-08-27",
+    "episode_count": 17,
+    "summary_ko": "김연아·최민식·황정민·임시완·김연경·빌 게이츠·정종연 PD까지 전 세계와 각 분야 정상을 만난 시기입니다.",
+    "core_cast": [
+      "유재석",
+      "조세호"
+    ]
+  },
+  {
+    "show_id": "you_quiz",
+    "era_id": "yq-era-4-global",
+    "name_ko": "글로벌 & 2026 최신 레전드 (2026)",
+    "short_label": "최신 특집 (2026)",
+    "start_date": "2026-06-17",
+    "end_date": "2026-12-23",
+    "episode_count": 22,
+    "summary_ko": "크리스토퍼 놀란·맷 데이먼·크리스 에반스·수지·유해진·김지원·신민아·박지성·김종국까지 최신 레전드 회차들입니다.",
+    "core_cast": [
+      "유재석",
+      "조세호"
+    ]
+  }
+]

@@ -1,12 +1,25 @@
 export type ShowId =
   | 'mudo'
   | '1n2d'
-  | 'njttw'
+  | 'running_man'
   | 'great_escape'
+  | 'the_genius'
+  | 'crime_scene'
+  | 'njttw'
+  | 'kangs_kitchen'
   | 'earth_arcade'
-  | 'running_man';
+  | 'game_caterers'
+  | 'you_quiz'
+  | 'knowing_bros';
+
+export type UniverseId =
+  | 'terrestrial_legends'
+  | 'brain_mystery'
+  | 'na_pd_universe'
+  | 'talk_classroom';
 
 export type ActiveShowFilter = 'all' | ShowId;
+export type ActiveUniverseFilter = 'all' | UniverseId;
 
 export type AvailabilityStatus =
   | 'full_available'
@@ -49,8 +62,76 @@ export type PlaylistKind =
 
 export type SpecialType = 'multi_arc' | 'season_era' | 'single_classic';
 
+export type RelationshipType =
+  | 'spinoff_direct'
+  | 'pd_lineage'
+  | 'genre_twin'
+  | 'cast_bridge'
+  | 'format_dna';
+
+export interface UniverseMeta {
+  universe_id: UniverseId;
+  title_ko: string;
+  short_title: string;
+  accent_color: string;
+  show_ids: ShowId[];
+  meaning_ko: string;
+  core_dna: string;
+  signature_traits: string[];
+}
+
+export interface BridgeEpisodeRef {
+  show_id: ShowId;
+  episode_id: string;
+  special_id?: string | null;
+  title_ko: string;
+  role_ko: string;
+}
+
+export interface ShowRelationship {
+  id: string;
+  from_show_id: ShowId;
+  to_show_id: ShowId;
+  relation_type: RelationshipType;
+  relation_label_ko: string;
+  bidirectional: boolean;
+  strength: number;
+  title_ko: string;
+  meaning_ko: string;
+  shared_people: string[];
+  bridge_episodes: BridgeEpisodeRef[];
+}
+
+export interface RelationshipCatalog {
+  generated_at: string;
+  universes: UniverseMeta[];
+  relationships: ShowRelationship[];
+  cross_formats?: CrossFormatMeta[];
+}
+
+export interface SearchIndexEntry {
+  id: string;
+  kind: 'special' | 'episode';
+  show_id: ShowId;
+  special_id?: string | null;
+  title_ko: string;
+  episode_number?: number | null;
+  air_date: string;
+  availability_status: AvailabilityStatus;
+  duration_sec: number;
+  cross_formats: CrossFormatId[];
+  cast_members: string[];
+  guests: string[];
+  themes: string[];
+  locations: string[];
+  primary_video_id?: string | null;
+  thumbnail_url?: string | null;
+  hq_thumbnail_url?: string | null;
+}
+
 export interface ShowMeta {
   show_id: ShowId;
+  universe_id?: UniverseId;
   title_ko: string;
   short_title: string;
   network: string;
@@ -74,6 +155,7 @@ export interface CrossFormatMeta {
   label_ko: string;
   short_ko: string;
   color: string;
+  meaning_ko?: string;
 }
 
 export interface Era {
@@ -133,6 +215,7 @@ export interface EpisodeYouTubeInfo {
   special_playlist_id: string | null;
   parts: YouTubePart[];
   dedup_removed_count: number;
+  compilation_scope_ko?: string | null;
 }
 
 export interface Episode {
@@ -319,29 +402,9 @@ export interface ShowDnaProfile {
   availability_status: AvailabilityStatus;
 }
 
-export interface HubLineageMilestone {
-  id: string;
-  show_id: ShowId;
-  year: number;
-  title_ko: string;
-  episode_id?: string | null;
-  special_id?: string | null;
-  availability_status: AvailabilityStatus;
-  note_ko: string;
-}
-
-export interface HubLineageTrack {
-  track_id: string;
-  show_id: ShowId;
-  title_ko: string;
-  subtitle_ko: string;
-  milestones: HubLineageMilestone[];
-}
-
 export interface HubAtlasOverview {
   year_show_matrix: YearShowCell[];
   show_dna_profiles: ShowDnaProfile[];
-  lineage_tracks: HubLineageTrack[];
   contact_sheet: HubSummaryUnit[];
 }
 
@@ -368,6 +431,7 @@ export interface UnifiedCoverageReport {
 export interface InitialHubData {
   shows: ShowMeta[];
   hub: HubIndex;
+  relationships: RelationshipCatalog;
 }
 
 export type NavTab = 'home' | 'specials' | 'episodes' | 'random';

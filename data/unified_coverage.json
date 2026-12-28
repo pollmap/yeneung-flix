@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T14:51:52Z",
-  "total_shows": 6,
-  "total_episodes": 1173,
-  "total_specials": 518,
-  "total_playable_episodes": 1149,
+  "generated_at": "2026-12-28T18:32:32Z",
+  "total_shows": 12,
+  "total_episodes": 1440,
+  "total_specials": 609,
+  "total_playable_episodes": 1416,
   "shows": {
     "mudo": {
       "generated_at": "2026-12-27T13:33:13Z",
@@ -89,139 +89,8 @@
         "rejected_count": 0
       }
     },
-    "njttw": {
-      "generated_at": "2026-12-28T14:51:49Z",
-      "total_episodes": 68,
-      "status_counts": {
-        "full_available": 0,
-        "segmented_only": 19,
-        "official_compilation": 22,
-        "official_highlight": 26,
-        "partial_available": 0,
-        "unavailable_on_youtube": 1
-      },
-      "tier_counts": {
-        "original_full_part": 0,
-        "original_single_full": 0,
-        "original_segmented_playlist": 19,
-        "official_episode_compilation": 22,
-        "official_episode_highlight": 26,
-        "edited_highlight": 0,
-        "edited_compilation": 0,
-        "unavailable": 1
-      },
-      "total_youtube_videos_scanned": 1876,
-      "unique_catalog_videos": 1043,
-      "dedup_removed_total": 833,
-      "excluded_edited_count": 15,
-      "excluded_live_or_invalid_count": 90,
-      "unmatched_episode_ids": [
-        "nj-s03-e09"
-      ],
-      "ko_source_counts": {
-        "youtube_official": 0,
-        "kowiki": 0,
-        "curated_ko": 68,
-        "enwiki_localized": 0
-      },
-      "thumbnail_probe_stats": {
-        "verified_live_count": 291,
-        "optimistic_fallback_count": 0,
-        "maxres_count": 291,
-        "sd_count": 0,
-        "hq_count": 0,
-        "mq_count": 0,
-        "rejected_count": 0
-      }
-    },
-    "great_escape": {
-      "generated_at": "2026-12-28T14:51:49Z",
-      "total_episodes": 52,
-      "status_counts": {
-        "full_available": 0,
-        "segmented_only": 2,
-        "official_compilation": 48,
-        "official_highlight": 2,
-        "partial_available": 0,
-        "unavailable_on_youtube": 0
-      },
-      "tier_counts": {
-        "original_full_part": 0,
-        "original_single_full": 0,
-        "original_segmented_playlist": 2,
-        "official_episode_compilation": 48,
-        "official_episode_highlight": 2,
-        "edited_highlight": 0,
-        "edited_compilation": 0,
-        "unavailable": 0
-      },
-      "total_youtube_videos_scanned": 1917,
-      "unique_catalog_videos": 979,
-      "dedup_removed_total": 938,
-      "excluded_edited_count": 0,
-      "excluded_live_or_invalid_count": 316,
-      "unmatched_episode_ids": [],
-      "ko_source_counts": {
-        "youtube_official": 0,
-        "kowiki": 0,
-        "curated_ko": 52,
-        "enwiki_localized": 0
-      },
-      "thumbnail_probe_stats": {
-        "verified_live_count": 36,
-        "optimistic_fallback_count": 0,
-        "maxres_count": 36,
-        "sd_count": 0,
-        "hq_count": 0,
-        "mq_count": 0,
-        "rejected_count": 0
-      }
-    },
-    "earth_arcade": {
-      "generated_at": "2026-12-28T14:51:49Z",
-      "total_episodes": 41,
-      "status_counts": {
-        "full_available": 5,
-        "segmented_only": 0,
-        "official_compilation": 0,
-        "official_highlight": 36,
-        "partial_available": 0,
-        "unavailable_on_youtube": 0
-      },
-      "tier_counts": {
-        "original_full_part": 0,
-        "original_single_full": 5,
-        "original_segmented_playlist": 0,
-        "official_episode_compilation": 0,
-        "official_episode_highlight": 36,
-        "edited_highlight": 0,
-        "edited_compilation": 0,
-        "unavailable": 0
-      },
-      "total_youtube_videos_scanned": 2171,
-      "unique_catalog_videos": 1066,
-      "dedup_removed_total": 1105,
-      "excluded_edited_count": 3,
-      "excluded_live_or_invalid_count": 253,
-      "unmatched_episode_ids": [],
-      "ko_source_counts": {
-        "youtube_official": 0,
-        "kowiki": 0,
-        "curated_ko": 41,
-        "enwiki_localized": 0
-      },
-      "thumbnail_probe_stats": {
-        "verified_live_count": 41,
-        "optimistic_fallback_count": 0,
-        "maxres_count": 41,
-        "sd_count": 0,
-        "hq_count": 0,
-        "mq_count": 0,
-        "rejected_count": 0
-      }
-    },
     "running_man": {
-      "generated_at": "2026-12-28T14:51:52Z",
+      "generated_at": "2026-12-28T18:32:31Z",
       "total_episodes": 164,
       "status_counts": {
         "full_available": 0,
@@ -283,12 +152,401 @@
         "mq_count": 0,
         "rejected_count": 0
       }
+    },
+    "great_escape": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 52,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 2,
+        "official_compilation": 48,
+        "official_highlight": 2,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 2,
+        "official_episode_compilation": 48,
+        "official_episode_highlight": 2,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 1917,
+      "unique_catalog_videos": 979,
+      "dedup_removed_total": 938,
+      "excluded_edited_count": 0,
+      "excluded_live_or_invalid_count": 316,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 52,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 36,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 36,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "the_genius": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 48,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 0,
+        "official_compilation": 6,
+        "official_highlight": 42,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 6,
+        "official_episode_highlight": 42,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 1226,
+      "unique_catalog_videos": 792,
+      "dedup_removed_total": 434,
+      "excluded_edited_count": 28,
+      "excluded_live_or_invalid_count": 211,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 48,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 46,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 46,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "crime_scene": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 34,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 0,
+        "official_compilation": 33,
+        "official_highlight": 1,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 33,
+        "official_episode_highlight": 1,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 690,
+      "unique_catalog_videos": 299,
+      "dedup_removed_total": 391,
+      "excluded_edited_count": 3,
+      "excluded_live_or_invalid_count": 34,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 34,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 31,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 31,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "njttw": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 68,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 18,
+        "official_compilation": 22,
+        "official_highlight": 27,
+        "partial_available": 0,
+        "unavailable_on_youtube": 1
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 18,
+        "official_episode_compilation": 22,
+        "official_episode_highlight": 27,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 1
+      },
+      "total_youtube_videos_scanned": 1876,
+      "unique_catalog_videos": 1043,
+      "dedup_removed_total": 833,
+      "excluded_edited_count": 15,
+      "excluded_live_or_invalid_count": 90,
+      "unmatched_episode_ids": [
+        "nj-s03-e09"
+      ],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 68,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 273,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 273,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "kangs_kitchen": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 17,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 0,
+        "official_compilation": 2,
+        "official_highlight": 15,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 2,
+        "official_episode_highlight": 15,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 559,
+      "unique_catalog_videos": 458,
+      "dedup_removed_total": 101,
+      "excluded_edited_count": 55,
+      "excluded_live_or_invalid_count": 57,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 17,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 17,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 17,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "earth_arcade": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 41,
+      "status_counts": {
+        "full_available": 5,
+        "segmented_only": 0,
+        "official_compilation": 0,
+        "official_highlight": 36,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 5,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 0,
+        "official_episode_highlight": 36,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 2171,
+      "unique_catalog_videos": 1066,
+      "dedup_removed_total": 1105,
+      "excluded_edited_count": 3,
+      "excluded_live_or_invalid_count": 253,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 41,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 41,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 41,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "game_caterers": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 49,
+      "status_counts": {
+        "full_available": 41,
+        "segmented_only": 0,
+        "official_compilation": 0,
+        "official_highlight": 8,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 40,
+        "original_single_full": 1,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 0,
+        "official_episode_highlight": 8,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 236,
+      "unique_catalog_videos": 167,
+      "dedup_removed_total": 69,
+      "excluded_edited_count": 0,
+      "excluded_live_or_invalid_count": 15,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 49,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 115,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 115,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "you_quiz": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 57,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 0,
+        "official_compilation": 4,
+        "official_highlight": 53,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 4,
+        "official_episode_highlight": 53,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 1107,
+      "unique_catalog_videos": 1030,
+      "dedup_removed_total": 77,
+      "excluded_edited_count": 2,
+      "excluded_live_or_invalid_count": 136,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 57,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 57,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 57,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
+    },
+    "knowing_bros": {
+      "generated_at": "2026-12-28T18:32:31Z",
+      "total_episodes": 62,
+      "status_counts": {
+        "full_available": 0,
+        "segmented_only": 0,
+        "official_compilation": 20,
+        "official_highlight": 42,
+        "partial_available": 0,
+        "unavailable_on_youtube": 0
+      },
+      "tier_counts": {
+        "original_full_part": 0,
+        "original_single_full": 0,
+        "original_segmented_playlist": 0,
+        "official_episode_compilation": 20,
+        "official_episode_highlight": 42,
+        "edited_highlight": 0,
+        "edited_compilation": 0,
+        "unavailable": 0
+      },
+      "total_youtube_videos_scanned": 740,
+      "unique_catalog_videos": 635,
+      "dedup_removed_total": 105,
+      "excluded_edited_count": 3,
+      "excluded_live_or_invalid_count": 96,
+      "unmatched_episode_ids": [],
+      "ko_source_counts": {
+        "youtube_official": 0,
+        "kowiki": 0,
+        "curated_ko": 62,
+        "enwiki_localized": 0
+      },
+      "thumbnail_probe_stats": {
+        "verified_live_count": 62,
+        "optimistic_fallback_count": 0,
+        "maxres_count": 62,
+        "sd_count": 0,
+        "hq_count": 0,
+        "mq_count": 0,
+        "rejected_count": 0
+      }
     }
   },
   "overall_thumbnail_probe": {
-    "verified_live_count": 3254,
+    "verified_live_count": 3564,
     "optimistic_fallback_count": 0,
-    "maxres_count": 2863,
+    "maxres_count": 3173,
     "sd_count": 338,
     "hq_count": 53,
     "mq_count": 0,

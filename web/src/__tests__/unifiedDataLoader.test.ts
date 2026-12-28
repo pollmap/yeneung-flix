@@ -3,14 +3,22 @@ import {
   beginShowRequestGeneration,
   clearUnifiedCache,
   getCachedHubSync,
+  getCachedSearchIndexSync,
   getCachedShowDatasetSync,
   isAbortError,
   isCurrentShowRequestGeneration,
   loadInitialHub,
+  loadSearchIndex,
   loadShowDataset,
   retryShowLoad,
 } from '../lib/unifiedDataLoader';
-import { buildMockShowDataset, getMockHubIndex, getMockShowsMeta } from './testDataset';
+import {
+  buildMockShowDataset,
+  getMockHubIndex,
+  getMockRelationshipCatalog,
+  getMockSearchIndex,
+  getMockShowsMeta,
+} from './testDataset';
 
 function jsonResponse(payload: unknown, status = 200): Response {
   return new Response(JSON.stringify(payload), {
@@ -19,7 +27,7 @@ function jsonResponse(payload: unknown, status = 200): Response {
   });
 }
 
-describe('unifiedDataLoader (Tier 1 hub + Tier 2 lazy show loading)', () => {
+describe('unifiedDataLoader (Tier 1 3-file hub + Tier 1.5 search index + Tier 2 lazy show loading)', () => {
   beforeEach(() => {
     clearUnifiedCache();
   });
@@ -29,44 +37,71 @@ describe('unifiedDataLoader (Tier 1 hub + Tier 2 lazy show loading)', () => {
     clearUnifiedCache();
   });
 
-  it('loads shows.json and hub_index.json once, caches, and deduplicates in-flight calls', async () => {
+  it('loads shows.json, hub_index.json, and relationships.json once, caches, and deduplicates in-flight calls', async () => {
     const shows = getMockShowsMeta();
     const hub = getMockHubIndex();
+    const relationships = getMockRelationshipCatalog();
 
     const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
       const url = String(input);
       if (url.endsWith('/data/shows.json')) return jsonResponse(shows);
       if (url.endsWith('/data/hub_index.json')) return jsonResponse(hub);
+      if (url.endsWith('/data/relationships.json')) return jsonResponse(relationships);
       return jsonResponse({}, 404);
     });
     vi.stubGlobal('fetch', fetchMock);
 
     const [first, second] = await Promise.all([loadInitialHub(), loadInitialHub()]);
-    expect(first.shows).toHaveLength(6);
+    expect(first.shows).toHaveLength(12);
+    expect(first.relationships.universes).toHaveLength(4);
+    expect(first.relationships.relationships.length).toBeGreaterThanOrEqual(14);
     expect(second).toBe(first);
-    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock).toHaveBeenCalledTimes(3);
     expect(getCachedHubSync()).toBe(first);
 
     // Subsequent cached call hits zero network requests
     const third = await loadInitialHub();
     expect(third).toBe(first);
-    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock).toHaveBeenCalledTimes(3);
 
-    // forceReload re-fetches both files
+    // forceReload re-fetches all 3 Tier-1 files
     const fourth = await loadInitialHub(true);
-    expect(fourth.shows).toHaveLength(6);
-    expect(fetchMock).toHaveBeenCalledTimes(4);
+    expect(fourth.shows).toHaveLength(12);
+    expect(fetchMock).toHaveBeenCalledTimes(6);
+  });
+
+  it('loads search_index.json once via loadSearchIndex with caching and deduplication', async () => {
+    const entries = getMockSearchIndex();
+    const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url.endsWith('/data/search_index.json')) return jsonResponse(entries);
+      return jsonResponse({}, 404);
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    expect(getCachedSearchIndexSync()).toBeNull();
+    const [a, b] = await Promise.all([loadSearchIndex(), loadSearchIndex()]);
+    expect(a).toHaveLength(entries.length);
+    expect(b).toBe(a);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(getCachedSearchIndexSync()).toBe(a);
+
+    const c = await loadSearchIndex();
+    expect(c).toBe(a);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
   it('lazy-loads a show dataset with in-flight deduplication and per-show caching', async () => {
     const shows = getMockShowsMeta();
     const hub = getMockHubIndex();
+    const relationships = getMockRelationshipCatalog();
     const ge = buildMockShowDataset('great_escape');
 
     const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
       const url = String(input);
       if (url.endsWith('/data/shows.json')) return jsonResponse(shows);
       if (url.endsWith('/data/hub_index.json')) return jsonResponse(hub);
+      if (url.endsWith('/data/relationships.json')) return jsonResponse(relationships);
       if (url.endsWith('/data/shows/great_escape/episodes.json')) return jsonResponse(ge.episodes);
       if (url.endsWith('/data/shows/great_escape/specials.json')) return jsonResponse(ge.specials);
       if (url.endsWith('/data/shows/great_escape/eras.json')) return jsonResponse(ge.eras);
@@ -88,12 +123,12 @@ describe('unifiedDataLoader (Tier 1 hub + Tier 2 lazy show loading)', () => {
     expect(a).toBe(b);
     expect(a.show_id).toBe('great_escape');
     expect(a.meta?.short_title).toBe('대탈출');
-    // 2 initial hub calls + 5 show calls (deduplicated)
-    expect(fetchMock).toHaveBeenCalledTimes(7);
+    // 3 initial hub calls + 5 show calls (deduplicated)
+    expect(fetchMock).toHaveBeenCalledTimes(8);
 
     const cached = await loadShowDataset('great_escape');
     expect(cached).toBe(a);
-    expect(fetchMock).toHaveBeenCalledTimes(7);
+    expect(fetchMock).toHaveBeenCalledTimes(8);
   });
 
   it('handles AbortSignal cleanly without breaking concurrent or subsequent requests', async () => {

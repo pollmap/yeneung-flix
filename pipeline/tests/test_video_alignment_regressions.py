@@ -14,6 +14,7 @@ from pipeline.models import (
     CrossFormatId,
     Episode,
     HubIndex,
+    RelationshipCatalog,
     ShowMeta,
 )
 
@@ -24,19 +25,31 @@ SHOWS_DIR = DATA_DIR / "shows"
 CANONICAL_ACCENT_COLORS = {
     "mudo": "#E50914",
     "1n2d": "#38BDF8",
-    "njttw": "#FB923C",
-    "great_escape": "#F5C518",
-    "earth_arcade": "#EC4899",
     "running_man": "#A855F7",
+    "great_escape": "#F5C518",
+    "the_genius": "#10B981",
+    "crime_scene": "#818CF8",
+    "njttw": "#FB923C",
+    "kangs_kitchen": "#84CC16",
+    "earth_arcade": "#EC4899",
+    "game_caterers": "#2DD4BF",
+    "you_quiz": "#60A5FA",
+    "knowing_bros": "#F43F5E",
 }
 
 GAME_QUIZ_MIN_EPISODES = {
     "mudo": 35,
     "1n2d": 100,
-    "njttw": 20,
-    "great_escape": 3,
-    "earth_arcade": 15,
     "running_man": 25,
+    "great_escape": 3,
+    "the_genius": 40,
+    "crime_scene": 25,
+    "njttw": 20,
+    "kangs_kitchen": 8,
+    "earth_arcade": 15,
+    "game_caterers": 35,
+    "you_quiz": 40,
+    "knowing_bros": 40,
 }
 
 EXPLICIT_RM_EP_RE = re.compile(
@@ -179,7 +192,21 @@ def test_all_shows_have_genuine_game_quiz_ontology_and_dna(show_id: str) -> None
     )
 
 
-@pytest.mark.parametrize("show_id", ("njttw", "great_escape", "earth_arcade", "running_man"))
+@pytest.mark.parametrize(
+    "show_id",
+    (
+        "njttw",
+        "great_escape",
+        "earth_arcade",
+        "running_man",
+        "the_genius",
+        "crime_scene",
+        "kangs_kitchen",
+        "game_caterers",
+        "you_quiz",
+        "knowing_bros",
+    ),
+)
 def test_new_shows_do_not_collapse_to_uniform_cross_formats_or_themes(show_id: str) -> None:
     episodes = _load_episodes(show_id)
     distinct_cross = {tuple(ep.cross_formats) for ep in episodes}
@@ -190,14 +217,20 @@ def test_new_shows_do_not_collapse_to_uniform_cross_formats_or_themes(show_id: s
     assert len(distinct_themes) > 1, (
         f"{show_id} collapsed 100% of episodes onto identical ontology.themes: {distinct_themes}"
     )
+    if show_id in ("the_genius", "crime_scene", "kangs_kitchen", "game_caterers", "you_quiz", "knowing_bros"):
+        distinct_formats = {tuple(ep.ontology.format) for ep in episodes}
+        distinct_moods = {tuple(ep.ontology.mood) for ep in episodes}
+        assert len(distinct_themes) >= 3, f"{show_id} ontology.themes diversity {len(distinct_themes)} < 3"
+        assert len(distinct_formats) >= 2, f"{show_id} ontology.format diversity {len(distinct_formats)} < 2"
+        assert len(distinct_moods) >= 2, f"{show_id} ontology.mood diversity {len(distinct_moods)} < 2"
 
 
 def test_hub_themed_rails_and_canonical_accent_palette() -> None:
     hub = HubIndex.model_validate(
         json.loads((DATA_DIR / "hub_index.json").read_text(encoding="utf-8"))
     )
-    assert len(hub.themed_rails) >= 10, (
-        f"Expected >= 10 themed_rails in hub_index.json, got {len(hub.themed_rails)}"
+    assert len(hub.themed_rails) >= 16, (
+        f"Expected >= 16 themed_rails in hub_index.json, got {len(hub.themed_rails)}"
     )
     underfilled = [
         f"{rail.rail_id} ({len(rail.items)})"
@@ -383,3 +416,115 @@ def test_running_man_post_departure_and_semantic_mismatch_regressions() -> None:
                 violations.append(f"{eid} matched forbidden pattern /{bad_pattern}/: {part.video_id} ({part.title})")
 
     assert not violations, f"Running Man semantic/post-departure regressions: {violations}"
+
+
+@pytest.mark.parametrize(
+    "show_id",
+    (
+        "the_genius",
+        "kangs_kitchen",
+        "game_caterers",
+        "you_quiz",
+        "knowing_bros",
+    ),
+)
+def test_six_new_shows_zero_gt3_shared(show_id: str) -> None:
+    episodes = _load_episodes(show_id)
+    ep_sets_by_vid: dict[str, set[str]] = {}
+    for ep in episodes:
+        for part in ep.youtube.parts:
+            ep_sets_by_vid.setdefault(part.video_id, set()).add(ep.episode_id)
+    gt3 = {vid: sorted(eids) for vid, eids in ep_sets_by_vid.items() if len(eids) > 3}
+    assert not gt3, f"{show_id} has gt3_shared video_ids: {gt3}"
+
+
+def test_crime_scene_no_wrong_case_and_transparent_compilation_guard() -> None:
+    episodes = _load_episodes("crime_scene")
+    ep_sets_by_vid: dict[str, list[Episode]] = {}
+    for ep in episodes:
+        for part in ep.youtube.parts:
+            ep_sets_by_vid.setdefault(part.video_id, []).append(ep)
+
+    for vid, eps in ep_sets_by_vid.items():
+        if len(eps) > 3:
+            for ep in eps:
+                assert ep.youtube.availability_status == AvailabilityStatus.OFFICIAL_COMPILATION
+                assert ep.youtube.compilation_scope_ko, (
+                    f"{ep.episode_id} shared >3 episodes on {vid} without compilation_scope_ko"
+                )
+        # No cross-case contamination: 1:1 videos can never cross different specials unless two-part same case
+        distinct_specials = {e.special_id for e in eps}
+        if len(eps) <= 3:
+            assert len(distinct_specials) == 1, (
+                f"crime_scene {vid} crossed cases {distinct_specials}"
+            )
+
+
+def test_new_shows_anti_contamination_and_7axis_non_zero() -> None:
+    # Anti-contamination rules
+    tg_eps = _load_episodes("the_genius")
+    for ep in tg_eps:
+        for p in ep.youtube.parts:
+            assert not re.search(r"내친나똑|문제적\s*남자|유퀴즈|대탈출|방시팝", p.title, re.I), (
+                f"the_genius contamination {ep.episode_id}: {p.title}"
+            )
+
+    kk_eps = _load_episodes("kangs_kitchen")
+    for ep in kk_eps:
+        for p in ep.youtube.parts:
+            assert not re.search(r"이식당|Lee'?s\s*Kitchen|아이스랜드|아이슬란드\s*간\s*세끼", p.title, re.I), (
+                f"kangs_kitchen contamination {ep.episode_id}: {p.title}"
+            )
+
+    yq_eps = _load_episodes("you_quiz")
+    for ep in yq_eps:
+        for p in ep.youtube.parts:
+            assert not re.search(r"놀라운\s*토요일|놀라운토요일|amazingsaturday", p.title, re.I), (
+                f"you_quiz contamination {ep.episode_id}: {p.title}"
+            )
+
+    kb_eps = _load_episodes("knowing_bros")
+    for ep in kb_eps:
+        for p in ep.youtube.parts:
+            assert not re.search(r"냉장고를\s*부탁해|Please\s*Take\s*Care\s*of\s*My\s*Refrigerator", p.title, re.I), (
+                f"knowing_bros contamination {ep.episode_id}: {p.title}"
+            )
+
+    # 7-axis non-zero expectations per SPEC §3.4
+    expected_axes: dict[str, set[CrossFormatId]] = {
+        "the_genius": {CrossFormatId.CHASE_MYSTERY, CrossFormatId.GAME_QUIZ, CrossFormatId.LONG_CHALLENGE},
+        "crime_scene": {CrossFormatId.CHASE_MYSTERY, CrossFormatId.SKIT_OFFICE, CrossFormatId.GAME_QUIZ},
+        "kangs_kitchen": {CrossFormatId.TRAVEL_SURVIVAL, CrossFormatId.LONG_CHALLENGE, CrossFormatId.SKIT_OFFICE, CrossFormatId.GAME_QUIZ},
+        "game_caterers": {CrossFormatId.GAME_QUIZ, CrossFormatId.TALK_SPECIAL, CrossFormatId.MUSIC_FESTIVAL},
+        "you_quiz": {CrossFormatId.TALK_SPECIAL, CrossFormatId.GAME_QUIZ, CrossFormatId.MUSIC_FESTIVAL},
+        "knowing_bros": {CrossFormatId.SKIT_OFFICE, CrossFormatId.GAME_QUIZ, CrossFormatId.TALK_SPECIAL, CrossFormatId.MUSIC_FESTIVAL},
+    }
+    for sid, required_cfs in expected_axes.items():
+        eps = _load_episodes(sid)
+        present = {cf for ep in eps for cf in ep.cross_formats}
+        missing = required_cfs - present
+        assert not missing, f"{sid} missing expected cross_formats: {sorted(c.value for c in missing)}"
+
+
+def test_gate2_data_accuracy_and_relationship_people_grounding() -> None:
+    kb_eps = {ep.episode_id: ep for ep in _load_episodes("knowing_bros")}
+    assert "kb-s01-e001" not in kb_eps, "Disguised 2017/500th compilation kb-s01-e001 must not exist"
+    assert "kb-s01-e100" in kb_eps and kb_eps["kb-s01-e100"].air_date == "2017-11-04"
+
+    yq_eps = {ep.episode_id: ep for ep in _load_episodes("you_quiz")}
+    ep356 = yq_eps["yq-s01-e356"]
+    assert {"이연복", "전주연"} <= set(ep356.guests)
+    assert "진선규" not in ep356.guests and "박보경" not in ep356.guests
+
+    gc_eps = _load_episodes("game_caterers")
+    gc_people = {p for ep in gc_eps for p in (ep.cast_members + ep.guests)}
+    assert "안유진" in gc_people, "game_caterers starship episodes must include 안유진 in guests"
+
+    kb_people = {p for ep in kb_eps.values() for p in (ep.cast_members + ep.guests)}
+    rel_cat = RelationshipCatalog.model_validate(
+        json.loads((DATA_DIR / "relationships.json").read_text(encoding="utf-8"))
+    )
+    rel_by_id = {r.id: r for r in rel_cat.relationships}
+    rel_kb_ea = rel_by_id["rel-knowing_bros-earth_arcade-format_dna"]
+    assert "미미" not in rel_kb_ea.shared_people
+    assert all(p in kb_people for p in rel_kb_ea.shared_people)

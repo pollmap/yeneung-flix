@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, Info, Play, Tv } from 'lucide-react';
 import type {
+  ActiveUniverseFilter,
   HubIndex,
+  RelationshipCatalog,
   ShowDataset,
   ShowId,
   ShowMeta,
@@ -16,7 +18,12 @@ import {
   type UnifiedRadarSeries,
 } from '../../lib/atlasVizData';
 import { getEpisodesForSpecial, getPlaylistById } from '../../lib/unifiedDataLoader';
-import { AvailabilityBadge, SHOW_FALLBACK_META, resolveShowShortTitle } from '../../lib/formatters';
+import {
+  AvailabilityBadge,
+  SHOW_FALLBACK_META,
+  getShowIdsInUniverse,
+  resolveShowShortTitle,
+} from '../../lib/formatters';
 import { buildOrderedSpecialArc } from '../../lib/seriesEntry';
 import { buildEpisodeLinkPlan, buildHubUnitPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
 import { ShowBadgePill } from '../BrandAssets';
@@ -27,6 +34,8 @@ export interface DnaRadarVizProps {
   hub: HubIndex;
   shows: ShowMeta[];
   loadedShow: ShowDataset | null;
+  activeUniverse?: ActiveUniverseFilter;
+  relationships?: RelationshipCatalog | null;
   urlMode: YouTubeUrlMode;
   onOpenDetail: (target: DetailTarget) => void;
   onOpenQueueSheet: (plan: YouTubeLinkPlan, title: string) => void;
@@ -90,16 +99,33 @@ export function DnaRadarViz({
   hub,
   shows,
   loadedShow,
+  activeUniverse = 'all',
+  relationships = null,
   urlMode,
   onOpenDetail,
   onOpenQueueSheet,
 }: DnaRadarVizProps) {
   const [selectedCrossShows, setSelectedCrossShows] = useState<ShowId[]>([
     'mudo',
-    '1n2d',
-    'great_escape',
+    'the_genius',
+    'njttw',
   ]);
   const [focusedCrossShow, setFocusedCrossShow] = useState<ShowId>('mudo');
+
+  useEffect(() => {
+    if (loadedShow) return;
+    if (activeUniverse === 'all') {
+      setSelectedCrossShows(['mudo', 'the_genius', 'njttw']);
+      setFocusedCrossShow('mudo');
+      return;
+    }
+    const universeShows = getShowIdsInUniverse(activeUniverse, shows, relationships);
+    if (universeShows.length > 0) {
+      const maxRadarOverlays = 3;
+      setSelectedCrossShows(universeShows.slice(0, maxRadarOverlays));
+      setFocusedCrossShow(universeShows[0]);
+    }
+  }, [activeUniverse, loadedShow, relationships, shows]);
 
   const [singleMode, setSingleMode] = useState<SingleRadarMode>('eras');
   const [selectedSingleIds, setSelectedSingleIds] = useState<string[]>([]);
@@ -380,7 +406,7 @@ export function DnaRadarViz({
           <h3 className="text-[18px] sm:text-[22px] font-black text-[#F5F2EB] tracking-tight leading-snug break-keep">
             {loadedShow
               ? `${resolveShowShortTitle(loadedShow.show_id, shows)} ${axesMeta.length || 6}축 콘텐츠 DNA 레이더`
-              : '02 6대 예능 콘텐츠 DNA 레이더'}
+              : '02 12대 예능 콘텐츠 DNA 레이더'}
           </h3>
           <p className="text-[13px] text-[#B3B3B3] leading-relaxed break-keep">
             {loadedShow
