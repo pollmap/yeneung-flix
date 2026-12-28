@@ -1,0 +1,284 @@
+@import "tailwindcss";
+
+:root {
+  --nf-bg: #141414;
+  --nf-surface: #181818;
+  --nf-surface-elevated: #232323;
+  --nf-red: #E50914;
+  --nf-red-hover: #F6121D;
+  --nf-green: #46D369;
+  --nf-text: #FFFFFF;
+  --nf-muted: #B3B3B3;
+  --nf-subtle: #808080;
+  --nf-ink-archival: #F5F2EB;
+  --nf-surface-hover: #202020;
+  --nf-hairline: rgba(245, 242, 235, 0.10);
+  --nf-hairline-strong: rgba(245, 242, 235, 0.20);
+
+  /* OTT palette & availability status tokens */
+  --ott-bg: #141414;
+  --ott-surface: #181818;
+  --ott-surface-2: #232323;
+  --ott-surface-3: #2E2E2E;
+  --ott-red: #E50914;
+  --ott-red-hover: #F6121D;
+  --ott-gold: #F5C518;
+  --ott-ink: #FFFFFF;
+  --ott-ink-secondary: #B3B3B3;
+  --ott-ink-muted: #808080;
+  --status-full: #46D369;
+  --status-segmented: #60A5FA;
+  --status-compilation: #38BDF8;
+  --status-highlight: #FB923C;
+  --status-partial: #F5C518;
+  --status-unavailable: #9CA3AF;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--nf-bg);
+    color: var(--nf-text);
+    color-scheme: dark;
+    font-family:
+      "Pretendard Variable",
+      "Pretendard",
+      "Netflix Sans",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Apple SD Gothic Neo",
+      "Noto Sans KR",
+      "Malgun Gothic",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    max-width: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
+
+/* GPU-composited Netflix motion keyframes */
+@keyframes nf-hero-enter {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes nf-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes nf-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes nf-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nf-dice-spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.12);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.nf-hero-enter {
+  animation: nf-hero-enter 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+.nf-fade-in {
+  animation: nf-fade-in 200ms ease-out both;
+}
+
+.nf-modal-in {
+  animation: nf-modal-in 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+.nf-card-enter {
+  animation: nf-card-enter 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.nf-dice-spin {
+  animation: nf-dice-spin 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Desktop hover interactions (isolated to hover-capable pointers) */
+.nf-card-zoom {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+[data-scroll-rail="true"] > .nf-card-zoom:first-child {
+  transform-origin: left center;
+}
+
+[data-scroll-rail="true"] > .nf-card-zoom:last-child {
+  transform-origin: right center;
+}
+
+.nf-card-hover-overlay {
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+.nf-touch-quickplay {
+  display: none;
+}
+
+.nf-rail-arrow {
+  opacity: 0;
+  transition: opacity 200ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+@media (hover: hover) {
+  .nf-card-zoom:hover,
+  .nf-card-zoom:focus-within {
+    transform: scale(1.06);
+    z-index: 20;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.78);
+  }
+
+  .nf-card-zoom:hover .nf-card-hover-overlay,
+  .nf-card-zoom:focus-within .nf-card-hover-overlay {
+    opacity: 1;
+  }
+
+  .nf-rail-group:hover .nf-rail-arrow,
+  .nf-rail-group:focus-within .nf-rail-arrow {
+    opacity: 1;
+  }
+}
+
+@media (hover: none) {
+  .nf-card-zoom:hover,
+  .nf-card-zoom:focus-within {
+    transform: none;
+    z-index: auto;
+    box-shadow: none;
+  }
+
+  .nf-card-hover-overlay {
+    display: none;
+  }
+
+  .nf-touch-quickplay {
+    display: flex;
+  }
+
+  .nf-rail-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nf-hero-enter,
+  .nf-fade-in,
+  .nf-modal-in,
+  .nf-card-enter,
+  .nf-dice-spin {
+    animation: none !important;
+  }
+
+  .nf-card-zoom,
+  .nf-card-hover-overlay,
+  .nf-rail-arrow {
+    transition: none !important;
+  }
+
+  .nf-card-zoom:hover,
+  .nf-card-zoom:focus-within {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars inside horizontally scrollable rails */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.safe-bottom-nav {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.safe-bottom-sheet {
+  padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+}
+
+/* Editorial hairline & surface utilities (anti-box-in-box architecture) */
+.nf-hairline-top {
+  border-top: 1px solid var(--nf-hairline);
+}
+
+.nf-hairline-bottom {
+  border-bottom: 1px solid var(--nf-hairline);
+}
+
+.nf-hairline-y {
+  border-top: 1px solid var(--nf-hairline);
+  border-bottom: 1px solid var(--nf-hairline);
+}
+
+.nf-editorial-surface {
+  background-color: var(--nf-surface);
+  border-top: 1px solid var(--nf-hairline);
+  border-bottom: 1px solid var(--nf-hairline);
+}

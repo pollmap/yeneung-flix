@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-28T10:46:50Z",
+  "total_episodes": 152,
+  "status_counts": {
+    "full_available": 0,
+    "segmented_only": 0,
+    "official_compilation": 20,
+    "official_highlight": 131,
+    "partial_available": 0,
+    "unavailable_on_youtube": 1
+  },
+  "tier_counts": {
+    "original_full_part": 0,
+    "original_single_full": 0,
+    "original_segmented_playlist": 0,
+    "official_episode_compilation": 20,
+    "official_episode_highlight": 131,
+    "edited_highlight": 0,
+    "edited_compilation": 0,
+    "unavailable": 1
+  },
+  "total_youtube_videos_scanned": 3158,
+  "unique_catalog_videos": 2364,
+  "dedup_removed_total": 794,
+  "excluded_edited_count": 15,
+  "excluded_live_or_invalid_count": 258,
+  "unmatched_episode_ids": [
+    "rm-s01-e121"
+  ],
+  "ko_source_counts": {
+    "youtube_official": 0,
+    "kowiki": 0,
+    "curated_ko": 152,
+    "enwiki_localized": 0
+  },
+  "thumbnail_probe_stats": {
+    "verified_live_count": 142,
+    "optimistic_fallback_count": 0,
+    "maxres_count": 142,
+    "sd_count": 0,
+    "hq_count": 0,
+    "mq_count": 0,
+    "rejected_count": 0
+  }
+}

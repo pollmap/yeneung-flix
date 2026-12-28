@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-27T13:33:13Z",
+  "total_episodes": 616,
+  "status_counts": {
+    "full_available": 458,
+    "partial_available": 49,
+    "segmented_only": 106,
+    "unavailable_on_youtube": 3
+  },
+  "tier_counts": {
+    "original_full_part": 480,
+    "original_single_full": 26,
+    "original_segmented_playlist": 107,
+    "edited_highlight": 0,
+    "edited_compilation": 0,
+    "unavailable": 3
+  },
+  "total_youtube_videos_scanned": 9465,
+  "unique_catalog_videos": 6325,
+  "dedup_removed_total": 1960,
+  "excluded_edited_count": 314,
+  "excluded_live_or_invalid_count": 1216,
+  "unmatched_episode_ids": [
+    "ic-s03-e249",
+    "ic-s03-e283",
+    "ic-s03-e411"
+  ],
+  "ko_source_counts": {
+    "youtube_official": 0,
+    "kowiki": 0,
+    "curated_ko": 616,
+    "enwiki_localized": 0
+  },
+  "thumbnail_probe_stats": {
+    "verified_live_count": 2512,
+    "optimistic_fallback_count": 0,
+    "maxres_count": 2121,
+    "sd_count": 338,
+    "hq_count": 53,
+    "mq_count": 0,
+    "rejected_count": 0
+  }
+}

@@ -1,0 +1,5855 @@
+[
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s01-e01",
+    "global_number": 1,
+    "era_id": "nj-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (중국 시안)",
+    "episode_number": 1,
+    "air_date": "2015-09-04",
+    "title_ko": "전설의 시작 — 삼장법사 레이스와 시안 출국",
+    "title_en": "New Journey to the West 시즌 1 (중국 시안) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s01-xian",
+    "synopsis_ko": "《신서유기》 시즌 1 (중국 시안) 1화(중국 산시성 시안). 전설의 시작 — 삼장법사 레이스와 시안 출국.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 산시성 시안"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "이승기"
+    ],
+    "guests": [],
+    "runtime_min_est": 35,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "nj-s01-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "전설의 시작 — 삼장법사 레이스와 시안 출국",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s01-e02",
+    "global_number": 2,
+    "era_id": "nj-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (중국 시안)",
+    "episode_number": 2,
+    "air_date": "2015-09-11",
+    "title_ko": "모닝 기상 미션과 시안 성벽 추격전",
+    "title_en": "New Journey to the West 시즌 1 (중국 시안) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s01-xian",
+    "synopsis_ko": "《신서유기》 시즌 1 (중국 시안) 2화(중국 산시성 시안). 모닝 기상 미션과 시안 성벽 추격전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 산시성 시안"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "이승기"
+    ],
+    "guests": [],
+    "runtime_min_est": 35,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s01-e01",
+      "next_episode_id": "nj-s01-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "모닝 기상 미션과 시안 성벽 추격전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s01-e03",
+    "global_number": 3,
+    "era_id": "nj-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (중국 시안)",
+    "episode_number": 3,
+    "air_date": "2015-09-18",
+    "title_ko": "삼장법사 이승기와 첫 드래곤볼 미션",
+    "title_en": "New Journey to the West 시즌 1 (중국 시안) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s01-xian",
+    "synopsis_ko": "《신서유기》 시즌 1 (중국 시안) 3화(중국 산시성 시안). 삼장법사 이승기와 첫 드래곤볼 미션.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 산시성 시안"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "이승기"
+    ],
+    "guests": [],
+    "runtime_min_est": 35,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s01-e02",
+      "next_episode_id": "nj-s01-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "삼장법사 이승기와 첫 드래곤볼 미션",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s01-e04",
+    "global_number": 4,
+    "era_id": "nj-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (중국 시안)",
+    "episode_number": 4,
+    "air_date": "2015-09-25",
+    "title_ko": "시안 야시장 먹방과 저팔계·사오정 대환장",
+    "title_en": "New Journey to the West 시즌 1 (중국 시안) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s01-xian",
+    "synopsis_ko": "《신서유기》 시즌 1 (중국 시안) 4화(중국 산시성 시안). 시안 야시장 먹방과 저팔계·사오정 대환장.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 산시성 시안"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "이승기"
+    ],
+    "guests": [],
+    "runtime_min_est": 35,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s01-e03",
+      "next_episode_id": "nj-s01-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시안 야시장 먹방과 저팔계·사오정 대환장",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s01-e05",
+    "global_number": 5,
+    "era_id": "nj-s1",
+    "season_number": 1,
+    "season_label": "시즌 1 (중국 시안)",
+    "episode_number": 5,
+    "air_date": "2015-10-02",
+    "title_ko": "병마용 대탐험과 시즌 1 용신 소환 피날레",
+    "title_en": "New Journey to the West 시즌 1 (중국 시안) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s01-xian",
+    "synopsis_ko": "《신서유기》 시즌 1 (중국 시안) 5화(중국 산시성 시안). 병마용 대탐험과 시즌 1 용신 소환 피날레.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 산시성 시안"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "이승기"
+    ],
+    "guests": [],
+    "runtime_min_est": 35,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s01-e04",
+      "next_episode_id": "nj-s02-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "병마용 대탐험과 시즌 1 용신 소환 피날레",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e01",
+    "global_number": 6,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 1,
+    "air_date": "2016-04-22",
+    "title_ko": "새 요괴 안재현 합류와 청두 출정식",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 1화(중국 청두·리장). 새 요괴 안재현 합류와 청두 출정식.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s01-e05",
+      "next_episode_id": "nj-s02-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/qVon8ti04wY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/qVon8ti04wY/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "새 요괴 안재현 합류와 청두 출정식",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "qVon8ti04wY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/1화] 다소 폭력적인 사람과 신美의 첫만남",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 724,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.94,
+          "match_reason": "official_njttw_s2_ep1_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/qVon8ti04wY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/qVon8ti04wY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e02",
+    "global_number": 7,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 2,
+    "air_date": "2016-04-29",
+    "title_ko": "자신의 죄를 고백해야 맞히는 퀴즈와 청두 첫날 밤",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 2화(중국 청두·리장). 자신의 죄를 고백해야 맞히는 퀴즈와 청두 첫날 밤.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e01",
+      "next_episode_id": "nj-s02-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sCcz-xS9Fa4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sCcz-xS9Fa4/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "자신의 죄를 고백해야 맞히는 퀴즈와 청두 첫날 밤",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sCcz-xS9Fa4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/2화] 본인의 죄를 말해야 퀴즈를 맞힐 수 있다!",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 845,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.94,
+          "match_reason": "official_njttw_s2_ep2_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/sCcz-xS9Fa4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sCcz-xS9Fa4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e03",
+    "global_number": 8,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 3,
+    "air_date": "2016-05-06",
+    "title_ko": "브랜드 퀴즈와 훠궈 사수 대작전",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 3화(중국 청두·리장). 브랜드 퀴즈와 훠궈 사수 대작전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e02",
+      "next_episode_id": "nj-s02-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/3mNGomWwC7U/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/3mNGomWwC7U/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "브랜드 퀴즈와 훠궈 사수 대작전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "3mNGomWwC7U",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/9화] 강호동 브랜드 퀴즈 대참사",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1115,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/3mNGomWwC7U/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/3mNGomWwC7U/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e04",
+    "global_number": 9,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 4,
+    "air_date": "2016-05-13",
+    "title_ko": "리장 옥룡설산 앞 기상 미션과 방구 대란",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 4화(중국 청두·리장). 리장 옥룡설산 앞 기상 미션과 방구 대란.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e03",
+      "next_episode_id": "nj-s02-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/yt-Jwfdkaxg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/yt-Jwfdkaxg/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "리장 옥룡설산 앞 기상 미션과 방구 대란",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "yt-Jwfdkaxg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/44화] 옥룡설산, 해발 4,500m에 올라간 이수근 기자",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 959,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/yt-Jwfdkaxg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/yt-Jwfdkaxg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e05",
+    "global_number": 10,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 5,
+    "air_date": "2016-05-20",
+    "title_ko": "천년 고성 리장 추격전과 마피아 게임",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 5화(중국 청두·리장). 천년 고성 리장 추격전과 마피아 게임.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e04",
+      "next_episode_id": "nj-s02-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZLD_ipxY5KI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZLD_ipxY5KI/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "천년 고성 리장 추격전과 마피아 게임",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZLD_ipxY5KI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "New Journey to the West 2 제27화. 리장 브레이크 下! 손오공 결정전! (28화에 계속) 160419 EP.2",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 955,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZLD_ipxY5KI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZLD_ipxY5KI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e06",
+    "global_number": 11,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 6,
+    "air_date": "2016-05-27",
+    "title_ko": "바나나·과일 지키기 기상 미션 대참사",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 6화(중국 청두·리장). 바나나·과일 지키기 기상 미션 대참사.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e05",
+      "next_episode_id": "nj-s02-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/thZSmljgZJ4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/thZSmljgZJ4/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "바나나·과일 지키기 기상 미션 대참사",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "thZSmljgZJ4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/26화] 기상미션, 알을 품은 남자!",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 882,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/thZSmljgZJ4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/thZSmljgZJ4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e07",
+    "global_number": 12,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 7,
+    "air_date": "2016-06-03",
+    "title_ko": "리장 4인방의 드래곤볼 7성구 도전기",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 7화(중국 청두·리장). 리장 4인방의 드래곤볼 7성구 도전기.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e06",
+      "next_episode_id": "nj-s02-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/vMCFGdQyoJ0/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/vMCFGdQyoJ0/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "리장 4인방의 드래곤볼 7성구 도전기",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "vMCFGdQyoJ0",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/22화] 리장 브레이크 - 은지원 추리력 수준",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 827,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/vMCFGdQyoJ0/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/vMCFGdQyoJ0/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e08",
+    "global_number": 13,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 8,
+    "air_date": "2016-06-10",
+    "title_ko": "차마고도 여정과 족구·배드민턴 설욕전",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 8화(중국 청두·리장). 차마고도 여정과 족구·배드민턴 설욕전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e07",
+      "next_episode_id": "nj-s02-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/HtFN6GhPM5U/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HtFN6GhPM5U/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "차마고도 여정과 족구·배드민턴 설욕전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "HtFN6GhPM5U",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/42화] 호빵의 전업 주부 시대",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1136,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/HtFN6GhPM5U/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HtFN6GhPM5U/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02-e09",
+    "global_number": 14,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2 (중국 청두·리장)",
+    "episode_number": 9,
+    "air_date": "2016-06-17",
+    "title_ko": "시즌 2 감독판 — 미공개 비하인드 대방출",
+    "title_en": "New Journey to the West 시즌 2 (중국 청두·리장) Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02-chengdu",
+    "synopsis_ko": "《신서유기》 시즌 2 (중국 청두·리장) 9화(중국 청두·리장). 시즌 2 감독판 — 미공개 비하인드 대방출.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 청두·리장"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e08",
+      "next_episode_id": "nj-s02p5-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/L_HfzbVVbK8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/L_HfzbVVbK8/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시즌 2 감독판 — 미공개 비하인드 대방출",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "L_HfzbVVbK8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[신서유기2/미공개] 지식은 많지만 융통성은 없는 PD",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 979,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/L_HfzbVVbK8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/L_HfzbVVbK8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s02p5-e01",
+    "global_number": 15,
+    "era_id": "nj-s2",
+    "season_number": 2,
+    "season_label": "시즌 2.5 (프리퀄)",
+    "episode_number": 1,
+    "air_date": "2017-01-06",
+    "title_ko": "신서유기 2.5 — 규현·송민호 합류 단합대회 프리퀄",
+    "title_en": "New Journey to the West 시즌 2.5 (프리퀄) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s02p5-prequel",
+    "synopsis_ko": "《신서유기》 시즌 2.5 (프리퀄) 1화(경기도 가평). 신서유기 2.5 — 규현·송민호 합류 단합대회 프리퀄.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "경기도 가평"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 35,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02-e09",
+      "next_episode_id": "nj-s03-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "신서유기 2.5 — 규현·송민호 합류 단합대회 프리퀄",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e01",
+    "global_number": 16,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 1,
+    "air_date": "2017-01-08",
+    "title_ko": "부르마·무천도사·손오공 6인 캐릭터 대전과 구이린 출국",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 1화(중국 구이린·샤먼). 부르마·무천도사·손오공 6인 캐릭터 대전과 구이린 출국.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s02p5-e01",
+      "next_episode_id": "nj-s03-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "부르마·무천도사·손오공 6인 캐릭터 대전과 구이린 출국",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e02",
+    "global_number": 17,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 2,
+    "air_date": "2017-01-15",
+    "title_ko": "구이린 산수 속 첫 인물 퀴즈와 고요 속의 외침",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 2화(중국 구이린·샤먼). 구이린 산수 속 첫 인물 퀴즈와 고요 속의 외침.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e01",
+      "next_episode_id": "nj-s03-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "구이린 산수 속 첫 인물 퀴즈와 고요 속의 외침",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e03",
+    "global_number": 18,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 3,
+    "air_date": "2017-01-22",
+    "title_ko": "조정뱅이 규현의 기상 미션과 와인 수난기",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 3화(중국 구이린·샤먼). 조정뱅이 규현의 기상 미션과 와인 수난기.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e02",
+      "next_episode_id": "nj-s03-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "조정뱅이 규현의 기상 미션과 와인 수난기",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e04",
+    "global_number": 19,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 4,
+    "air_date": "2017-01-29",
+    "title_ko": "송모지리 송민호의 탄생과 사자성어 대란",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 4화(중국 구이린·샤먼). 송모지리 송민호의 탄생과 사자성어 대란.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e03",
+      "next_episode_id": "nj-s03-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "송모지리 송민호의 탄생과 사자성어 대란",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e05",
+    "global_number": 20,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 5,
+    "air_date": "2017-02-05",
+    "title_ko": "구이린 야시장 먹방과 단체 줄넘기 드래곤볼",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 5화(중국 구이린·샤먼). 구이린 야시장 먹방과 단체 줄넘기 드래곤볼.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e04",
+      "next_episode_id": "nj-s03-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "구이린 야시장 먹방과 단체 줄넘기 드래곤볼",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e06",
+    "global_number": 21,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 6,
+    "air_date": "2017-02-12",
+    "title_ko": "샤먼 이동과 바닷가 별장 기상 미션 전쟁",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 6화(중국 구이린·샤먼). 샤먼 이동과 바닷가 별장 기상 미션 전쟁.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e05",
+      "next_episode_id": "nj-s03-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "샤먼 이동과 바닷가 별장 기상 미션 전쟁",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e07",
+    "global_number": 22,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 7,
+    "air_date": "2017-02-19",
+    "title_ko": "고깔 고깔 대작전의 서막과 미친 팀워크",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 7화(중국 구이린·샤먼). 고깔 고깔 대작전의 서막과 미친 팀워크.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e06",
+      "next_episode_id": "nj-s03-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "고깔 고깔 대작전의 서막과 미친 팀워크",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e08",
+    "global_number": 23,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 8,
+    "air_date": "2017-02-26",
+    "title_ko": "샤먼 토루에서의 음악 퀴즈와 세대 차이 폭소",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 8화(중국 구이린·샤먼). 샤먼 토루에서의 음악 퀴즈와 세대 차이 폭소.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e07",
+      "next_episode_id": "nj-s03-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "샤먼 토루에서의 음악 퀴즈와 세대 차이 폭소",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e09",
+    "global_number": 24,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 9,
+    "air_date": "2017-03-05",
+    "title_ko": "마지막 드래곤볼 7성구 대첩과 용신 강림",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 9화(중국 구이린·샤먼). 마지막 드래곤볼 7성구 대첩과 용신 강림.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e08",
+      "next_episode_id": "nj-s03-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "마지막 드래곤볼 7성구 대첩과 용신 강림",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s03-e10",
+    "global_number": 25,
+    "era_id": "nj-s3",
+    "season_number": 3,
+    "season_label": "시즌 3 (중국 구이린·샤먼)",
+    "episode_number": 10,
+    "air_date": "2017-03-12",
+    "title_ko": "시즌 3 감독판 — 레전드 미공개 에필로그",
+    "title_en": "New Journey to the West 시즌 3 (중국 구이린·샤먼) Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s03-guilin",
+    "synopsis_ko": "《신서유기》 시즌 3 (중국 구이린·샤먼) 10화(중국 구이린·샤먼). 시즌 3 감독판 — 레전드 미공개 에필로그.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 구이린·샤먼"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e09",
+      "next_episode_id": "nj-s04-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시즌 3 감독판 — 레전드 미공개 에필로그",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e01",
+    "global_number": 26,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 1,
+    "air_date": "2017-06-13",
+    "title_ko": "지옥의 묵시록 — 크리링·피콜로 분장과 하노이 입성",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 1화(베트남 하이퐁·깟바섬·사파). 지옥의 묵시록 — 크리링·피콜로 분장과 하노이 입성.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s03-e10",
+      "next_episode_id": "nj-s04-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/r8b4-AvzkDU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/r8b4-AvzkDU/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "지옥의 묵시록 — 크리링·피콜로 분장과 하노이 입성",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "r8b4-AvzkDU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기4] 멤버 5명의 팬티들 가져와야 성공 ㅋㅋㅋ🔥 난이도 헬인 기상천외한 기상미션 | #지금꼭볼동영상",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1197,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s4_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/r8b4-AvzkDU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/r8b4-AvzkDU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e02",
+    "global_number": 27,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 2,
+    "air_date": "2017-06-20",
+    "title_ko": "베트남 쌀국수 쟁탈전과 줄줄이 말해요 대혼란",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 2화(베트남 하이퐁·깟바섬·사파). 베트남 쌀국수 쟁탈전과 줄줄이 말해요 대혼란.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e01",
+      "next_episode_id": "nj-s04-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/x0GIwup0FsI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/x0GIwup0FsI/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "베트남 쌀국수 쟁탈전과 줄줄이 말해요 대혼란",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "x0GIwup0FsI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#NewJourneyToTheWest4] How can you identify a soju brand just by the taste;; Unless you're Kyuhy...",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1183,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s4_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/x0GIwup0FsI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/x0GIwup0FsI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e03",
+    "global_number": 28,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 3,
+    "air_date": "2017-06-27",
+    "title_ko": "전설의 송가락 사태 — 라보르기니·포르쉐 코끼리코 회전",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 3화(베트남 하이퐁·깟바섬·사파). 전설의 송가락 사태 — 라보르기니·포르쉐 코끼리코 회전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e02",
+      "next_episode_id": "nj-s04-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "전설의 송가락 사태 — 라보르기니·포르쉐 코끼리코 회전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e04",
+    "global_number": 29,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 4,
+    "air_date": "2017-07-04",
+    "title_ko": "제작진 파산 위기! 알래스카와 외제차 공약 파기 협상",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 4화(베트남 하이퐁·깟바섬·사파). 제작진 파산 위기! 알래스카와 외제차 공약 파기 협상.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e03",
+      "next_episode_id": "nj-s04-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "제작진 파산 위기! 알래스카와 외제차 공약 파기 협상",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e05",
+    "global_number": 30,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 5,
+    "air_date": "2017-07-11",
+    "title_ko": "깟바섬 리조트 기상 미션과 숨겨진 물건 사수전",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 5화(베트남 하이퐁·깟바섬·사파). 깟바섬 리조트 기상 미션과 숨겨진 물건 사수전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e04",
+      "next_episode_id": "nj-s04-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "깟바섬 리조트 기상 미션과 숨겨진 물건 사수전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e06",
+    "global_number": 31,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 6,
+    "air_date": "2017-07-18",
+    "title_ko": "매운 떡볶이·부침개 스피드 먹방과 배신 릴레이",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 6화(베트남 하이퐁·깟바섬·사파). 매운 떡볶이·부침개 스피드 먹방과 배신 릴레이.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e05",
+      "next_episode_id": "nj-s04-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "매운 떡볶이·부침개 스피드 먹방과 배신 릴레이",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e07",
+    "global_number": 32,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 7,
+    "air_date": "2017-07-25",
+    "title_ko": "해변 좀비 게임과 고깔 축구 대참사",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 7화(베트남 하이퐁·깟바섬·사파). 해변 좀비 게임과 고깔 축구 대참사.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e06",
+      "next_episode_id": "nj-s04-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "해변 좀비 게임과 고깔 축구 대참사",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e08",
+    "global_number": 33,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 8,
+    "air_date": "2017-08-01",
+    "title_ko": "고원 도시 사파 행 야간 기차와 좌석 쟁탈 미션",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 8화(베트남 하이퐁·깟바섬·사파). 고원 도시 사파 행 야간 기차와 좌석 쟁탈 미션.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e07",
+      "next_episode_id": "nj-s04-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "고원 도시 사파 행 야간 기차와 좌석 쟁탈 미션",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e09",
+    "global_number": 34,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 9,
+    "air_date": "2017-08-08",
+    "title_ko": "사파 판시판 산자락의 안개 속 최종 퀴즈쇼",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 9화(베트남 하이퐁·깟바섬·사파). 사파 판시판 산자락의 안개 속 최종 퀴즈쇼.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e08",
+      "next_episode_id": "nj-s04-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "사파 판시판 산자락의 안개 속 최종 퀴즈쇼",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e10",
+    "global_number": 35,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 10,
+    "air_date": "2017-08-15",
+    "title_ko": "신묘한 힘과 함께한 최종 드래곤볼 대역전",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 10화(베트남 하이퐁·깟바섬·사파). 신묘한 힘과 함께한 최종 드래곤볼 대역전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e09",
+      "next_episode_id": "nj-s04-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "신묘한 힘과 함께한 최종 드래곤볼 대역전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s04-e11",
+    "global_number": 36,
+    "era_id": "nj-s4",
+    "season_number": 4,
+    "season_label": "시즌 4 (베트남 깟바섬·사파)",
+    "episode_number": 11,
+    "air_date": "2017-08-22",
+    "title_ko": "시즌 4 감독판 — 외전(꽃청춘·강식당) 탄생 비화",
+    "title_en": "New Journey to the West 시즌 4 (베트남 깟바섬·사파) Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s04-vietnam",
+    "synopsis_ko": "《신서유기》 시즌 4 (베트남 깟바섬·사파) 11화(베트남 하이퐁·깟바섬·사파). 시즌 4 감독판 — 외전(꽃청춘·강식당) 탄생 비화.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "베트남 하이퐁·깟바섬·사파"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "규현",
+      "송민호"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e10",
+      "next_episode_id": "nj-s05-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시즌 4 감독판 — 외전(꽃청춘·강식당) 탄생 비화",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s05-e01",
+    "global_number": 37,
+    "era_id": "nj-s5",
+    "season_number": 5,
+    "season_label": "시즌 5 ((귀)신과 함께)",
+    "episode_number": 1,
+    "air_date": "2018-09-30",
+    "title_ko": "강시·처녀귀신·드라큘라 귀신 총집합과 피오 합류",
+    "title_en": "New Journey to the West 시즌 5 ((귀)신과 함께) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s05-hongkong",
+    "synopsis_ko": "《신서유기》 시즌 5 ((귀)신과 함께) 1화(중국 홍콩). 강시·처녀귀신·드라큘라 귀신 총집합과 피오 합류.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 홍콩"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s04-e11",
+      "next_episode_id": "nj-s05-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/jgstjrp8Euw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/jgstjrp8Euw/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "강시·처녀귀신·드라큘라 귀신 총집합과 피오 합류",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "jgstjrp8Euw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] 아침잠 확실하게 깨워주는 송민호ㅋㅋ👻 강호나시부터 깔롱강시까지 분장으로 레전드 찍은 여섯 귀신들의 퀴즈 전쟁 | #신서유기5 #Diggle",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1081,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s5_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/jgstjrp8Euw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/jgstjrp8Euw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s05-e02",
+    "global_number": 38,
+    "era_id": "nj-s5",
+    "season_number": 5,
+    "season_label": "시즌 5 ((귀)신과 함께)",
+    "episode_number": 2,
+    "air_date": "2018-10-07",
+    "title_ko": "홍콩 딤섬·야시장 먹방과 영화 OST 퀴즈",
+    "title_en": "New Journey to the West 시즌 5 ((귀)신과 함께) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s05-hongkong",
+    "synopsis_ko": "《신서유기》 시즌 5 ((귀)신과 함께) 2화(중국 홍콩). 홍콩 딤섬·야시장 먹방과 영화 OST 퀴즈.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 홍콩"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s05-e01",
+      "next_episode_id": "nj-s05-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/kZBQy-Az7oY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/kZBQy-Az7oY/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "홍콩 딤섬·야시장 먹방과 영화 OST 퀴즈",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "kZBQy-Az7oY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기5] (1시간) 눈 희번득 뜨면서 오답 우기는 도른자들ㅋㅋ 레전드 오답들이 난무하는 신서유기 줄줄이 말해요&대환장 인물퀴즈 1시간 모음 | #편집자는",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3706,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s5_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/kZBQy-Az7oY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/kZBQy-Az7oY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s05-e03",
+    "global_number": 39,
+    "era_id": "nj-s5",
+    "season_number": 5,
+    "season_label": "시즌 5 ((귀)신과 함께)",
+    "episode_number": 3,
+    "air_date": "2018-10-14",
+    "title_ko": "빅사이즈 송민호의 아침 기상 미션 수난기",
+    "title_en": "New Journey to the West 시즌 5 ((귀)신과 함께) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s05-hongkong",
+    "synopsis_ko": "《신서유기》 시즌 5 ((귀)신과 함께) 3화(중국 홍콩). 빅사이즈 송민호의 아침 기상 미션 수난기.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 홍콩"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s05-e02",
+      "next_episode_id": "nj-s05-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/wfFo00YWPAI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/wfFo00YWPAI/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "빅사이즈 송민호의 아침 기상 미션 수난기",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "wfFo00YWPAI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] (1시간) 기상미션 경력만 11년ㅋㅋㅋ 속고 속이는 조식 쟁탈전 모음🔥 조심해 여긴 불바다야 | #신서유기5",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 3812,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s5_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/wfFo00YWPAI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/wfFo00YWPAI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s05-e04",
+    "global_number": 40,
+    "era_id": "nj-s5",
+    "season_number": 5,
+    "season_label": "시즌 5 ((귀)신과 함께)",
+    "episode_number": 4,
+    "air_date": "2018-10-21",
+    "title_ko": "홍콩 야경 유람선과 침사추이 인물 퀴즈 대참사",
+    "title_en": "New Journey to the West 시즌 5 ((귀)신과 함께) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s05-hongkong",
+    "synopsis_ko": "《신서유기》 시즌 5 ((귀)신과 함께) 4화(중국 홍콩). 홍콩 야경 유람선과 침사추이 인물 퀴즈 대참사.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 홍콩"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s05-e03",
+      "next_episode_id": "nj-s05-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_DQpxAVh3e8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_DQpxAVh3e8/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "홍콩 야경 유람선과 침사추이 인물 퀴즈 대참사",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_DQpxAVh3e8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] 아메리카 캡틴, 엉그리 맨, 피오나까지ㅋㅋㅋ 블랙홀 강호동 때문에 자꾸만 음식이 사라지는 대환장 인물퀴즈😂 | #신서유기5 #Diggle",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1150,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s5_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/_DQpxAVh3e8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_DQpxAVh3e8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s05-e05",
+    "global_number": 41,
+    "era_id": "nj-s5",
+    "season_number": 5,
+    "season_label": "시즌 5 ((귀)신과 함께)",
+    "episode_number": 5,
+    "air_date": "2018-10-28",
+    "title_ko": "홍콩에서 홋카이도로 — 시즌 5 파이널 & 시즌 6 개막",
+    "title_en": "New Journey to the West 시즌 5 ((귀)신과 함께) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s05-hongkong",
+    "synopsis_ko": "《신서유기》 시즌 5 ((귀)신과 함께) 5화(중국 홍콩). 홍콩에서 홋카이도로 — 시즌 5 파이널 & 시즌 6 개막.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "중국 홍콩"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s05-e04",
+      "next_episode_id": "nj-s06-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/e5CA9H0RkUU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/e5CA9H0RkUU/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "홍콩에서 홋카이도로 — 시즌 5 파이널 & 시즌 6 개막",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "e5CA9H0RkUU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] (1시간) 뛰는 나PD 위에 나는 멤버들 있다ㅋㅋ😂 줄줄이 말해요 게임에서 박박 우기는 레전드 신서유기 멤버들 | #신서유기5 #Diggle",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 4138,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s5_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/e5CA9H0RkUU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/e5CA9H0RkUU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s06-e01",
+    "global_number": 42,
+    "era_id": "nj-s6",
+    "season_number": 6,
+    "season_label": "시즌 6 (거인 홋카이도)",
+    "episode_number": 1,
+    "air_date": "2018-10-28",
+    "title_ko": "거인 농부들! 홋카이도 상륙과 특산물 경매 게임",
+    "title_en": "New Journey to the West 시즌 6 (거인 홋카이도) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s06-hokkaido",
+    "synopsis_ko": "《신서유기》 시즌 6 (거인 홋카이도) 1화(일본 홋카이도). 거인 농부들! 홋카이도 상륙과 특산물 경매 게임.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "일본 홋카이도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s05-e05",
+      "next_episode_id": "nj-s06-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "거인 농부들! 홋카이도 상륙과 특산물 경매 게임",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "U-fHF2FawBs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기6] (1시간) 야 @#$% 육두문자 나오고 목청 귀청 다 떨어져 나갈듯한 고요 속의 외침ㅋㅋㅋ🔊 | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 4068,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s6_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s06-e02",
+    "global_number": 43,
+    "era_id": "nj-s6",
+    "season_number": 6,
+    "season_label": "시즌 6 (거인 홋카이도)",
+    "episode_number": 2,
+    "air_date": "2018-11-04",
+    "title_ko": "전설의 고요 속의 외침 — 송민호·피오 10년 절친 대폭발",
+    "title_en": "New Journey to the West 시즌 6 (거인 홋카이도) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s06-hokkaido",
+    "synopsis_ko": "《신서유기》 시즌 6 (거인 홋카이도) 2화(일본 홋카이도). 전설의 고요 속의 외침 — 송민호·피오 10년 절친 대폭발.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "일본 홋카이도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s06-e01",
+      "next_episode_id": "nj-s06-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "전설의 고요 속의 외침 — 송민호·피오 10년 절친 대폭발",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "U-fHF2FawBs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기6] (1시간) 야 @#$% 육두문자 나오고 목청 귀청 다 떨어져 나갈듯한 고요 속의 외침ㅋㅋㅋ🔊 | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 4068,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s6_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s06-e03",
+    "global_number": 44,
+    "era_id": "nj-s6",
+    "season_number": 6,
+    "season_label": "시즌 6 (거인 홋카이도)",
+    "episode_number": 3,
+    "air_date": "2018-11-11",
+    "title_ko": "어메이징 레이스 — 2인 1조 짝꿍 미션과 삿포로 대결",
+    "title_en": "New Journey to the West 시즌 6 (거인 홋카이도) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s06-hokkaido",
+    "synopsis_ko": "《신서유기》 시즌 6 (거인 홋카이도) 3화(일본 홋카이도). 어메이징 레이스 — 2인 1조 짝꿍 미션과 삿포로 대결.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "일본 홋카이도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s06-e02",
+      "next_episode_id": "nj-s06-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ELw4HpKoJlw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ELw4HpKoJlw/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "어메이징 레이스 — 2인 1조 짝꿍 미션과 삿포로 대결",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ELw4HpKoJlw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기6] 가만히 둬도 알아서 벌칙 하는 멤버들ㅋㅋ 1등 한 사람 TV에 나온 데 갔다 오기!",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1223,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s6_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/ELw4HpKoJlw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ELw4HpKoJlw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s06-e04",
+    "global_number": 45,
+    "era_id": "nj-s6",
+    "season_number": 6,
+    "season_label": "시즌 6 (거인 홋카이도)",
+    "episode_number": 4,
+    "air_date": "2018-11-18",
+    "title_ko": "홋카이도 대게 숨기기 기상 미션과 김밥 0^ㄱ",
+    "title_en": "New Journey to the West 시즌 6 (거인 홋카이도) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s06-hokkaido",
+    "synopsis_ko": "《신서유기》 시즌 6 (거인 홋카이도) 4화(일본 홋카이도). 홋카이도 대게 숨기기 기상 미션과 김밥 0^ㄱ.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "일본 홋카이도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s06-e03",
+      "next_episode_id": "nj-s06-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/uF2XdPpMP7M/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/uF2XdPpMP7M/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "홋카이도 대게 숨기기 기상 미션과 김밥 0^ㄱ",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "uF2XdPpMP7M",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기6] 기상미션 제일 먼저 탈락하자 흑화한 은지원 때문에 '🦀'판 돼버린 기상미션 레전드 ㅋㅋㅋ | #지금꼭볼동영상",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1200,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s6_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/uF2XdPpMP7M/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/uF2XdPpMP7M/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s06-e05",
+    "global_number": 46,
+    "era_id": "nj-s6",
+    "season_number": 6,
+    "season_label": "시즌 6 (거인 홋카이도)",
+    "episode_number": 5,
+    "air_date": "2018-12-02",
+    "title_ko": "시즌 6 감독판 — 홋카이도 미공개 게임 대방출",
+    "title_en": "New Journey to the West 시즌 6 (거인 홋카이도) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s06-hokkaido",
+    "synopsis_ko": "《신서유기》 시즌 6 (거인 홋카이도) 5화(일본 홋카이도). 시즌 6 감독판 — 홋카이도 미공개 게임 대방출.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "일본 홋카이도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "안재현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s06-e04",
+      "next_episode_id": "nj-s07-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/K6Aestf7ROg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/K6Aestf7ROg/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시즌 6 감독판 — 홋카이도 미공개 게임 대방출",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "K6Aestf7ROg",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기6] 잘 차는 이수근 VS 재 밌는 안재현, 과연 진짜 제기의 신은 누구?",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1199,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s6_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/K6Aestf7ROg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/K6Aestf7ROg/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e01",
+    "global_number": 47,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 1,
+    "air_date": "2019-10-25",
+    "title_ko": "도사 특집 — 무릎팍도사 강호동과 규현의 화려한 복귀",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 1화(충남 계룡산·경기 양주·강원 고성). 도사 특집 — 무릎팍도사 강호동과 규현의 화려한 복귀.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s06-e05",
+      "next_episode_id": "nj-s07-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZNXH-ys6O38/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZNXH-ys6O38/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "도사 특집 — 무릎팍도사 강호동과 규현의 화려한 복귀",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZNXH-ys6O38",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] 어김없이 모두가 원하는 조규현의 쿨톤 분장🗽 자기 일 아니라고 웃다가 오열하는 송민호ㅋㅋㅋ | #신서유기7",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1885,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZNXH-ys6O38/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZNXH-ys6O38/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e02",
+    "global_number": 48,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 2,
+    "air_date": "2019-11-01",
+    "title_ko": "계룡산 3종 경기와 사자성어·이어 말하기 참사",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 2화(충남 계룡산·경기 양주·강원 고성). 계룡산 3종 경기와 사자성어·이어 말하기 참사.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e01",
+      "next_episode_id": "nj-s07-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/cZY-jrMCp1E/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/cZY-jrMCp1E/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "계룡산 3종 경기와 사자성어·이어 말하기 참사",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "cZY-jrMCp1E",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] 냅다 아무 말 던지고 보는 신서유기 네 글자 퀴즈 레전드ㅋㅋㅋ😂 오답이어도 괜찮아 일단 우겨보는 거야 | #신서유기7",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1889,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/cZY-jrMCp1E/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/cZY-jrMCp1E/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e03",
+    "global_number": 49,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 3,
+    "air_date": "2019-11-08",
+    "title_ko": "도사 기상 미션과 송민호의 규현 노래 오답 사건",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 3화(충남 계룡산·경기 양주·강원 고성). 도사 기상 미션과 송민호의 규현 노래 오답 사건.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e02",
+      "next_episode_id": "nj-s07-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/vjgGKDtGfeY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/vjgGKDtGfeY/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "도사 기상 미션과 송민호의 규현 노래 오답 사건",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "vjgGKDtGfeY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기7] (1시간) 아니 이 노래를 모른다고?!?😫 규현 앞에서 규현 노래 틀리는 송민호ㅋㅋㅋ 신서유기 애청자는 화가납니다..^^ | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3872,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/vjgGKDtGfeY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/vjgGKDtGfeY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e04",
+    "global_number": 50,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 4,
+    "air_date": "2019-11-15",
+    "title_ko": "레트로 특집 — 90년대 세기말 스타 분장 총출동",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 4화(충남 계룡산·경기 양주·강원 고성). 레트로 특집 — 90년대 세기말 스타 분장 총출동.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e03",
+      "next_episode_id": "nj-s07-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Sh8T55LQ2h8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Sh8T55LQ2h8/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "레트로 특집 — 90년대 세기말 스타 분장 총출동",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Sh8T55LQ2h8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] (1시간) 분장에 진심인 신서유기 멤버들의 레전드 분장 모음ㅋㅋㅋ🤣 세기말 스타랑 강묘한은 진짜 레전드... | #신서유기7 #Diggle",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 4379,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Sh8T55LQ2h8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Sh8T55LQ2h8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e05",
+    "global_number": 51,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 5,
+    "air_date": "2019-11-22",
+    "title_ko": "고깔 대작전과 야식 먹방 라면 쟁탈전",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 5화(충남 계룡산·경기 양주·강원 고성). 고깔 대작전과 야식 먹방 라면 쟁탈전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e04",
+      "next_episode_id": "nj-s07-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/UwN162mRkyY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/UwN162mRkyY/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "고깔 대작전과 야식 먹방 라면 쟁탈전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "UwN162mRkyY",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "※주의! 신서유기7 먹방 모음zip※ 이 영상 시청 시, 라면 물 올리거나 배달 앱을 켤 수 있음 | 신서유기 7 tvNbros7 EP.5",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 631,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.94,
+          "match_reason": "official_njttw_s7_ep5_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/UwN162mRkyY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/UwN162mRkyY/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e06",
+    "global_number": 52,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 6,
+    "air_date": "2019-11-29",
+    "title_ko": "글로벌 특집 — 팬더·자유의 여신상·클레오파트라 분장쇼",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 6화(충남 계룡산·경기 양주·강원 고성). 글로벌 특집 — 팬더·자유의 여신상·클레오파트라 분장쇼.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e05",
+      "next_episode_id": "nj-s07-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/gt8EaVkIcmc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/gt8EaVkIcmc/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "글로벌 특집 — 팬더·자유의 여신상·클레오파트라 분장쇼",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "gt8EaVkIcmc",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] (1시간) 준상이면 준상이, 조커면 조커🤡 뭐든 찰떡같이 소화해냅니다. 조규현이죠?  | #신서유기7",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 4582,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/gt8EaVkIcmc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/gt8EaVkIcmc/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e07",
+    "global_number": 53,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 7,
+    "air_date": "2019-12-06",
+    "title_ko": "고성 바닷가 레이스와 배드민턴·탁구 설욕전",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 7화(충남 계룡산·경기 양주·강원 고성). 고성 바닷가 레이스와 배드민턴·탁구 설욕전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e06",
+      "next_episode_id": "nj-s07-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/S4c36ArxKok/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/S4c36ArxKok/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "고성 바닷가 레이스와 배드민턴·탁구 설욕전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "S4c36ArxKok",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] (1시간) 눈치 만랩들 사이에서 강호동 핵인싸 만들기 프로젝트ㅋㅋㅋ 역시 호동이 생각해 주는 건 수근이밖에 없다🥺 | #신서유기7",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 4116,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/S4c36ArxKok/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/S4c36ArxKok/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e08",
+    "global_number": 54,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 8,
+    "air_date": "2019-12-13",
+    "title_ko": "영화 OST 퀴즈와 조은사이 발연기 레전드",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 8화(충남 계룡산·경기 양주·강원 고성). 영화 OST 퀴즈와 조은사이 발연기 레전드.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e07",
+      "next_episode_id": "nj-s07-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/QCtxcCoxwNs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/QCtxcCoxwNs/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "영화 OST 퀴즈와 조은사이 발연기 레전드",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "QCtxcCoxwNs",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "♬신서유기7 모아보기♬ 영화 OST 퀴즈! 오답 폭격에 발연기까지ㅋㅋ | 신서유기 7 tvNbros7 EP.8",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 666,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.94,
+          "match_reason": "official_njttw_s7_ep8_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/QCtxcCoxwNs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/QCtxcCoxwNs/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e09",
+    "global_number": 55,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 9,
+    "air_date": "2019-12-20",
+    "title_ko": "시네마 특집 — 어벤져스·조커 분장과 기상 미션 대란",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 9화(충남 계룡산·경기 양주·강원 고성). 시네마 특집 — 어벤져스·조커 분장과 기상 미션 대란.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e08",
+      "next_episode_id": "nj-s07-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Sv80qmdJl6w/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Sv80qmdJl6w/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시네마 특집 — 어벤져스·조커 분장과 기상 미션 대란",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Sv80qmdJl6w",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기7] (1시간) 도른자들에게 주어지는 도른 것 같은 기상미션들ㅋㅋ 신서유기7 레전드 기상미션 1시간 모음 | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 4022,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Sv80qmdJl6w/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Sv80qmdJl6w/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e10",
+    "global_number": 56,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 10,
+    "air_date": "2019-12-27",
+    "title_ko": "최종 드래곤볼 대방출 — 신서유기 7 용신 소환전",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 10화(충남 계룡산·경기 양주·강원 고성). 최종 드래곤볼 대방출 — 신서유기 7 용신 소환전.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e09",
+      "next_episode_id": "nj-s07-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/lsafY-NsqbQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/lsafY-NsqbQ/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "최종 드래곤볼 대방출 — 신서유기 7 용신 소환전",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "lsafY-NsqbQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "♬신서유기7 모아보기♬ 역대급 소화력! 창녕′조′커 특집! | 신서유기 7 tvNbros7 EP.10",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 604,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.94,
+          "match_reason": "official_njttw_s7_ep10_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/lsafY-NsqbQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/lsafY-NsqbQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s07-e11",
+    "global_number": 57,
+    "era_id": "nj-s7",
+    "season_number": 7,
+    "season_label": "시즌 7 (도사·레트로·글로벌)",
+    "episode_number": 11,
+    "air_date": "2020-01-03",
+    "title_ko": "시즌 7 감독판 — 미방분과 오답 모음 대방출",
+    "title_en": "New Journey to the West 시즌 7 (도사·레트로·글로벌) Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s07-homecoming",
+    "synopsis_ko": "《신서유기》 시즌 7 (도사·레트로·글로벌) 11화(충남 계룡산·경기 양주·강원 고성). 시즌 7 감독판 — 미방분과 오답 모음 대방출.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "충남 계룡산·경기 양주·강원 고성"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e10",
+      "next_episode_id": "nj-s08-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TPOSzVkUUik/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TPOSzVkUUik/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시즌 7 감독판 — 미방분과 오답 모음 대방출",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TPOSzVkUUik",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기7] (1시간) \"코리아 워터 파크\"ㅋㅋㅋ 웃기려고 하는게 아니라 진짜 몰라요.. 레전드 대환장 파티 나나 매점 게임 모음🤣 | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3767,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s7_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/TPOSzVkUUik/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TPOSzVkUUik/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e01",
+    "global_number": 58,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 1,
+    "air_date": "2020-10-09",
+    "title_ko": "흥부전 특집 — 박·제비·놀부 분장과 지리산 입성",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 1화(지리산·제주 추자도). 흥부전 특집 — 박·제비·놀부 분장과 지리산 입성.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s07-e11",
+      "next_episode_id": "nj-s08-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/YmMBbEp69To/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/YmMBbEp69To/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "흥부전 특집 — 박·제비·놀부 분장과 지리산 입성",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "YmMBbEp69To",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] \"두루.....미..(?)\" 레전드 이어 말하기 게임ㅋㅋㅋ 🐶판인 흥부 놀부네 집안 사람들ㅠㅠ🤣 분장만 하면 레전드 찍는 우리 신서유기 멤버들 | #티전드",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1196,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/YmMBbEp69To/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/YmMBbEp69To/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e02",
+    "global_number": 59,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 2,
+    "air_date": "2020-10-16",
+    "title_ko": "모교 명예 걸고 펼친 치열한 장학퀴즈와 나PD 멱살잡이",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 2화(지리산·제주 추자도). 모교 명예 걸고 펼친 치열한 장학퀴즈와 나PD 멱살잡이.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e01",
+      "next_episode_id": "nj-s08-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/EhoQgqGxj7A/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/EhoQgqGxj7A/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "모교 명예 걸고 펼친 치열한 장학퀴즈와 나PD 멱살잡이",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "EhoQgqGxj7A",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] (50분) \"슈베르트의.. 연어\"ㅋㅋㅋ 모교의 명예를 걸었다! 100만원이 걸린 음악장학퀴즈 모음🎓 | #편집자는",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 2955,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/EhoQgqGxj7A/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/EhoQgqGxj7A/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e03",
+    "global_number": 60,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 3,
+    "air_date": "2020-10-23",
+    "title_ko": "고운 우리말 지키기 훈민정음 탁구 대결",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 3화(지리산·제주 추자도). 고운 우리말 지키기 훈민정음 탁구 대결.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e02",
+      "next_episode_id": "nj-s08-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/tF42lsvgEHA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/tF42lsvgEHA/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "고운 우리말 지키기 훈민정음 탁구 대결",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "tF42lsvgEHA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] (100분) 계란 파티~🥚부터 훈민정음 탁구, 고요 속의 외침 까지🧡 신서유기8 레전드 게임 전부 모아 봄.zip | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 6025,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/tF42lsvgEHA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/tF42lsvgEHA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e04",
+    "global_number": 61,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 4,
+    "air_date": "2020-10-30",
+    "title_ko": "나나매점 오픈과 계란 파티·기상 미션 대혼란",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 4화(지리산·제주 추자도). 나나매점 오픈과 계란 파티·기상 미션 대혼란.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e03",
+      "next_episode_id": "nj-s08-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/QdvyH-WqKnQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/QdvyH-WqKnQ/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "나나매점 오픈과 계란 파티·기상 미션 대혼란",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "QdvyH-WqKnQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] (1시간) 강호ㅎ동 목엫 방울을 달라고효?!🔔 조규현 신서유기 최대 위기(?) 고난이도 기상미션 레전드 모음.zip🧡 | #편집자는",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 4789,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/QdvyH-WqKnQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/QdvyH-WqKnQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e05",
+    "global_number": 62,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 5,
+    "air_date": "2020-11-06",
+    "title_ko": "바다의 신 특집 — 추자도 상륙과 강호동 목에 방울 달기",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 5화(지리산·제주 추자도). 바다의 신 특집 — 추자도 상륙과 강호동 목에 방울 달기.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e04",
+      "next_episode_id": "nj-s08-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/1lBgI10VpmE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1lBgI10VpmE/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "바다의 신 특집 — 추자도 상륙과 강호동 목에 방울 달기",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "1lBgI10VpmE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#티전드] 눈앞에서 먹힌 강호동 미션.. 강호동 좌절편 1시간 모음🤣 미션 하기도 전에 이미 실패 했었음ㅋㅋ | #신서유기7 #신서유기8",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 3418,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/1lBgI10VpmE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1lBgI10VpmE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e06",
+    "global_number": 63,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 6,
+    "air_date": "2020-11-13",
+    "title_ko": "케이크 숨기기 은지원 vs 고양이의 예측 불가 변수",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 6화(지리산·제주 추자도). 케이크 숨기기 은지원 vs 고양이의 예측 불가 변수.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e05",
+      "next_episode_id": "nj-s08-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Scoj4fZ1M7g/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Scoj4fZ1M7g/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "케이크 숨기기 은지원 vs 고양이의 예측 불가 변수",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Scoj4fZ1M7g",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] 극대노 유발 케이크 잘 숨긴 은지원, 그를 위협하는 의외의 복병은 고양이?",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1189,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Scoj4fZ1M7g/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Scoj4fZ1M7g/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e07",
+    "global_number": 64,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 7,
+    "air_date": "2020-11-20",
+    "title_ko": "고길동이 둘리를 낳으시고 — 레전드 인물 퀴즈 오답 축제",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 7화(지리산·제주 추자도). 고길동이 둘리를 낳으시고 — 레전드 인물 퀴즈 오답 축제.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e06",
+      "next_episode_id": "nj-s08-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MNO-01drciA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MNO-01drciA/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "고길동이 둘리를 낳으시고 — 레전드 인물 퀴즈 오답 축제",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MNO-01drciA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] 고길동 아버지 둘리를 낳으시고...🙏 순식간에 성 생겨버린 고둘리ㅋㅋ 레전드 오답 축제 인물 퀴즈💥#신서유기8",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1036,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/MNO-01drciA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MNO-01drciA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e08",
+    "global_number": 65,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 8,
+    "air_date": "2020-11-27",
+    "title_ko": "추자도 해산물 사수전과 튜브 쟁탈 기상 미션",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 8화(지리산·제주 추자도). 추자도 해산물 사수전과 튜브 쟁탈 기상 미션.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e07",
+      "next_episode_id": "nj-s08-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CXP5IWkdpoM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CXP5IWkdpoM/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "추자도 해산물 사수전과 튜브 쟁탈 기상 미션",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CXP5IWkdpoM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] 튜브 차지했다고 방심 금지🚫 종료 3분 전 호동 빌런의 등장으로 한껏 혼란해진 기상미션 현장ㅋㅋㅋㅋ",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 649,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/CXP5IWkdpoM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CXP5IWkdpoM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e09",
+    "global_number": 66,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 9,
+    "air_date": "2020-12-04",
+    "title_ko": "이어 말하기 지옥과 2연속 땡 강호동 절규 사건",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 9화(지리산·제주 추자도). 이어 말하기 지옥과 2연속 땡 강호동 절규 사건.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e08",
+      "next_episode_id": "nj-s08-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_WkimUXgm84/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_WkimUXgm84/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "이어 말하기 지옥과 2연속 땡 강호동 절규 사건",
+    "youtube": {
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_WkimUXgm84",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] 수박 (이수근 박이라는 뜻) 이 싫어하는 이어 말하기 게임...^^; 두루치기도 모르는 강호동 극딜하는 이수근ㅋㅋㅋ 🤬 \"앞으로 고기 얘기하지 마 이제\"",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1189,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/_WkimUXgm84/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_WkimUXgm84/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e10",
+    "global_number": 67,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 10,
+    "air_date": "2020-12-11",
+    "title_ko": "용왕님·심청이·별주부전 최종 드래곤볼 미션",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 10화(지리산·제주 추자도). 용왕님·심청이·별주부전 최종 드래곤볼 미션.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e09",
+      "next_episode_id": "nj-s08-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CWqMDJOnZds/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CWqMDJOnZds/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "용왕님·심청이·별주부전 최종 드래곤볼 미션",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CWqMDJOnZds",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기] (1시간) 끄↗읕!!! 나PD만 행복한 용볼 미션 실패 모음ㅋㅋ😂 | #신서유기8",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 4210,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/CWqMDJOnZds/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CWqMDJOnZds/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "njttw",
+    "episode_id": "nj-s08-e11",
+    "global_number": 68,
+    "era_id": "nj-s8",
+    "season_number": 8,
+    "season_label": "시즌 8 (옛날옛적에)",
+    "episode_number": 11,
+    "air_date": "2020-12-18",
+    "title_ko": "시즌 8 미방분 스페셜 — 본방에 못 담은 오답 전체 공개",
+    "title_en": "New Journey to the West 시즌 8 (옛날옛적에) Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "nj-sp-s08-folktale",
+    "synopsis_ko": "《신서유기》 시즌 8 (옛날옛적에) 11화(지리산·제주 추자도). 시즌 8 미방분 스페셜 — 본방에 못 담은 오답 전체 공개.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "지리산·제주 추자도"
+    ],
+    "cast_members": [
+      "강호동",
+      "이수근",
+      "은지원",
+      "규현",
+      "송민호",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 80,
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "dragon_ball_quest",
+        "morning_mission",
+        "character_costume"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "chaotic_absurd",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "meal_companion"
+      ],
+      "intensity": "background_easy"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "relations": {
+      "prev_episode_id": "nj-s08-e10",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/-XBb4LSI_6c/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/-XBb4LSI_6c/sddefault.jpg",
+    "sub_themes": [
+      "dragon_ball_quest",
+      "game_quiz"
+    ],
+    "signature_moment_ko": "시즌 8 미방분 스페셜 — 본방에 못 담은 오답 전체 공개",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "-XBb4LSI_6c",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#신서유기8] (1시간) 신서유기 미방분 여기에 다 모았어요^^ 너무 많아 본방에 담지 못했던 오답 전체 공개🤣 | #디제이픽",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3947,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.85,
+          "match_reason": "official_njttw_s8_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/-XBb4LSI_6c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/-XBb4LSI_6c/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

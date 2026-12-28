@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+pipeline/.cache/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+web/dist-ssr/
+web/.vite/
+
+# Generated mirror of canonical data/ (synced automatically by pipeline & vite.config.ts)
+web/public/data/**/*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db

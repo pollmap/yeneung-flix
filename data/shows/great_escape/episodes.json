@@ -1,0 +1,4539 @@
+[
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e01",
+    "global_number": 1,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 1,
+    "air_date": "2018-07-01",
+    "title_ko": "사설 도박장 (1부)",
+    "title_en": "The Great Escape S1 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-01-gambling",
+    "synopsis_ko": "《대탈출》 시즌 1 1화. 예고 없이 안대를 쓰고 들어간 사설 도박장에서 6인의 탈출러가 첫 협동 추리를 펼치는 대탈출의 시작입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "사설 도박장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "teamwork_escape",
+        "puzzle_deduction"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": null,
+      "next_episode_id": "ge-s01-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg",
+    "sub_themes": [
+      "teamwork_escape",
+      "puzzle_deduction"
+    ],
+    "signature_moment_ko": "사설 도박장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "GQ4pA0-_0T8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 대탈출의 시작을 알린 첫 번째 에피소드💥 리얼 방 탈출 느낌 물씬 나는 '사설 도박장' 몰아보기🚪",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7627,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:사설 도박장",
+          "thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e02",
+    "global_number": 2,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 2,
+    "air_date": "2018-07-08",
+    "title_ko": "사설 도박장 (2부)",
+    "title_en": "The Great Escape S1 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-01-gambling",
+    "synopsis_ko": "《대탈출》 시즌 1 2화. 예고 없이 안대를 쓰고 들어간 사설 도박장에서 6인의 탈출러가 첫 협동 추리를 펼치는 대탈출의 시작입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "사설 도박장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "teamwork_escape",
+        "puzzle_deduction"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e01",
+      "next_episode_id": "ge-s01-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg",
+    "sub_themes": [
+      "teamwork_escape",
+      "puzzle_deduction"
+    ],
+    "signature_moment_ko": "사설 도박장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "GQ4pA0-_0T8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 대탈출의 시작을 알린 첫 번째 에피소드💥 리얼 방 탈출 느낌 물씬 나는 '사설 도박장' 몰아보기🚪",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7627,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:사설 도박장",
+          "thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e03",
+    "global_number": 3,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 3,
+    "air_date": "2018-07-15",
+    "title_ko": "폐병원 (1부)",
+    "title_en": "The Great Escape S1 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-02-hospital",
+    "synopsis_ko": "《대탈출》 시즌 1 3화. 어둠 속 좀비로 가득한 폐병원에서 극한의 공포를 뚫고 열쇠와 단서를 찾아내는 레전드 호러 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "폐병원"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e02",
+      "next_episode_id": "ge-s01-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "폐병원 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "kU0B2HLzt5U",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (140분) 여기는 살아 있는 시체들로 가득 찼다☠ 혼비백산 좀비 폐병원 탈출기😨",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8450,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:폐병원",
+          "thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e04",
+    "global_number": 4,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 4,
+    "air_date": "2018-07-22",
+    "title_ko": "폐병원 (2부)",
+    "title_en": "The Great Escape S1 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-02-hospital",
+    "synopsis_ko": "《대탈출》 시즌 1 4화. 어둠 속 좀비로 가득한 폐병원에서 극한의 공포를 뚫고 열쇠와 단서를 찾아내는 레전드 호러 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "폐병원"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e03",
+      "next_episode_id": "ge-s01-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "폐병원 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "kU0B2HLzt5U",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (140분) 여기는 살아 있는 시체들로 가득 찼다☠ 혼비백산 좀비 폐병원 탈출기😨",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8450,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:폐병원",
+          "thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e05",
+    "global_number": 5,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 5,
+    "air_date": "2018-07-29",
+    "title_ko": "유전자 은행 (1부)",
+    "title_en": "The Great Escape S1 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-03-genebank",
+    "synopsis_ko": "《대탈출》 시즌 1 5화. 최첨단 보안 시스템으로 무장한 유전자 은행을 뚫고 비밀 금고의 진실을 파헤치는 첩보형 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "유전자 은행"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e04",
+      "next_episode_id": "ge-s01-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "stealth_infiltration"
+    ],
+    "signature_moment_ko": "유전자 은행 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "pjwJcf_rcYI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (100분) 멤버들의 DNA를 추출하여 신인류를 만들려 한다?!🧪 역대급 극악의 난이도 유전자 은행 탈출기 몰아보기💥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 6102,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:유전자 은행",
+          "thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e06",
+    "global_number": 6,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 6,
+    "air_date": "2018-08-05",
+    "title_ko": "유전자 은행 (2부)",
+    "title_en": "The Great Escape S1 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-03-genebank",
+    "synopsis_ko": "《대탈출》 시즌 1 6화. 최첨단 보안 시스템으로 무장한 유전자 은행을 뚫고 비밀 금고의 진실을 파헤치는 첩보형 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "유전자 은행"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e05",
+      "next_episode_id": "ge-s01-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "stealth_infiltration"
+    ],
+    "signature_moment_ko": "유전자 은행 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "pjwJcf_rcYI",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (100분) 멤버들의 DNA를 추출하여 신인류를 만들려 한다?!🧪 역대급 극악의 난이도 유전자 은행 탈출기 몰아보기💥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 6102,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:유전자 은행",
+          "thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e07",
+    "global_number": 7,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 7,
+    "air_date": "2018-08-12",
+    "title_ko": "악령 감옥 (1부)",
+    "title_en": "The Great Escape S1 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-04-evilprison",
+    "synopsis_ko": "《대탈출》 시즌 1 7화. 무속과 악령이 깃든 금기의 공간에서 천해명 세계관의 서막을 여는 오컬트 호러 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "악령 감옥"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e06",
+      "next_episode_id": "ge-s01-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "악령 감옥 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "SecGC94u6H4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] ※심약자 주의※ 일가족 뺑소니 후 영혼을 가뒀다...? 갇힌 영혼들과 함께 《악령감옥》에서 탈출하라",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3261,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:악령 감옥",
+          "thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e08",
+    "global_number": 8,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 8,
+    "air_date": "2018-08-19",
+    "title_ko": "악령 감옥 (2부)",
+    "title_en": "The Great Escape S1 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-04-evilprison",
+    "synopsis_ko": "《대탈출》 시즌 1 8화. 무속과 악령이 깃든 금기의 공간에서 천해명 세계관의 서막을 여는 오컬트 호러 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "악령 감옥"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e07",
+      "next_episode_id": "ge-s01-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "악령 감옥 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "SecGC94u6H4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] ※심약자 주의※ 일가족 뺑소니 후 영혼을 가뒀다...? 갇힌 영혼들과 함께 《악령감옥》에서 탈출하라",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 3261,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:악령 감옥",
+          "thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e09",
+    "global_number": 9,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 9,
+    "air_date": "2018-08-26",
+    "title_ko": "벙커 (1부)",
+    "title_en": "The Great Escape S1 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-05-bunker",
+    "synopsis_ko": "《대탈출》 시즌 1 9화. 연속 퀴즈와 정밀한 시간 제한 미션이 몰아치는 지하 벙커에서 6인의 집단 지성이 폭발하는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "벙커"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e08",
+      "next_episode_id": "ge-s01-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "벙커 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Z-DXmqC4k3E",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 역대급 팀플레이로 몰입감 MAX🔥 최종 관문 직전까지 벗어날 수 없는 퀴즈 지옥;; 지하 벙커 탈출기 풀버전",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7820,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:벙커",
+          "thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e10",
+    "global_number": 10,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 10,
+    "air_date": "2018-09-02",
+    "title_ko": "벙커 (2부)",
+    "title_en": "The Great Escape S1 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-05-bunker",
+    "synopsis_ko": "《대탈출》 시즌 1 10화. 연속 퀴즈와 정밀한 시간 제한 미션이 몰아치는 지하 벙커에서 6인의 집단 지성이 폭발하는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "벙커"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e09",
+      "next_episode_id": "ge-s01-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "벙커 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "Z-DXmqC4k3E",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 역대급 팀플레이로 몰입감 MAX🔥 최종 관문 직전까지 벗어날 수 없는 퀴즈 지옥;; 지하 벙커 탈출기 풀버전",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7820,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:벙커",
+          "thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e11",
+    "global_number": 11,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 11,
+    "air_date": "2018-09-09",
+    "title_ko": "태양여고 (1부)",
+    "title_en": "The Great Escape S1 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-06-taeyang",
+    "synopsis_ko": "《대탈출》 시즌 1 11화. 사이비 교단이 지배하는 태양여고의 비밀을 파헤치고 여고생들을 구출하는 시즌 1 피날레 및 스페셜 총결산입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "태양여고"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e10",
+      "next_episode_id": "ge-s01-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "태양여고 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "uwae0rZKKLQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 여고생들을 사이비로부터 구출하라🚨 소름 끼치는 대탈출 태양여고 편 몰아보기🥶",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8093,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:태양여고",
+          "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e12",
+    "global_number": 12,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 12,
+    "air_date": "2018-09-16",
+    "title_ko": "태양여고 (2부)",
+    "title_en": "The Great Escape S1 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-06-taeyang",
+    "synopsis_ko": "《대탈출》 시즌 1 12화. 사이비 교단이 지배하는 태양여고의 비밀을 파헤치고 여고생들을 구출하는 시즌 1 피날레 및 스페셜 총결산입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "태양여고"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e11",
+      "next_episode_id": "ge-s01-e13",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "태양여고 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "uwae0rZKKLQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 여고생들을 사이비로부터 구출하라🚨 소름 끼치는 대탈출 태양여고 편 몰아보기🥶",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8093,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:태양여고",
+          "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s01-e13",
+    "global_number": 13,
+    "era_id": "ge-s1",
+    "season_number": 1,
+    "season_label": "시즌 1",
+    "episode_number": 13,
+    "air_date": "2018-09-23",
+    "title_ko": "태양여고 (스페셜)",
+    "title_en": "The Great Escape S1 Ep.13",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s01-06-taeyang",
+    "synopsis_ko": "《대탈출》 시즌 1 13화. 사이비 교단이 지배하는 태양여고의 비밀을 파헤치고 여고생들을 구출하는 시즌 1 피날레 및 스페셜 총결산입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "태양여고"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e12",
+      "next_episode_id": "ge-s02-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "태양여고 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "uwae0rZKKLQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출] (2시간) 여고생들을 사이비로부터 구출하라🚨 소름 끼치는 대탈출 태양여고 편 몰아보기🥶",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8093,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:태양여고",
+          "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e01",
+    "global_number": 14,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 1,
+    "air_date": "2019-03-17",
+    "title_ko": "미래대학교 (1부)",
+    "title_en": "The Great Escape S2 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-01-mirae",
+    "synopsis_ko": "《대탈출》 시즌 2 1화. 실종된 시간여행자를 찾아 미래대학교 캠퍼스 곳곳에 숨겨진 암호를 해독하는 시즌 2 포문 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "미래대학교"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s01-e13",
+      "next_episode_id": "ge-s02-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "미래대학교 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e02",
+    "global_number": 15,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 2,
+    "air_date": "2019-03-24",
+    "title_ko": "미래대학교 (2부)",
+    "title_en": "The Great Escape S2 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-01-mirae",
+    "synopsis_ko": "《대탈출》 시즌 2 2화. 실종된 시간여행자를 찾아 미래대학교 캠퍼스 곳곳에 숨겨진 암호를 해독하는 시즌 2 포문 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "미래대학교"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e01",
+      "next_episode_id": "ge-s02-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "미래대학교 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e03",
+    "global_number": 16,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 3,
+    "air_date": "2019-03-31",
+    "title_ko": "부암동 저택 (1부)",
+    "title_en": "The Great Escape S2 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-02-buam",
+    "synopsis_ko": "《대탈출》 시즌 2 3화. 암흑 속 저택에서 흩어진 멤버들이 어둠과 공포를 이겨내고 서로를 구출하는 극한 협동 탈출입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "부암동 저택"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e02",
+      "next_episode_id": "ge-s02-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "부암동 저택 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "NhEZnIBaKFM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (140분) 스산한 아파트에서 시작된 탈출😖 정체 모를 장소에 감금된 동료들을 구해라💥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8597,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:부암동 저택",
+          "thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e04",
+    "global_number": 17,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 4,
+    "air_date": "2019-04-07",
+    "title_ko": "부암동 저택 (2부)",
+    "title_en": "The Great Escape S2 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-02-buam",
+    "synopsis_ko": "《대탈출》 시즌 2 4화. 암흑 속 저택에서 흩어진 멤버들이 어둠과 공포를 이겨내고 서로를 구출하는 극한 협동 탈출입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "부암동 저택"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e03",
+      "next_episode_id": "ge-s02-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "부암동 저택 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "NhEZnIBaKFM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (140분) 스산한 아파트에서 시작된 탈출😖 정체 모를 장소에 감금된 동료들을 구해라💥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8597,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:부암동 저택",
+          "thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e05",
+    "global_number": 18,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 5,
+    "air_date": "2019-04-14",
+    "title_ko": "무간 교도소 (1부)",
+    "title_en": "The Great Escape S2 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-03-mugan",
+    "synopsis_ko": "《대탈출》 시즌 2 5화. 대탈출 역사상 최초로 탈출 실패를 기록하며 거대한 충격을 안긴 정교한 교도소 잠입·탈옥극입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "무간 교도소"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "stealth_infiltration",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e04",
+      "next_episode_id": "ge-s02-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg",
+    "sub_themes": [
+      "stealth_infiltration",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "무간 교도소 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "x_ynpkSj47A",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (2시간) 유일하게 탈출 실패로 끝난 레전드 에피소드ㅋㅋㅋ 긴장감과 웃참이 공존하는 무간교도소편 2시간 모음.zip🔥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7857,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:무간 교도소",
+          "thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e06",
+    "global_number": 19,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 6,
+    "air_date": "2019-04-21",
+    "title_ko": "무간 교도소 (2부)",
+    "title_en": "The Great Escape S2 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-03-mugan",
+    "synopsis_ko": "《대탈출》 시즌 2 6화. 대탈출 역사상 최초로 탈출 실패를 기록하며 거대한 충격을 안긴 정교한 교도소 잠입·탈옥극입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "무간 교도소"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "stealth_infiltration",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e05",
+      "next_episode_id": "ge-s02-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg",
+    "sub_themes": [
+      "stealth_infiltration",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "무간 교도소 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "x_ynpkSj47A",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (2시간) 유일하게 탈출 실패로 끝난 레전드 에피소드ㅋㅋㅋ 긴장감과 웃참이 공존하는 무간교도소편 2시간 모음.zip🔥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7857,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:무간 교도소",
+          "thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e07",
+    "global_number": 20,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 7,
+    "air_date": "2019-04-28",
+    "title_ko": "희망연구소 (1부)",
+    "title_en": "The Great Escape S2 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-04-heemang",
+    "synopsis_ko": "《대탈출》 시즌 2 7화. 폐병원과 이어지는 좀비 유니버스의 핵심 연구시설에서 생존자들과 함께 탈출로를 개척하는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "희망연구소"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e06",
+      "next_episode_id": "ge-s02-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "희망연구소 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "bbN7xq5-PoA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (140분) 강호동이 좀비 ‘밥(?)😮’ 된 바로 그 특집! 좀비 호동이를 물리치고 희망연구소에서 탈출할 수 있을까?🏭",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8567,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:희망연구소",
+          "thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e08",
+    "global_number": 21,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 8,
+    "air_date": "2019-05-05",
+    "title_ko": "희망연구소 (2부)",
+    "title_en": "The Great Escape S2 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-04-heemang",
+    "synopsis_ko": "《대탈출》 시즌 2 8화. 폐병원과 이어지는 좀비 유니버스의 핵심 연구시설에서 생존자들과 함께 탈출로를 개척하는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "희망연구소"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e07",
+      "next_episode_id": "ge-s02-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "희망연구소 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "bbN7xq5-PoA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (140분) 강호동이 좀비 ‘밥(?)😮’ 된 바로 그 특집! 좀비 호동이를 물리치고 희망연구소에서 탈출할 수 있을까?🏭",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8567,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:희망연구소",
+          "thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e09",
+    "global_number": 22,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 9,
+    "air_date": "2019-05-12",
+    "title_ko": "조마테오 정신병원 (1부)",
+    "title_en": "The Great Escape S2 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-05-joma",
+    "synopsis_ko": "《대탈출》 시즌 2 9화. 천해명의 악령 세계관과 정신병원의 기괴한 서사가 맞물리며 역대급 공포를 선사한 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "조마테오 정신병원"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e08",
+      "next_episode_id": "ge-s02-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "조마테오 정신병원 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "61Tb8BYQxPM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(80분) 예능이 작정하고 무섭게 만들면 생기는 일ㄷㄷ 뺑소니하고 피해자 영혼까지 가둔 무속인 집에 갇힌 탈출러들 | 대탈출",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 5139,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:조마테오 정신병원",
+          "thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e10",
+    "global_number": 23,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 10,
+    "air_date": "2019-05-19",
+    "title_ko": "조마테오 정신병원 (2부)",
+    "title_en": "The Great Escape S2 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-05-joma",
+    "synopsis_ko": "《대탈출》 시즌 2 10화. 천해명의 악령 세계관과 정신병원의 기괴한 서사가 맞물리며 역대급 공포를 선사한 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "조마테오 정신병원"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e09",
+      "next_episode_id": "ge-s02-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "조마테오 정신병원 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "61Tb8BYQxPM",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "(80분) 예능이 작정하고 무섭게 만들면 생기는 일ㄷㄷ 뺑소니하고 피해자 영혼까지 가둔 무속인 집에 갇힌 탈출러들 | 대탈출",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 5139,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:조마테오 정신병원",
+          "thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e11",
+    "global_number": 24,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 11,
+    "air_date": "2019-05-26",
+    "title_ko": "살인 감옥 (1부)",
+    "title_en": "The Great Escape S2 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-06-murder",
+    "synopsis_ko": "《대탈출》 시즌 2 11화. 《문제적 남자》 뇌섹남 3인방과의 공조로 살인마가 도사리는 감옥을 돌파한 시즌 2 피날레 및 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "살인 감옥"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [
+      "김일중",
+      "신아영"
+    ],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e10",
+      "next_episode_id": "ge-s02-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "살인 감옥 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MgMJBxr9sqQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (145분) 전기톱 살인마 등장ㄷㄷ 뇌섹남 3인방과 공조하여  살인 감옥을 탈출해라🔍",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8711,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:살인 감옥",
+          "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e12",
+    "global_number": 25,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 12,
+    "air_date": "2019-06-02",
+    "title_ko": "살인 감옥 (2부)",
+    "title_en": "The Great Escape S2 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-06-murder",
+    "synopsis_ko": "《대탈출》 시즌 2 12화. 《문제적 남자》 뇌섹남 3인방과의 공조로 살인마가 도사리는 감옥을 돌파한 시즌 2 피날레 및 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "살인 감옥"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [
+      "김일중",
+      "신아영"
+    ],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e11",
+      "next_episode_id": "ge-s02-e13",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "살인 감옥 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MgMJBxr9sqQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (145분) 전기톱 살인마 등장ㄷㄷ 뇌섹남 3인방과 공조하여  살인 감옥을 탈출해라🔍",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8711,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:살인 감옥",
+          "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s02-e13",
+    "global_number": 26,
+    "era_id": "ge-s2",
+    "season_number": 2,
+    "season_label": "시즌 2",
+    "episode_number": 13,
+    "air_date": "2019-06-09",
+    "title_ko": "살인 감옥 (스페셜)",
+    "title_en": "The Great Escape S2 Ep.13",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s02-06-murder",
+    "synopsis_ko": "《대탈출》 시즌 2 13화. 《문제적 남자》 뇌섹남 3인방과의 공조로 살인마가 도사리는 감옥을 돌파한 시즌 2 피날레 및 스페셜입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "살인 감옥"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e12",
+      "next_episode_id": "ge-s03-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "살인 감옥 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "MgMJBxr9sqQ",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] (145분) 전기톱 살인마 등장ㄷㄷ 뇌섹남 3인방과 공조하여  살인 감옥을 탈출해라🔍",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8711,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:살인 감옥",
+          "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e01",
+    "global_number": 27,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 1,
+    "air_date": "2020-03-01",
+    "title_ko": "타임머신 연구실 (1부)",
+    "title_en": "The Great Escape S3 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-01-timemachine",
+    "synopsis_ko": "《대탈출》 시즌 3 1화. 김태임 박사가 개발한 타임머신을 타고 시공간을 넘나드는 시즌 3의 장대한 오프닝 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "타임머신 연구실"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "puzzle_deduction"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s02-e13",
+      "next_episode_id": "ge-s03-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "puzzle_deduction"
+    ],
+    "signature_moment_ko": "타임머신 연구실 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_svuRY9j8Tw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (270분) 시공간을 초월해 과거로 간다!⏳ 시간 여행 탈출극 ''타임머신 유니버스' 몰아보기",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 16131,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:타임머신 연구실",
+          "thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e02",
+    "global_number": 28,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 2,
+    "air_date": "2020-03-08",
+    "title_ko": "타임머신 연구실 (2부)",
+    "title_en": "The Great Escape S3 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-01-timemachine",
+    "synopsis_ko": "《대탈출》 시즌 3 2화. 김태임 박사가 개발한 타임머신을 타고 시공간을 넘나드는 시즌 3의 장대한 오프닝 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "타임머신 연구실"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "puzzle_deduction"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e01",
+      "next_episode_id": "ge-s03-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "puzzle_deduction"
+    ],
+    "signature_moment_ko": "타임머신 연구실 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "_svuRY9j8Tw",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (270분) 시공간을 초월해 과거로 간다!⏳ 시간 여행 탈출극 ''타임머신 유니버스' 몰아보기",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 16131,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:타임머신 연구실",
+          "thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e03",
+    "global_number": 29,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 3,
+    "air_date": "2020-03-15",
+    "title_ko": "좀비 공장 (1부)",
+    "title_en": "The Great Escape S3 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-02-zombiefactory",
+    "synopsis_ko": "《대탈출》 시즌 3 3화. 좀비가 대량 생산되는 공장의 심장부로 잠입해 타이밍과 협동으로 생환하는 블록버스터 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "좀비 공장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e02",
+      "next_episode_id": "ge-s03-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "좀비 공장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "FAfYZR0Fwwo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (2시간) ※심멎 주의※ 좀비와의 전쟁에서는 타이밍이 생명이다💥 대탈출 좀비 유니버스에 또다시 갇힌 탈출러들🧟",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7805,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:좀비 공장",
+          "thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e04",
+    "global_number": 30,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 4,
+    "air_date": "2020-03-22",
+    "title_ko": "좀비 공장 (2부)",
+    "title_en": "The Great Escape S3 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-02-zombiefactory",
+    "synopsis_ko": "《대탈출》 시즌 3 4화. 좀비가 대량 생산되는 공장의 심장부로 잠입해 타이밍과 협동으로 생환하는 블록버스터 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "좀비 공장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e03",
+      "next_episode_id": "ge-s03-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "좀비 공장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "FAfYZR0Fwwo",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (2시간) ※심멎 주의※ 좀비와의 전쟁에서는 타이밍이 생명이다💥 대탈출 좀비 유니버스에 또다시 갇힌 탈출러들🧟",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7805,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:좀비 공장",
+          "thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e05",
+    "global_number": 31,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 5,
+    "air_date": "2020-03-29",
+    "title_ko": "어둠의 별장 (1부)",
+    "title_en": "The Great Escape S3 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-03-darkvilla",
+    "synopsis_ko": "《대탈출》 시즌 3 5화. 완전 암흑 속 별장에서 영혼들의 원한을 풀며 공포를 극복해야 하는 시즌 3의 고난도 호러 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "어둠의 별장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e04",
+      "next_episode_id": "ge-s03-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "어둠의 별장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sdVIfqMZXTE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (130분) ※깜놀 주의※ 극한의 공포 상황에서 탈출해야 한다😱 음산한 분위기 속 영혼들의 원한 풀어주고 무사 탈출할 수 있을까?👻",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7666,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:어둠의 별장",
+          "thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e06",
+    "global_number": 32,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 6,
+    "air_date": "2020-04-05",
+    "title_ko": "어둠의 별장 (2부)",
+    "title_en": "The Great Escape S3 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-03-darkvilla",
+    "synopsis_ko": "《대탈출》 시즌 3 6화. 완전 암흑 속 별장에서 영혼들의 원한을 풀며 공포를 극복해야 하는 시즌 3의 고난도 호러 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "어둠의 별장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e05",
+      "next_episode_id": "ge-s03-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "어둠의 별장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "sdVIfqMZXTE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (130분) ※깜놀 주의※ 극한의 공포 상황에서 탈출해야 한다😱 음산한 분위기 속 영혼들의 원한 풀어주고 무사 탈출할 수 있을까?👻",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7666,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:어둠의 별장",
+          "thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e07",
+    "global_number": 33,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 7,
+    "air_date": "2020-05-03",
+    "title_ko": "아차랜드 (1부)",
+    "title_en": "The Great Escape S3 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-04-achaland",
+    "synopsis_ko": "《대탈출》 시즌 3 7화. 폐쇄된 놀이공원 아차랜드에서 연쇄 실종의 배후와 기괴한 어트랙션의 비밀을 밝혀내는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "아차랜드"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e06",
+      "next_episode_id": "ge-s03-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "stealth_infiltration"
+    ],
+    "signature_moment_ko": "아차랜드 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "im0iQFbZJm4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (2시간) 폐쇄된 놀이공원에서 실종되는 사람들..🎠 수상한 아차랜드에 숨겨진 비밀은?!",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7574,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:아차랜드",
+          "thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e08",
+    "global_number": 34,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 8,
+    "air_date": "2020-05-10",
+    "title_ko": "아차랜드 (2부)",
+    "title_en": "The Great Escape S3 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-04-achaland",
+    "synopsis_ko": "《대탈출》 시즌 3 8화. 폐쇄된 놀이공원 아차랜드에서 연쇄 실종의 배후와 기괴한 어트랙션의 비밀을 밝혀내는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "아차랜드"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e07",
+      "next_episode_id": "ge-s03-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "stealth_infiltration"
+    ],
+    "signature_moment_ko": "아차랜드 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "im0iQFbZJm4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (2시간) 폐쇄된 놀이공원에서 실종되는 사람들..🎠 수상한 아차랜드에 숨겨진 비밀은?!",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7574,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:아차랜드",
+          "thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e09",
+    "global_number": 35,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 9,
+    "air_date": "2020-05-17",
+    "title_ko": "빵 공장 (1부)",
+    "title_en": "The Great Escape S3 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-05-breadfactory",
+    "synopsis_ko": "《대탈출》 시즌 3 9화. 평범한 빵 공장 지하에 숨겨진 불법 게임장과 레인보우 홀덤의 트릭을 역전하는 두뇌 게임 탈출입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "빵 공장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e08",
+      "next_episode_id": "ge-s03-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "빵 공장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZlkbBW5VCh8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (140분) 탈출을 위해 필요한 건? 레인보우 홀덤 실력🌈 게임장이 숨겨진 수상한 빵 공장에서 탈출하라💥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8300,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:빵 공장",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e10",
+    "global_number": 36,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 10,
+    "air_date": "2020-05-24",
+    "title_ko": "빵 공장 (2부)",
+    "title_en": "The Great Escape S3 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-05-breadfactory",
+    "synopsis_ko": "《대탈출》 시즌 3 10화. 평범한 빵 공장 지하에 숨겨진 불법 게임장과 레인보우 홀덤의 트릭을 역전하는 두뇌 게임 탈출입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "빵 공장"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e09",
+      "next_episode_id": "ge-s03-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "빵 공장 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "ZlkbBW5VCh8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (140분) 탈출을 위해 필요한 건? 레인보우 홀덤 실력🌈 게임장이 숨겨진 수상한 빵 공장에서 탈출하라💥",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8300,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:빵 공장",
+          "thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e11",
+    "global_number": 37,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 11,
+    "air_date": "2020-05-31",
+    "title_ko": "백 투 더 경성 (1부)",
+    "title_en": "The Great Escape S3 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-06-kyungsung1",
+    "synopsis_ko": "《대탈출》 시즌 3 11화. 타임머신을 타고 일제강점기 경성으로 이동해 독립운동 비밀 거점을 사수하는 시즌 3 대서사 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "백 투 더 경성"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e10",
+      "next_episode_id": "ge-s03-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "백 투 더 경성 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CrRWHdG6_8c",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (100분) 타임머신을 타고 독립 운동의 격전지로 떨어지다🇰🇷 경성 한복판에서 벌어지는 역대급 스케일의 마지막 탈출💥",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 6339,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:백 투 더 경성",
+          "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e12",
+    "global_number": 38,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 12,
+    "air_date": "2020-06-07",
+    "title_ko": "백 투 더 경성 (2부)",
+    "title_en": "The Great Escape S3 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-06-kyungsung1",
+    "synopsis_ko": "《대탈출》 시즌 3 12화. 타임머신을 타고 일제강점기 경성으로 이동해 독립운동 비밀 거점을 사수하는 시즌 3 대서사 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "백 투 더 경성"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e11",
+      "next_episode_id": "ge-s03-e13",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "백 투 더 경성 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CrRWHdG6_8c",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (100분) 타임머신을 타고 독립 운동의 격전지로 떨어지다🇰🇷 경성 한복판에서 벌어지는 역대급 스케일의 마지막 탈출💥",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 6339,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:백 투 더 경성",
+          "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s03-e13",
+    "global_number": 39,
+    "era_id": "ge-s3",
+    "season_number": 3,
+    "season_label": "시즌 3",
+    "episode_number": 13,
+    "air_date": "2020-06-14",
+    "title_ko": "백 투 더 경성 (스페셜)",
+    "title_en": "The Great Escape S3 Ep.13",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s03-06-kyungsung1",
+    "synopsis_ko": "《대탈출》 시즌 3 13화. 타임머신을 타고 일제강점기 경성으로 이동해 독립운동 비밀 거점을 사수하는 시즌 3 대서사 피날레입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "백 투 더 경성"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e12",
+      "next_episode_id": "ge-s04-e01",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "백 투 더 경성 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "CrRWHdG6_8c",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출3] (100분) 타임머신을 타고 독립 운동의 격전지로 떨어지다🇰🇷 경성 한복판에서 벌어지는 역대급 스케일의 마지막 탈출💥",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 6339,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:백 투 더 경성",
+          "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e01",
+    "global_number": 40,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 1,
+    "air_date": "2021-07-11",
+    "title_ko": "백 투 더 경성 파트2 (1부)",
+    "title_en": "The Great Escape S4 Ep.1",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-01-kyungsung2",
+    "synopsis_ko": "《대탈출》 시즌 4 1화. 시즌 3 마지막 장면에서 직결되어 경성의 독립운동을 완수하고 현대로 복귀하는 시즌 4 오프닝입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "백 투 더 경성 파트2"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s03-e13",
+      "next_episode_id": "ge-s04-e02",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "백 투 더 경성 파트2 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e02",
+    "global_number": 41,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 2,
+    "air_date": "2021-07-18",
+    "title_ko": "백 투 더 경성 파트2 (2부)",
+    "title_en": "The Great Escape S4 Ep.2",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-01-kyungsung2",
+    "synopsis_ko": "《대탈출》 시즌 4 2화. 시즌 3 마지막 장면에서 직결되어 경성의 독립운동을 완수하고 현대로 복귀하는 시즌 4 오프닝입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "백 투 더 경성 파트2"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e01",
+      "next_episode_id": "ge-s04-e03",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": null,
+    "hq_thumbnail_url": null,
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "백 투 더 경성 파트2 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "unavailable_on_youtube",
+      "canonical_tier": "unavailable",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e03",
+    "global_number": 42,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 3,
+    "air_date": "2021-07-25",
+    "title_ko": "럭키랜드 (1부)",
+    "title_en": "The Great Escape S4 Ep.3",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-02-luckyland",
+    "synopsis_ko": "《대탈출》 시즌 4 3화. 초호화 밀실 공간 럭키랜드에서 겹겹이 쌓인 자물쇠와 심리전을 돌파하는 클래식 방탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "럭키랜드"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e02",
+      "next_episode_id": "ge-s04-e04",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "stealth_infiltration"
+    ],
+    "signature_moment_ko": "럭키랜드 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "nVT9GpTbNxU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] (2시간) 우리가 전부 AI일 수도 있다고…?😨 대탈출 AI 공장 럭키랜드에 숨겨진 비밀🤖",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8007,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:럭키랜드",
+          "thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e04",
+    "global_number": 43,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 4,
+    "air_date": "2021-08-01",
+    "title_ko": "럭키랜드 (2부)",
+    "title_en": "The Great Escape S4 Ep.4",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-02-luckyland",
+    "synopsis_ko": "《대탈출》 시즌 4 4화. 초호화 밀실 공간 럭키랜드에서 겹겹이 쌓인 자물쇠와 심리전을 돌파하는 클래식 방탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "럭키랜드"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e03",
+      "next_episode_id": "ge-s04-e05",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "stealth_infiltration"
+    ],
+    "signature_moment_ko": "럭키랜드 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "nVT9GpTbNxU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] (2시간) 우리가 전부 AI일 수도 있다고…?😨 대탈출 AI 공장 럭키랜드에 숨겨진 비밀🤖",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8007,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:럭키랜드",
+          "thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e05",
+    "global_number": 44,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 5,
+    "air_date": "2021-08-08",
+    "title_ko": "크레이지 하우스 (1부)",
+    "title_en": "The Great Escape S4 Ep.5",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-03-crazyhouse",
+    "synopsis_ko": "《대탈출》 시즌 4 5화. 기괴한 저택 크레이지 하우스에서 예측 불가한 공간 변형과 트릭을 파훼하는 고난도 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "크레이지 하우스"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e04",
+      "next_episode_id": "ge-s04-e06",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "크레이지 하우스 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0mvzKrOlXt8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] (140분) 오늘이 폭탄 테러 D-day라고⁉ 역대급 美친 연출의 무의식 세계와 죽음의 보드게임 〈크레이지 하우스〉 편😵",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8742,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:크레이지 하우스",
+          "thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e06",
+    "global_number": 45,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 6,
+    "air_date": "2021-08-15",
+    "title_ko": "크레이지 하우스 (2부)",
+    "title_en": "The Great Escape S4 Ep.6",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-03-crazyhouse",
+    "synopsis_ko": "《대탈출》 시즌 4 6화. 기괴한 저택 크레이지 하우스에서 예측 불가한 공간 변형과 트릭을 파훼하는 고난도 탈출편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "크레이지 하우스"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e05",
+      "next_episode_id": "ge-s04-e07",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/sddefault.jpg",
+    "sub_themes": [
+      "puzzle_deduction",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "크레이지 하우스 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "0mvzKrOlXt8",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] (140분) 오늘이 폭탄 테러 D-day라고⁉ 역대급 美친 연출의 무의식 세계와 죽음의 보드게임 〈크레이지 하우스〉 편😵",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8742,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:크레이지 하우스",
+          "thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e07",
+    "global_number": 46,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 7,
+    "air_date": "2021-08-22",
+    "title_ko": "적송 교도소 (1부)",
+    "title_en": "The Great Escape S4 Ep.7",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-04-jeoksong",
+    "synopsis_ko": "《대탈출》 시즌 4 7화. 좀비 사태로 봉쇄된 적송 교도소에서 죄수들과 대치하며 탈출 경로를 뚫는 긴장감 최고조의 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "적송 교도소"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e06",
+      "next_episode_id": "ge-s04-e08",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "적송 교도소 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "e4J1AZ_Xwy4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[대탈출4] (2시간) 역대급 난이도의 대탈출🗣 좀비가 가득한 교도소에서 탈출하라😱",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7642,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:적송 교도소",
+          "thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e08",
+    "global_number": 47,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 8,
+    "air_date": "2021-08-29",
+    "title_ko": "적송 교도소 (2부)",
+    "title_en": "The Great Escape S4 Ep.8",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-04-jeoksong",
+    "synopsis_ko": "《대탈출》 시즌 4 8화. 좀비 사태로 봉쇄된 적송 교도소에서 죄수들과 대치하며 탈출 경로를 뚫는 긴장감 최고조의 아크입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "적송 교도소"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e07",
+      "next_episode_id": "ge-s04-e09",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/sddefault.jpg",
+    "sub_themes": [
+      "zombie_survival",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "적송 교도소 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "e4J1AZ_Xwy4",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[대탈출4] (2시간) 역대급 난이도의 대탈출🗣 좀비가 가득한 교도소에서 탈출하라😱",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 7642,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:적송 교도소",
+          "thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e09",
+    "global_number": 48,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 9,
+    "air_date": "2021-09-05",
+    "title_ko": "하늘에 쉼터 (1부)",
+    "title_en": "The Great Escape S4 Ep.9",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-05-sky",
+    "synopsis_ko": "《대탈출》 시즌 4 9화. 태양여고와 연결되는 사이비 집단 '하늘에 쉼터'의 추악한 실체를 폭로하고 생존자들을 구출하는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "하늘에 쉼터"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e08",
+      "next_episode_id": "ge-s04-e10",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "하늘에 쉼터 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TOHEceIiChk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] (140분) 가출 청소년을 돌보는 쉼터 원장의 충격적인 정체😱 비밀 가득한 청소년 쉼터에 숨겨진 진실은 바로...🌀",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8485,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:하늘에 쉼터",
+          "thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e10",
+    "global_number": 49,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 10,
+    "air_date": "2021-09-12",
+    "title_ko": "하늘에 쉼터 (2부)",
+    "title_en": "The Great Escape S4 Ep.10",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-05-sky",
+    "synopsis_ko": "《대탈출》 시즌 4 10화. 태양여고와 연결되는 사이비 집단 '하늘에 쉼터'의 추악한 실체를 폭로하고 생존자들을 구출하는 편입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "하늘에 쉼터"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e09",
+      "next_episode_id": "ge-s04-e11",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/sddefault.jpg",
+    "sub_themes": [
+      "occult_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "하늘에 쉼터 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "TOHEceIiChk",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] (140분) 가출 청소년을 돌보는 쉼터 원장의 충격적인 정체😱 비밀 가득한 청소년 쉼터에 숨겨진 진실은 바로...🌀",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 8485,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:하늘에 쉼터",
+          "thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e11",
+    "global_number": 50,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 11,
+    "air_date": "2021-09-19",
+    "title_ko": "제3공업단지 (1부)",
+    "title_en": "The Great Escape S4 Ep.11",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-06-3rd",
+    "synopsis_ko": "《대탈출》 시즌 4 11화. 거대 악의 조직과 맞서는 제3공업단지 최후의 탈출과 4개 시즌을 갈무리하는 스페셜 에피소드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "제3공업단지"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e10",
+      "next_episode_id": "ge-s04-e12",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "제3공업단지 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "aLLpIKtruyA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] ⭐️4년 만에 컴백 확정⭐️ 새 시즌 돌아오기 전 레전드 에피소드 복습하고 가세요✏️",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 10534,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:제3공업단지",
+          "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e12",
+    "global_number": 51,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 12,
+    "air_date": "2021-09-26",
+    "title_ko": "제3공업단지 (2부)",
+    "title_en": "The Great Escape S4 Ep.12",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-06-3rd",
+    "synopsis_ko": "《대탈출》 시즌 4 12화. 거대 악의 조직과 맞서는 제3공업단지 최후의 탈출과 4개 시즌을 갈무리하는 스페셜 에피소드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "제3공업단지"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e11",
+      "next_episode_id": "ge-s04-e13",
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "제3공업단지 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "aLLpIKtruyA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] ⭐️4년 만에 컴백 확정⭐️ 새 시즌 돌아오기 전 레전드 에피소드 복습하고 가세요✏️",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 10534,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:제3공업단지",
+          "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  },
+  {
+    "show_id": "great_escape",
+    "episode_id": "ge-s04-e13",
+    "global_number": 52,
+    "era_id": "ge-s4",
+    "season_number": 4,
+    "season_label": "시즌 4",
+    "episode_number": 13,
+    "air_date": "2021-10-03",
+    "title_ko": "제3공업단지 (스페셜)",
+    "title_en": "The Great Escape S4 Ep.13",
+    "ko_source": "curated_ko",
+    "special_id": "ge-sp-s04-06-3rd",
+    "synopsis_ko": "《대탈출》 시즌 4 13화. 거대 악의 조직과 맞서는 제3공업단지 최후의 탈출과 4개 시즌을 갈무리하는 스페셜 에피소드입니다.",
+    "synopsis_en": "",
+    "filming_locations": [
+      "제3공업단지"
+    ],
+    "cast_members": [
+      "강호동",
+      "김종민",
+      "김동현",
+      "신동",
+      "유병재",
+      "피오"
+    ],
+    "guests": [],
+    "runtime_min_est": 75,
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "relations": {
+      "prev_episode_id": "ge-s04-e12",
+      "next_episode_id": null,
+      "sequel_ids": [],
+      "related_special_ids": []
+    },
+    "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg",
+    "sub_themes": [
+      "time_travel_dtcu",
+      "teamwork_escape"
+    ],
+    "signature_moment_ko": "제3공업단지 단서 해독 및 전원 탈출 작전",
+    "youtube": {
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
+      "episode_playlist_id": null,
+      "special_playlist_id": null,
+      "parts": [
+        {
+          "video_id": "aLLpIKtruyA",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출4] ⭐️4년 만에 컴백 확정⭐️ 새 시즌 돌아오기 전 레전드 에피소드 복습하고 가세요✏️",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 10534,
+          "tier": "official_episode_compilation",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 클래식 :Diggle Classic_arc_match:제3공업단지",
+          "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg"
+        }
+      ],
+      "dedup_removed_count": 0
+    }
+  }
+]

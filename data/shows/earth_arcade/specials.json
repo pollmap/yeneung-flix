@@ -1,0 +1,498 @@
+[
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-s01-bangkok",
+    "title_ko": "시즌 1 태국 방콕 편",
+    "summary_ko": "옥황상제의 도망친 달토끼 토롱이를 찾아 태국 방콕으로 떠난 시즌 1 전반부 모험입니다.",
+    "era_id": "ea-s1",
+    "episode_ids": [
+      "ea-s01-e01",
+      "ea-s01-e02",
+      "ea-s01-e03",
+      "ea-s01-e04"
+    ],
+    "episode_count": 4,
+    "start_date": "2022-06-24",
+    "end_date": "2022-07-15",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 4,
+    "total_duration_sec": 7350,
+    "thumbnail_url": "https://i.ytimg.com/vi/eROrOVyUm10/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/eROrOVyUm10/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/YN3E67z_Q54/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/eROrOVyUm10/sddefault.jpg",
+      "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg",
+      "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg",
+      "https://i.ytimg.com/vi/YN3E67z_Q54/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-s01-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-s01-samui",
+    "title_ko": "시즌 1 태국 꼬사무이 편",
+    "summary_ko": "꼬사무이 풀빌라와 해변을 무대로 펼쳐진 기상 미션·랜덤 댄스·감독판 총결산입니다.",
+    "era_id": "ea-s1",
+    "episode_ids": [
+      "ea-s01-e05",
+      "ea-s01-e06",
+      "ea-s01-e07",
+      "ea-s01-e08",
+      "ea-s01-e09",
+      "ea-s01-e10",
+      "ea-s01-e11",
+      "ea-s01-e12"
+    ],
+    "episode_count": 8,
+    "start_date": "2022-07-22",
+    "end_date": "2022-09-16",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "travel_game",
+        "random_dance"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 8,
+    "total_duration_sec": 9600,
+    "thumbnail_url": "https://i.ytimg.com/vi/v3D7vF24ZoE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/v3D7vF24ZoE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/XmtNTQuFdJI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Ixi__Nd8B8w/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/9j-gmrNUvgw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/v3D7vF24ZoE/sddefault.jpg",
+      "https://i.ytimg.com/vi/XmtNTQuFdJI/sddefault.jpg",
+      "https://i.ytimg.com/vi/Ixi__Nd8B8w/sddefault.jpg",
+      "https://i.ytimg.com/vi/9j-gmrNUvgw/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-s01-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-s02-finland",
+    "title_ko": "시즌 2 핀란드 편",
+    "summary_ko": "눈 덮인 헬싱키와 로바니에미 산타 마을에서 펼쳐진 K-드라마 멀티버스 전반부입니다.",
+    "era_id": "ea-s2",
+    "episode_ids": [
+      "ea-s02-e01",
+      "ea-s02-e02",
+      "ea-s02-e03",
+      "ea-s02-e04",
+      "ea-s02-e05"
+    ],
+    "episode_count": 5,
+    "start_date": "2023-05-12",
+    "end_date": "2023-06-09",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 5,
+    "total_duration_sec": 5965,
+    "thumbnail_url": "https://i.ytimg.com/vi/evWiDCjSofQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/evWiDCjSofQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/QF4zrJrzsWk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/4VU9NnMx51A/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/n4XgKbrKO94/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/evWiDCjSofQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/QF4zrJrzsWk/sddefault.jpg",
+      "https://i.ytimg.com/vi/4VU9NnMx51A/sddefault.jpg",
+      "https://i.ytimg.com/vi/n4XgKbrKO94/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-s02-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-s02-bali",
+    "title_ko": "시즌 2 인도네시아 발리 편",
+    "summary_ko": "휴양지 발리에서 폭발한 케이팝 댄스·상식 퀴즈·감독판 피날레 아크입니다.",
+    "era_id": "ea-s2",
+    "episode_ids": [
+      "ea-s02-e06",
+      "ea-s02-e07",
+      "ea-s02-e08",
+      "ea-s02-e09",
+      "ea-s02-e10",
+      "ea-s02-e11",
+      "ea-s02-e12"
+    ],
+    "episode_count": 7,
+    "start_date": "2023-06-16",
+    "end_date": "2023-07-28",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "travel_game",
+        "random_dance"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 7,
+    "total_duration_sec": 9103,
+    "thumbnail_url": "https://i.ytimg.com/vi/nAYBagxXVhI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/nAYBagxXVhI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/aH30cj9DPao/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xt55b5ejmtA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/nAYBagxXVhI/sddefault.jpg",
+      "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/aH30cj9DPao/sddefault.jpg",
+      "https://i.ytimg.com/vi/xt55b5ejmtA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-s02-e06",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-ttbb-gapyeong",
+    "title_ko": "지락이의 뛰뛰빵빵 (완편 5부작)",
+    "summary_ko": "안유진의 첫 운전과 멤버 4인의 100% 셀프 여행을 채널십오야 71~121분 무삭제 완편으로 담은 스핀오프입니다.",
+    "era_id": "ea-ttbb",
+    "episode_ids": [
+      "ea-sp-e01",
+      "ea-sp-e02",
+      "ea-sp-e03",
+      "ea-sp-e04",
+      "ea-sp-e05"
+    ],
+    "episode_count": 5,
+    "start_date": "2024-05-24",
+    "end_date": "2024-06-21",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "self_roadtrip",
+        "travel_game"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "full_available",
+    "total_original_parts": 5,
+    "total_duration_sec": 27250,
+    "thumbnail_url": "https://i.ytimg.com/vi/9n2ZMo2590c/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/9n2ZMo2590c/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/RqKfnHrvP3g/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/TiXGOYID2ns/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/aLTtVY-tQ2k/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/9n2ZMo2590c/sddefault.jpg",
+      "https://i.ytimg.com/vi/RqKfnHrvP3g/sddefault.jpg",
+      "https://i.ytimg.com/vi/TiXGOYID2ns/sddefault.jpg",
+      "https://i.ytimg.com/vi/aLTtVY-tQ2k/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-sp-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-s03-abudhabi",
+    "title_ko": "시즌 3 아부다비 편",
+    "summary_ko": "아부다비 사막과 도시를 누비며 비밀 요원으로 활약한 시즌 3 전반부 아크입니다.",
+    "era_id": "ea-s3",
+    "episode_ids": [
+      "ea-s03-e01",
+      "ea-s03-e02",
+      "ea-s03-e03",
+      "ea-s03-e04",
+      "ea-s03-e05"
+    ],
+    "episode_count": 5,
+    "start_date": "2025-04-25",
+    "end_date": "2025-05-23",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "travel_game",
+        "torong_chase"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 5,
+    "total_duration_sec": 5692,
+    "thumbnail_url": "https://i.ytimg.com/vi/7MSGs2Y-iQI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/7MSGs2Y-iQI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/67jdW_LTPOA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/cnJhPPYD5Lo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/_pj2JzzvX-Y/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/7MSGs2Y-iQI/sddefault.jpg",
+      "https://i.ytimg.com/vi/67jdW_LTPOA/sddefault.jpg",
+      "https://i.ytimg.com/vi/cnJhPPYD5Lo/sddefault.jpg",
+      "https://i.ytimg.com/vi/_pj2JzzvX-Y/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-s03-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "earth_arcade",
+    "special_id": "ea-sp-s03-portugal",
+    "title_ko": "시즌 3 포르투갈 편",
+    "summary_ko": "리스본과 알부페이라에서 펼쳐진 추격전·나나 상점·금지어 대혼란 피날레입니다.",
+    "era_id": "ea-s3",
+    "episode_ids": [
+      "ea-s03-e06",
+      "ea-s03-e07",
+      "ea-s03-e08",
+      "ea-s03-e09",
+      "ea-s03-e10",
+      "ea-s03-e11",
+      "ea-s03-e12"
+    ],
+    "episode_count": 7,
+    "start_date": "2025-05-30",
+    "end_date": "2025-07-11",
+    "ontology": {
+      "format": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "themes": [
+        "travel_game",
+        "game_quiz"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "comfort_laugh",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc",
+        "first_timer_pick"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 7,
+    "total_duration_sec": 8050,
+    "thumbnail_url": "https://i.ytimg.com/vi/PR9dg-Zd_v0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/PR9dg-Zd_v0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/8sLr0ooMocs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/4MyA2twe2Ew/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/fUcscHBFxR0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/PR9dg-Zd_v0/sddefault.jpg",
+      "https://i.ytimg.com/vi/8sLr0ooMocs/sddefault.jpg",
+      "https://i.ytimg.com/vi/4MyA2twe2Ew/sddefault.jpg",
+      "https://i.ytimg.com/vi/fUcscHBFxR0/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ea-s03-e06",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

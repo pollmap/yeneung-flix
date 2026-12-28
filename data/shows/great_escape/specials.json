@@ -1,0 +1,1385 @@
+[
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s01-01-gambling",
+    "title_ko": "사설 도박장 (시즌 1)",
+    "summary_ko": "예고 없이 안대를 쓰고 들어간 사설 도박장에서 6인의 탈출러가 첫 협동 추리를 펼치는 대탈출의 시작입니다.",
+    "era_id": "ge-s1",
+    "episode_ids": [
+      "ge-s01-e01",
+      "ge-s01-e02"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-07-01",
+    "end_date": "2018-07-08",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "teamwork_escape",
+        "puzzle_deduction"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7627,
+    "thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/GQ4pA0-_0T8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s01-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s01-02-hospital",
+    "title_ko": "폐병원 (시즌 1)",
+    "summary_ko": "어둠 속 좀비로 가득한 폐병원에서 극한의 공포를 뚫고 열쇠와 단서를 찾아내는 레전드 호러 아크입니다.",
+    "era_id": "ge-s1",
+    "episode_ids": [
+      "ge-s01-e03",
+      "ge-s01-e04"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-07-15",
+    "end_date": "2018-07-22",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8450,
+    "thumbnail_url": "https://i.ytimg.com/vi/kU0B2HLzt5U/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/kU0B2HLzt5U/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/kU0B2HLzt5U/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s01-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s01-03-genebank",
+    "title_ko": "유전자 은행 (시즌 1)",
+    "summary_ko": "최첨단 보안 시스템으로 무장한 유전자 은행을 뚫고 비밀 금고의 진실을 파헤치는 첩보형 탈출편입니다.",
+    "era_id": "ge-s1",
+    "episode_ids": [
+      "ge-s01-e05",
+      "ge-s01-e06"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-07-29",
+    "end_date": "2018-08-05",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 6102,
+    "thumbnail_url": "https://i.ytimg.com/vi/pjwJcf_rcYI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/pjwJcf_rcYI/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/pjwJcf_rcYI/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s01-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s01-04-evilprison",
+    "title_ko": "악령 감옥 (시즌 1)",
+    "summary_ko": "무속과 악령이 깃든 금기의 공간에서 천해명 세계관의 서막을 여는 오컬트 호러 탈출편입니다.",
+    "era_id": "ge-s1",
+    "episode_ids": [
+      "ge-s01-e07",
+      "ge-s01-e08"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-08-12",
+    "end_date": "2018-08-19",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3261,
+    "thumbnail_url": "https://i.ytimg.com/vi/SecGC94u6H4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/SecGC94u6H4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/SecGC94u6H4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s01-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s01-05-bunker",
+    "title_ko": "벙커 (시즌 1)",
+    "summary_ko": "연속 퀴즈와 정밀한 시간 제한 미션이 몰아치는 지하 벙커에서 6인의 집단 지성이 폭발하는 편입니다.",
+    "era_id": "ge-s1",
+    "episode_ids": [
+      "ge-s01-e09",
+      "ge-s01-e10"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-08-26",
+    "end_date": "2018-09-02",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7820,
+    "thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Z-DXmqC4k3E/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s01-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s01-06-taeyang",
+    "title_ko": "태양여고 (시즌 1)",
+    "summary_ko": "사이비 교단이 지배하는 태양여고의 비밀을 파헤치고 여고생들을 구출하는 시즌 1 피날레 및 스페셜 총결산입니다.",
+    "era_id": "ge-s1",
+    "episode_ids": [
+      "ge-s01-e11",
+      "ge-s01-e12",
+      "ge-s01-e13"
+    ],
+    "episode_count": 3,
+    "start_date": "2018-09-09",
+    "end_date": "2018-09-23",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8093,
+    "thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/uwae0rZKKLQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s01-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s02-01-mirae",
+    "title_ko": "미래대학교 (시즌 2)",
+    "summary_ko": "실종된 시간여행자를 찾아 미래대학교 캠퍼스 곳곳에 숨겨진 암호를 해독하는 시즌 2 포문 아크입니다.",
+    "era_id": "ge-s2",
+    "episode_ids": [
+      "ge-s02-e01",
+      "ge-s02-e02"
+    ],
+    "episode_count": 2,
+    "start_date": "2019-03-17",
+    "end_date": "2019-03-24",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s02-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s02-02-buam",
+    "title_ko": "부암동 저택 (시즌 2)",
+    "summary_ko": "암흑 속 저택에서 흩어진 멤버들이 어둠과 공포를 이겨내고 서로를 구출하는 극한 협동 탈출입니다.",
+    "era_id": "ge-s2",
+    "episode_ids": [
+      "ge-s02-e03",
+      "ge-s02-e04"
+    ],
+    "episode_count": 2,
+    "start_date": "2019-03-31",
+    "end_date": "2019-04-07",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8597,
+    "thumbnail_url": "https://i.ytimg.com/vi/NhEZnIBaKFM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/NhEZnIBaKFM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/NhEZnIBaKFM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s02-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s02-03-mugan",
+    "title_ko": "무간 교도소 (시즌 2)",
+    "summary_ko": "대탈출 역사상 최초로 탈출 실패를 기록하며 거대한 충격을 안긴 정교한 교도소 잠입·탈옥극입니다.",
+    "era_id": "ge-s2",
+    "episode_ids": [
+      "ge-s02-e05",
+      "ge-s02-e06"
+    ],
+    "episode_count": 2,
+    "start_date": "2019-04-14",
+    "end_date": "2019-04-21",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "stealth_infiltration",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "chaotic_absurd"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7857,
+    "thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/x_ynpkSj47A/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s02-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s02-04-heemang",
+    "title_ko": "희망연구소 (시즌 2)",
+    "summary_ko": "폐병원과 이어지는 좀비 유니버스의 핵심 연구시설에서 생존자들과 함께 탈출로를 개척하는 편입니다.",
+    "era_id": "ge-s2",
+    "episode_ids": [
+      "ge-s02-e07",
+      "ge-s02-e08"
+    ],
+    "episode_count": 2,
+    "start_date": "2019-04-28",
+    "end_date": "2019-05-05",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8567,
+    "thumbnail_url": "https://i.ytimg.com/vi/bbN7xq5-PoA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/bbN7xq5-PoA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/bbN7xq5-PoA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s02-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s02-05-joma",
+    "title_ko": "조마테오 정신병원 (시즌 2)",
+    "summary_ko": "천해명의 악령 세계관과 정신병원의 기괴한 서사가 맞물리며 역대급 공포를 선사한 편입니다.",
+    "era_id": "ge-s2",
+    "episode_ids": [
+      "ge-s02-e09",
+      "ge-s02-e10"
+    ],
+    "episode_count": 2,
+    "start_date": "2019-05-12",
+    "end_date": "2019-05-19",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 5139,
+    "thumbnail_url": "https://i.ytimg.com/vi/61Tb8BYQxPM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/61Tb8BYQxPM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/61Tb8BYQxPM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s02-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s02-06-murder",
+    "title_ko": "살인 감옥 (시즌 2)",
+    "summary_ko": "《문제적 남자》 뇌섹남 3인방과의 공조로 살인마가 도사리는 감옥을 돌파한 시즌 2 피날레 및 스페셜입니다.",
+    "era_id": "ge-s2",
+    "episode_ids": [
+      "ge-s02-e11",
+      "ge-s02-e12",
+      "ge-s02-e13"
+    ],
+    "episode_count": 3,
+    "start_date": "2019-05-26",
+    "end_date": "2019-06-09",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8711,
+    "thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/MgMJBxr9sqQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s02-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s03-01-timemachine",
+    "title_ko": "타임머신 연구실 (시즌 3)",
+    "summary_ko": "김태임 박사가 개발한 타임머신을 타고 시공간을 넘나드는 시즌 3의 장대한 오프닝 아크입니다.",
+    "era_id": "ge-s3",
+    "episode_ids": [
+      "ge-s03-e01",
+      "ge-s03-e02"
+    ],
+    "episode_count": 2,
+    "start_date": "2020-03-01",
+    "end_date": "2020-03-08",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "puzzle_deduction"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 16131,
+    "thumbnail_url": "https://i.ytimg.com/vi/_svuRY9j8Tw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/_svuRY9j8Tw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/_svuRY9j8Tw/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s03-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s03-02-zombiefactory",
+    "title_ko": "좀비 공장 (시즌 3)",
+    "summary_ko": "좀비가 대량 생산되는 공장의 심장부로 잠입해 타이밍과 협동으로 생환하는 블록버스터 탈출편입니다.",
+    "era_id": "ge-s3",
+    "episode_ids": [
+      "ge-s03-e03",
+      "ge-s03-e04"
+    ],
+    "episode_count": 2,
+    "start_date": "2020-03-15",
+    "end_date": "2020-03-22",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7805,
+    "thumbnail_url": "https://i.ytimg.com/vi/FAfYZR0Fwwo/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/FAfYZR0Fwwo/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/FAfYZR0Fwwo/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s03-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s03-03-darkvilla",
+    "title_ko": "어둠의 별장 (시즌 3)",
+    "summary_ko": "완전 암흑 속 별장에서 영혼들의 원한을 풀며 공포를 극복해야 하는 시즌 3의 고난도 호러 아크입니다.",
+    "era_id": "ge-s3",
+    "episode_ids": [
+      "ge-s03-e05",
+      "ge-s03-e06"
+    ],
+    "episode_count": 2,
+    "start_date": "2020-03-29",
+    "end_date": "2020-04-05",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7666,
+    "thumbnail_url": "https://i.ytimg.com/vi/sdVIfqMZXTE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/sdVIfqMZXTE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/sdVIfqMZXTE/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s03-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s03-04-achaland",
+    "title_ko": "아차랜드 (시즌 3)",
+    "summary_ko": "폐쇄된 놀이공원 아차랜드에서 연쇄 실종의 배후와 기괴한 어트랙션의 비밀을 밝혀내는 편입니다.",
+    "era_id": "ge-s3",
+    "episode_ids": [
+      "ge-s03-e07",
+      "ge-s03-e08"
+    ],
+    "episode_count": 2,
+    "start_date": "2020-05-03",
+    "end_date": "2020-05-10",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7574,
+    "thumbnail_url": "https://i.ytimg.com/vi/im0iQFbZJm4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/im0iQFbZJm4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/im0iQFbZJm4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s03-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s03-05-breadfactory",
+    "title_ko": "빵 공장 (시즌 3)",
+    "summary_ko": "평범한 빵 공장 지하에 숨겨진 불법 게임장과 레인보우 홀덤의 트릭을 역전하는 두뇌 게임 탈출입니다.",
+    "era_id": "ge-s3",
+    "episode_ids": [
+      "ge-s03-e09",
+      "ge-s03-e10"
+    ],
+    "episode_count": 2,
+    "start_date": "2020-05-17",
+    "end_date": "2020-05-24",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8300,
+    "thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/ZlkbBW5VCh8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s03-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s03-06-kyungsung1",
+    "title_ko": "백 투 더 경성 (시즌 3)",
+    "summary_ko": "타임머신을 타고 일제강점기 경성으로 이동해 독립운동 비밀 거점을 사수하는 시즌 3 대서사 피날레입니다.",
+    "era_id": "ge-s3",
+    "episode_ids": [
+      "ge-s03-e11",
+      "ge-s03-e12",
+      "ge-s03-e13"
+    ],
+    "episode_count": 3,
+    "start_date": "2020-05-31",
+    "end_date": "2020-06-14",
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 6339,
+    "thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/CrRWHdG6_8c/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s03-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s04-01-kyungsung2",
+    "title_ko": "백 투 더 경성 파트2 (시즌 4)",
+    "summary_ko": "시즌 3 마지막 장면에서 직결되어 경성의 독립운동을 완수하고 현대로 복귀하는 시즌 4 오프닝입니다.",
+    "era_id": "ge-s4",
+    "episode_ids": [
+      "ge-s04-e01",
+      "ge-s04-e02"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-07-11",
+    "end_date": "2021-07-18",
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "touching_warm",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s04-e01",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s04-02-luckyland",
+    "title_ko": "럭키랜드 (시즌 4)",
+    "summary_ko": "초호화 밀실 공간 럭키랜드에서 겹겹이 쌓인 자물쇠와 심리전을 돌파하는 클래식 방탈출편입니다.",
+    "era_id": "ge-s4",
+    "episode_ids": [
+      "ge-s04-e03",
+      "ge-s04-e04"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-07-25",
+    "end_date": "2021-08-01",
+    "ontology": {
+      "format": [
+        "escape_mystery"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "stealth_infiltration"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8007,
+    "thumbnail_url": "https://i.ytimg.com/vi/nVT9GpTbNxU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/nVT9GpTbNxU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/nVT9GpTbNxU/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s04-e03",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s04-03-crazyhouse",
+    "title_ko": "크레이지 하우스 (시즌 4)",
+    "summary_ko": "기괴한 저택 크레이지 하우스에서 예측 불가한 공간 변형과 트릭을 파훼하는 고난도 탈출편입니다.",
+    "era_id": "ge-s4",
+    "episode_ids": [
+      "ge-s04-e05",
+      "ge-s04-e06"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-08-08",
+    "end_date": "2021-08-15",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "puzzle_deduction",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8742,
+    "thumbnail_url": "https://i.ytimg.com/vi/0mvzKrOlXt8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/0mvzKrOlXt8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/0mvzKrOlXt8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s04-e05",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s04-04-jeoksong",
+    "title_ko": "적송 교도소 (시즌 4)",
+    "summary_ko": "좀비 사태로 봉쇄된 적송 교도소에서 죄수들과 대치하며 탈출 경로를 뚫는 긴장감 최고조의 아크입니다.",
+    "era_id": "ge-s4",
+    "episode_ids": [
+      "ge-s04-e07",
+      "ge-s04-e08"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-08-22",
+    "end_date": "2021-08-29",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "zombie_survival",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "horror_thrill"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 7642,
+    "thumbnail_url": "https://i.ytimg.com/vi/e4J1AZ_Xwy4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/e4J1AZ_Xwy4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/e4J1AZ_Xwy4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s04-e07",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s04-05-sky",
+    "title_ko": "하늘에 쉼터 (시즌 4)",
+    "summary_ko": "태양여고와 연결되는 사이비 집단 '하늘에 쉼터'의 추악한 실체를 폭로하고 생존자들을 구출하는 편입니다.",
+    "era_id": "ge-s4",
+    "episode_ids": [
+      "ge-s04-e09",
+      "ge-s04-e10"
+    ],
+    "episode_count": 2,
+    "start_date": "2021-09-05",
+    "end_date": "2021-09-12",
+    "ontology": {
+      "format": [
+        "escape_horror"
+      ],
+      "themes": [
+        "occult_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "horror_thrill",
+        "high_tension"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 8485,
+    "thumbnail_url": "https://i.ytimg.com/vi/TOHEceIiChk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/TOHEceIiChk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/TOHEceIiChk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s04-e09",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "great_escape",
+    "special_id": "ge-sp-s04-06-3rd",
+    "title_ko": "제3공업단지 (시즌 4)",
+    "summary_ko": "거대 악의 조직과 맞서는 제3공업단지 최후의 탈출과 4개 시즌을 갈무리하는 스페셜 에피소드입니다.",
+    "era_id": "ge-s4",
+    "episode_ids": [
+      "ge-s04-e11",
+      "ge-s04-e12",
+      "ge-s04-e13"
+    ],
+    "episode_count": 3,
+    "start_date": "2021-09-19",
+    "end_date": "2021-10-03",
+    "ontology": {
+      "format": [
+        "escape_adventure"
+      ],
+      "themes": [
+        "time_travel_dtcu",
+        "teamwork_escape"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "touching_warm"
+      ],
+      "viewing_context": [
+        "binge_arc"
+      ],
+      "intensity": "high_focus"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 10534,
+    "thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/aLLpIKtruyA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "ge-s04-e11",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]

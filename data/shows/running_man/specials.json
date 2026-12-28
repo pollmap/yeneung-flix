@@ -1,0 +1,4862 @@
+[
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-001-premiere",
+    "title_ko": "영등포 타임스퀘어 첫 출범과 1회 레이스",
+    "summary_ko": "SBS 일요일이 좋다 런닝맨 역사적 1회. 멤버들이 첫 호흡을 맞추며 도심 탈출 미션을 수행합니다.",
+    "era_id": "rm-era-1-early",
+    "episode_ids": [
+      "rm-s01-e001",
+      "rm-s01-e002",
+      "rm-s01-e003"
+    ],
+    "episode_count": 3,
+    "start_date": "2010-07-11",
+    "end_date": "2010-07-25",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3475,
+    "thumbnail_url": "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e001",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-010-bell-classic",
+    "title_ko": "초창기 공포의 방울 숨바꼭질 탄생",
+    "summary_ko": "김종국과 에이스 팀의 방울 소리가 울려 퍼지며 추격전 공식을 확립한 편입니다.",
+    "era_id": "rm-era-1-early",
+    "episode_ids": [
+      "rm-s01-e006",
+      "rm-s01-e011",
+      "rm-s01-e015"
+    ],
+    "episode_count": 3,
+    "start_date": "2010-08-15",
+    "end_date": "2010-10-24",
+    "ontology": {
+      "format": [
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 3,
+    "total_duration_sec": 7268,
+    "thumbnail_url": "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/tL8RqO0Bikc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/g9k2ZcPk0mE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg",
+      "https://i.ytimg.com/vi/tL8RqO0Bikc/sddefault.jpg",
+      "https://i.ytimg.com/vi/g9k2ZcPk0mE/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e006",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-025-parkboyoung",
+    "title_ko": "최강 게스트와 초기 팀 대결 레전드",
+    "summary_ko": "박보영과 함께 1대8 미션 및 치열한 이름표 뜯기를 펼친 겨울 특집입니다.",
+    "era_id": "rm-era-1-early",
+    "episode_ids": [
+      "rm-s01-e025",
+      "rm-s01-e027",
+      "rm-s01-e030"
+    ],
+    "episode_count": 3,
+    "start_date": "2011-01-09",
+    "end_date": "2011-02-13",
+    "ontology": {
+      "format": [
+        "variety_mission",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2470,
+    "thumbnail_url": "https://i.ytimg.com/vi/UzoRMCqg6qk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/UzoRMCqg6qk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ZT3r2v5DqQw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/IWnGs4dL8tY/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/UzoRMCqg6qk/sddefault.jpg",
+      "https://i.ytimg.com/vi/ZT3r2v5DqQw/sddefault.jpg",
+      "https://i.ytimg.com/vi/IWnGs4dL8tY/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e025",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-038-yooims-1",
+    "title_ko": "유임스본드 1탄 — 물총의 전설 시작",
+    "summary_ko": "유재석이 비밀 스파이 '유임스본드'로 변신해 물총으로 멤버 전원을 아웃시킨 전설의 1탄입니다.",
+    "era_id": "rm-era-1-early",
+    "episode_ids": [
+      "rm-s01-e038"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-04-10",
+    "end_date": "2011-04-10",
+    "ontology": {
+      "format": [
+        "spy_mystery",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1187,
+    "thumbnail_url": "https://i.ytimg.com/vi/TwMzzW-2rcE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/TwMzzW-2rcE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/TwMzzW-2rcE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e038",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-041-songjoongki",
+    "title_ko": "송중기 굿바이 — 눈물의 7012 원년 송별회",
+    "summary_ko": "연기 활동을 위해 하차하는 송중기와 원년 멤버들이 뜨거운 눈물을 나눈 명작 회차입니다.",
+    "era_id": "rm-era-1-early",
+    "episode_ids": [
+      "rm-s01-e041"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-05-01",
+    "end_date": "2011-05-01",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "talk_special",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3475,
+    "thumbnail_url": "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e041",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-042-best-1",
+    "title_ko": "런닝맨 제1회 최강자전",
+    "summary_ko": "게스트 없이 멤버들끼리 자존심을 걸고 맞붙어 제1대 최강자를 가린 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e042"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-05-08",
+    "end_date": "2011-05-08",
+    "ontology": {
+      "format": [
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1714,
+    "thumbnail_url": "https://i.ytimg.com/vi/ynyYuClgDR4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/ynyYuClgDR4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/ynyYuClgDR4/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e042",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-050-thailand",
+    "title_ko": "태국 해외 특집 — 닉쿤·김민정 방콕 레이스",
+    "summary_ko": "런닝맨 최초 해외 로케이션! 방콕 전역에서 한류 인기와 함께 펼쳐진 추격전입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e050",
+      "rm-s01-e051"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-07-03",
+    "end_date": "2011-07-10",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 2,
+    "total_duration_sec": 7289,
+    "thumbnail_url": "https://i.ytimg.com/vi/0GQ5shymTsY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/0GQ5shymTsY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/0GQ5shymTsY/sddefault.jpg",
+      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e050",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-052-hunter-1",
+    "title_ko": "메뚜기 사냥 1탄 — 최강 헌터 최민수",
+    "summary_ko": "헌터 최민수가 등장해 유재석을 '메뚜기'로 지목하며 극강의 긴장감을 선사한 레전드 편입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e052",
+      "rm-s01-e053"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-07-17",
+    "end_date": "2011-07-24",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 2,
+    "total_duration_sec": 5822,
+    "thumbnail_url": "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/JeYoQ83Vda4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/myV9lonNoOw/sddefault.jpg",
+      "https://i.ytimg.com/vi/JeYoQ83Vda4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e052",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-055-suzy-1",
+    "title_ko": "수지 첫 출연 여고생 레이스",
+    "summary_ko": "수지 첫 출연! 청춘 여고생 콘셉트와 밤의 공포 추격전이 결합된 여름 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e055"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-08-07",
+    "end_date": "2011-08-07",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 909,
+    "thumbnail_url": "https://i.ytimg.com/vi/HMHf82M7cDM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/HMHf82M7cDM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/HMHf82M7cDM/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e055",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-060-trugary",
+    "title_ko": "트루 개리 쇼 — 월요커플과 리쌍 스파이",
+    "summary_ko": "스파이가 된 줄 알았던 개리를 오히려 멤버 전원이 역으로 속인 역대급 반전 몰래카메라입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e060"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-09-11",
+    "end_date": "2011-09-11",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 4534,
+    "thumbnail_url": "https://i.ytimg.com/vi/eOYTcsVLqjc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/eOYTcsVLqjc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/eOYTcsVLqjc/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e060",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-063-snsd",
+    "title_ko": "소녀시대 커플 레이스 & 웨딩 미션",
+    "summary_ko": "소녀시대 6인과 멤버들이 파자마·웨딩 콘셉트로 짝을 이뤄 펼친 유쾌한 레이스입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e063",
+      "rm-s01-e064"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-10-02",
+    "end_date": "2011-10-09",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2601,
+    "thumbnail_url": "https://i.ytimg.com/vi/mwQVFk7dCOQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/mwQVFk7dCOQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Ct6BqRPMcFk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/mwQVFk7dCOQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/Ct6BqRPMcFk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e063",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-069-hunter-2",
+    "title_ko": "메뚜기 사냥 2탄 — 최민수의 복수",
+    "summary_ko": "53화 배신의 대가를 치르기 위해 돌아온 최민수와 유재석의 숨 막히는 심리전입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e069"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-11-20",
+    "end_date": "2011-11-20",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1288,
+    "thumbnail_url": "https://i.ytimg.com/vi/y1DoiEQCpm0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/y1DoiEQCpm0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/y1DoiEQCpm0/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e069",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-072-hongkong",
+    "title_ko": "홍콩 해외 특집 — 9룡의 전설",
+    "summary_ko": "홍콩 야경과 시장을 배경으로 9룡의 보물을 찾아 나서는 블록버스터 해외 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e072",
+      "rm-s01-e073"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-12-11",
+    "end_date": "2011-12-18",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2078,
+    "thumbnail_url": "https://i.ytimg.com/vi/KB1xFstqFoE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/KB1xFstqFoE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/WwPnE6m1ew8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/KB1xFstqFoE/sddefault.jpg",
+      "https://i.ytimg.com/vi/WwPnE6m1ew8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e072",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-074-superpower",
+    "title_ko": "제2회 최강자전 — 레전드 초능력자 특집",
+    "summary_ko": "시간을 지배하는 자 개리('롤롤'), 데스노트 하하, 불사조 지석진 등 런닝맨 최고 레전드 초능력전입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e074"
+    ],
+    "episode_count": 1,
+    "start_date": "2011-12-25",
+    "end_date": "2011-12-25",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "fantasy_concept"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1399,
+    "thumbnail_url": "https://i.ytimg.com/vi/6FQA6vDdQeQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/6FQA6vDdQeQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/6FQA6vDdQeQ/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e074",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-079-sherlock",
+    "title_ko": "셜록 홈즈 미스터리 유람선 특집",
+    "summary_ko": "유람선 안에서 사라진 보석과 진짜 범인을 논리적으로 추리해 내는 미스터리 명작입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e079"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-01-29",
+    "end_date": "2012-01-29",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 2382,
+    "thumbnail_url": "https://i.ytimg.com/vi/YevORkaFU5E/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/YevORkaFU5E/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/YevORkaFU5E/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e079",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-082-hyoryo-spy",
+    "title_ko": "스파이 이다해 & 공포의 하우스",
+    "summary_ko": "다정한 모습 뒤에 칼을 숨긴 스파이 이다해와 멤버들의 두뇌 싸움이 빛난 편입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e082",
+      "rm-s01-e083"
+    ],
+    "episode_count": 2,
+    "start_date": "2012-02-19",
+    "end_date": "2012-02-26",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1800,
+    "thumbnail_url": "https://i.ytimg.com/vi/MHBwXV0dHNw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/MHBwXV0dHNw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/QVIpojXp3x8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/MHBwXV0dHNw/sddefault.jpg",
+      "https://i.ytimg.com/vi/QVIpojXp3x8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e082",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-084-bigbang",
+    "title_ko": "빅뱅 완전체 vs 런닝맨",
+    "summary_ko": "빅뱅 완전체가 출연해 공룡 박물관에서 팽팽한 쫓고 쫓기는 레이스를 펼칩니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e084",
+      "rm-s01-e085"
+    ],
+    "episode_count": 2,
+    "start_date": "2012-03-04",
+    "end_date": "2012-03-11",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 3696,
+    "thumbnail_url": "https://i.ytimg.com/vi/U1vUsSwzzto/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/U1vUsSwzzto/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OTDOPx7j_0Y/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/U1vUsSwzzto/sddefault.jpg",
+      "https://i.ytimg.com/vi/OTDOPx7j_0Y/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e084",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-091-yooims-2",
+    "title_ko": "유임스본드 2탄 — 감옥 탈출과 물총 리턴즈",
+    "summary_ko": "멤버들이 모두 수감된 가운데 몰래 풀려난 유임스본드의 한층 업그레이드된 물총 작전입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e091"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-04-22",
+    "end_date": "2012-04-22",
+    "ontology": {
+      "format": [
+        "spy_mystery",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1529,
+    "thumbnail_url": "https://i.ytimg.com/vi/5iIBr6gANNc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/5iIBr6gANNc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/5iIBr6gANNc/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e091",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-093-survival-go",
+    "title_ko": "서바이벌 레이스 & 서커스",
+    "summary_ko": "초능력과 룰렛이 결합된 치열한 서바이벌 대결에서 살아남는 최후의 1인을 가립니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e093",
+      "rm-s01-e094"
+    ],
+    "episode_count": 2,
+    "start_date": "2012-05-06",
+    "end_date": "2012-05-13",
+    "ontology": {
+      "format": [
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2680,
+    "thumbnail_url": "https://i.ytimg.com/vi/db1VfDpipu8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/db1VfDpipu8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/M4o7xdOICzQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/db1VfDpipu8/sddefault.jpg",
+      "https://i.ytimg.com/vi/M4o7xdOICzQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e093",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-095-parkjisung-1",
+    "title_ko": "박지성 아시안 드림컵 1탄 (태국)",
+    "summary_ko": "박지성이 직접 멤버들을 소집해 태국 아시안 드림컵으로 향하는 서막입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e095",
+      "rm-s01-e096",
+      "rm-s01-e097"
+    ],
+    "episode_count": 3,
+    "start_date": "2012-05-20",
+    "end_date": "2012-06-03",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 5087,
+    "thumbnail_url": "https://i.ytimg.com/vi/eYWBojYZOtg/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/eYWBojYZOtg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/c-KLSqKrIf0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/VH6sDAVG_Y0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/eYWBojYZOtg/sddefault.jpg",
+      "https://i.ytimg.com/vi/c-KLSqKrIf0/sddefault.jpg",
+      "https://i.ytimg.com/vi/VH6sDAVG_Y0/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e095",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-098-zombie-1",
+    "title_ko": "여고 괴담 좀비 특집 1탄",
+    "summary_ko": "최초의 본격 좀비 호러 레이스! 숙주 개리에게 물리지 않고 백신을 찾아야 합니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e098"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-06-10",
+    "end_date": "2012-06-10",
+    "ontology": {
+      "format": [
+        "horror_mystery",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1796,
+    "thumbnail_url": "https://i.ytimg.com/vi/TbG-6kZZhcA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/TbG-6kZZhcA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/TbG-6kZZhcA/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e098",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-104-idol-olympics",
+    "title_ko": "런닝맨 아이돌 올림픽",
+    "summary_ko": "아이돌 최정예 팀과 런닝맨 팀이 트램폴린·수중·추격 종목으로 격돌합니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e104"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-07-22",
+    "end_date": "2012-07-22",
+    "ontology": {
+      "format": [
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1792,
+    "thumbnail_url": "https://i.ytimg.com/vi/oDSi8qfG3CQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/oDSi8qfG3CQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/oDSi8qfG3CQ/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e104",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-113-ddakji",
+    "title_ko": "유해진·염정아·전미선 — 절대 딱지 왕",
+    "summary_ko": "명절 맞춤형 딱지치기와 전주 한옥마을 추격전이 어우러진 명작입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e113"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-09-30",
+    "end_date": "2012-09-30",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1129,
+    "thumbnail_url": "https://i.ytimg.com/vi/8eNKLyrk_0c/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/8eNKLyrk_0c/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/8eNKLyrk_0c/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e113",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-118-hunter-3",
+    "title_ko": "메뚜기 사냥 3탄 — 최민수의 최후",
+    "summary_ko": "두 번의 대결을 거쳐 돌아온 최민수와 유재석의 운명적인 3부작 마지막 대결입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e118"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-11-04",
+    "end_date": "2012-11-04",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1427,
+    "thumbnail_url": "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/myV9lonNoOw/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e118",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-119-ryuhyunjin-1",
+    "title_ko": "초능력 야구 — 류현진·추신수 레전드",
+    "summary_ko": "메이저리거 추신수와 괴물 투수 류현진이 초능력 야구로 한판 승부를 벌입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e119"
+    ],
+    "episode_count": 1,
+    "start_date": "2012-11-11",
+    "end_date": "2012-11-11",
+    "ontology": {
+      "format": [
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1792,
+    "thumbnail_url": "https://i.ytimg.com/vi/ZPBKAl8lwhE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/ZPBKAl8lwhE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/ZPBKAl8lwhE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e119",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-127-bushido",
+    "title_ko": "열두 띠 레이스 & 부산의 왕",
+    "summary_ko": "부산 사투리와 겨울 바다 미션이 어우러진 치열한 여왕 사수전입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e127"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-01-06",
+    "end_date": "2013-01-06",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 884,
+    "thumbnail_url": "https://i.ytimg.com/vi/U9YffFmi1-g/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/U9YffFmi1-g/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/U9YffFmi1-g/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e127",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-130-reincarnation",
+    "title_ko": "환생 특집 — 1938년과 2013년을 잇는 이름표",
+    "summary_ko": "1938년과 현대를 오가며 전생의 비밀과 최후의 보물을 찾는 대서사 추리극입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e130"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-01-27",
+    "end_date": "2013-01-27",
+    "ontology": {
+      "format": [
+        "spy_mystery",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 899,
+    "thumbnail_url": "https://i.ytimg.com/vi/O6RGG5Oy1jE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/O6RGG5Oy1jE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/O6RGG5Oy1jE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e130",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-133-macau-vietnam",
+    "title_ko": "아시아 레이스 — 마카오·베트남 9검의 비밀",
+    "summary_ko": "마카오 타워에서 펼쳐진 아찔한 고공 미션과 9검의 전설이 시작됩니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e133",
+      "rm-s01-e134",
+      "rm-s01-e136"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-02-17",
+    "end_date": "2013-03-10",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 4788,
+    "thumbnail_url": "https://i.ytimg.com/vi/0PWqbliRCys/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/0PWqbliRCys/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/TeC1GH2qF9w/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/gbOR9USMoYk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/0PWqbliRCys/sddefault.jpg",
+      "https://i.ytimg.com/vi/TeC1GH2qF9w/sddefault.jpg",
+      "https://i.ytimg.com/vi/gbOR9USMoYk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e133",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-137-pabo-ondal",
+    "title_ko": "바보 온달과 평강공주 & 바이러스",
+    "summary_ko": "평강공주 노사연·유이·송지효가 바보 온달 멤버들을 훈련시키는 코믹 사극 레이스입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e137",
+      "rm-s01-e140"
+    ],
+    "episode_count": 2,
+    "start_date": "2013-03-17",
+    "end_date": "2013-04-07",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2859,
+    "thumbnail_url": "https://i.ytimg.com/vi/8X9uZWbBrOU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/8X9uZWbBrOU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/-Z2hv_Ln2R8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/8X9uZWbBrOU/sddefault.jpg",
+      "https://i.ytimg.com/vi/-Z2hv_Ln2R8/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e137",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-141-animal-kingdom",
+    "title_ko": "동물의 왕국 & 유재석의 저주",
+    "summary_ko": "각자 동물 캐릭터로 분해 약육강식 먹이사슬 이름표 뜯기를 펼치는 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e141"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-04-14",
+    "end_date": "2013-04-14",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1300,
+    "thumbnail_url": "https://i.ytimg.com/vi/BSX0zat_CE0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/BSX0zat_CE0/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/BSX0zat_CE0/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e141",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-147-flower-boys",
+    "title_ko": "꽃미남 체육대회 — 김수현·이현우",
+    "summary_ko": "김수현의 뜻밖의 허당 매력과 대학생들과 함께한 지압판 체육대회가 폭발적 인기를 끌었습니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e147"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-05-26",
+    "end_date": "2013-05-26",
+    "ontology": {
+      "format": [
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1325,
+    "thumbnail_url": "https://i.ytimg.com/vi/-P2wCrSKoOE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/-P2wCrSKoOE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/-P2wCrSKoOE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e147",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-150-avengers",
+    "title_ko": "런닝맨 어벤져스 & 아시안 드림컵 상하이",
+    "summary_ko": "각자의 히어로 능력을 장착하고 최강의 어벤져스 최강자를 가리는 대결입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e150",
+      "rm-s01-e151",
+      "rm-s01-e153",
+      "rm-s01-e154"
+    ],
+    "episode_count": 4,
+    "start_date": "2013-06-16",
+    "end_date": "2013-07-14",
+    "ontology": {
+      "format": [
+        "fantasy_concept",
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 2,
+    "total_duration_sec": 4409,
+    "thumbnail_url": "https://i.ytimg.com/vi/em5wmYLt6bs/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/em5wmYLt6bs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/1v__2vB1GPs/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/em5wmYLt6bs/sddefault.jpg",
+      "https://i.ytimg.com/vi/1v__2vB1GPs/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e150",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-155-suzy-ghost",
+    "title_ko": "운명의 짝 — 수지·지효 귀신 납량특집",
+    "summary_ko": "호러 납량 특집의 정점! 5년 전 운명의 짝을 찾아내는 수지와 송지효의 소름 돋는 연기입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e155"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-07-21",
+    "end_date": "2013-07-21",
+    "ontology": {
+      "format": [
+        "horror_mystery",
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 897,
+    "thumbnail_url": "https://i.ytimg.com/vi/mJRWbNhoWLM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/mJRWbNhoWLM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/mJRWbNhoWLM/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e155",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-159-partners",
+    "title_ko": "황금 vs 사랑 — 짝꿍 레이스 & 2NE1",
+    "summary_ko": "의리와 황금 사이에서 흔들리는 커플들의 배신과 폭소가 가득한 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e159"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-08-18",
+    "end_date": "2013-08-18",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 2486,
+    "thumbnail_url": "https://i.ytimg.com/vi/Fwf78XouF38/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Fwf78XouF38/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Fwf78XouF38/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e159",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-163-gd-jiHyo",
+    "title_ko": "지효 공주 쟁탈전 — 빅뱅 GD·대성·승리",
+    "summary_ko": "논밭 진흙탕에서도 빛난 지드래곤·빅뱅과 송지효의 엉망진창 공주 모시기 레이스입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e163"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-09-15",
+    "end_date": "2013-09-15",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 891,
+    "thumbnail_url": "https://i.ytimg.com/vi/iT4aLM85yI8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/iT4aLM85yI8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/iT4aLM85yI8/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e163",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-172-ryuhyunjin-2",
+    "title_ko": "류현진의 선택 & EXO 방울 숨바꼭질",
+    "summary_ko": "대세 아이돌 EXO가 대거 출격해 방울 숨바꼭질을 펼친 편입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e171",
+      "rm-s01-e172",
+      "rm-s01-e173"
+    ],
+    "episode_count": 3,
+    "start_date": "2013-11-10",
+    "end_date": "2013-11-24",
+    "ontology": {
+      "format": [
+        "sports_special",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 3749,
+    "thumbnail_url": "https://i.ytimg.com/vi/tfy-r6gpxSc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/tfy-r6gpxSc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/MgmWpF3OFpk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/bJeAthD5PMQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/tfy-r6gpxSc/sddefault.jpg",
+      "https://i.ytimg.com/vi/MgmWpF3OFpk/sddefault.jpg",
+      "https://i.ytimg.com/vi/bJeAthD5PMQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e171",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-178-pd-battle",
+    "title_ko": "런닝맨 vs 제작진 — 한강 종이배 횡단",
+    "summary_ko": "연말을 맞아 제작진과의 자존심을 건 대결! 종이배를 직접 만들어 한강을 건넌 감동 명작입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e178"
+    ],
+    "episode_count": 1,
+    "start_date": "2013-12-29",
+    "end_date": "2013-12-29",
+    "ontology": {
+      "format": [
+        "long_challenge"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "long_challenge",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1775,
+    "thumbnail_url": "https://i.ytimg.com/vi/SPG1L08zvAk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/SPG1L08zvAk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/SPG1L08zvAk/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e178",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-188-australia",
+    "title_ko": "호주 어드벤처 — 비·김우빈과 아웃백 원정",
+    "summary_ko": "호주 바다 탕갈루마 난파선과 아웃백 사막을 누빈 역대급 스케일의 해외 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e188",
+      "rm-s01-e189",
+      "rm-s01-e191"
+    ],
+    "episode_count": 3,
+    "start_date": "2014-03-09",
+    "end_date": "2014-03-30",
+    "ontology": {
+      "format": [
+        "overseas_race"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2769,
+    "thumbnail_url": "https://i.ytimg.com/vi/9rnRKI3uAOE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/9rnRKI3uAOE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ljPMXWCURro/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/uf_qt1S3J-k/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/9rnRKI3uAOE/sddefault.jpg",
+      "https://i.ytimg.com/vi/ljPMXWCURro/sddefault.jpg",
+      "https://i.ytimg.com/vi/uf_qt1S3J-k/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e188",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-195-mc-special",
+    "title_ko": "나는 MC다 — 2PM·2NE1·윤종신",
+    "summary_ko": "인기 가수 군단이 한자리에 모여 자존심을 건 무대와 레이스를 펼친 편입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e195"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-05-11",
+    "end_date": "2014-05-11",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "music_festival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3553,
+    "thumbnail_url": "https://i.ytimg.com/vi/n39HwYP_xlM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/n39HwYP_xlM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/n39HwYP_xlM/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e195",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-196-timetravel",
+    "title_ko": "시간여행 특집 — 과거의 명작을 되돌려라",
+    "summary_ko": "과거 가장 사랑받았던 레전드 특집들을 시간여행으로 다시 소환해 역전 승부를 펼친 명작입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e196"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-05-18",
+    "end_date": "2014-05-18",
+    "ontology": {
+      "format": [
+        "fantasy_concept",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1166,
+    "thumbnail_url": "https://i.ytimg.com/vi/L6jRIdxdi7Q/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/L6jRIdxdi7Q/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/L6jRIdxdi7Q/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e196",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-199-parkjisung-3",
+    "title_ko": "박지성 드림컵 인도네시아 & 차범근",
+    "summary_ko": "한국 축구의 전설 차범근과 박지성이 총출동해 런닝맨을 지옥 훈련시킨 편입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e199",
+      "rm-s01-e200"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-06-08",
+    "end_date": "2014-06-15",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 3105,
+    "thumbnail_url": "https://i.ytimg.com/vi/PGQevG51ylc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/PGQevG51ylc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5NulDZc3Des/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/PGQevG51ylc/sddefault.jpg",
+      "https://i.ytimg.com/vi/5NulDZc3Des/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e199",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-208-suzy-hallyu",
+    "title_ko": "한류 스타 수지 레이스",
+    "summary_ko": "한류 여신 수지와 멤버들이 팀을 나눠 여론전과 도심 미션을 펼쳤습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e208"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-08-10",
+    "end_date": "2014-08-10",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 708,
+    "thumbnail_url": "https://i.ytimg.com/vi/K7LTpdXkIz8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/K7LTpdXkIz8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/K7LTpdXkIz8/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e208",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-209-orig-vs-idol",
+    "title_ko": "원조 오빠 vs 신구 아이돌 삼각전쟁",
+    "summary_ko": "1세대 레전드 아이돌과 엑소·샤이니 후배 아이돌이 머드 밭에서 명승부를 펼쳤습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e209"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-08-17",
+    "end_date": "2014-08-17",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1973,
+    "thumbnail_url": "https://i.ytimg.com/vi/5e3bFuxJWbw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/5e3bFuxJWbw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/5e3bFuxJWbw/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e209",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-213-actress",
+    "title_ko": "괜찮아 재벌이야 & 악녀 특집",
+    "summary_ko": "국민 악녀 배우들이 출격해 아침 드라마 명장면과 물싸대기 패러디로 배꼽을 잡게 한 편입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e213"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-09-21",
+    "end_date": "2014-09-21",
+    "ontology": {
+      "format": [
+        "skit_drama"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "skit_office",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 866,
+    "thumbnail_url": "https://i.ytimg.com/vi/AYzDfHj9Vrk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/AYzDfHj9Vrk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/AYzDfHj9Vrk/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e213",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-220-beast-park",
+    "title_ko": "절친 레이스 & 괴물 투수 류현진·강정호",
+    "summary_ko": "류현진과 강정호가 연말을 맞아 초능력과 투구 미션으로 웃음을 안겼습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e227"
+    ],
+    "episode_count": 1,
+    "start_date": "2014-12-28",
+    "end_date": "2014-12-28",
+    "ontology": {
+      "format": [
+        "sports_special",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 3603,
+    "thumbnail_url": "https://i.ytimg.com/vi/Imeae2DR810/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Imeae2DR810/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Imeae2DR810/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e227",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-231-yooims-3",
+    "title_ko": "유임스본드 3탄 — 후계자 이광수",
+    "summary_ko": "유임스본드가 후계자 이광수에게 물총을 물려주며 펼치는 세대교체 첩보전입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e231"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-01-25",
+    "end_date": "2015-01-25",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1432,
+    "thumbnail_url": "https://i.ytimg.com/vi/BYWJyc9IvGk/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/BYWJyc9IvGk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/BYWJyc9IvGk/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e231",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-247-happykwangsoo",
+    "title_ko": "해피 광수 데이 — 모두의 몰래카메라",
+    "summary_ko": "이광수의 집을 급습해 가짜 스파이 임무를 주고 온 멤버가 역으로 광수를 속인 레전드 편입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e247"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-05-17",
+    "end_date": "2015-05-17",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 2179,
+    "thumbnail_url": "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/bw5Dy_0EmuE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e247",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-250-bigbang-time",
+    "title_ko": "빅뱅 시간여행 — 로마 검투사 대결",
+    "summary_ko": "로마 검투사와 상인 콘셉트로 빅뱅 완전체가 몸을 사리지 않는 물폭탄 예능감을 선보였습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e250"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-06-07",
+    "end_date": "2015-06-07",
+    "ontology": {
+      "format": [
+        "fantasy_concept",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 896,
+    "thumbnail_url": "https://i.ytimg.com/vi/km2WN7_GPgU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/km2WN7_GPgU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/km2WN7_GPgU/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e250",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-254-snsd-welcome",
+    "title_ko": "소녀시대 완전체 — 웰컴 투 오락실",
+    "summary_ko": "소녀시대 8인 전원이 출연해 갯벌 혈투와 바코드 이름표 뜯기를 펼친 5주년 특집입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e254"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-07-05",
+    "end_date": "2015-07-05",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "music_festival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 897,
+    "thumbnail_url": "https://i.ytimg.com/vi/egq0j6ON3qE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/egq0j6ON3qE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/egq0j6ON3qE/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e254",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-260-1000man",
+    "title_ko": "밀리언셀러 · 정글의 법칙 vs 런닝맨",
+    "summary_ko": "천만 배우들이 대거 출연해 음반 판매량 배틀과 이름표 추격전을 펼쳤습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e260",
+      "rm-s01-e263",
+      "rm-s01-e267"
+    ],
+    "episode_count": 3,
+    "start_date": "2015-08-16",
+    "end_date": "2015-10-04",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 3871,
+    "thumbnail_url": "https://i.ytimg.com/vi/glenggISe1A/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/glenggISe1A/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ZJyOEW5Aro8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/sWcgOyX7prc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/glenggISe1A/sddefault.jpg",
+      "https://i.ytimg.com/vi/ZJyOEW5Aro8/sddefault.jpg",
+      "https://i.ytimg.com/vi/sWcgOyX7prc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e260",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-271-100vs100",
+    "title_ko": "100 vs 100 — 100명의 영웅과의 최후 결전",
+    "summary_ko": "멤버들이 즉석에서 지인들을 섭외해 100명의 운동선수단과 100대100으로 맞붙은 초대형 특집입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e271",
+      "rm-s01-e272"
+    ],
+    "episode_count": 2,
+    "start_date": "2015-11-01",
+    "end_date": "2015-11-08",
+    "ontology": {
+      "format": [
+        "sports_special",
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "long_challenge",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2226,
+    "thumbnail_url": "https://i.ytimg.com/vi/jVPKU9P9vOE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/jVPKU9P9vOE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/pvDQ_SYmT9A/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/jVPKU9P9vOE/sddefault.jpg",
+      "https://i.ytimg.com/vi/pvDQ_SYmT9A/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e271",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-277-zombie-war",
+    "title_ko": "좀비 전쟁 — 어둠 속 연구소 탈출",
+    "summary_ko": "리얼 호러 세트와 좀비 떼 속에서 해독제를 찾아 생존자를 구출하는 블록버스터 좀비 편입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e277"
+    ],
+    "episode_count": 1,
+    "start_date": "2015-12-13",
+    "end_date": "2015-12-13",
+    "ontology": {
+      "format": [
+        "horror_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 2481,
+    "thumbnail_url": "https://i.ytimg.com/vi/pKI5F-jHRV8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/pKI5F-jHRV8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/pKI5F-jHRV8/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e277",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-289-dubai",
+    "title_ko": "두바이 특집 — 정일우·이다해 사막 어드벤처",
+    "summary_ko": "두바이 사막과 초고층 빌딩을 무대로 한 해외 블록버스터 레이스입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e289",
+      "rm-s01-e290"
+    ],
+    "episode_count": 2,
+    "start_date": "2016-03-06",
+    "end_date": "2016-03-13",
+    "ontology": {
+      "format": [
+        "overseas_race"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 3033,
+    "thumbnail_url": "https://i.ytimg.com/vi/4dknSi7levw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/4dknSi7levw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/nHvOPoHoOKk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/4dknSi7levw/sddefault.jpg",
+      "https://i.ytimg.com/vi/nHvOPoHoOKk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e289",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-292-badhand",
+    "title_ko": "제1회 꽝손 페스티벌 & 7개의 사랑",
+    "summary_ko": "연예계 대표 꽝손들이 모여 진짜 1등 불운왕을 뽑은 폭소 특집입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e292",
+      "rm-s01-e295",
+      "rm-s01-e300"
+    ],
+    "episode_count": 3,
+    "start_date": "2016-03-27",
+    "end_date": "2016-05-22",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 3825,
+    "thumbnail_url": "https://i.ytimg.com/vi/8Y3P0xRPec0/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/8Y3P0xRPec0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OflRTPw_9vg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/NlKG0-CgpZg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/8Y3P0xRPec0/sddefault.jpg",
+      "https://i.ytimg.com/vi/OflRTPw_9vg/sddefault.jpg",
+      "https://i.ytimg.com/vi/NlKG0-CgpZg/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e292",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-313-handsome4",
+    "title_ko": "4대 미남 특집 & 아수라 팀 대결",
+    "summary_ko": "영화 《형》의 조정석·도경수가 출격해 떡볶이와 면발 릴레이로 폭발적 웃음을 만들었습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e327"
+    ],
+    "episode_count": 1,
+    "start_date": "2016-11-27",
+    "end_date": "2016-11-27",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1863,
+    "thumbnail_url": "https://i.ytimg.com/vi/e9KtvYYxyBA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/e9KtvYYxyBA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/e9KtvYYxyBA/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e327",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-324-gary-goodbye",
+    "title_ko": "7012 굿바이 개리 — 77,000km의 추억",
+    "summary_ko": "원년 멤버 개리의 마지막 촬영. 6인이 몰래 선물과 편지를 전하며 7012의 마지막 페이지를 장식했습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e324"
+    ],
+    "episode_count": 1,
+    "start_date": "2016-11-06",
+    "end_date": "2016-11-06",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "talk_special",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 2295,
+    "thumbnail_url": "https://i.ytimg.com/vi/Nsnkl8ll2j8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Nsnkl8ll2j8/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Nsnkl8ll2j8/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e324",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-346-new8-start",
+    "title_ko": "전소민·양세찬 합류 — 8인 체제 글로벌 프로젝트",
+    "summary_ko": "새로운 런닝메이트 전소민과 양세찬이 합류해 8인 체제를 공식 출범시킨 역사적 회차입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e346",
+      "rm-s01-e354"
+    ],
+    "episode_count": 2,
+    "start_date": "2017-04-16",
+    "end_date": "2017-06-11",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1786,
+    "thumbnail_url": "https://i.ytimg.com/vi/VVW3tzWTVVQ/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/VVW3tzWTVVQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/UQFAHw0-0Co/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/VVW3tzWTVVQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/UQFAHw0-0Co/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e346",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-381-kanghanna",
+    "title_ko": "패밀리 패키지 프로젝트 — 반전과 4주 1박2일",
+    "summary_ko": "역대급 케미를 자랑한 패밀리 패키지 프로젝트의 시작! 이광수·이다희 얌생이 커플이 탄생합니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e390",
+      "rm-s01-e392",
+      "rm-s01-e399",
+      "rm-s01-e406"
+    ],
+    "episode_count": 4,
+    "start_date": "2018-02-25",
+    "end_date": "2018-07-01",
+    "ontology": {
+      "format": [
+        "overseas_race",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 4,
+    "total_duration_sec": 5929,
+    "thumbnail_url": "https://i.ytimg.com/vi/BniwZJOpNm8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/BniwZJOpNm8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/zZUoBD5zXE8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/54tot96HSkY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/XTENOgr_vhQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/BniwZJOpNm8/sddefault.jpg",
+      "https://i.ytimg.com/vi/zZUoBD5zXE8/sddefault.jpg",
+      "https://i.ytimg.com/vi/54tot96HSkY/sddefault.jpg",
+      "https://i.ytimg.com/vi/XTENOgr_vhQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e390",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-429-jennie",
+    "title_ko": "제니 · 이시영 · 한선화 — 전설의 예능감",
+    "summary_ko": "귀신의 집에서 눈물 쏙 빼고 삼행시 장인으로 등극한 블랙핑크 제니의 레전드 편입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e409",
+      "rm-s01-e413"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-07-22",
+    "end_date": "2018-08-19",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "skit_office"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2149,
+    "thumbnail_url": "https://i.ytimg.com/vi/Qh9ZLPHfhKA/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Qh9ZLPHfhKA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Xgqcyk71UzI/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Qh9ZLPHfhKA/sddefault.jpg",
+      "https://i.ytimg.com/vi/Xgqcyk71UzI/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e409",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-439-yooims-returns",
+    "title_ko": "전설의 8인 & 런닝구(9주년) 팬미팅 프로젝트",
+    "summary_ko": "9주년을 맞아 국내 팬미팅 단체 댄스와 콜라보 무대를 준비하는 장기 프로젝트의 서막입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e453",
+      "rm-s01-e467",
+      "rm-s01-e468"
+    ],
+    "episode_count": 3,
+    "start_date": "2019-05-26",
+    "end_date": "2019-09-15",
+    "ontology": {
+      "format": [
+        "music_festival",
+        "long_challenge"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "music_festival",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2582,
+    "thumbnail_url": "https://i.ytimg.com/vi/l4SOdrPGa70/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/l4SOdrPGa70/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xbbMcVYVcsE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Y-UQDarY6kU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/l4SOdrPGa70/sddefault.jpg",
+      "https://i.ytimg.com/vi/xbbMcVYVcsE/sddefault.jpg",
+      "https://i.ytimg.com/vi/Y-UQDarY6kU/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e453",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-495-tazza-1",
+    "title_ko": "전설의 타짜 & 10주년 생방송 괴도 레이스",
+    "summary_ko": "대망의 500회! 걸그룹 게스트들과 500회를 기념하며 초심과 탐욕이 충돌한 편입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e500",
+      "rm-s01-e511",
+      "rm-s01-e516"
+    ],
+    "episode_count": 3,
+    "start_date": "2020-04-26",
+    "end_date": "2020-08-16",
+    "ontology": {
+      "format": [
+        "spy_mystery",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 3,
+    "total_duration_sec": 2544,
+    "thumbnail_url": "https://i.ytimg.com/vi/H1H-bXMuYrw/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/H1H-bXMuYrw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/HFggsQ5vDjc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/EVxdjgO2u3Q/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/H1H-bXMuYrw/sddefault.jpg",
+      "https://i.ytimg.com/vi/HFggsQ5vDjc/sddefault.jpg",
+      "https://i.ytimg.com/vi/EVxdjgO2u3Q/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e500",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-559-kwangsoo-goodbye",
+    "title_ko": "굿바이 나의 특별한 형제 — 이광수 11년의 이별",
+    "summary_ko": "11년 3,991일간 쉼 없이 달려온 영원한 아시아 프린스 이광수의 눈물과 웃음의 마지막 회차입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e559"
+    ],
+    "episode_count": 1,
+    "start_date": "2021-06-13",
+    "end_date": "2021-06-13",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "talk_special",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 825,
+    "thumbnail_url": "https://i.ytimg.com/vi/f_eQexl2dzM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/f_eQexl2dzM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/f_eQexl2dzM/sddefault.jpg"
+    ],
+    "special_type": "single_classic",
+    "entry_episode_id": "rm-s01-e559",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-600-kkangkkang",
+    "title_ko": "600회 · 깡깡랜드 · 크리스마스 · 야구 전설 (2022–2026)",
+    "summary_ko": "600회를 맞아 시청자가 직접 보낸 미션으로 대결을 펼치고 기부를 실천한 기념 회차입니다.",
+    "era_id": "rm-era-5-modern",
+    "episode_ids": [
+      "rm-s01-e600",
+      "rm-s01-e634",
+      "rm-s01-e645",
+      "rm-s01-e684",
+      "rm-s01-e733",
+      "rm-s01-e745",
+      "rm-s01-e785"
+    ],
+    "episode_count": 7,
+    "start_date": "2022-04-24",
+    "end_date": "2026-01-04",
+    "ontology": {
+      "format": [
+        "variety_mission",
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 7,
+    "total_duration_sec": 10759,
+    "thumbnail_url": "https://i.ytimg.com/vi/sFtKqLCIvNE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/sFtKqLCIvNE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/fXqNavLMSVw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/NEE5Rp4C2oA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/58qCEwfZFbc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/sFtKqLCIvNE/sddefault.jpg",
+      "https://i.ytimg.com/vi/fXqNavLMSVw/sddefault.jpg",
+      "https://i.ytimg.com/vi/NEE5Rp4C2oA/sddefault.jpg",
+      "https://i.ytimg.com/vi/58qCEwfZFbc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e600",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-004-science",
+    "title_ko": "과천 과학관 1박 추격전",
+    "summary_ko": "제시카·닉쿤과 함께 과학관 전시실 사이를 누빈 초기 대표 추격전입니다.",
+    "era_id": "rm-era-1-early",
+    "episode_ids": [
+      "rm-s01-e004",
+      "rm-s01-e005"
+    ],
+    "episode_count": 2,
+    "start_date": "2010-08-01",
+    "end_date": "2010-08-08",
+    "ontology": {
+      "format": [
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 2,
+    "total_duration_sec": 5059,
+    "thumbnail_url": "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ckdp1tx23QQ/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg",
+      "https://i.ytimg.com/vi/ckdp1tx23QQ/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e004",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-047-bigbang-early",
+    "title_ko": "김현중·윤아와 스릴러 추격전",
+    "summary_ko": "서점 미로 속에서 펼쳐진 조용하지만 치열한 이름표 사수전입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e047",
+      "rm-s01-e048"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-06-12",
+    "end_date": "2011-06-19",
+    "ontology": {
+      "format": [
+        "nametag_chase"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2839,
+    "thumbnail_url": "https://i.ytimg.com/vi/8Jltw3Xz8vI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/8Jltw3Xz8vI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/aa4pUfoIapc/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/8Jltw3Xz8vI/sddefault.jpg",
+      "https://i.ytimg.com/vi/aa4pUfoIapc/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e047",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-057-cha-taehyun",
+    "title_ko": "차태현·신세경 제주도 특집",
+    "summary_ko": "차태현·신세경과 제주도 바다를 배경으로 펼친 여름 휴가 레이스입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e057",
+      "rm-s01-e058"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-08-21",
+    "end_date": "2011-08-28",
+    "ontology": {
+      "format": [
+        "overseas_race"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2296,
+    "thumbnail_url": "https://i.ytimg.com/vi/R3txK8Nrq4A/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/R3txK8Nrq4A/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/4ksk1Fi2oYw/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/R3txK8Nrq4A/sddefault.jpg",
+      "https://i.ytimg.com/vi/4ksk1Fi2oYw/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e057",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-061-beijing",
+    "title_ko": "중국 베이징 특집 — 강지영·김주혁·이연희",
+    "summary_ko": "베이징 만리장성과 호수에서 펼쳐진 대규모 한류 레이스입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e061",
+      "rm-s01-e062"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-09-18",
+    "end_date": "2011-09-25",
+    "ontology": {
+      "format": [
+        "overseas_race"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 3488,
+    "thumbnail_url": "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/lFIZgBAkn54/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/bw5Dy_0EmuE/sddefault.jpg",
+      "https://i.ytimg.com/vi/lFIZgBAkn54/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e061",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-067-kimsuro",
+    "title_ko": "김수로·박예진 패떴 동창회",
+    "summary_ko": "유재석·김종국과 옛 패밀리 멤버들이 만나 여수를 뒤집어 놓은 동창회 편입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e067",
+      "rm-s01-e068"
+    ],
+    "episode_count": 2,
+    "start_date": "2011-11-06",
+    "end_date": "2011-11-13",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1789,
+    "thumbnail_url": "https://i.ytimg.com/vi/veQSVg-moBM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/veQSVg-moBM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/sRSD2JlpTwg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/veQSVg-moBM/sddefault.jpg",
+      "https://i.ytimg.com/vi/sRSD2JlpTwg/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e067",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-109-sonyeonjae",
+    "title_ko": "손연재 · 박태환 올림픽 영웅 특집",
+    "summary_ko": "올림픽 스타 박태환과 손연재가 직접 출격해 전 국민적 사랑을 받은 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e109",
+      "rm-s01-e110"
+    ],
+    "episode_count": 2,
+    "start_date": "2012-09-02",
+    "end_date": "2012-09-09",
+    "ontology": {
+      "format": [
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1727,
+    "thumbnail_url": "https://i.ytimg.com/vi/8eHTabt9LII/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/8eHTabt9LII/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/r-_Ahw0OIs4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/8eHTabt9LII/sddefault.jpg",
+      "https://i.ytimg.com/vi/r-_Ahw0OIs4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e109",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-121-007",
+    "title_ko": "박신혜·이승기 007 물총 워터 전쟁",
+    "summary_ko": "이승기의 허당 스파이 활약과 박신혜의 치밀한 연기가 돋보인 007 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e120",
+      "rm-s01-e121"
+    ],
+    "episode_count": 2,
+    "start_date": "2012-11-18",
+    "end_date": "2012-11-25",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1301,
+    "thumbnail_url": "https://i.ytimg.com/vi/gjiMs84Krp4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/gjiMs84Krp4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/gjiMs84Krp4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e120",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-123-kimchi",
+    "title_ko": "고수·한효주 김장 레이스",
+    "summary_ko": "고수의 엉뚱한 웃음이 스태프까지 초토화시킨 겨울 김장 레이스입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e123",
+      "rm-s01-e124"
+    ],
+    "episode_count": 2,
+    "start_date": "2012-12-09",
+    "end_date": "2012-12-16",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "travel_survival"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2576,
+    "thumbnail_url": "https://i.ytimg.com/vi/-hZ9o9twdww/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/-hZ9o9twdww/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/GEOr6DdeF6Q/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/-hZ9o9twdww/sddefault.jpg",
+      "https://i.ytimg.com/vi/GEOr6DdeF6Q/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e123",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-180-cooking",
+    "title_ko": "신년 요리 대전 — 박수홍·이동욱·송경아",
+    "summary_ko": "전국 팔도를 돌며 최고급 식재료를 공수해 온 요리 서바이벌입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e179",
+      "rm-s01-e180"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-01-05",
+    "end_date": "2014-01-12",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "travel_survival",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 2,
+    "total_duration_sec": 4035,
+    "thumbnail_url": "https://i.ytimg.com/vi/d6Ql9omTcH4/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/d6Ql9omTcH4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/TR2xx1fysig/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/d6Ql9omTcH4/sddefault.jpg",
+      "https://i.ytimg.com/vi/TR2xx1fysig/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e179",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-182-winter-olympics",
+    "title_ko": "소치 동계올림픽 응원 & 여왕벌",
+    "summary_ko": "홍콩 팬이 보낸 보드게임 판을 실제로 구현한 팬 참여형 특집입니다.",
+    "era_id": "rm-era-2-7012-peak",
+    "episode_ids": [
+      "rm-s01-e182",
+      "rm-s01-e184"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-01-26",
+    "end_date": "2014-02-09",
+    "ontology": {
+      "format": [
+        "sports_special"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "long_challenge"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2070,
+    "thumbnail_url": "https://i.ytimg.com/vi/53bYhN7uE8A/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/53bYhN7uE8A/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/G2eWO1Rqrb4/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/53bYhN7uE8A/sddefault.jpg",
+      "https://i.ytimg.com/vi/G2eWO1Rqrb4/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e182",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-202-quiz-king",
+    "title_ko": "퀴즈왕 레이스 — 지성·주지훈·에이핑크",
+    "summary_ko": "윤보미의 명품 로우킥과 배우들의 찰떡 퀴즈 호흡이 폭발한 경주 특집입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e202",
+      "rm-s01-e203"
+    ],
+    "episode_count": 2,
+    "start_date": "2014-06-29",
+    "end_date": "2014-07-06",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 2930,
+    "thumbnail_url": "https://i.ytimg.com/vi/TadeNGQMwUI/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/TadeNGQMwUI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/d-DwGUHv79M/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/TadeNGQMwUI/sddefault.jpg",
+      "https://i.ytimg.com/vi/d-DwGUHv79M/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e202",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-278-xman",
+    "title_ko": "X맨 특집 — 2015 X맨과 런닝맨의 만남",
+    "summary_ko": "레전드 예능 《X맨》의 원조 멤버들과 함께 '당연하지', '커플 선정'을 완벽 재현했습니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e278",
+      "rm-s01-e279"
+    ],
+    "episode_count": 2,
+    "start_date": "2015-12-20",
+    "end_date": "2015-12-27",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "talk_special",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1762,
+    "thumbnail_url": "https://i.ytimg.com/vi/fnwL3olc2P8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/fnwL3olc2P8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/PQQiyN_uDjM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/fnwL3olc2P8/sddefault.jpg",
+      "https://i.ytimg.com/vi/PQQiyN_uDjM/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e278",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-432-christmas-18",
+    "title_ko": "2018 크리스마스 & 2019 신년 특집",
+    "summary_ko": "크리스마스를 맞아 짝꿍 커플들의 진실과 거짓이 뒤섞인 기적 레이스입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e432",
+      "rm-s01-e435"
+    ],
+    "episode_count": 2,
+    "start_date": "2018-12-23",
+    "end_date": "2019-01-13",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1735,
+    "thumbnail_url": "https://i.ytimg.com/vi/pYXZYTFv8ds/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/pYXZYTFv8ds/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/g3I8fDMhUEk/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/pYXZYTFv8ds/sddefault.jpg",
+      "https://i.ytimg.com/vi/g3I8fDMhUEk/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e432",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-446-mystery-hotel",
+    "title_ko": "미스터리 호텔 & 보필PD 시대",
+    "summary_ko": "유임스본드 전통을 잇는 호텔 금고 잠입 첩보전입니다.",
+    "era_id": "rm-era-4-new8",
+    "episode_ids": [
+      "rm-s01-e449",
+      "rm-s01-e484"
+    ],
+    "episode_count": 2,
+    "start_date": "2019-04-28",
+    "end_date": "2020-01-05",
+    "ontology": {
+      "format": [
+        "spy_mystery"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 2,
+    "total_duration_sec": 1733,
+    "thumbnail_url": "https://i.ytimg.com/vi/yvM0Q_L3lyc/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/yvM0Q_L3lyc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Rv8RB46WccU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/yvM0Q_L3lyc/sddefault.jpg",
+      "https://i.ytimg.com/vi/Rv8RB46WccU/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e449",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-610-modern-22",
+    "title_ko": "유재석·지석진 18년 케미 & 양세찬 게임",
+    "summary_ko": "석가모니 등 기상천외한 단어 추리로 밈을 탄생시킨 양세찬 게임 특집입니다.",
+    "era_id": "rm-era-5-modern",
+    "episode_ids": [
+      "rm-s01-e615",
+      "rm-s01-e625",
+      "rm-s01-e660",
+      "rm-s01-e700",
+      "rm-s01-e720",
+      "rm-s01-e750"
+    ],
+    "episode_count": 6,
+    "start_date": "2022-08-07",
+    "end_date": "2025-04-20",
+    "ontology": {
+      "format": [
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "game_quiz",
+      "talk_special"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_compilation",
+    "total_original_parts": 6,
+    "total_duration_sec": 7271,
+    "thumbnail_url": "https://i.ytimg.com/vi/uYP9KX0uzd8/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/uYP9KX0uzd8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/HpeVjlwrOk4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/epXRP6oZoFo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Ce7EQ3RJmAg/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/uYP9KX0uzd8/sddefault.jpg",
+      "https://i.ytimg.com/vi/HpeVjlwrOk4/sddefault.jpg",
+      "https://i.ytimg.com/vi/epXRP6oZoFo/sddefault.jpg",
+      "https://i.ytimg.com/vi/Ce7EQ3RJmAg/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e615",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  },
+  {
+    "show_id": "running_man",
+    "special_id": "rm-sp-7012-classic-singles",
+    "title_ko": "7012 단발 레전드 특집 모음 (신들의 전쟁·추성훈·정글·5주년)",
+    "summary_ko": "100회를 맞아 그리스 로마 신화의 신들로 변신해 서로의 약점을 파헤친 기념비적 회차입니다.",
+    "era_id": "rm-era-3-7012-late",
+    "episode_ids": [
+      "rm-s01-e100",
+      "rm-s01-e131",
+      "rm-s01-e145",
+      "rm-s01-e244",
+      "rm-s01-e261",
+      "rm-s01-e305",
+      "rm-s01-e318",
+      "rm-s01-e360"
+    ],
+    "episode_count": 8,
+    "start_date": "2012-06-24",
+    "end_date": "2017-07-23",
+    "ontology": {
+      "format": [
+        "nametag_chase",
+        "variety_mission"
+      ],
+      "themes": [
+        "nametag_battle",
+        "betrayal_chemistry"
+      ],
+      "members_focus": [
+        "group_all"
+      ],
+      "mood": [
+        "high_tension",
+        "comfort_laugh"
+      ],
+      "viewing_context": [
+        "first_timer_pick",
+        "binge_arc"
+      ],
+      "intensity": "medium_engage"
+    },
+    "cross_formats": [
+      "chase_mystery",
+      "game_quiz"
+    ],
+    "playlist_id": null,
+    "availability_status": "official_highlight",
+    "total_original_parts": 8,
+    "total_duration_sec": 7232,
+    "thumbnail_url": "https://i.ytimg.com/vi/p9oi98b-JwY/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/p9oi98b-JwY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/jC4_bwEzwrc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/SzjnCyusy4A/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/6VHGCyeV8hA/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/p9oi98b-JwY/sddefault.jpg",
+      "https://i.ytimg.com/vi/jC4_bwEzwrc/sddefault.jpg",
+      "https://i.ytimg.com/vi/SzjnCyusy4A/sddefault.jpg",
+      "https://i.ytimg.com/vi/6VHGCyeV8hA/sddefault.jpg"
+    ],
+    "special_type": "multi_arc",
+    "entry_episode_id": "rm-s01-e100",
+    "co_aired_special_ids": [],
+    "series_group_id": null,
+    "series_group_label": null,
+    "sub_themes": [],
+    "signature_quotes": [],
+    "related_special_ids": [],
+    "sequel_special_ids": [],
+    "sub_arc_chapters": []
+  }
+]
