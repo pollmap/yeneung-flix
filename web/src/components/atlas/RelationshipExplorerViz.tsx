@@ -50,21 +50,21 @@ const SVG_H = 440;
 
 const SHOW_ANCHORS: Record<ShowId, { x: number; y: number }> = {
   // Top-left: 지상파 레전드
-  mudo: { x: 118, y: 92 },
-  '1n2d': { x: 248, y: 74 },
-  running_man: { x: 205, y: 164 },
+  mudo: { x: 108, y: 102 },
+  '1n2d': { x: 280, y: 80 },
+  running_man: { x: 204, y: 168 },
   // Top-right: 두뇌 · 추리
-  the_genius: { x: 560, y: 80 },
-  great_escape: { x: 695, y: 120 },
-  crime_scene: { x: 755, y: 208 },
+  the_genius: { x: 562, y: 82 },
+  great_escape: { x: 742, y: 112 },
+  crime_scene: { x: 730, y: 204 },
   // Bottom-left: 나영석 유니버스
-  njttw: { x: 132, y: 292 },
-  kangs_kitchen: { x: 108, y: 382 },
-  game_caterers: { x: 274, y: 288 },
-  earth_arcade: { x: 286, y: 382 },
+  njttw: { x: 120, y: 294 },
+  kangs_kitchen: { x: 112, y: 382 },
+  game_caterers: { x: 284, y: 292 },
+  earth_arcade: { x: 282, y: 382 },
   // Bottom-right: 토크 · 교실
-  you_quiz: { x: 568, y: 318 },
-  knowing_bros: { x: 724, y: 344 },
+  you_quiz: { x: 568, y: 320 },
+  knowing_bros: { x: 742, y: 356 },
 };
 
 const UNIVERSE_ZONES = [
@@ -376,8 +376,8 @@ export function RelationshipExplorerViz({
                 connectedShowSet.has(showId) ||
                 activeUniverse === SHOW_UNIVERSE_BY_ID[showId];
 
-              const pillW = Math.max(82, label.length * 11 + 26);
-              const pillH = 28;
+              const pillW = Math.max(92, label.length * 12 + 28);
+              const pillH = 30;
 
               return (
                 <g
@@ -435,10 +435,10 @@ export function RelationshipExplorerViz({
                   />
                   <text
                     x={pos.x + 6}
-                    y={pos.y + 4}
+                    y={pos.y + 4.5}
                     textAnchor="middle"
                     fill={isFocused ? '#141414' : '#F5F2EB'}
-                    fontSize={11}
+                    fontSize={12}
                     fontWeight={800}
                     className="pointer-events-none"
                   >
@@ -449,11 +449,11 @@ export function RelationshipExplorerViz({
             })}
           </svg>
 
-          {/* Compact relationship list pills for quick touch & keyboard access */}
+          {/* Compact relationship list pills for quick touch & keyboard access (wrapped on desktop so all 15 links are visible) */}
           <div
             role="list"
             aria-label="연결 계보 목록"
-            className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1 border-t border-white/8"
+            className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pt-2 border-t border-white/8"
           >
             {displayedRelationships.map((rel) => {
               const isSelected = activeRelationship?.id === rel.id;

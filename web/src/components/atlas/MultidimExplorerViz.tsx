@@ -419,9 +419,9 @@ export function MultidimExplorerViz({
       </div>
 
       <div className="flex flex-col gap-2.5">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="text-[11.5px] font-bold text-[#808080] mr-1">세로축:</span>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <div className="flex items-center gap-1.5 shrink-0">
+            <span className="text-[11.5px] font-bold text-[#808080] mr-0.5 whitespace-nowrap">세로축:</span>
             {(
               [
                 { id: 'duration_min', label: '실제 분량(분)' },
@@ -449,8 +449,8 @@ export function MultidimExplorerViz({
           </div>
 
           {!loadedShow && (
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="text-[11.5px] font-bold text-[#808080] mr-1">색상:</span>
+            <div className="flex items-center gap-1.5 shrink-0">
+              <span className="text-[11.5px] font-bold text-[#808080] mr-0.5 whitespace-nowrap">색상:</span>
               {(
                 [
                   { id: 'format', label: '포맷' },
@@ -463,7 +463,7 @@ export function MultidimExplorerViz({
                   type="button"
                   aria-pressed={colorBy === opt.id}
                   onClick={() => setColorBy(opt.id)}
-                  className={`px-2 py-1 rounded-[3px] text-[11px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
+                  className={`px-2.5 py-1 rounded-[3px] text-[11.5px] font-bold transition-colors cursor-pointer whitespace-nowrap ${
                     colorBy === opt.id
                       ? 'bg-[#F5F2EB] text-[#141414]'
                       : 'border border-[rgba(245,242,235,0.12)] text-[#B3B3B3] hover:text-[#F5F2EB]'
@@ -474,10 +474,11 @@ export function MultidimExplorerViz({
               ))}
             </div>
           )}
+        </div>
 
-          {!loadedShow && (
-            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-              <button
+        {!loadedShow && (
+          <div className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pb-0.5">
+            <button
                 type="button"
                 aria-pressed={showFilter === 'all'}
                 onClick={() => setShowFilter('all')}
@@ -515,9 +516,8 @@ export function MultidimExplorerViz({
               })}
             </div>
           )}
-        </div>
 
-        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        <div className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pb-0.5">
           <button
             type="button"
             aria-pressed={formatFilter === 'all'}

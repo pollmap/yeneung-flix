@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Dices, Info, Play, Shuffle, Tv } from 'lucide-react';
 import type {
   ActiveShowFilter,
@@ -8,6 +8,7 @@ import type {
   HubIndex,
   HubRandomCard,
   RelationshipCatalog,
+  SearchIndexEntry,
   SeriesEntryUnit,
   ShowDataset,
   ShowId,
@@ -23,6 +24,7 @@ import {
   isAnyPlayableStatus,
   isOriginalFullPlayable,
 } from '../lib/seriesEntry';
+import { getCachedSearchIndexSync, loadSearchIndex } from '../lib/unifiedDataLoader';
 import { buildPartWatchUrl } from '../lib/youtubeLinker';
 import {
   AvailabilityBadge,
@@ -113,13 +115,34 @@ export function InstantRandomView({
   const [presetId, setPresetId] = useState<string>('all');
   const [onlyOriginalFull, setOnlyOriginalFull] = useState<boolean>(false);
   const [shuffleTick, setShuffleTick] = useState<number>(0);
+  const [searchIndex, setSearchIndex] = useState<SearchIndexEntry[]>(
+    () => getCachedSearchIndexSync() ?? []
+  );
 
   const bagCacheRef = useRef<Map<string, ShuffleBag<RandomPickable>>>(new Map());
 
-  // Build candidate pool: use full SeriesEntryUnits for loaded shows, HubRandomCard for unloaded shows
+  useEffect(() => {
+    const cached = getCachedSearchIndexSync();
+    if (cached) {
+      setSearchIndex(cached);
+      return;
+    }
+    const controller = new AbortController();
+    void loadSearchIndex({ signal: controller.signal })
+      .then((entries) => {
+        setSearchIndex(entries);
+      })
+      .catch(() => {
+        // Fallback smoothly to hub.random_pool when offline or in unit tests
+      });
+    return () => controller.abort();
+  }, []);
+
+  // Build candidate pool: full SeriesEntryUnits for loaded shows, full playable searchIndex (or hub.random_pool fallback) for unloaded shows
   const fullPool = useMemo(() => {
     const items: RandomPickable[] = [];
     const loadedShowIds = new Set<ShowId>();
+    const seenUnloadedKeys = new Set<string>();
 
     for (const showId of selectedShows) {
       const ds = loadedShows[showId];
@@ -130,15 +153,79 @@ export function InstantRandomView({
       }
     }
 
+    if (searchIndex.length > 0) {
+      // Collect special IDs covered by 'special' entries so we avoid duplicate cards for multi-ep specials
+      const specialEntryIds = new Set<string>();
+      for (const entry of searchIndex) {
+        if (!selectedShows.includes(entry.show_id) || loadedShowIds.has(entry.show_id)) continue;
+        if (!isAnyPlayableStatus(entry.availability_status)) continue;
+        if (entry.kind === 'special') {
+          const spId = entry.special_id ?? entry.id;
+          specialEntryIds.add(`${entry.show_id}:${spId}`);
+          const dedupeKey = `${entry.show_id}:sp:${spId}`;
+          if (seenUnloadedKeys.has(dedupeKey)) continue;
+          seenUnloadedKeys.add(dedupeKey);
+          items.push({
+            id: spId,
+            show_id: entry.show_id,
+            kind: 'special',
+            title_ko: entry.title_ko,
+            year_label: entry.air_date ? entry.air_date.slice(0, 4) : '',
+            air_date: entry.air_date,
+            primary_format: entry.cross_formats[0] ?? 'talk_special',
+            era_id: '',
+            cross_formats: entry.cross_formats,
+            availability_status: entry.availability_status,
+            entry_episode_id: entry.id,
+            special_id: spId,
+            thumbnail_url: entry.thumbnail_url,
+            watch_video_id: entry.primary_video_id,
+          });
+        }
+      }
+
+      for (const entry of searchIndex) {
+        if (!selectedShows.includes(entry.show_id) || loadedShowIds.has(entry.show_id)) continue;
+        if (!isAnyPlayableStatus(entry.availability_status)) continue;
+        if (entry.kind !== 'episode') continue;
+        if (entry.special_id && specialEntryIds.has(`${entry.show_id}:${entry.special_id}`)) continue;
+        const dedupeKey = `${entry.show_id}:ep:${entry.id}`;
+        if (seenUnloadedKeys.has(dedupeKey)) continue;
+        seenUnloadedKeys.add(dedupeKey);
+        items.push({
+          id: entry.id,
+          show_id: entry.show_id,
+          kind: 'episode',
+          title_ko: entry.title_ko,
+          year_label: entry.air_date ? entry.air_date.slice(0, 4) : '',
+          air_date: entry.air_date,
+          primary_format: entry.cross_formats[0] ?? 'talk_special',
+          era_id: '',
+          cross_formats: entry.cross_formats,
+          availability_status: entry.availability_status,
+          entry_episode_id: entry.id,
+          special_id: entry.special_id,
+          thumbnail_url: entry.thumbnail_url,
+          watch_video_id: entry.primary_video_id,
+        });
+      }
+    }
+
+    // Enrich / fallback with hub.random_pool when searchIndex is empty (e.g. initial paint or unit test)
     for (const card of hub.random_pool ?? []) {
       if (!selectedShows.includes(card.show_id)) continue;
       if (loadedShowIds.has(card.show_id)) continue;
       if (!isAnyPlayableStatus(card.availability_status)) continue;
+      const dedupeKey = `${card.show_id}:${card.kind === 'special' ? 'sp' : 'ep'}:${
+        card.kind === 'special' ? (card.special_id ?? card.id) : (card.entry_episode_id || card.id)
+      }`;
+      if (seenUnloadedKeys.has(dedupeKey)) continue;
+      seenUnloadedKeys.add(dedupeKey);
       items.push(card);
     }
 
     return items;
-  }, [hub.random_pool, loadedShows, selectedShows]);
+  }, [hub.random_pool, loadedShows, searchIndex, selectedShows]);
 
   const filteredPool = useMemo(() => {
     const preset = RANDOM_FORMAT_PRESETS.find((p) => p.id === presetId);
@@ -160,8 +247,8 @@ export function InstantRandomView({
   const bagKey = useMemo(() => {
     const showsKey = [...selectedShows].sort().join(',');
     const loadedKey = selectedShows.filter((s) => Boolean(loadedShows[s])).sort().join(',');
-    return `${showsKey}|${loadedKey}|${presetId}|${onlyOriginalFull ? 'full' : 'any'}`;
-  }, [loadedShows, onlyOriginalFull, presetId, selectedShows]);
+    return `${showsKey}|${loadedKey}|idx:${searchIndex.length > 0 ? 1 : 0}|${presetId}|${onlyOriginalFull ? 'full' : 'any'}`;
+  }, [loadedShows, onlyOriginalFull, presetId, searchIndex.length, selectedShows]);
 
   const recommendations = useMemo(() => {
     void shuffleTick;
@@ -233,7 +320,7 @@ export function InstantRandomView({
                 : 'bg-[#1D1D1D] text-[#D2D2D2] hover:bg-[#2A2A2A] hover:text-white'
             }`}
           >
-            원본 완편만
+            원본·분할 완편만
           </button>
 
           <button

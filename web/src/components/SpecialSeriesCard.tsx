@@ -49,18 +49,20 @@ function formatSpecialDateRange(special: Special | undefined, entryEpisode: Epis
   return `${fmt(start)} ~ ${fmt(end)}`;
 }
 
+function getArcStepStatusDot(ep: Episode): string {
+  const status = ep.youtube.availability_status;
+  if (isOriginalFullPlayable(status)) return '#46D369';
+  if (status === 'official_compilation') return '#38BDF8';
+  if (isAnyPlayableStatus(status)) return '#F5C518';
+  return '#6B7280';
+}
+
 function getArcStepStatusClass(ep: Episode): string {
   const status = ep.youtube.availability_status;
-  if (isOriginalFullPlayable(status)) {
-    return 'bg-[#252525] hover:bg-[#323232] text-[#F5F2EB] border-[rgba(70,211,105,0.34)]';
-  }
-  if (status === 'official_compilation') {
-    return 'bg-[#1B242A] hover:bg-[#233038] text-[#38BDF8] border-[rgba(56,189,248,0.34)]';
-  }
   if (isAnyPlayableStatus(status)) {
-    return 'bg-[#24221B] hover:bg-[#302D22] text-[#F5C518] border-[rgba(245,197,24,0.32)]';
+    return 'bg-[#222222] hover:bg-[#303030] text-[#F5F2EB] border-[rgba(245,242,235,0.14)] hover:border-[rgba(245,242,235,0.28)]';
   }
-  return 'bg-[#1B1B1B] hover:bg-[#252525] text-[#808080] border-[rgba(245,242,235,0.10)]';
+  return 'bg-[#191919] hover:bg-[#232323] text-[#7A7A7A] border-[rgba(245,242,235,0.08)]';
 }
 
 export function SpecialSeriesCard({
@@ -268,11 +270,16 @@ export function SpecialSeriesCard({
                 onClick={() => openEpDetail(ep)}
                 title={`${idx + 1}화 · ${ep.title_ko} (${ep.air_date})`}
                 aria-label={`${unit.title_ko} ${idx + 1}화 ${ep.title_ko} 상세 보기`}
-                className={`min-h-[26px] px-2 rounded-[3px] border text-[11px] font-bold tabular-nums transition-colors cursor-pointer ${getArcStepStatusClass(
+                className={`min-h-[26px] px-2 rounded-[3px] border text-[11px] font-bold tabular-nums inline-flex items-center gap-1 transition-colors cursor-pointer ${getArcStepStatusClass(
                   ep
                 )}`}
               >
-                {isMultiArc ? `${idx + 1}화` : `${ep.episode_number}화`}
+                <span
+                  aria-hidden="true"
+                  className="w-1.5 h-1.5 rounded-full shrink-0"
+                  style={{ backgroundColor: getArcStepStatusDot(ep) }}
+                />
+                <span>{isMultiArc ? `${idx + 1}화` : `${ep.episode_number}화`}</span>
               </button>
             ))}
 

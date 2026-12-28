@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:32:32Z",
+  "generated_at": "2026-12-28T19:26:13Z",
   "total_shows": 12,
   "total_episodes": 1440,
   "total_specials": 609,
@@ -90,7 +90,7 @@
       }
     },
     "running_man": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:11Z",
       "total_episodes": 164,
       "status_counts": {
         "full_available": 0,
@@ -154,7 +154,7 @@
       }
     },
     "great_escape": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:11Z",
       "total_episodes": 52,
       "status_counts": {
         "full_available": 0,
@@ -197,13 +197,13 @@
       }
     },
     "the_genius": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:11Z",
       "total_episodes": 48,
       "status_counts": {
         "full_available": 0,
         "segmented_only": 0,
-        "official_compilation": 6,
-        "official_highlight": 42,
+        "official_compilation": 4,
+        "official_highlight": 44,
         "partial_available": 0,
         "unavailable_on_youtube": 0
       },
@@ -211,17 +211,17 @@
         "original_full_part": 0,
         "original_single_full": 0,
         "original_segmented_playlist": 0,
-        "official_episode_compilation": 6,
-        "official_episode_highlight": 42,
+        "official_episode_compilation": 4,
+        "official_episode_highlight": 44,
         "edited_highlight": 0,
         "edited_compilation": 0,
         "unavailable": 0
       },
-      "total_youtube_videos_scanned": 1226,
-      "unique_catalog_videos": 792,
-      "dedup_removed_total": 434,
+      "total_youtube_videos_scanned": 1280,
+      "unique_catalog_videos": 801,
+      "dedup_removed_total": 479,
       "excluded_edited_count": 28,
-      "excluded_live_or_invalid_count": 211,
+      "excluded_live_or_invalid_count": 212,
       "unmatched_episode_ids": [],
       "ko_source_counts": {
         "youtube_official": 0,
@@ -230,9 +230,9 @@
         "enwiki_localized": 0
       },
       "thumbnail_probe_stats": {
-        "verified_live_count": 46,
+        "verified_live_count": 48,
         "optimistic_fallback_count": 0,
-        "maxres_count": 46,
+        "maxres_count": 48,
         "sd_count": 0,
         "hq_count": 0,
         "mq_count": 0,
@@ -240,7 +240,7 @@
       }
     },
     "crime_scene": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:11Z",
       "total_episodes": 34,
       "status_counts": {
         "full_available": 0,
@@ -283,22 +283,22 @@
       }
     },
     "njttw": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:12Z",
       "total_episodes": 68,
       "status_counts": {
         "full_available": 0,
-        "segmented_only": 18,
+        "segmented_only": 19,
         "official_compilation": 22,
-        "official_highlight": 27,
+        "official_highlight": 26,
         "partial_available": 0,
         "unavailable_on_youtube": 1
       },
       "tier_counts": {
         "original_full_part": 0,
         "original_single_full": 0,
-        "original_segmented_playlist": 18,
+        "original_segmented_playlist": 19,
         "official_episode_compilation": 22,
-        "official_episode_highlight": 27,
+        "official_episode_highlight": 26,
         "edited_highlight": 0,
         "edited_compilation": 0,
         "unavailable": 1
@@ -318,9 +318,9 @@
         "enwiki_localized": 0
       },
       "thumbnail_probe_stats": {
-        "verified_live_count": 273,
+        "verified_live_count": 291,
         "optimistic_fallback_count": 0,
-        "maxres_count": 273,
+        "maxres_count": 291,
         "sd_count": 0,
         "hq_count": 0,
         "mq_count": 0,
@@ -328,7 +328,7 @@
       }
     },
     "kangs_kitchen": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:12Z",
       "total_episodes": 17,
       "status_counts": {
         "full_available": 0,
@@ -371,7 +371,7 @@
       }
     },
     "earth_arcade": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:12Z",
       "total_episodes": 41,
       "status_counts": {
         "full_available": 5,
@@ -414,7 +414,7 @@
       }
     },
     "game_caterers": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:12Z",
       "total_episodes": 49,
       "status_counts": {
         "full_available": 41,
@@ -457,7 +457,7 @@
       }
     },
     "you_quiz": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:12Z",
       "total_episodes": 57,
       "status_counts": {
         "full_available": 0,
@@ -500,7 +500,7 @@
       }
     },
     "knowing_bros": {
-      "generated_at": "2026-12-28T18:32:31Z",
+      "generated_at": "2026-12-28T19:26:12Z",
       "total_episodes": 62,
       "status_counts": {
         "full_available": 0,
@@ -544,9 +544,9 @@
     }
   },
   "overall_thumbnail_probe": {
-    "verified_live_count": 3564,
+    "verified_live_count": 3584,
     "optimistic_fallback_count": 0,
-    "maxres_count": 3173,
+    "maxres_count": 3193,
     "sd_count": 338,
     "hq_count": 53,
     "mq_count": 0,

@@ -78,6 +78,11 @@ describe('top10Engine (deterministic daily rotation, all_time ranking & scope di
       const sid = 'show_id' in entry.unit ? entry.unit.show_id : entry.unit.showId;
       expect(SHOW_UNIVERSE_BY_ID[sid]).toBe('brain_mystery');
     }
+    // Round-robin fairness: top 3 of brain_mystery MUST cover all 3 shows (대탈출, 더 지니어스, 크라임씬)
+    const brainTop3Shows = new Set(
+      brainTop.slice(0, 3).map((e) => ('show_id' in e.unit ? e.unit.show_id : e.unit.showId))
+    );
+    expect(brainTop3Shows.size).toBe(3);
 
     const singleShowTop = computeTop10Ranking({
       hub,

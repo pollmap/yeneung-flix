@@ -207,7 +207,7 @@ export function computeTop10Ranking({
       (Boolean(entryEpId) && curatedEntryIds.has(`${showId}:${entryEpId}`));
 
     let score = availabilityScore(unit.availability_status);
-    if (epCount >= 2) score += 16;
+    if (epCount >= 2 || durationSec >= 3000) score += 16;
     if (durationSec >= 2400) score += 12;
     if (isCurated) score += 20;
 
@@ -215,8 +215,8 @@ export function computeTop10Ranking({
       const jitter = fnv1aHash(`${dateSeed}:${showId}:${unit.id}`) % 23;
       score += jitter;
     } else {
-      // Deterministic tie-breaker for all-time ranking favoring larger multi-part arcs
-      score += Math.min(8, epCount);
+      // Deterministic tie-breaker for all-time ranking favoring larger multi-part arcs or 60m+ complete cases
+      score += Math.min(8, Math.max(epCount, Math.floor(durationSec / 1800)));
     }
 
     return {
@@ -230,27 +230,58 @@ export function computeTop10Ranking({
 
   scored.sort((a, b) => b.score - a.score || a.tieKey.localeCompare(b.tieKey));
 
-  const perShowCap =
-    scope.kind === 'all' ? 2 : scope.kind === 'universe' ? 4 : 10;
+  if (scope.kind === 'show') {
+    return scored.slice(0, 10).map((entry, idx) => ({
+      unit: entry.unit,
+      rank: idx + 1,
+      score: entry.score,
+      rank_reason_ko: buildRankReason(entry.unit, entry.isCurated, mode),
+    }));
+  }
+
+  // Round-robin show-balanced interleaving for 'all' and 'universe' scopes:
+  // ensures all shows in a Universe (e.g. 대탈출·더 지니어스·크라임씬) appear equitably in top ranks!
+  const byShow = new Map<ShowId, typeof scored>();
+  for (const entry of scored) {
+    const list = byShow.get(entry.showId);
+    if (list) list.push(entry);
+    else byShow.set(entry.showId, [entry]);
+  }
+
+  const perShowCap = scope.kind === 'all' ? 2 : 4;
+  const orderedShowKeys = Array.from(byShow.keys()).sort((sa, sb) => {
+    const topA = byShow.get(sa)![0];
+    const topB = byShow.get(sb)![0];
+    if (mode === 'daily') {
+      const jA = (fnv1aHash(`${dateSeed}:show:${sa}`) % 17) + topA.score;
+      const jB = (fnv1aHash(`${dateSeed}:show:${sb}`) % 17) + topB.score;
+      if (jB !== jA) return jB - jA;
+    }
+    return topB.score - topA.score || sa.localeCompare(sb);
+  });
 
   const picked: typeof scored = [];
-  const overflow: typeof scored = [];
-  const countByShow = new Map<ShowId, number>();
+  const usedKeys = new Set<string>();
 
-  for (const entry of scored) {
-    const curCount = countByShow.get(entry.showId) ?? 0;
-    if (curCount < perShowCap && picked.length < 10) {
-      picked.push(entry);
-      countByShow.set(entry.showId, curCount + 1);
-    } else {
-      overflow.push(entry);
+  for (let round = 0; round < perShowCap && picked.length < 10; round += 1) {
+    for (const sid of orderedShowKeys) {
+      if (picked.length >= 10) break;
+      const list = byShow.get(sid);
+      if (list && round < list.length) {
+        const cand = list[round];
+        picked.push(cand);
+        usedKeys.add(cand.tieKey);
+      }
     }
   }
 
-  // If diversity cap left fewer than 10 items, fill remaining slots cleanly
-  for (const entry of overflow) {
+  // Fill any remaining slots cleanly if fewer than 10 items were picked
+  for (const entry of scored) {
     if (picked.length >= 10) break;
-    picked.push(entry);
+    if (!usedKeys.has(entry.tieKey)) {
+      picked.push(entry);
+      usedKeys.add(entry.tieKey);
+    }
   }
 
   return picked.slice(0, 10).map((entry, idx) => ({

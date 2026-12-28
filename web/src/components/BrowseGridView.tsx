@@ -20,9 +20,11 @@ import type {
 import { isOriginalFullPlayable } from '../lib/seriesEntry';
 import {
   ORDERED_SHOW_IDS,
+  ORDERED_UNIVERSE_IDS,
   SHOW_FALLBACK_META,
   buildOntologyLabelMap,
   getShowIdsInUniverse,
+  resolveUniverseMeta,
 } from '../lib/formatters';
 import { BrowseTimelineStrip } from './BrowseTimelineStrip';
 import { EpisodeGuideRow } from './EpisodeGuideRow';
@@ -39,6 +41,7 @@ export interface BrowseGridViewProps {
   errorShowId?: ShowId | null;
   onRetryShow?: (showId: ShowId) => void;
   onSelectShow: (showId: ActiveShowFilter) => void;
+  onSelectUniverse?: (universeId: ActiveUniverseFilter) => void;
   mode: 'specials' | 'episodes';
   filters: BrowseFilterState;
   urlMode: YouTubeUrlMode;
@@ -134,6 +137,7 @@ export function EpisodesGuideView({
   errorShowId = null,
   onRetryShow,
   onSelectShow,
+  onSelectUniverse,
   filters,
   urlMode,
   onFiltersChange,
@@ -370,48 +374,104 @@ export function EpisodesGuideView({
         </div>
       </div>
 
-      {/* 12-Show switcher bar */}
-      <div
-        role="group"
-        aria-label="편성표 프로그램 선택"
-        className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"
-      >
-        {(activeUniverse !== 'all'
-          ? getShowIdsInUniverse(activeUniverse, shows, relationships)
-          : ORDERED_SHOW_IDS
-        ).map((id) => {
-          const meta = shows.find((s) => s.show_id === id);
-          const fb = SHOW_FALLBACK_META[id];
-          const active = effectiveShowId === id;
-          const isLoading = loadingShowId === id;
-          return (
+      {/* Universe & 12-Show switcher bar (never trapped inside a single universe) */}
+      <div className="space-y-2">
+        {onSelectUniverse && (
+          <div
+            role="group"
+            aria-label="편성표 유니버스 전환"
+            className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pb-0.5"
+          >
             <button
-              key={id}
               type="button"
-              onClick={() => onSelectShow(id)}
-              data-testid={`episodes-show-pill-${id}`}
-              aria-pressed={active}
-              className={`min-h-[34px] px-3.5 rounded-[4px] text-[12px] font-bold whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 transition-colors cursor-pointer border ${
-                active
-                  ? 'bg-[#F5F2EB] border-[#F5F2EB] text-[#141414]'
-                  : 'bg-[#191919] border-[rgba(245,242,235,0.10)] text-[#C8C8C8] hover:bg-[#252525] hover:text-white'
+              data-testid="episodes-universe-pill-all"
+              aria-pressed={activeUniverse === 'all'}
+              onClick={() => onSelectUniverse('all')}
+              className={`min-h-[30px] px-3 rounded-full text-[11.5px] font-extrabold whitespace-nowrap shrink-0 border transition-colors cursor-pointer ${
+                activeUniverse === 'all'
+                  ? 'bg-[#E50914] border-[#E50914] text-white'
+                  : 'bg-[#181818] border-white/12 text-[#B3B3B3] hover:bg-[#242424] hover:text-white'
               }`}
             >
-              <span
-                aria-hidden="true"
-                className="w-2 h-2 rounded-full shrink-0"
-                style={{ backgroundColor: meta?.accent_color ?? fb.accentColor }}
-              />
-              <span>{meta?.short_title ?? fb.shortTitle}</span>
-              {isLoading && <Loader2 className="w-3 h-3 animate-spin" />}
-              {!isLoading && meta && meta.episode_count > 0 && (
-                <span className="text-[10.5px] opacity-75 tabular-nums">
-                  {meta.episode_count}화
-                </span>
-              )}
+              전체 12예능
             </button>
-          );
-        })}
+            {ORDERED_UNIVERSE_IDS.map((uId) => {
+              const uMeta = resolveUniverseMeta(uId, relationships);
+              const uSelected = activeUniverse === uId;
+              const uCount = getShowIdsInUniverse(uId, shows, relationships).length;
+              return (
+                <button
+                  key={uId}
+                  type="button"
+                  data-testid={`episodes-universe-pill-${uId}`}
+                  aria-pressed={uSelected}
+                  onClick={() => onSelectUniverse(uId)}
+                  style={
+                    uSelected
+                      ? { borderColor: uMeta.accent_color, backgroundColor: '#252525' }
+                      : undefined
+                  }
+                  className={`min-h-[30px] px-3 rounded-full text-[11.5px] font-bold whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 border transition-colors cursor-pointer ${
+                    uSelected
+                      ? 'text-white'
+                      : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#242424] hover:text-white'
+                  }`}
+                >
+                  <span
+                    aria-hidden="true"
+                    className="w-2 h-2 rounded-full shrink-0"
+                    style={{ backgroundColor: uMeta.accent_color }}
+                  />
+                  <span>{uMeta.short_title}</span>
+                  <span className="text-[10.5px] opacity-75 tabular-nums">({uCount})</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        <div
+          role="group"
+          aria-label="편성표 프로그램 선택"
+          className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pb-1"
+        >
+          {(activeUniverse !== 'all'
+            ? getShowIdsInUniverse(activeUniverse, shows, relationships)
+            : ORDERED_SHOW_IDS
+          ).map((id) => {
+            const meta = shows.find((s) => s.show_id === id);
+            const fb = SHOW_FALLBACK_META[id];
+            const active = effectiveShowId === id;
+            const isLoading = loadingShowId === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => onSelectShow(id)}
+                data-testid={`episodes-show-pill-${id}`}
+                aria-pressed={active}
+                className={`min-h-[34px] px-3.5 rounded-[4px] text-[12px] font-bold whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 transition-colors cursor-pointer border ${
+                  active
+                    ? 'bg-[#F5F2EB] border-[#F5F2EB] text-[#141414]'
+                    : 'bg-[#191919] border-[rgba(245,242,235,0.10)] text-[#C8C8C8] hover:bg-[#252525] hover:text-white'
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className="w-2 h-2 rounded-full shrink-0"
+                  style={{ backgroundColor: meta?.accent_color ?? fb.accentColor }}
+                />
+                <span>{meta?.short_title ?? fb.shortTitle}</span>
+                {isLoading && <Loader2 className="w-3 h-3 animate-spin" />}
+                {!isLoading && meta && meta.episode_count > 0 && (
+                  <span className="text-[10.5px] opacity-75 tabular-nums">
+                    {meta.episode_count}화
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {!dataset ? (
@@ -560,7 +620,7 @@ export function EpisodesGuideView({
                         : 'bg-[#1E1E1E] text-[#D2D2D2] hover:bg-[#2C2C2C] hover:text-white'
                     }`}
                   >
-                    원본 완편만
+                    원본·분할 완편만
                   </button>
 
                   <button
@@ -604,16 +664,24 @@ export function EpisodesGuideView({
 
           {totalItems === 0 ? (
             <div className="rounded-lg bg-[#181818] border border-[rgba(245,242,235,0.08)] p-10 text-center space-y-3">
-              <p className="text-[15px] font-bold text-white">조건에 맞는 회차가 없습니다.</p>
+              <p className="text-[15px] font-bold text-white">
+                {filters.onlyFullAvailable &&
+                dataset.episodes.every((ep) => !isOriginalFullPlayable(ep.youtube.availability_status))
+                  ? `${showMeta?.short_title ?? fallbackShow.shortTitle}은 공식 합본·요약 전용 아카이브입니다.`
+                  : '조건에 맞는 회차가 없습니다.'}
+              </p>
               <p className="text-[13px] text-[#808080]">
-                검색어나 연도·시즌 필터를 초기화하면 전체 {dataset.episodes.length}화 편성표를 다시 볼 수 있습니다.
+                {filters.onlyFullAvailable &&
+                dataset.episodes.every((ep) => !isOriginalFullPlayable(ep.youtube.availability_status))
+                  ? `방송사 공식 채널에서 10~140분 합본·요약 형태로 제공됩니다. 원본 완편 필터를 해제하면 전체 ${dataset.episodes.length}화를 바로 볼 수 있습니다.`
+                  : `검색어나 연도·시즌 필터를 초기화하면 전체 ${dataset.episodes.length}화 편성표를 다시 볼 수 있습니다.`}
               </p>
               <button
                 type="button"
                 onClick={handleResetFilters}
                 className="min-h-[40px] px-4 rounded-[4px] bg-white text-[#141414] text-[13px] font-extrabold cursor-pointer"
               >
-                필터 초기화
+                {filters.onlyFullAvailable ? '합본·요약 포함해서 보기' : '필터 초기화'}
               </button>
             </div>
           ) : (
@@ -674,6 +742,7 @@ export function BrowseGridView(props: BrowseGridViewProps) {
         relationships={props.relationships}
         loadingShowId={props.loadingShowId}
         onSelectShow={props.onSelectShow}
+        onSelectUniverse={props.onSelectUniverse}
         filters={props.filters}
         urlMode={props.urlMode}
         onFiltersChange={props.onFiltersChange}
@@ -696,6 +765,7 @@ export function BrowseGridView(props: BrowseGridViewProps) {
       errorShowId={props.errorShowId}
       onRetryShow={props.onRetryShow}
       onSelectShow={props.onSelectShow}
+      onSelectUniverse={props.onSelectUniverse}
       filters={props.filters}
       urlMode={props.urlMode}
       onFiltersChange={props.onFiltersChange}

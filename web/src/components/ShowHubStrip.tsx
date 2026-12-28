@@ -180,12 +180,16 @@ export function ShowHubStrip({
         })}
       </div>
 
-      {/* Row 2: Show Logo Tiles */}
+      {/* Row 2: Show Logo Tiles (responsive full grid on desktop so all 12 shows are visible at once; swipe rail on mobile) */}
       <div
         data-scroll-rail="true"
         role="tablist"
         aria-label="예능 프로그램 허브"
-        className="w-full max-w-full overflow-x-auto no-scrollbar flex items-stretch gap-2.5 sm:gap-3 pb-1"
+        className={`w-full max-w-full overflow-x-auto md:overflow-visible no-scrollbar flex items-stretch gap-2.5 pb-1 md:grid ${
+          activeUniverse === 'all'
+            ? 'md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7'
+            : 'md:grid-cols-3 lg:grid-cols-5'
+        }`}
       >
         <button
           ref={(el) => {
@@ -196,7 +200,7 @@ export function ShowHubStrip({
           aria-selected={activeShow === 'all'}
           data-testid="show-hub-tile-all"
           onClick={() => onSelectShow('all')}
-          className={`relative overflow-hidden shrink-0 min-w-[118px] sm:min-w-[136px] px-3.5 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1 transition-all cursor-pointer ${
+          className={`relative overflow-hidden shrink-0 min-w-[118px] md:min-w-0 px-3 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1 transition-all cursor-pointer ${
             activeShow === 'all'
               ? 'bg-[#232323] border-[#E50914] text-white shadow-[0_6px_20px_rgba(229,9,20,0.22)]'
               : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#202020] hover:border-white/25 hover:text-white'
@@ -252,7 +256,7 @@ export function ShowHubStrip({
                   ? { borderColor: accent, boxShadow: `0 6px 20px ${accent}2E` }
                   : undefined
               }
-              className={`group relative overflow-hidden shrink-0 min-w-[144px] sm:min-w-[164px] px-3.5 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1.5 transition-all cursor-pointer ${
+              className={`group relative overflow-hidden shrink-0 min-w-[144px] md:min-w-0 px-3 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1.5 transition-all cursor-pointer ${
                 isActive
                   ? 'bg-[#232323] text-white'
                   : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#202020] hover:border-white/25 hover:text-white'

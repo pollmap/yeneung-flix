@@ -83,7 +83,7 @@ export function NetflixHeader({
         data-scrolled={isScrolled ? 'true' : 'false'}
         className={`${headerPositionClass} transition-all duration-300 ${headerBgClass}`}
       >
-        <div className="relative w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 h-14 md:h-16 flex items-center justify-between gap-2 lg:gap-4">
+        <div className="relative w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 h-14 md:h-[68px] flex items-center justify-between gap-2 lg:gap-4">
           <div className="flex items-center gap-2 lg:gap-4 xl:gap-6 min-w-0">
             <button
               type="button"
@@ -93,8 +93,8 @@ export function NetflixHeader({
               data-testid="brand-logo-btn"
             >
               <YeneungFlixLogo
-                height={36}
-                className="h-8 sm:h-9 md:h-8 lg:h-10 w-auto max-w-[136px] min-[360px]:max-w-[152px] min-[390px]:max-w-[168px] sm:max-w-[200px] md:max-w-[150px] lg:max-w-[200px] xl:max-w-[240px] object-contain transition-transform duration-200 group-hover:scale-[1.03]"
+                height={44}
+                className="h-8 min-[360px]:h-9 sm:h-10 md:h-9 lg:h-11 xl:h-12 w-auto max-w-[136px] min-[360px]:max-w-[158px] min-[390px]:max-w-[180px] sm:max-w-[220px] md:max-w-[166px] lg:max-w-[230px] xl:max-w-[264px] object-contain transition-transform duration-200 group-hover:scale-[1.03]"
               />
             </button>
 

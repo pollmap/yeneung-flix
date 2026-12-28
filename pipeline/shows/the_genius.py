@@ -16,6 +16,7 @@ from pipeline.models import (
 from pipeline.shows.common import (
     classify_candidate_tier,
     crawl_youtube_sources,
+    fetch_single_video_meta,
     filter_valid_official_candidates,
     finalize_episodes_and_specials_with_thumbnails,
 )
@@ -81,11 +82,11 @@ ERAS_DRAFT = [
 EPISODES_SPEC: list[tuple[int, int, str, str, str, str, list[str], list[str]]] = [
     # Season 1 (게임의 법칙)
     (1, 1, "2013-04-26", "1·2·3 게임", "연승게임", "13인의 첫 만남과 숫자 카드 심리전으로 포문을 연 시즌 1 개막전입니다.", ["1·2·3", "123", "연승게임", "김민서"], ["skit_office"]),
-    (1, 2, "2013-05-03", "대선 게임", "연승게임", "후보 3인의 공약과 지지율 거래, 배신이 얽힌 정치 시뮬레이션 메인 매치입니다.", ["대선", "이준석", "김구라"], ["skit_office"]),
+    (1, 2, "2013-05-03", "대선 게임", "연승게임", "후보 3인의 공약과 지지율 거래, 배신이 얽힌 정치 시뮬레이션 메인 매치입니다.", ["대선", "개표", "이준석", "김구라"], ["skit_office"]),
     (1, 3, "2013-05-10", "풍요와 기근", "가위바위보", "빵과 물의 분배 속에 탐욕과 신뢰가 충돌하는 자원 분배 심리전입니다.", ["풍요와 기근", "차민수"], []),
     (1, 4, "2013-05-17", "좀비 게임", "전략 윷놀이", "인간과 숙주 좀비 간의 숨 막히는 감염 추리와 이상민의 촉이 빛난 명회차입니다.", ["좀비", "zombie", "전략 윷놀이"], ["skit_office"]),
     (1, 5, "2013-05-24", "사기 경마", "전략 윷놀이", "단서 거래를 통해 우승 말을 맞히는 추리와 성규의 활약이 돋보인 회차입니다.", ["사기경마", "사기 경마", "성규"], []),
-    (1, 6, "2013-05-31", "도둑 잡기", "베팅 가위바위보", "팀 간 밀실 협상과 배신이 난무하며 연합 구도가 재편되는 치열한 중반전입니다.", ["도둑 잡기", "도둑잡기", "김풍"], []),
+    (1, 6, "2013-05-31", "도둑 잡기", "베팅 가위바위보", "팀 간 밀실 협상과 배신이 난무하며 연합 구도가 재편되는 치열한 중반전입니다.", ["도둑 잡기", "도둑잡기", "무릎까지 꿇은", "김풍"], []),
     (1, 7, "2013-06-07", "오픈, 패스", "인디언 포커", "홍진호가 모두의 예상을 깨고 1인 우승을 거둔 레전드 '콩픈패스' 회차입니다.", ["오픈, 패스", "오픈패스", "콩픈패스", "인디언 포커"], ["long_challenge"]),
     (1, 8, "2013-06-14", "콩의 딜레마", "이미지 게임", "다수의 연합에 맞서 홍진호가 규칙의 맹점을 파고든 '콩대콩' 전설의 회차입니다.", ["콩의 딜레마", "콩대콩", "콩진호"], ["long_challenge"]),
     (1, 9, "2013-06-21", "수식 경매", "결! 합!", "성규의 '나누기 10' 승부수와 최정문·김경란의 치열한 데스매치가 펼쳐집니다.", ["수식 경매", "나누기 10", "성규"], []),
@@ -116,7 +117,7 @@ EPISODES_SPEC: list[tuple[int, int, str, str, str, str, list[str], list[str]]] =
     (3, 6, "2014-11-05", "폭풍의 증권시장", "베팅! 흑과 백", "주가 변동 힌트를 조합해 막대한 수익을 올린 장오 연합 완성의 회차입니다.", ["증권시장", "장오", "장동민"], []),
     (3, 7, "2014-11-12", "별자리 게임", "베팅! 가위바위보", "별자리 카드 교환과 연맹 간 견제가 치열했던 후반전 도입부입니다.", ["별자리", "김유현", "하연주"], []),
     (3, 8, "2014-11-19", "투자와 기부", "기억의 미로", "공공재 투자와 이기적 수전노·독지가 전략이 맞부딪힌 게임입니다.", ["투자와 기부", "기억의 미로", "141119"], []),
-    (3, 9, "2014-11-26", "중간 달리기 II", "모노레일", "역대급 계산과 릴레이 협상으로 펼쳐진 두 번째 중간 달리기입니다.", ["중간 달리기", "모노레일"], []),
+    (3, 9, "2014-11-26", "중간 달리기 II", "모노레일", "역대급 계산과 릴레이 협상으로 펼쳐진 두 번째 중간 달리기입니다.", ["중간 달리기", "최연승 연합", "모노레일"], []),
     (3, 10, "2014-12-03", "체인 옥션", "모노레일", "사칙연산 타일 경매로 1000만원 상금에 도전한 오현민의 수식 마스터피스입니다.", ["체인 옥션", "Chain Auction", "나누기", "오현민"], []),
     (3, 11, "2014-12-10", "의심 윷놀이", "베팅! 흑과 백", "게스트 김경훈의 트롤링과 오현민·장동민의 고뇌가 터진 준결승전입니다.", ["의심 윷놀이", "Suspicious Yut", "141210", "베팅! 흑과 백", "흑과 백"], ["long_challenge"]),
     (3, 12, "2014-12-17", "결승전 — 십이장기·같은 숫자 찾기·베팅! 가위바위보", "최종 결승전", "장동민과 오현민이 3라운드 접전 끝에 명승부를 완성한 시즌 3 결승전입니다.", ["결승", "십이장기", "같은숫자찾기", "베팅가위바위보", "블랙가넷 최종우승"], ["long_challenge", "talk_special"]),
@@ -140,17 +141,17 @@ SPECIAL_GROUPS = [
     (1, 1, [1, 2, 3], "tg-sp-s01-01", "게임의 법칙 서막 (1~3화)", "1·2·3 게임과 대선 게임, 풍요와 기근으로 두뇌 서바이벌의 서막을 연 시즌 1 초반부입니다."),
     (1, 2, [4, 5, 6], "tg-sp-s01-02", "좀비·경마·도둑잡기 (4~6화)", "좀비 게임과 사기 경마, 도둑 잡기를 거치며 연합과 배신이 본격화된 중반전입니다."),
     (1, 3, [7, 8, 9], "tg-sp-s01-03", "콩픈패스 · 수식경매 (7~9화)", "홍진호의 오픈 패스·콩의 딜레마와 성규의 수식 경매가 폭발한 레전드 3연전입니다."),
-    (1, 4, [10, 11, 12], "tg-sp-s01-04", "시즌 1 준결승 · 결승전 (10~12화)", "협동 홀덤과 5:5 게임을 거쳐 홍진호가 초대 우승자에 오른 시즌 1 피날레입니다."),
+    (1, 4, [10, 11, 12], "tg-sp-s01-04", "준결승 · 결승전 (10~12화)", "협동 홀덤과 5:5 게임을 거쳐 홍진호가 초대 우승자에 오른 시즌 1 피날레입니다."),
 
     (2, 1, [1, 2, 3], "tg-sp-s02-01", "먹이사슬 · 왕 게임 (1~3화)", "먹이사슬과 자리 바꾸기, 왕 게임으로 새 멤버 임요환·은지원·노홍철이 격돌한 초반부입니다."),
     (2, 2, [4, 5, 6], "tg-sp-s02-02", "암전 · 7계명 · 독점 (4~6화)", "극한 암전 게임과 7계명, 독점 게임으로 갈등이 최고조에 달한 중반 아크입니다."),
     (2, 3, [7, 8, 9], "tg-sp-s02-03", "임진록 · 정리해고 (7~9화)", "임요환 vs 홍진호의 인디언 홀덤 명승부와 마이너스 경매·정리해고가 이어집니다."),
-    (2, 4, [10, 11, 12], "tg-sp-s02-04", "시즌 2 준결승 · 결승전 (10~12화)", "빅딜과 엘리베이터 게임을 넘어 이상민과 임요환이 맞붙은 시즌 2 결승 아크입니다."),
+    (2, 4, [10, 11, 12], "tg-sp-s02-04", "준결승 · 결승전 (10~12화)", "빅딜과 엘리베이터 게임을 넘어 이상민과 임요환이 맞붙은 시즌 2 결승 아크입니다."),
 
     (3, 1, [1, 2, 3], "tg-sp-s03-01", "과일가게 · 중간달리기 (1~3화)", "장동민·오현민·김경훈의 강렬한 첫 등장과 배심원·중간 달리기가 빛나는 초반부입니다."),
     (3, 2, [4, 5, 6], "tg-sp-s03-02", "검과방패 · 광부 · 증권시장 (4~6화)", "장동민의 촉과 장오 연합의 완성으로 압도적 두뇌 플레이를 선보인 중반전입니다."),
     (3, 3, [7, 8, 9], "tg-sp-s03-03", "별자리 · 투자와 기부 (7~9화)", "후반부 생존을 건 전략 싸움과 기억의 미로·모노레일 데스매치가 펼쳐집니다."),
-    (3, 4, [10, 11, 12], "tg-sp-s03-04", "시즌 3 준결승 · 결승전 (10~12화)", "체인 옥션과 의심 윷놀이를 거쳐 장동민·오현민이 명승부를 완성한 시즌 3 피날레입니다."),
+    (3, 4, [10, 11, 12], "tg-sp-s03-04", "준결승 · 결승전 (10~12화)", "체인 옥션과 의심 윷놀이를 거쳐 장동민·오현민이 명승부를 완성한 시즌 3 피날레입니다."),
 
     (4, 1, [1, 2, 3], "tg-sp-s04-01", "신분교환 · 호러레이스 (1~3화)", "역대 우승자와 올스타들이 모여 신분 교환과 호러 레이스, 오늘의 메뉴로 맞붙은 개막전입니다."),
     (4, 2, [4, 5, 6], "tg-sp-s04-02", "생선가게 · 충신과역적 · 가넷도둑 (4~6화)", "오현민의 히든 연맹과 '어때 정문아', 가넷 도둑까지 명장면이 쏟아진 중반 아크입니다."),
@@ -358,12 +359,22 @@ def _match_the_genius_videos(
             if v_ep != ep_num:
                 return None
 
+        # Reject videos explicitly naming a DIFFERENT episode's unique main match
+        main_clean = ep["_main_match"].split("—")[0].strip()
+        for other_s, other_e, _, other_main, *_ in EPISODES_SPEC:
+            if other_s == season and other_e == ep_num:
+                continue
+            other_clean = other_main.split("—")[0].strip()
+            if len(other_clean) >= 3 and other_clean != main_clean and other_clean.lower() not in main_clean.lower():
+                if other_clean.lower() in t_low or other_clean.replace(" ", "").lower() in t_low.replace(" ", ""):
+                    if main_clean.lower() not in t_low:
+                        return None
+
         kw_hits = 0
         for kw in ep["_keywords"]:
             if kw.lower() in t_low:
                 kw_hits += 1
         # Direct main/death match name check
-        main_clean = ep["_main_match"].split("—")[0].strip()
         if main_clean.lower() in t_low:
             kw_hits += 2
         if ep["_death_match"] != "최종 결승전" and ep["_death_match"].lower() in t_low:
@@ -384,7 +395,9 @@ def _match_the_genius_videos(
             score += 18.0
         if ep_num != 12 and re.search(r"결승전\s*\d|결승\s*\dR", title, re.I):
             score -= 30.0
-        # Prefer 20-60m focused game videos over multi-hour mega compilations in pass 1
+        # Prefer 20-60m focused game videos over generic player compilation zips in pass 1
+        if re.search(r"모음|zip|몰아보기", title, re.I) and main_clean.lower() not in t_low:
+            score -= 22.0
         if 900 <= cand["duration_sec"] <= 3900:
             score += 8.0
         elif cand["duration_sec"] > 7200:
@@ -471,13 +484,18 @@ def build_the_genius(
         ("tg_tvnjoy_s2", TVN_JOY_CHANNEL_ID, "tvN Joy", "룰 브레이커", 60),
         ("tg_tvnd_main", TVN_D_ENT_CHANNEL_ID, "tvN D ENT", "더 지니어스", 150),
     ]
-    # Extra targeted game searches for S1/S2 coverage
+    # Extra targeted game searches for S1/S2/S3 coverage (preserve existing cache indices + add fresh cache keys)
     for idx, q in enumerate(
         ["더지니어스 먹이사슬", "더지니어스 왕게임", "더지니어스 풍요와 기근", "더지니어스 도둑잡기",
          "더지니어스 별자리", "더지니어스 투자와 기부", "더지니어스 엘리베이터", "더지니어스 정리해고"]
     ):
         channel_searches.append((f"tg_extra_dcl_{idx}", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic", q, 25))
         channel_searches.append((f"tg_extra_joy_{idx}", TVN_JOY_CHANNEL_ID, "tvN Joy", q, 25))
+    channel_searches.extend([
+        ("tg_fix_daeseon_dcl", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic", "더지니어스 대선 게임 개표", 20),
+        ("tg_fix_doduk_dcl", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic", "더지니어스 도둑잡기 이상민", 20),
+        ("tg_fix_junggan_dcl", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic", "더지니어스3 중간 달리기 모노레일", 20),
+    ])
 
     raw_entries, total_scanned, dedup_removed = crawl_youtube_sources(
         show_id=SHOW_ID,
@@ -485,6 +503,18 @@ def build_the_genius(
         skip_crawl=skip_crawl,
         max_workers=4,
     )
+
+    # Enrich with verified official Diggle Classic episodes for S1 Ep.2 (대선 게임) and S1 Ep.6 (도둑잡기)
+    by_id_idx = {r.get("id"): i for i, r in enumerate(raw_entries) if r.get("id")}
+    for vid in ("Nw7xZcNWRzc", "qYKNbCmHbqE"):
+        meta = fetch_single_video_meta(vid, skip_crawl=skip_crawl)
+        if meta and meta.get("id"):
+            if vid in by_id_idx:
+                raw_entries[by_id_idx[vid]] = meta
+            else:
+                raw_entries.append(meta)
+                by_id_idx[vid] = len(raw_entries) - 1
+                total_scanned += 1
 
     valid_candidates, ex_edited, ex_live = filter_valid_official_candidates(
         SHOW_ID,

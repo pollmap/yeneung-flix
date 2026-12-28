@@ -167,8 +167,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/Nw7xZcNWRzc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Nw7xZcNWRzc/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal"
@@ -181,18 +181,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "v9qoKeuh9G4",
+          "video_id": "Nw7xZcNWRzc",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "(65분) 🔥역시 머리싸움 최강자🔥 천재 홍진호의 데스매치 플레이 모음zip | 더지니어스게임의법칙",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 3864,
+          "title": "역대급 반전에 반전이었던 개표 결과;; 사람 함부로 믿었다가 큰코다친 콩진호의 최후ㅣ#더지니어스게임의법칙",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 2637,
           "tier": "official_episode_compilation",
-          "match_confidence": 0.82,
-          "match_reason": "official_genius_s1_season_compilation",
-          "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg"
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Nw7xZcNWRzc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Nw7xZcNWRzc/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -566,32 +566,32 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/qYKNbCmHbqE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/qYKNbCmHbqE/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal"
     ],
     "signature_moment_ko": "메인매치 도둑 잡기 & 데스매치 베팅 가위바위보",
     "youtube": {
-      "availability_status": "official_compilation",
-      "canonical_tier": "official_episode_compilation",
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
       "episode_playlist_id": null,
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "v9qoKeuh9G4",
+          "video_id": "qYKNbCmHbqE",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "(65분) 🔥역시 머리싸움 최강자🔥 천재 홍진호의 데스매치 플레이 모음zip | 더지니어스게임의법칙",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 3864,
-          "tier": "official_episode_compilation",
-          "match_confidence": 0.82,
-          "match_reason": "official_genius_s1_season_compilation",
-          "thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg"
+          "title": "살아남기 위해 후배에게 무릎까지 꿇은 이상민 ㅋㅋㅋ 과연 이 도둑잡기의 결말은..?ㅣ#더지니어스게임의법칙",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1627,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_genius_s1_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/qYKNbCmHbqE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/qYKNbCmHbqE/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1070,32 +1070,32 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/HQbyqLmeC-g/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HQbyqLmeC-g/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal"
     ],
     "signature_moment_ko": "메인매치 5:5 게임 & 데스매치 같은 그림 찾기",
     "youtube": {
-      "availability_status": "official_highlight",
-      "canonical_tier": "official_episode_highlight",
+      "availability_status": "official_compilation",
+      "canonical_tier": "official_episode_compilation",
       "episode_playlist_id": null,
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "d4oVPI76nsc",
+          "video_id": "HQbyqLmeC-g",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#더지니어스1] 같은 그림 찾기 01 | 오직 기억력으로만 승부하는 준결승전 데스매치🧩",
+          "title": "\"고생하셨습니다\" 모두를 집으로 보내버리는 데스매치 강자 홍진호💥 벼랑 끝에서 매번 살아남는 그의 놀라운 생존력 | #더지니어스게임의법칙",
           "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
           "channel_name": "디글 클래식 :Diggle Classic",
-          "duration_sec": 621,
-          "tier": "official_episode_highlight",
+          "duration_sec": 2744,
+          "tier": "official_episode_compilation",
           "match_confidence": 0.98,
           "match_reason": "official_genius_s1_game_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/d4oVPI76nsc/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/HQbyqLmeC-g/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HQbyqLmeC-g/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2065,32 +2065,32 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/_bH_TiWFq2Y/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_bH_TiWFq2Y/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal"
     ],
     "signature_moment_ko": "메인매치 정리해고 & 데스매치 흑과 백",
     "youtube": {
-      "availability_status": "official_compilation",
-      "canonical_tier": "official_episode_compilation",
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
       "episode_playlist_id": null,
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "q31_iU_HRVc",
+          "video_id": "_bH_TiWFq2Y",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#더지니어스2] (50분) 포커페이스 전략가 면모를 보여주는 임요환의 레전드 매치 모음🤡 임요환은 계획이 다 있구나~? | #편집자는",
-          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
-          "channel_name": "디글 :Diggle",
-          "duration_sec": 3116,
-          "tier": "official_episode_compilation",
+          "title": "홍진호 PTSD 제대로 온 듯ㅋㅋ 체스판 위에서 벙커링 시전한 임요환의 〈레이저 장기〉 완승 #더지니어스2룰브레이커",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 917,
+          "tier": "official_episode_highlight",
           "match_confidence": 0.98,
           "match_reason": "official_genius_s2_game_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/q31_iU_HRVc/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/_bH_TiWFq2Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_bH_TiWFq2Y/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2263,8 +2263,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/c0ortmkxl_Y/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/c0ortmkxl_Y/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal"
@@ -2277,18 +2277,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "nq1opNv5OTM",
+          "video_id": "c0ortmkxl_Y",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "마지막 데스매치! 결승전으로 올라갈 플레이어는? | 더 지니어스: 룰 브레이커  EP.11",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 819,
+          "title": "[#더지니어스2] 콩진호라고 불려도 게임만 하면 천재美 발산하는 홍진호! 살 떨리는 은지원과 데스매치 결과는? | #편집자는",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1195,
           "tier": "official_episode_highlight",
           "match_confidence": 0.98,
           "match_reason": "official_genius_s2_game_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/nq1opNv5OTM/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/c0ortmkxl_Y/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/c0ortmkxl_Y/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2567,8 +2567,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/_ftdjbs2_oc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/_ftdjbs2_oc/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal",
@@ -2582,18 +2582,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "l5A9Ew548Ic",
+          "video_id": "_ftdjbs2_oc",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#더지니어스블랙가넷] 승률이 무려 100%?! 데스매치 장인 장동민 모음.zip🏆 지능캐가 순발력까지 뛰어나면 이렇게 됩니다ㄷㄷ👍 | #인기급상승",
+          "title": "[#더지니어스3] (50분) 0.1% 엘리트도 못 푼 경 단위 숫자 문제 한 번에 맞춰버리는 장동민 레전드 천재 모먼트ㄷㄷ 갓동민 그는 대체.. | #편집자는",
           "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
           "channel_name": "디글 :Diggle",
-          "duration_sec": 3294,
+          "duration_sec": 3048,
           "tier": "official_episode_compilation",
           "match_confidence": 0.98,
           "match_reason": "official_genius_s3_game_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/_ftdjbs2_oc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_ftdjbs2_oc/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2668,8 +2668,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/JR2fNFf6VAc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/JR2fNFf6VAc/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal",
@@ -2683,18 +2683,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "oDVvrFNxySw",
+          "video_id": "JR2fNFf6VAc",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#지니어시스] 임요환의 설욕을 풀어주기 위해 출연한 김가연,  카이스트의 자존심 페퍼톤스 이장원의 중간 달리기 플레이!│#더지니어스 #디글",
-          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
-          "channel_name": "디글 :Diggle",
-          "duration_sec": 899,
+          "title": "[#더지니어스3] 중간 달리기 | 장동민도 인정한 확신의 전략가 최연승! 게스트로 온 지인 플레이도 완벽했던 최연승 연합 | 레이다",
+          "channel_id": "UCRMA_Nb5VF-YoWApSVeXPVA",
+          "channel_name": "디글 클래식 :Diggle Classic",
+          "duration_sec": 1138,
           "tier": "official_episode_highlight",
           "match_confidence": 0.98,
           "match_reason": "official_genius_s3_game_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/JR2fNFf6VAc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/JR2fNFf6VAc/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -3265,32 +3265,32 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg",
     "sub_themes": [
       "mindgame",
       "alliance_betrayal"
     ],
     "signature_moment_ko": "메인매치 중간 달리기 II & 데스매치 모노레일",
     "youtube": {
-      "availability_status": "official_compilation",
-      "canonical_tier": "official_episode_compilation",
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
       "episode_playlist_id": null,
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "l5A9Ew548Ic",
+          "video_id": "oDVvrFNxySw",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#더지니어스블랙가넷] 승률이 무려 100%?! 데스매치 장인 장동민 모음.zip🏆 지능캐가 순발력까지 뛰어나면 이렇게 됩니다ㄷㄷ👍 | #인기급상승",
+          "title": "[#지니어시스] 임요환의 설욕을 풀어주기 위해 출연한 김가연,  카이스트의 자존심 페퍼톤스 이장원의 중간 달리기 플레이!│#더지니어스 #디글",
           "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
           "channel_name": "디글 :Diggle",
-          "duration_sec": 3294,
-          "tier": "official_episode_compilation",
-          "match_confidence": 0.82,
-          "match_reason": "official_genius_s3_season_compilation",
-          "thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg"
+          "duration_sec": 899,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.88,
+          "match_reason": "official_genius_s3_game_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0

@@ -766,6 +766,7 @@ export default function App() {
             relationships={relationships}
             loadingShowId={loadingShowId}
             onSelectShow={handleSelectShow}
+            onSelectUniverse={handleSelectUniverse}
             mode="specials"
             filters={specialsFilters}
             urlMode={urlMode}
@@ -791,6 +792,7 @@ export default function App() {
             errorShowId={errorShowId}
             onRetryShow={handleRetryShow}
             onSelectShow={handleSelectShow}
+            onSelectUniverse={handleSelectUniverse}
             mode="episodes"
             filters={episodesFilters}
             urlMode={urlMode}

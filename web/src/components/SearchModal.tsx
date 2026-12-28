@@ -444,7 +444,8 @@ export function SearchModal({
           <Search className="w-5 h-5 text-[#E50914] shrink-0" />
           <input
             ref={inputRef}
-            type="search"
+            type="text"
+            role="searchbox"
             value={query}
             onChange={(e) => onQueryChange(e.target.value)}
             placeholder="더 지니어스, 크라임씬, 강식당, 출장 십오야, 유 퀴즈, 아는 형님, 게스트·회차 검색..."
@@ -457,9 +458,9 @@ export function SearchModal({
               type="button"
               onClick={() => onQueryChange('')}
               aria-label="검색어 지우기"
-              className="w-8 h-8 rounded-full bg-[#262626] hover:bg-[#363636] flex items-center justify-center text-[#B3B3B3] hover:text-white cursor-pointer"
+              className="h-7 px-2.5 rounded-full bg-[#262626] hover:bg-[#363636] text-[11.5px] font-semibold text-[#D2D2D2] hover:text-white shrink-0 cursor-pointer transition-colors"
             >
-              <X className="w-4 h-4" />
+              지우기
             </button>
           )}
           <button
@@ -476,7 +477,7 @@ export function SearchModal({
         <div
           role="group"
           aria-label="검색 프로그램 필터"
-          className="px-4 sm:px-5 py-2.5 border-b border-white/10 flex items-center gap-1.5 overflow-x-auto no-scrollbar bg-[#161616] shrink-0"
+          className="px-4 sm:px-5 py-2.5 border-b border-white/10 flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar bg-[#161616] shrink-0"
         >
           <button
             type="button"

@@ -44,16 +44,16 @@
     "playlist_id": null,
     "availability_status": "official_compilation",
     "total_original_parts": 3,
-    "total_duration_sec": 5742,
+    "total_duration_sec": 4515,
     "thumbnail_url": "https://i.ytimg.com/vi/pXpqowgLN_k/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/pXpqowgLN_k/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Nw7xZcNWRzc/maxresdefault.jpg",
       "https://i.ytimg.com/vi/ceEK_8wzsrc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/pXpqowgLN_k/sddefault.jpg",
-      "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg",
+      "https://i.ytimg.com/vi/Nw7xZcNWRzc/sddefault.jpg",
       "https://i.ytimg.com/vi/ceEK_8wzsrc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -111,19 +111,19 @@
       "skit_office"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 6515,
+    "total_duration_sec": 4278,
     "thumbnail_url": "https://i.ytimg.com/vi/HnAxqyMeMkI/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/HnAxqyMeMkI/maxresdefault.jpg",
       "https://i.ytimg.com/vi/lsn1hgpN_sg/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/v9qoKeuh9G4/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/qYKNbCmHbqE/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/HnAxqyMeMkI/sddefault.jpg",
       "https://i.ytimg.com/vi/lsn1hgpN_sg/sddefault.jpg",
-      "https://i.ytimg.com/vi/v9qoKeuh9G4/sddefault.jpg"
+      "https://i.ytimg.com/vi/qYKNbCmHbqE/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "tg-s01-e04",
@@ -208,7 +208,7 @@
   {
     "show_id": "the_genius",
     "special_id": "tg-sp-s01-04",
-    "title_ko": "시즌 1 · 시즌 1 준결승 · 결승전 (10~12화)",
+    "title_ko": "시즌 1 · 준결승 · 결승전 (10~12화)",
     "summary_ko": "협동 홀덤과 5:5 게임을 거쳐 홍진호가 초대 우승자에 오른 시즌 1 피날레입니다.",
     "era_id": "tg-s1",
     "episode_ids": [
@@ -250,18 +250,18 @@
       "talk_special"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
+    "availability_status": "official_compilation",
     "total_original_parts": 3,
-    "total_duration_sec": 2265,
+    "total_duration_sec": 4388,
     "thumbnail_url": "https://i.ytimg.com/vi/c6Q73gdYo6I/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/c6Q73gdYo6I/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/d4oVPI76nsc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/HQbyqLmeC-g/maxresdefault.jpg",
       "https://i.ytimg.com/vi/sKU8ABkxWXs/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/c6Q73gdYo6I/sddefault.jpg",
-      "https://i.ytimg.com/vi/d4oVPI76nsc/sddefault.jpg",
+      "https://i.ytimg.com/vi/HQbyqLmeC-g/sddefault.jpg",
       "https://i.ytimg.com/vi/sKU8ABkxWXs/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -451,19 +451,19 @@
       "skit_office"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 5295,
+    "total_duration_sec": 3096,
     "thumbnail_url": "https://i.ytimg.com/vi/yVWnODZe9YU/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/yVWnODZe9YU/maxresdefault.jpg",
       "https://i.ytimg.com/vi/wU-ojBMxjvc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/q31_iU_HRVc/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/_bH_TiWFq2Y/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/yVWnODZe9YU/sddefault.jpg",
       "https://i.ytimg.com/vi/wU-ojBMxjvc/sddefault.jpg",
-      "https://i.ytimg.com/vi/q31_iU_HRVc/sddefault.jpg"
+      "https://i.ytimg.com/vi/_bH_TiWFq2Y/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "tg-s02-e07",
@@ -479,7 +479,7 @@
   {
     "show_id": "the_genius",
     "special_id": "tg-sp-s02-04",
-    "title_ko": "시즌 2 · 시즌 2 준결승 · 결승전 (10~12화)",
+    "title_ko": "시즌 2 · 준결승 · 결승전 (10~12화)",
     "summary_ko": "빅딜과 엘리베이터 게임을 넘어 이상민과 임요환이 맞붙은 시즌 2 결승 아크입니다.",
     "era_id": "tg-s2",
     "episode_ids": [
@@ -523,16 +523,16 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 2064,
+    "total_duration_sec": 2440,
     "thumbnail_url": "https://i.ytimg.com/vi/QXjhp4h67iQ/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/QXjhp4h67iQ/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/nq1opNv5OTM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/c0ortmkxl_Y/maxresdefault.jpg",
       "https://i.ytimg.com/vi/FvNklq48Er4/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/QXjhp4h67iQ/sddefault.jpg",
-      "https://i.ytimg.com/vi/nq1opNv5OTM/sddefault.jpg",
+      "https://i.ytimg.com/vi/c0ortmkxl_Y/sddefault.jpg",
       "https://i.ytimg.com/vi/FvNklq48Er4/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -593,17 +593,17 @@
     "playlist_id": null,
     "availability_status": "official_compilation",
     "total_original_parts": 3,
-    "total_duration_sec": 5294,
+    "total_duration_sec": 5287,
     "thumbnail_url": "https://i.ytimg.com/vi/TJA6XqUtEt8/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/TJA6XqUtEt8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/_ftdjbs2_oc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/JR2fNFf6VAc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/TJA6XqUtEt8/sddefault.jpg",
-      "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg",
-      "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg"
+      "https://i.ytimg.com/vi/_ftdjbs2_oc/sddefault.jpg",
+      "https://i.ytimg.com/vi/JR2fNFf6VAc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "tg-s03-e01",
@@ -727,19 +727,19 @@
       "long_challenge"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 5665,
+    "total_duration_sec": 3270,
     "thumbnail_url": "https://i.ytimg.com/vi/efB0a8k0Ucs/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/efB0a8k0Ucs/maxresdefault.jpg",
       "https://i.ytimg.com/vi/OSgl27t6P1M/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/l5A9Ew548Ic/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/oDVvrFNxySw/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/efB0a8k0Ucs/sddefault.jpg",
       "https://i.ytimg.com/vi/OSgl27t6P1M/sddefault.jpg",
-      "https://i.ytimg.com/vi/l5A9Ew548Ic/sddefault.jpg"
+      "https://i.ytimg.com/vi/oDVvrFNxySw/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "tg-s03-e07",
@@ -755,7 +755,7 @@
   {
     "show_id": "the_genius",
     "special_id": "tg-sp-s03-04",
-    "title_ko": "시즌 3 · 시즌 3 준결승 · 결승전 (10~12화)",
+    "title_ko": "시즌 3 · 준결승 · 결승전 (10~12화)",
     "summary_ko": "체인 옥션과 의심 윷놀이를 거쳐 장동민·오현민이 명승부를 완성한 시즌 3 피날레입니다.",
     "era_id": "tg-s3",
     "episode_ids": [

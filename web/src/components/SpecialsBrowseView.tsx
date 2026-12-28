@@ -27,6 +27,7 @@ import {
 import {
   CROSS_FORMAT_META,
   ORDERED_SHOW_IDS,
+  ORDERED_UNIVERSE_IDS,
   SHOW_FALLBACK_META,
   buildOntologyLabelMap,
   getShowIdsInUniverse,
@@ -43,6 +44,7 @@ export interface SpecialsBrowseViewProps {
   relationships?: RelationshipCatalog | null;
   loadingShowId?: ShowId | null;
   onSelectShow: (showId: ActiveShowFilter) => void;
+  onSelectUniverse?: (universeId: ActiveUniverseFilter) => void;
   filters: BrowseFilterState;
   urlMode: YouTubeUrlMode;
   onFiltersChange: (next: BrowseFilterState) => void;
@@ -261,6 +263,7 @@ export function SpecialsBrowseView({
   relationships = null,
   loadingShowId = null,
   onSelectShow,
+  onSelectUniverse,
   filters,
   urlMode,
   onFiltersChange,
@@ -546,12 +549,66 @@ export function SpecialsBrowseView({
         </div>
       </div>
 
-      {/* Show filter pills */}
+      {/* Universe & Show filter pills */}
       <div className="space-y-2.5">
+        {onSelectUniverse && (
+          <div
+            role="group"
+            aria-label="특집 유니버스 전환"
+            className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pb-0.5"
+          >
+            <button
+              type="button"
+              data-testid="specials-universe-pill-all"
+              aria-pressed={activeUniverse === 'all'}
+              onClick={() => onSelectUniverse('all')}
+              className={`min-h-[30px] px-3 rounded-full text-[11.5px] font-extrabold whitespace-nowrap shrink-0 border transition-colors cursor-pointer ${
+                activeUniverse === 'all'
+                  ? 'bg-[#E50914] border-[#E50914] text-white'
+                  : 'bg-[#181818] border-white/12 text-[#B3B3B3] hover:bg-[#242424] hover:text-white'
+              }`}
+            >
+              전체 12예능
+            </button>
+            {ORDERED_UNIVERSE_IDS.map((uId) => {
+              const uMeta = resolveUniverseMeta(uId, relationships);
+              const uSelected = activeUniverse === uId;
+              const uCount = getShowIdsInUniverse(uId, shows, relationships).length;
+              return (
+                <button
+                  key={uId}
+                  type="button"
+                  data-testid={`specials-universe-pill-${uId}`}
+                  aria-pressed={uSelected}
+                  onClick={() => onSelectUniverse(uId)}
+                  style={
+                    uSelected
+                      ? { borderColor: uMeta.accent_color, backgroundColor: '#252525' }
+                      : undefined
+                  }
+                  className={`min-h-[30px] px-3 rounded-full text-[11.5px] font-bold whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 border transition-colors cursor-pointer ${
+                    uSelected
+                      ? 'text-white'
+                      : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#242424] hover:text-white'
+                  }`}
+                >
+                  <span
+                    aria-hidden="true"
+                    className="w-2 h-2 rounded-full shrink-0"
+                    style={{ backgroundColor: uMeta.accent_color }}
+                  />
+                  <span>{uMeta.short_title}</span>
+                  <span className="text-[10.5px] opacity-75 tabular-nums">({uCount})</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         <div
           role="group"
           aria-label="프로그램별 특집 선택"
-          className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"
+          className="flex items-center sm:flex-wrap gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar pb-1"
         >
           {loadedShowCount >= 2 && (
             <button
@@ -755,7 +812,7 @@ export function SpecialsBrowseView({
                     : 'bg-[#1E1E1E] text-[#D2D2D2] hover:bg-[#2C2C2C] hover:text-white'
                 }`}
               >
-                원본 완편만
+                원본·분할 완편만
               </button>
 
               <button
