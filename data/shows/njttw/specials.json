@@ -39,15 +39,27 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery",
+      "game_quiz",
+      "long_challenge"
     ],
     "playlist_id": null,
-    "availability_status": "unavailable_on_youtube",
-    "total_original_parts": 0,
-    "total_duration_sec": 0,
-    "thumbnail_url": null,
-    "preview_thumbnails": [],
-    "preview_hq_thumbnails": [],
+    "availability_status": "segmented_only",
+    "total_original_parts": 33,
+    "total_duration_sec": 11428,
+    "thumbnail_url": "https://i.ytimg.com/vi/mb0f0Y3MwwM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/mb0f0Y3MwwM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/aoWMDyQx6Mg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/8crDhdqtHe8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/CJFRTSVY7kU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/mb0f0Y3MwwM/sddefault.jpg",
+      "https://i.ytimg.com/vi/aoWMDyQx6Mg/sddefault.jpg",
+      "https://i.ytimg.com/vi/8crDhdqtHe8/sddefault.jpg",
+      "https://i.ytimg.com/vi/CJFRTSVY7kU/sddefault.jpg"
+    ],
     "special_type": "multi_arc",
     "entry_episode_id": "nj-s01-e01",
     "co_aired_special_ids": [],
@@ -103,7 +115,10 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "talk_special",
+      "chase_mystery",
+      "long_challenge"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
@@ -169,15 +184,20 @@
     },
     "cross_formats": [
       "travel_survival",
+      "talk_special",
       "game_quiz"
     ],
     "playlist_id": null,
-    "availability_status": "unavailable_on_youtube",
-    "total_original_parts": 0,
-    "total_duration_sec": 0,
-    "thumbnail_url": null,
-    "preview_thumbnails": [],
-    "preview_hq_thumbnails": [],
+    "availability_status": "official_compilation",
+    "total_original_parts": 1,
+    "total_duration_sec": 6726,
+    "thumbnail_url": "https://i.ytimg.com/vi/Kz8v7P1FAWM/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/Kz8v7P1FAWM/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/Kz8v7P1FAWM/sddefault.jpg"
+    ],
     "special_type": "single_classic",
     "entry_episode_id": "nj-s02p5-e01",
     "co_aired_special_ids": [],
@@ -234,15 +254,29 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "skit_office",
+      "music_festival",
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
-    "availability_status": "unavailable_on_youtube",
-    "total_original_parts": 0,
-    "total_duration_sec": 0,
-    "thumbnail_url": null,
-    "preview_thumbnails": [],
-    "preview_hq_thumbnails": [],
+    "availability_status": "official_compilation",
+    "total_original_parts": 30,
+    "total_duration_sec": 35408,
+    "thumbnail_url": "https://i.ytimg.com/vi/st_gC4bnoMU/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/st_gC4bnoMU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/QBf6L5NWcmk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/LdsY6EKjTuw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xml8kCThifs/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/st_gC4bnoMU/sddefault.jpg",
+      "https://i.ytimg.com/vi/QBf6L5NWcmk/sddefault.jpg",
+      "https://i.ytimg.com/vi/LdsY6EKjTuw/sddefault.jpg",
+      "https://i.ytimg.com/vi/xml8kCThifs/sddefault.jpg"
+    ],
     "special_type": "multi_arc",
     "entry_episode_id": "nj-s03-e01",
     "co_aired_special_ids": [],
@@ -300,20 +334,27 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "talk_special",
+      "chase_mystery",
+      "skit_office"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 2,
-    "total_duration_sec": 2380,
-    "thumbnail_url": "https://i.ytimg.com/vi/r8b4-AvzkDU/maxresdefault.jpg",
+    "availability_status": "segmented_only",
+    "total_original_parts": 127,
+    "total_duration_sec": 36372,
+    "thumbnail_url": "https://i.ytimg.com/vi/9d6YkD2yCws/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/r8b4-AvzkDU/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/x0GIwup0FsI/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/9d6YkD2yCws/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/v36UWU7LOLw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/qXMJXJRC1Wo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/zMxGEzd5Aqc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/r8b4-AvzkDU/sddefault.jpg",
-      "https://i.ytimg.com/vi/x0GIwup0FsI/sddefault.jpg"
+      "https://i.ytimg.com/vi/9d6YkD2yCws/sddefault.jpg",
+      "https://i.ytimg.com/vi/v36UWU7LOLw/sddefault.jpg",
+      "https://i.ytimg.com/vi/qXMJXJRC1Wo/sddefault.jpg",
+      "https://i.ytimg.com/vi/zMxGEzd5Aqc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "nj-s04-e01",
@@ -366,24 +407,27 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "skit_office",
+      "music_festival",
+      "long_challenge"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
-    "total_original_parts": 5,
-    "total_duration_sec": 13887,
-    "thumbnail_url": "https://i.ytimg.com/vi/jgstjrp8Euw/maxresdefault.jpg",
+    "availability_status": "segmented_only",
+    "total_original_parts": 65,
+    "total_duration_sec": 12195,
+    "thumbnail_url": "https://i.ytimg.com/vi/uk8rcf_-Fus/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/jgstjrp8Euw/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/kZBQy-Az7oY/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/wfFo00YWPAI/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/_DQpxAVh3e8/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/uk8rcf_-Fus/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/hUAvjmEQi3g/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/hRjMD_kE2t4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/4ds6UvR7eIA/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/jgstjrp8Euw/sddefault.jpg",
-      "https://i.ytimg.com/vi/kZBQy-Az7oY/sddefault.jpg",
-      "https://i.ytimg.com/vi/wfFo00YWPAI/sddefault.jpg",
-      "https://i.ytimg.com/vi/_DQpxAVh3e8/sddefault.jpg"
+      "https://i.ytimg.com/vi/uk8rcf_-Fus/sddefault.jpg",
+      "https://i.ytimg.com/vi/hUAvjmEQi3g/sddefault.jpg",
+      "https://i.ytimg.com/vi/hRjMD_kE2t4/sddefault.jpg",
+      "https://i.ytimg.com/vi/4ds6UvR7eIA/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "nj-s05-e01",
@@ -436,24 +480,26 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
     "total_original_parts": 4,
-    "total_duration_sec": 7690,
+    "total_duration_sec": 7691,
     "thumbnail_url": "https://i.ytimg.com/vi/U-fHF2FawBs/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/U-fHF2FawBs/maxresdefault.jpg",
       "https://i.ytimg.com/vi/ELw4HpKoJlw/maxresdefault.jpg",
       "https://i.ytimg.com/vi/uF2XdPpMP7M/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/K6Aestf7ROg/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/ZgOUBkNto9U/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/U-fHF2FawBs/sddefault.jpg",
       "https://i.ytimg.com/vi/ELw4HpKoJlw/sddefault.jpg",
       "https://i.ytimg.com/vi/uF2XdPpMP7M/sddefault.jpg",
-      "https://i.ytimg.com/vi/K6Aestf7ROg/sddefault.jpg"
+      "https://i.ytimg.com/vi/ZgOUBkNto9U/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "nj-s06-e01",
@@ -512,7 +558,12 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "skit_office",
+      "music_festival",
+      "chase_mystery",
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -588,7 +639,10 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery",
+      "skit_office",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",

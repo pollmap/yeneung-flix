@@ -4,7 +4,9 @@ import { fileURLToPath } from 'node:url';
 import { cleanup, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { NetflixHeader } from '../components/NetflixHeader';
+import { YeneungFlixLogo } from '../components/BrandAssets';
 import { ShowHubStrip } from '../components/ShowHubStrip';
+import { TitleCard } from '../components/TitleCard';
 import { Top10Rail } from '../components/Top10Rail';
 import { installAllTestDatasets } from './testDataset';
 
@@ -132,6 +134,16 @@ describe('YeneungFlix Overhaul Quality & Zero-Bloat Guards', () => {
     const logoImg = headerContainer.querySelector('img[alt*="로고"]') as HTMLImageElement | null;
     expect(logoImg?.getAttribute('src')).toContain('brand/yeneungflix-logo.png');
     expect(logoImg?.className).not.toContain('drop-shadow');
+    const defaultW = Number(logoImg?.getAttribute('width'));
+    const defaultH = Number(logoImg?.getAttribute('height'));
+    expect(defaultH).toBeGreaterThan(0);
+    expect(defaultW / defaultH).toBeCloseTo(760 / 136, 1);
+
+    const { container: scaledLogoContainer } = render(<YeneungFlixLogo height={68} />);
+    const scaledImg = scaledLogoContainer.querySelector('img') as HTMLImageElement;
+    expect(Number(scaledImg.getAttribute('width'))).toBe(380);
+    expect(Number(scaledImg.getAttribute('height'))).toBe(68);
+    expect(scaledImg.className).not.toContain('drop-shadow');
 
     render(
       <ShowHubStrip
@@ -161,6 +173,31 @@ describe('YeneungFlix Overhaul Quality & Zero-Bloat Guards', () => {
     for (let i = 1; i <= 10; i += 1) {
       const card = screen.getByTestId(`top10-item-${i}`);
       expect(card.querySelectorAll('img').length).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it('renders {N}부작 without leftover synthetic N letter badge on multi-episode TitleCards', () => {
+    const { shows, hub, datasets } = installAllTestDatasets();
+    const multiSpecialUnit = hub.hero_candidates[0];
+
+    for (const variant of ['rail', 'grid'] as const) {
+      const { container, unmount } = render(
+        <TitleCard
+          item={multiSpecialUnit}
+          loadedShows={datasets}
+          shows={shows}
+          urlMode="https"
+          variant={variant}
+          onOpenDetail={vi.fn()}
+          onOpenQueueSheet={vi.fn()}
+        />
+      );
+      expect(container.textContent).toContain(`${multiSpecialUnit.episode_count}부작`);
+      const exactNSpans = Array.from(container.querySelectorAll('span')).filter(
+        (el) => el.textContent?.trim() === 'N'
+      );
+      expect(exactNSpans).toHaveLength(0);
+      unmount();
     }
   });
 });

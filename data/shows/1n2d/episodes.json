@@ -52,7 +52,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": null,
@@ -151,7 +152,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e001",
@@ -249,7 +251,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e002",
@@ -346,7 +349,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e003",
@@ -443,7 +447,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e004",
@@ -539,7 +544,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e005",
@@ -635,7 +641,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e006",
@@ -735,7 +742,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e007",
@@ -836,7 +844,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e008",
@@ -1145,7 +1154,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e011",
@@ -1246,7 +1256,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e012",
@@ -1343,7 +1354,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e013",
@@ -1440,7 +1452,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e014",
@@ -1540,7 +1553,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e015",
@@ -1639,7 +1653,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e016",
@@ -1841,7 +1856,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e018",
@@ -1942,7 +1958,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e019",
@@ -2142,7 +2159,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e021",
@@ -2241,7 +2259,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e022",
@@ -2337,7 +2356,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e023",
@@ -2434,7 +2454,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e024",
@@ -2530,7 +2551,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e025",
@@ -2627,7 +2649,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e026",
@@ -2724,7 +2747,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e027",
@@ -2823,7 +2847,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e028",
@@ -2919,7 +2944,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e029",
@@ -3017,7 +3043,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e030",
@@ -3118,7 +3145,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e031",
@@ -3218,7 +3246,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e032",
@@ -3317,7 +3346,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e033",
@@ -3514,7 +3544,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e035",
@@ -3610,7 +3641,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e036",
@@ -3708,7 +3740,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e037",
@@ -3806,7 +3839,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e038",
@@ -3999,7 +4033,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e040",
@@ -4197,7 +4232,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e042",
@@ -4302,7 +4338,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e043",
@@ -4403,7 +4440,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e044",
@@ -4500,7 +4538,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e045",
@@ -4597,7 +4636,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e046",
@@ -4695,7 +4735,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e047",
@@ -4793,7 +4834,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "long_challenge",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e048",
@@ -4891,7 +4934,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e049",
@@ -4987,7 +5031,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e050",
@@ -5083,7 +5128,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e051",
@@ -5180,7 +5226,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e052",
@@ -5281,7 +5328,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e053",
@@ -5380,7 +5428,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e054",
@@ -5486,7 +5535,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e055",
@@ -6075,7 +6125,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e061",
@@ -6175,7 +6226,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e062",
@@ -6275,7 +6327,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e063",
@@ -6374,7 +6427,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e064",
@@ -6472,7 +6526,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e065",
@@ -6570,7 +6625,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e066",
@@ -6670,7 +6726,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e067",
@@ -6767,7 +6824,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e068",
@@ -6866,7 +6924,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e069",
@@ -6963,7 +7022,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e070",
@@ -7060,7 +7120,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e071",
@@ -7161,7 +7222,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e072",
@@ -7265,7 +7327,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e073",
@@ -7368,7 +7431,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e074",
@@ -7467,7 +7531,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e075",
@@ -7563,7 +7628,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e076",
@@ -7659,7 +7725,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e077",
@@ -7755,7 +7822,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e078",
@@ -7857,7 +7925,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e079",
@@ -7963,7 +8032,9 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e080",
@@ -8063,7 +8134,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e081",
@@ -8162,7 +8234,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e082",
@@ -8264,7 +8337,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e083",
@@ -8459,7 +8533,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e085",
@@ -8556,7 +8631,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e086",
@@ -8655,7 +8731,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e087",
@@ -8760,7 +8837,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e088",
@@ -8865,7 +8943,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e089",
@@ -8963,7 +9042,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e090",
@@ -9058,7 +9138,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e091",
@@ -9158,7 +9239,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e092",
@@ -9262,7 +9344,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e093",
@@ -9362,7 +9445,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e094",
@@ -9459,7 +9543,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e095",
@@ -9555,7 +9640,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e096",
@@ -9655,7 +9741,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e097",
@@ -9756,7 +9843,9 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e098",
@@ -9855,7 +9944,9 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e099",
@@ -10147,7 +10238,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e102",
@@ -10244,7 +10336,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e103",
@@ -10349,7 +10442,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e104",
@@ -10457,7 +10551,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e105",
@@ -10557,7 +10652,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e106",
@@ -10653,7 +10749,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e107",
@@ -10751,7 +10848,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e108",
@@ -10849,7 +10947,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e109",
@@ -10947,7 +11046,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e110",
@@ -11045,7 +11145,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e111",
@@ -11142,7 +11243,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e112",
@@ -11240,7 +11342,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e113",
@@ -11535,7 +11638,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e116",
@@ -11632,7 +11736,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e117",
@@ -11729,7 +11834,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e118",
@@ -11826,7 +11932,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e119",
@@ -11922,7 +12029,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e120",
@@ -12019,7 +12127,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e121",
@@ -12121,7 +12230,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e122",
@@ -12223,7 +12333,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e123",
@@ -12325,7 +12436,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e124",
@@ -12425,7 +12537,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e125",
@@ -12526,7 +12639,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e126",
@@ -12626,7 +12740,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e127",
@@ -12724,7 +12839,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e128",
@@ -12823,7 +12939,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e129",
@@ -12927,7 +13044,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e130",
@@ -13031,7 +13149,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e131",
@@ -13134,7 +13253,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e132",
@@ -13232,7 +13353,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e133",
@@ -13328,7 +13450,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e134",
@@ -13426,7 +13549,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e135",
@@ -13530,7 +13654,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e136",
@@ -13631,7 +13756,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e137",
@@ -13732,7 +13858,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e138",
@@ -13834,7 +13961,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e139",
@@ -14239,7 +14367,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e143",
@@ -14335,7 +14464,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e144",
@@ -14432,7 +14562,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e145",
@@ -14527,7 +14658,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e146",
@@ -14622,7 +14754,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e147",
@@ -14717,7 +14850,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e148",
@@ -14815,7 +14949,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e149",
@@ -14917,7 +15052,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e150",
@@ -15018,7 +15154,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e151",
@@ -15117,7 +15254,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e152",
@@ -15215,7 +15353,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e153",
@@ -15711,7 +15850,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e158",
@@ -15812,7 +15952,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e159",
@@ -15911,7 +16052,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e160",
@@ -16008,7 +16150,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e161",
@@ -16200,7 +16343,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e163",
@@ -16299,7 +16443,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e164",
@@ -16397,7 +16542,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e165",
@@ -16493,7 +16639,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e166",
@@ -16590,7 +16737,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e167",
@@ -16695,7 +16843,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e168",
@@ -16804,7 +16953,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e169",
@@ -16905,7 +17055,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e170",
@@ -17000,7 +17152,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e171",
@@ -17096,7 +17249,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e172",
@@ -17194,7 +17348,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e173",
@@ -17392,7 +17547,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e175",
@@ -17489,7 +17645,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e176",
@@ -17583,7 +17740,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e177",
@@ -17678,7 +17836,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e178",
@@ -17779,7 +17938,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e179",
@@ -17882,7 +18042,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e180",
@@ -17982,7 +18143,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e181",
@@ -18079,7 +18241,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e182",
@@ -18174,7 +18337,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e183",
@@ -18272,7 +18436,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e184",
@@ -18372,7 +18537,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e185",
@@ -18473,7 +18639,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e186",
@@ -18573,7 +18740,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e187",
@@ -18669,7 +18837,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e188",
@@ -18767,7 +18936,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e189",
@@ -18865,7 +19035,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e190",
@@ -18962,7 +19133,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e191",
@@ -19066,7 +19238,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e192",
@@ -19173,7 +19346,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e193",
@@ -19282,7 +19456,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e194",
@@ -19388,7 +19563,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e195",
@@ -19492,7 +19668,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e196",
@@ -19780,7 +19957,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e199",
@@ -19878,7 +20056,9 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e200",
@@ -20082,7 +20262,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e202",
@@ -20389,7 +20570,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e205",
@@ -20494,7 +20676,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e206",
@@ -20598,7 +20781,9 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e207",
@@ -20702,7 +20887,9 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "long_challenge",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e208",
@@ -20806,7 +20993,9 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e209",
@@ -20999,7 +21188,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e211",
@@ -21096,7 +21286,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e212",
@@ -21294,7 +21485,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e214",
@@ -21391,7 +21583,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e215",
@@ -21588,7 +21781,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e217",
@@ -21782,7 +21976,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e219",
@@ -21880,7 +22075,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e220",
@@ -22177,7 +22373,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e223",
@@ -22283,7 +22480,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e224",
@@ -22388,7 +22586,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e225",
@@ -22687,7 +22886,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e228",
@@ -22986,7 +23186,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "1n2d-s01-e231",

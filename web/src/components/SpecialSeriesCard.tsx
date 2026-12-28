@@ -156,7 +156,7 @@ export function SpecialSeriesCard({
         </button>
 
         <div className="pointer-events-none absolute top-2 left-2 flex items-center gap-1.5">
-          <div className="flex items-center gap-1.5 px-2 py-0.5 rounded-[3px] bg-black/80 backdrop-blur-sm border border-white/10">
+          <div className="flex items-center gap-1.5 px-2 py-0.5 rounded-[3px] bg-[#141414]/90 backdrop-blur-md border border-white/15">
             <span
               aria-hidden="true"
               className={`w-1.5 h-1.5 rounded-full shrink-0 ${
@@ -167,11 +167,11 @@ export function SpecialSeriesCard({
               {isMultiArc ? `${orderedArc.length}부작 연작` : `단편 · ${unit.entryEpisode.episode_number}화`}
             </span>
           </div>
-          {!hideShowBadge && <ShowBadgePill showId={unit.showId} label={showShort} size="sm" />}
+          {!hideShowBadge && <ShowBadgePill showId={unit.showId} label={showShort} size="sm" onMedia />}
         </div>
 
         {playlistBadgeText && (
-          <div className="pointer-events-none absolute top-2 right-2 flex items-center gap-1 px-2 py-0.5 rounded-[3px] bg-black/80 backdrop-blur-sm border border-white/10">
+          <div className="pointer-events-none absolute top-2 right-2 flex items-center gap-1 px-2 py-0.5 rounded-[3px] bg-[#141414]/90 backdrop-blur-md border border-white/15">
             <ListVideo
               className={`w-3 h-3 shrink-0 ${
                 plan.level === 1 && plan.playlistId ? 'text-[#60A5FA]' : 'text-[#F5C518]'

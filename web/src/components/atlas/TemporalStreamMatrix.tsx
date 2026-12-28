@@ -62,10 +62,10 @@ const STATUS_ATLAS_PALETTE: Record<
 };
 
 const SVG_W = 880;
-const SVG_H = 282;
-const PAD_L = 38;
+const SVG_H = 278;
+const PAD_L = 40;
 const PAD_R = 24;
-const PAD_T = 44;
+const PAD_T = 40;
 const PAD_B = 34;
 const PLOT_W = SVG_W - PAD_L - PAD_R;
 const PLOT_H = SVG_H - PAD_T - PAD_B;
@@ -536,7 +536,7 @@ export function TemporalStreamMatrix({
                     x={PAD_L - 8}
                     y={y + 3.5}
                     textAnchor="end"
-                    fill="#808080"
+                    fill="#9A9A9A"
                     fontSize={10}
                     className="tabular-nums"
                   >
@@ -546,12 +546,23 @@ export function TemporalStreamMatrix({
               );
             })}
 
+            <text
+              x={PAD_L - 8}
+              y={PAD_T + PLOT_H + 3.5}
+              textAnchor="end"
+              fill="#9A9A9A"
+              fontSize={10}
+              className="tabular-nums"
+            >
+              0화
+            </text>
+
             <line
               x1={PAD_L}
               y1={PAD_T + PLOT_H}
               x2={SVG_W - PAD_R}
               y2={PAD_T + PLOT_H}
-              stroke="rgba(245,242,235,0.18)"
+              stroke="rgba(245,242,235,0.22)"
               strokeWidth={1}
             />
 
@@ -590,17 +601,47 @@ export function TemporalStreamMatrix({
               </g>
             )}
 
+            <rect
+              x={focusedX - 10}
+              y={PAD_T - 2}
+              width={20}
+              height={PLOT_H + 2}
+              rx={2}
+              fill="#F5F2EB"
+              fillOpacity={0.05}
+              className="pointer-events-none"
+            />
             <line
               x1={focusedX}
-              y1={PAD_T - 4}
+              y1={PAD_T - 6}
               x2={focusedX}
               y2={PAD_T + PLOT_H}
               stroke="#F5F2EB"
-              strokeWidth={1.2}
+              strokeWidth={1.3}
               strokeDasharray="3 2"
-              strokeOpacity={0.7}
+              strokeOpacity={0.8}
               className="pointer-events-none"
             />
+            <rect
+              x={Math.max(PAD_L, Math.min(SVG_W - PAD_R - 46, focusedX - 23))}
+              y={PAD_T - 26}
+              width={46}
+              height={18}
+              rx={3}
+              fill="#F5F2EB"
+              className="pointer-events-none"
+            />
+            <text
+              x={Math.max(PAD_L + 23, Math.min(SVG_W - PAD_R - 23, focusedX))}
+              y={PAD_T - 13.5}
+              textAnchor="middle"
+              fill="#141414"
+              fontSize={10}
+              fontWeight={800}
+              className="tabular-nums pointer-events-none"
+            >
+              {focusedYear}
+            </text>
 
             {streamData.map((pt, idx) => {
               const x = xForIdx(idx);
@@ -620,9 +661,9 @@ export function TemporalStreamMatrix({
                       x={x}
                       y={SVG_H - 10}
                       textAnchor="middle"
-                      fill={isFocused ? '#F5F2EB' : '#808080'}
-                      fontSize={isFocused ? 11 : 9.5}
-                      fontWeight={isFocused ? 800 : 500}
+                      fill={isFocused ? '#F5F2EB' : '#B3B3B3'}
+                      fontSize={isFocused ? 11.5 : 10.5}
+                      fontWeight={isFocused ? 800 : 600}
                       className="tabular-nums pointer-events-none"
                     >
                       {streamData.length > 12 ? `'${String(pt.year).slice(2)}` : pt.year}

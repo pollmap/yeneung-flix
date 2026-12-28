@@ -3564,6 +3564,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -3670,6 +3671,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge"
     ],
@@ -3777,6 +3779,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge"
     ],
@@ -3870,6 +3873,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge"
     ],
@@ -3976,6 +3980,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4081,6 +4086,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4173,6 +4179,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge"
     ],
@@ -4279,6 +4286,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4385,6 +4393,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge"
     ],
@@ -4478,6 +4487,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge"
     ],
@@ -4586,6 +4596,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4679,6 +4690,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4786,6 +4798,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4891,6 +4904,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -4997,6 +5011,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -5092,6 +5107,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -5187,6 +5203,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "skit_office"
     ],
@@ -5298,6 +5315,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "skit_office"
     ],
@@ -5409,6 +5427,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "skit_office"
     ],
@@ -5518,6 +5537,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special"
     ],
     "relations": {
@@ -6509,7 +6529,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e008",
@@ -6629,7 +6650,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e009",
@@ -6751,7 +6773,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e010",
@@ -6873,7 +6896,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e011",
@@ -8210,7 +8234,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e021",
@@ -8416,7 +8441,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e023",
@@ -8863,7 +8889,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e027",
@@ -10584,7 +10611,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e040",
@@ -14706,7 +14734,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e074",
@@ -20360,7 +20389,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e112",
@@ -20589,7 +20619,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e114",
@@ -26208,7 +26239,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e155",
@@ -26327,7 +26359,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e156",
@@ -27492,7 +27525,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e164",
@@ -30336,7 +30370,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e184",
@@ -35265,7 +35300,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e216",
@@ -35630,7 +35666,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e219",
@@ -35754,7 +35791,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e220",
@@ -35990,7 +36028,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e222",
@@ -42071,7 +42110,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e261",
@@ -42186,7 +42226,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e262",
@@ -43461,7 +43502,8 @@
     },
     "cross_formats": [
       "skit_office",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e271",
@@ -43585,7 +43627,8 @@
     },
     "cross_formats": [
       "skit_office",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e272",
@@ -44173,7 +44216,8 @@
     },
     "cross_formats": [
       "skit_office",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e277",
@@ -44299,7 +44343,8 @@
     },
     "cross_formats": [
       "skit_office",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e278",
@@ -45137,7 +45182,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e285",
@@ -45811,7 +45857,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e289",
@@ -46043,7 +46090,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e291",
@@ -46142,7 +46190,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e292",
@@ -47393,7 +47442,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e302",
@@ -47655,7 +47705,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e304",
@@ -47902,7 +47953,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e306",
@@ -49027,7 +49079,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e314",
@@ -49131,7 +49184,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e315",
@@ -50688,7 +50742,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e327",
@@ -50797,7 +50852,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e328",
@@ -52154,7 +52210,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e337",
@@ -52832,7 +52889,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e341",
@@ -55105,7 +55163,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e355",
@@ -55248,7 +55307,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e356",
@@ -56174,7 +56234,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e360",
@@ -57689,7 +57750,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e366",
@@ -57813,7 +57875,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e367",
@@ -62584,7 +62647,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e393",
@@ -67585,7 +67649,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e432",
@@ -69640,7 +69705,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e447",
@@ -69755,7 +69821,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e448",
@@ -69886,7 +69953,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e449",
@@ -70002,7 +70070,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e450",
@@ -76944,7 +77013,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e500",
@@ -77433,7 +77503,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e504",
@@ -79215,7 +79286,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e518",
@@ -81191,7 +81263,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e526",
@@ -85157,7 +85230,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ic-s03-e555",

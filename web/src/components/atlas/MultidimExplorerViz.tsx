@@ -25,7 +25,7 @@ import {
   resolveShowShortTitle,
 } from '../../lib/formatters';
 import { buildOrderedSpecialArc } from '../../lib/seriesEntry';
-import { buildEpisodeLinkPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
+import { buildEpisodeLinkPlan, buildHubUnitPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
 import { CrossFormatBadge, ShowBadgePill } from '../BrandAssets';
 import { ThumbnailImage, getEpisodeThumbnailUrls } from '../ThumbnailImage';
 import type { DetailTarget } from '../DetailModal';
@@ -42,11 +42,11 @@ export interface MultidimExplorerVizProps {
 type ExplorerDatasetMode = 'specials' | 'episodes';
 
 const SVG_W = 880;
-const SVG_H = 380;
-const PAD_L = 54;
+const SVG_H = 386;
+const PAD_L = 58;
 const PAD_R = 24;
 const PAD_T = 26;
-const PAD_B = 38;
+const PAD_B = 42;
 const PLOT_W = SVG_W - PAD_L - PAD_R;
 const PLOT_H = SVG_H - PAD_T - PAD_B;
 
@@ -217,6 +217,36 @@ export function MultidimExplorerViz({
     activeDatum?.kind === 'special' && activeSpecial && activeOrderedArc.length >= 2
   );
 
+  const activeHubUnit = useMemo(() => {
+    if (!activeDatum || loadedShow) return null;
+    const pool = [
+      ...(hub.top10_units ?? []),
+      ...(hub.hero_candidates ?? []),
+      ...(hub.themed_rails ?? []).flatMap((r) => r.items),
+      ...(hub.atlas_overview?.contact_sheet ?? []),
+    ];
+    return (
+      pool.find((u) => u.show_id === activeDatum.showId && u.id === activeDatum.id) ??
+      pool.find(
+        (u) =>
+          u.show_id === activeDatum.showId &&
+          u.entry_episode_id === activeDatum.entryEpisodeId
+      ) ??
+      null
+    );
+  }, [activeDatum, hub, loadedShow]);
+
+  const activeRandomCard = useMemo(() => {
+    if (!activeDatum || loadedShow) return null;
+    return (
+      (hub.random_pool ?? []).find(
+        (r) =>
+          r.show_id === activeDatum.showId &&
+          (r.id === activeDatum.id || r.entry_episode_id === activeDatum.entryEpisodeId)
+      ) ?? null
+    );
+  }, [activeDatum, hub.random_pool, loadedShow]);
+
   const activePlayPlan = useMemo(() => {
     if (loadedShow && isMultiSpecialPlay && activeSpecial) {
       const isReverseOrder = Boolean(
@@ -228,28 +258,51 @@ export function MultidimExplorerViz({
     if (activeEpisode) {
       return buildEpisodeLinkPlan(activeEpisode, { urlMode });
     }
+    if (!loadedShow && activeDatum) {
+      return (
+        buildHubUnitPlan({
+          titleKo: activeDatum.titleKo,
+          videoIds: activeHubUnit?.video_ids,
+          playlistId: activeHubUnit?.playlist_id,
+          watchVideoId: activeRandomCard?.watch_video_id,
+          availabilityStatus:
+            activeHubUnit?.availability_status ??
+            activeRandomCard?.availability_status ??
+            activeDatum.availabilityStatus,
+          urlMode,
+        }) ?? null
+      );
+    }
     return null;
-  }, [activeEpisode, activeOrderedArc, activeSpecial, isMultiSpecialPlay, loadedShow, urlMode]);
+  }, [
+    activeDatum,
+    activeEpisode,
+    activeHubUnit,
+    activeOrderedArc,
+    activeRandomCard,
+    activeSpecial,
+    isMultiSpecialPlay,
+    loadedShow,
+    urlMode,
+  ]);
 
   const activeThumb = useMemo(() => {
     if (activeEpisode) return getEpisodeThumbnailUrls(activeEpisode);
     if (!activeDatum) return null;
-    const hubMatch =
-      hub.top10_units.find(
-        (u) => u.show_id === activeDatum.showId && u.id === activeDatum.id
-      ) ??
-      hub.hero_candidates.find(
-        (u) => u.show_id === activeDatum.showId && u.id === activeDatum.id
-      ) ??
-      hub.themed_rails
-        .flatMap((r) => r.items)
-        .find((u) => u.show_id === activeDatum.showId && u.id === activeDatum.id);
-    if (!hubMatch) return null;
-    return {
-      thumbnailUrl: hubMatch.thumbnail_url ?? null,
-      hqThumbnailUrl: hubMatch.hq_thumbnail_url ?? null,
-    };
-  }, [activeDatum, activeEpisode, hub]);
+    if (activeHubUnit) {
+      return {
+        thumbnailUrl: activeHubUnit.thumbnail_url ?? null,
+        hqThumbnailUrl: activeHubUnit.hq_thumbnail_url ?? null,
+      };
+    }
+    if (activeRandomCard?.thumbnail_url) {
+      return {
+        thumbnailUrl: activeRandomCard.thumbnail_url,
+        hqThumbnailUrl: null,
+      };
+    }
+    return null;
+  }, [activeDatum, activeEpisode, activeHubUnit, activeRandomCard]);
 
   const sameYearAll = useMemo(() => {
     if (!activeDatum) return [];
@@ -550,8 +603,9 @@ export function MultidimExplorerViz({
                         x={x}
                         y={SVG_H - 12}
                         textAnchor="middle"
-                        fill="#808080"
-                        fontSize={10}
+                        fill="#B3B3B3"
+                        fontSize={10.5}
+                        fontWeight={600}
                         opacity={overlapsXTag ? 0 : 1}
                         className="tabular-nums"
                       >

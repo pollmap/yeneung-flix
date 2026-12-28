@@ -208,11 +208,11 @@ def assert_dist_and_brand_contracts() -> None:
     )
     for needle in (
         '<meta name="theme-color" content="#141414"',
-        "./favicon.ico?v=20261228",
-        "./icons/favicon-16.png?v=20261228",
-        "./icons/favicon-32.png?v=20261228",
-        "./icons/apple-touch-icon-180.png?v=20261228",
-        "https://pollmap.github.io/yeneung-flix/og-image.png?v=20261228",
+        "./favicon.ico?v=20261229",
+        "./icons/favicon-16.png?v=20261229",
+        "./icons/favicon-32.png?v=20261229",
+        "./icons/apple-touch-icon-180.png?v=20261229",
+        "https://pollmap.github.io/yeneung-flix/og-image.png?v=20261229",
     ):
         assert needle in index_html, f"dist/index.html missing expected metadata: {needle}"
 
@@ -220,15 +220,15 @@ def assert_dist_and_brand_contracts() -> None:
 def assert_http_assets_ok(base_url: str) -> None:
     paths = [
         "",
-        "favicon.ico?v=20261228",
-        "og-image.png?v=20261228",
+        "favicon.ico?v=20261229",
+        "og-image.png?v=20261229",
         "brand/yeneungflix-logo.png",
         *(f"brand/{sid}.png" for sid in SHOW_IDS),
-        "icons/favicon-16.png?v=20261228",
-        "icons/favicon-32.png?v=20261228",
-        "icons/icon-192.png?v=20261228",
-        "icons/icon-512.png?v=20261228",
-        "icons/apple-touch-icon-180.png?v=20261228",
+        "icons/favicon-16.png?v=20261229",
+        "icons/favicon-32.png?v=20261229",
+        "icons/icon-192.png?v=20261229",
+        "icons/icon-512.png?v=20261229",
+        "icons/apple-touch-icon-180.png?v=20261229",
         "manifest.webmanifest",
         "data/shows.json",
         "data/hub_index.json",
@@ -313,6 +313,52 @@ def assert_no_horizontal_overflow(page: Page, context_label: str) -> None:
     )
     assert not metrics["clipped"], (
         f"[{context_label}] Clipped controls outside viewport: {metrics['clipped']}"
+    )
+    assert_header_no_overlap(page, context_label)
+
+
+def assert_header_no_overlap(page: Page, context_label: str) -> None:
+    collisions = page.evaluate(
+        """() => {
+            const controls = Array.from(document.querySelectorAll('header button, header a'))
+                .map((el) => {
+                    const style = window.getComputedStyle(el);
+                    const r = el.getBoundingClientRect();
+                    return {
+                        el,
+                        visible: style.display !== 'none' && style.visibility !== 'hidden' && r.width > 0 && r.height > 0,
+                        left: r.left,
+                        right: r.right,
+                        top: r.top,
+                        bottom: r.bottom,
+                        label: (el.getAttribute('data-testid') || el.getAttribute('aria-label') || el.innerText || '').trim().slice(0, 40),
+                    };
+                })
+                .filter((item) => item.visible);
+
+            const hits = [];
+            for (let i = 0; i < controls.length; i += 1) {
+                for (let j = i + 1; j < controls.length; j += 1) {
+                    const a = controls[i];
+                    const b = controls[j];
+                    if (a.el.contains(b.el) || b.el.contains(a.el)) continue;
+                    const overlapX = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+                    const overlapY = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+                    if (overlapX > 1.0 && overlapY > 1.0) {
+                        hits.push({
+                            a: a.label,
+                            b: b.label,
+                            overlapX: Math.round(overlapX * 10) / 10,
+                            overlapY: Math.round(overlapY * 10) / 10,
+                        });
+                    }
+                }
+            }
+            return hits;
+        }"""
+    )
+    assert not collisions, (
+        f"[{context_label}] Header controls overlap each other: {collisions}"
     )
 
 
@@ -574,25 +620,47 @@ def verify_unified_atlas(
     nav_buttons = atlas.get_by_role("navigation", name="아틀라스 장 이동").get_by_role("button")
     assert nav_buttons.count() == 4, f"[{context_label}] Expected 4 atlas chapters"
 
-    if capture_desktop_shot:
-        atlas.evaluate("node => node.scrollIntoView({ block: 'start', behavior: 'instant' })")
-        page.wait_for_timeout(120)
-        saved_screenshots.append(save_screenshot(page, screenshot_dir, "atlas_desktop_1440.png"))
-
     # 01 TemporalStreamMatrix
     stream = page.get_by_test_id("atlas-streamgraph")
     stream.evaluate("node => node.scrollIntoView({ block: 'center', behavior: 'instant' })")
+    page.wait_for_timeout(120)
+    if capture_desktop_shot:
+        saved_screenshots.append(save_screenshot(page, screenshot_dir, "atlas_desktop_1440.png"))
     assert "01 · TEMPORAL STREAM" in stream.inner_text()
     scroll_center_and_click(stream.get_by_role("button", name="방영·재생 추이"))
     page.wait_for_timeout(80)
     scroll_center_and_click(stream.get_by_role("button", name="7대 포맷 흐름"))
     page.wait_for_timeout(80)
     assert_no_svg_text_overflow(page, "[data-testid='atlas-streamgraph']", f"{context_label}-stream")
+    year_ticks = page.evaluate(
+        """() => {
+            const texts = Array.from(document.querySelectorAll("[data-testid='atlas-streamgraph'] svg text"));
+            return texts
+                .map((el) => ({
+                    text: (el.textContent || '').trim(),
+                    y: Number(el.getAttribute('y') || 0),
+                    visible: window.getComputedStyle(el).display !== 'none' && window.getComputedStyle(el).visibility !== 'hidden',
+                }))
+                .filter((t) => t.visible && /^(?:'?\\d{2}|20\\d{2})$/.test(t.text));
+        }"""
+    )
+    assert len(year_ticks) >= 6, f"[{context_label}] Atlas 01 missing X-axis year ticks: {year_ticks}"
+    tick_labels = {t["text"] for t in year_ticks}
+    assert any("05" in lbl for lbl in tick_labels) and any("26" in lbl for lbl in tick_labels), (
+        f"[{context_label}] Atlas 01 X-axis year ticks must span 2005–2026: {sorted(tick_labels)}"
+    )
 
     # 02 DnaRadarViz
     radar = page.get_by_test_id("atlas-dna-radar")
     radar.evaluate("node => node.scrollIntoView({ block: 'center', behavior: 'instant' })")
     assert "02 · CONTENT DNA RADAR" in radar.inner_text()
+    mudo_text = radar.inner_text()
+    assert "게임·퀴즈" in mudo_text, f"[{context_label}] DNA Radar missing 게임·퀴즈 axis"
+    assert "(0편)" not in mudo_text, f"[{context_label}] DNA Radar still shows 0편 axis: {mudo_text}"
+    if capture_desktop_shot:
+        radar.evaluate("node => node.scrollIntoView({ block: 'start', behavior: 'instant' })")
+        page.wait_for_timeout(120)
+        saved_screenshots.append(save_screenshot(page, screenshot_dir, "atlas_dna_radar_1440.png"))
     ea_toggle = radar.get_by_test_id("radar-toggle-earth_arcade")
     if ea_toggle.count() > 0:
         scroll_center_and_click(ea_toggle)
@@ -874,6 +942,19 @@ def run_e2e() -> None:
             assert_visible_thumbnails_healthy(desk_page, "desktop-hero", scope_selector="[data-testid='hero-billboard']")
             assert_visible_thumbnails_healthy(desk_page, "desktop-top10", scope_selector="[data-testid='top10-rail']")
             saved_screenshots.append(save_screenshot(desk_page, screenshot_dir, "home_desktop_1440.png"))
+
+            # Desktop DetailModal check & screenshot
+            desk_page.get_by_test_id("hero-detail-btn").click()
+            desk_page.get_by_test_id("detail-modal").wait_for(state="visible", timeout=10000)
+            assert_no_forbidden_terms(desk_page, "desktop-detail-modal")
+            assert_no_horizontal_overflow(desk_page, "desktop-detail-modal")
+            assert_detail_modal_quality(desk_page, "desktop-detail-modal")
+            assert_visible_thumbnails_healthy(
+                desk_page, "desktop-detail-modal", scope_selector="[data-testid='detail-modal']"
+            )
+            saved_screenshots.append(save_screenshot(desk_page, screenshot_dir, "detail_modal_1440.png"))
+            desk_page.keyboard.press("Escape")
+            desk_page.get_by_test_id("detail-modal").wait_for(state="hidden")
 
             verify_unified_atlas(
                 desk_page,

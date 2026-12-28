@@ -28,7 +28,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "music_quiz",
+        "chase_mission"
       ],
       "themes": [
         "travel_game",
@@ -49,7 +50,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": null,
@@ -57,32 +60,32 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/eROrOVyUm10/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/eROrOVyUm10/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/9J28BsI-Z14/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/9J28BsI-Z14/sddefault.jpg",
     "sub_themes": [
       "travel_game",
       "torong_chase"
     ],
     "signature_moment_ko": "방콕에 나타난 달토끼 토롱이와 첫 랜덤 플레이 댄스",
     "youtube": {
-      "availability_status": "official_compilation",
-      "canonical_tier": "official_episode_compilation",
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
       "episode_playlist_id": null,
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "eROrOVyUm10",
+          "video_id": "9J28BsI-Z14",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[Earth Arcade] harder than audition music show",
-          "channel_id": "UCQ2O-iftmnlfrBuNsUUTofQ",
-          "channel_name": "채널십오야",
-          "duration_sec": 3682,
-          "tier": "official_episode_compilation",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/eROrOVyUm10/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/eROrOVyUm10/sddefault.jpg"
+          "title": "[#지구오락실킬포영상] 영상이 시끄러움 그 잡채인 '랜덤 플레이 댄스' #highlight #뿅뿅지구오락실",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1150,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/9J28BsI-Z14/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/9J28BsI-Z14/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -146,8 +149,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/oyibEHqUMFw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/oyibEHqUMFw/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "food_mukbang"
@@ -160,18 +163,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "xT8eyCbgtWc",
+          "video_id": "oyibEHqUMFw",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#지구오락실킬포영상] 한 쌈이 이렇게 재밌는 거였냐며.. '한 쌈 음악퀴즈' #highlight #뿅뿅지구오락실",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1236,
+          "title": "[#뿅뿅지구오락실] 언니~ 안 마시는 거 어때⤴︎요?^^😊 mool 하나 주문하기도 벅찬 지락이들의 훈민정음 레이스 ㅋㅋ",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1198,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/oyibEHqUMFw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/oyibEHqUMFw/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -206,7 +209,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "torong_chase",
@@ -227,7 +230,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e02",
@@ -235,8 +238,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/5s9Bcuc_zjg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5s9Bcuc_zjg/sddefault.jpg",
     "sub_themes": [
       "torong_chase",
       "team_chaos"
@@ -249,18 +252,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "62zMGQHikVs",
+          "video_id": "5s9Bcuc_zjg",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#지구오락실킬포영상] 아침밥 걸린 기상 미션 '자네 지금 뭐하는 건가' (a.k.a 난장판)🔥 #highlight #뿅뿅지구오락실",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1217,
+          "title": "[#뿅뿅지구오락실] 이럴 거면 그냥 달리기 경기를 해요...💦 피지컬로 토롱이 2연속 검거에 성공한 안유진ㅋㅋ",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1053,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/5s9Bcuc_zjg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5s9Bcuc_zjg/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -295,7 +298,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "game_quiz",
@@ -316,7 +320,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e03",
@@ -324,8 +329,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/YN3E67z_Q54/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/YN3E67z_Q54/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "travel_game"
@@ -338,18 +343,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "YN3E67z_Q54",
+          "video_id": "xT8eyCbgtWc",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#지구오락실킬포영상] 미방분 '기상 미션' 대서사시 개봉박두 #highlight #뿅뿅지구오락실",
+          "title": "[#지구오락실킬포영상] 한 쌈이 이렇게 재밌는 거였냐며.. '한 쌈 음악퀴즈' #highlight #뿅뿅지구오락실",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1215,
+          "duration_sec": 1236,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/YN3E67z_Q54/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/YN3E67z_Q54/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -413,8 +418,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/v3D7vF24ZoE/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/v3D7vF24ZoE/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg",
     "sub_themes": [
       "morning_mission",
       "team_chaos"
@@ -427,18 +432,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "v3D7vF24ZoE",
+          "video_id": "62zMGQHikVs",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#뿅뿅지구오락실] 난장판 되어버린 '자네 지금 뭐하는 건가'ㅋㅋㅋ 풍선 불고 숨기다가 맑은 눈의 유진에게 딱 걸린 이은지🔥",
-          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
-          "channel_name": "디글 :Diggle",
-          "duration_sec": 1202,
+          "title": "[#지구오락실킬포영상] 아침밥 걸린 기상 미션 '자네 지금 뭐하는 건가' (a.k.a 난장판)🔥 #highlight #뿅뿅지구오락실",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 1217,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/v3D7vF24ZoE/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/v3D7vF24ZoE/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -473,7 +478,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "random_dance",
@@ -494,7 +500,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e05",
@@ -502,8 +509,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/XmtNTQuFdJI/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/XmtNTQuFdJI/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/OF_yyVL0Lmk/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OF_yyVL0Lmk/sddefault.jpg",
     "sub_themes": [
       "random_dance",
       "game_quiz"
@@ -516,18 +523,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "XmtNTQuFdJI",
+          "video_id": "OF_yyVL0Lmk",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#뿅뿅지구오락실] 몰아치는 딸기 게임에 자꾸만 고장 나는 은지와 단단히 흥분한 영지ㅋㅋㅋ 딸기 달인 미미와 게임 기계 유진이까지! 웃다 지치는 딸기게임😇",
-          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
-          "channel_name": "디글 :Diggle",
-          "duration_sec": 1200,
+          "title": "[#뿅뿅지구오락실] 오늘따라 우리 영지를 더 응원하고 싶어짐.. 랜덤 플레이 댄스는 한방..ㅠㅠ💦 제작진도 감동받은 이영지의 러브샷(Love Shot)",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1198,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/XmtNTQuFdJI/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/XmtNTQuFdJI/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/OF_yyVL0Lmk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OF_yyVL0Lmk/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -591,8 +598,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/Ixi__Nd8B8w/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/Ixi__Nd8B8w/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/8gH70eYQiOI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/8gH70eYQiOI/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "food_mukbang"
@@ -605,18 +612,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "Ixi__Nd8B8w",
+          "video_id": "8gH70eYQiOI",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#뿅뿅지구오락실] 우리 메인 작가님 드라마를 안 볼 수 있는 거임? 슬의생도? 응답하라도?😲 눈앞에 있는 작가님 작품 하나도 안 본 이영지ㅋㅋㅋ",
-          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
-          "channel_name": "디글 :Diggle",
-          "duration_sec": 1200,
+          "title": "성량으로 노이즈 캔슬링을 뚫는 사람이 있다? 안 '고요 속의 외침' #highlight #뿅뿅지구오락실",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 992,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/Ixi__Nd8B8w/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/Ixi__Nd8B8w/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/8gH70eYQiOI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/8gH70eYQiOI/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -651,7 +658,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "torong_chase",
@@ -672,7 +679,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e07",
@@ -680,8 +687,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/9j-gmrNUvgw/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/9j-gmrNUvgw/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/YsBNuY82vGU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/YsBNuY82vGU/sddefault.jpg",
     "sub_themes": [
       "torong_chase",
       "travel_game"
@@ -694,18 +701,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "9j-gmrNUvgw",
+          "video_id": "YsBNuY82vGU",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#PyongPyongEarthArcade] Is this even possible logically❓ The Earth Arcade members are overloaded...",
-          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
-          "channel_name": "tvN D ENT",
-          "duration_sec": 1200,
+          "title": "영석이 형이 봉준호급으로 준비한 토롱이 추격전의 결말은? #highlight #뿅뿅지구오락실",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 912,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/9j-gmrNUvgw/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/9j-gmrNUvgw/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/YsBNuY82vGU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/YsBNuY82vGU/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -740,7 +747,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "morning_mission",
@@ -761,7 +769,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e08",
@@ -769,8 +778,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/b6cb3sLL1qs/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/b6cb3sLL1qs/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/Pd10vcRegpo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Pd10vcRegpo/sddefault.jpg",
     "sub_themes": [
       "morning_mission",
       "random_dance"
@@ -783,18 +792,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "b6cb3sLL1qs",
+          "video_id": "Pd10vcRegpo",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#뿅뿅지구오락실] 예상 못 한 전개에 파산 위기 맞아 무릎 꿇고 상금 딜 치는 나영석 PD😥 내가 안 한다고 했짜나..(쮸굴)",
-          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
-          "channel_name": "tvN D ENT",
-          "duration_sec": 1200,
+          "title": "[#뿅뿅지구오락실] 첫번째 과일은~용과! 두번째 과일은…뭐야..?🌸 과일 숨기기 기상 미션에 레전드 찍은 지락이들ㅋㅋ | #디글",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1164,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/b6cb3sLL1qs/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/b6cb3sLL1qs/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/Pd10vcRegpo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Pd10vcRegpo/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -829,7 +838,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "music_quiz"
       ],
       "themes": [
         "random_dance",
@@ -850,7 +859,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e09",
@@ -858,8 +869,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/0PeYEEonXfc/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/0PeYEEonXfc/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/dYue37rGTjY/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/dYue37rGTjY/sddefault.jpg",
     "sub_themes": [
       "random_dance",
       "team_chaos"
@@ -872,18 +883,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "0PeYEEonXfc",
+          "video_id": "dYue37rGTjY",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#뿅뿅지구오락실] 본업 자아 ON💡 몸속에 k-pop이 흐르는 지락이들의 방구석 콘서트✨",
-          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
-          "channel_name": "tvN D ENT",
-          "duration_sec": 1200,
+          "title": "[#뿅뿅지구오락실] 열정적인 아, 머뤼! ok! 다뤼이이! 골바아안~! 에어로빅 선생님과 만족하는 수강생들ㅋㅋ🔥 랜덤 플레이 댄스 이거잖아~!",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1187,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/0PeYEEonXfc/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/0PeYEEonXfc/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/dYue37rGTjY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/dYue37rGTjY/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -918,7 +929,9 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "chase_mission",
+        "talk_special"
       ],
       "themes": [
         "team_chaos",
@@ -939,7 +952,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e10",
@@ -947,8 +962,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/GbfOhTAXjAI/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/GbfOhTAXjAI/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/i1dfVy-1Y4Q/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/i1dfVy-1Y4Q/sddefault.jpg",
     "sub_themes": [
       "team_chaos",
       "game_quiz"
@@ -961,18 +976,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "GbfOhTAXjAI",
+          "video_id": "i1dfVy-1Y4Q",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#뿅뿅지구오락실] (나PD 당황 주의) 우리가 MZ라고 옛날 노래 모를 것 같으냐!!? 미미 친언니부터 그 시절 ㅆr이월드 배경음악까지 소환된 음악퀴즈",
-          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
-          "channel_name": "tvN D ENT",
-          "duration_sec": 1199,
+          "title": "[#인기급상승] 🐇지락실 굿바이 미방분 대방출🐇 마지막 정산(ft. 토롱이)부터 어색했던 첫 만남 비하인드까지! | #뿅뿅지구오락실",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 851,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/GbfOhTAXjAI/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/GbfOhTAXjAI/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/i1dfVy-1Y4Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/i1dfVy-1Y4Q/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1007,7 +1022,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "music_quiz",
+        "talk_special"
       ],
       "themes": [
         "team_chaos",
@@ -1028,7 +1044,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e11",
@@ -1058,8 +1076,8 @@
           "channel_name": "tvN D ENT",
           "duration_sec": 1199,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s1_highlight_fallback",
+          "match_confidence": 0.94,
+          "match_reason": "official_s1_topic_match",
           "thumbnail_url": "https://i.ytimg.com/vi/Rf_XGJrRakM/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/Rf_XGJrRakM/sddefault.jpg"
         }
@@ -1096,7 +1114,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "music_quiz"
       ],
       "themes": [
         "travel_game",
@@ -1117,7 +1135,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ea-s01-e12",
@@ -1125,8 +1145,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/evWiDCjSofQ/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/evWiDCjSofQ/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/ZT1BqR2sVXA/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZT1BqR2sVXA/sddefault.jpg",
     "sub_themes": [
       "travel_game",
       "random_dance"
@@ -1139,18 +1159,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "evWiDCjSofQ",
+          "video_id": "ZT1BqR2sVXA",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "잘 들어요!! 이번 세계관 🐶 어려우니까! #highlight #뿅뿅지구오락실2 EP.1",
+          "title": "우리 드라마 주연 어때요? 벌칙 같은 의상 공개 #유료광고포함 #뿅뿅지구오락실2 EP.1 | tvN 230512 방송",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1273,
+          "duration_sec": 610,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep1_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/evWiDCjSofQ/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/evWiDCjSofQ/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/ZT1BqR2sVXA/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZT1BqR2sVXA/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1214,8 +1234,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/QF4zrJrzsWk/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/QF4zrJrzsWk/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/tz3nPiQH8N8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/tz3nPiQH8N8/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "team_chaos"
@@ -1228,18 +1248,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "QF4zrJrzsWk",
+          "video_id": "tz3nPiQH8N8",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "선과 악은 종이 한 장 차이^^ #highlight #뿅뿅지구오락실2 EP.2",
+          "title": "//오답 많음// 나비족어 마스터한 미미 #highlight #뿅뿅지구오락실2 EP.2",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1104,
+          "duration_sec": 1054,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep2_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/QF4zrJrzsWk/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/QF4zrJrzsWk/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/tz3nPiQH8N8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/tz3nPiQH8N8/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1303,8 +1323,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/4VU9NnMx51A/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/4VU9NnMx51A/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/RtYtvtTnjSo/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/RtYtvtTnjSo/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "food_mukbang"
@@ -1317,18 +1337,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "4VU9NnMx51A",
+          "video_id": "RtYtvtTnjSo",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "꼴찌는 영석이 형이랑 데이뚜^^ #highlight #뿅뿅지구오락실2 EP.3",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1215,
+          "title": "[#뿅뿅지구오락실2] 핀란드에 오픈한 나나 매점🌟 퀴즈 맞히면 원하는 메뉴, 틀리면 건강에 좋은 감초 사탕을 드려요^^",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1174,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
-          "match_reason": "official_s2_ep3_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/4VU9NnMx51A/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/4VU9NnMx51A/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/RtYtvtTnjSo/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/RtYtvtTnjSo/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1362,8 +1382,7 @@
     "runtime_min_est": 85,
     "ontology": {
       "format": [
-        "travel_game",
-        "game_quiz"
+        "travel_game"
       ],
       "themes": [
         "morning_mission",
@@ -1392,8 +1411,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/n4XgKbrKO94/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/n4XgKbrKO94/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/sj_0OOhxgjs/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/sj_0OOhxgjs/sddefault.jpg",
     "sub_themes": [
       "morning_mission",
       "travel_game"
@@ -1406,18 +1425,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "n4XgKbrKO94",
+          "video_id": "sj_0OOhxgjs",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "엄마가 보고 싶은 날...⭐ 지락이들의 음악 퀴즈 모음 #highlight #뿅뿅지구오락실2 EP.4",
+          "title": "음악 퀴즈 2편 | 지락이들이 말아주는 '뉴진스 - OMG' #뿅뿅지구오락실2 EP.4 | tvN 230602 방송",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1249,
+          "duration_sec": 694,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep4_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/n4XgKbrKO94/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/n4XgKbrKO94/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/sj_0OOhxgjs/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/sj_0OOhxgjs/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1452,7 +1471,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "torong_chase",
@@ -1473,7 +1492,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e04",
@@ -1481,8 +1500,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/Z4iI5RJvXFI/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/Z4iI5RJvXFI/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/Lb25PAP0rj4/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/Lb25PAP0rj4/sddefault.jpg",
     "sub_themes": [
       "torong_chase",
       "team_chaos"
@@ -1495,18 +1514,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "Z4iI5RJvXFI",
+          "video_id": "Lb25PAP0rj4",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "이런 키스씬들을... 지락이들이 재연하면 말이야...☆★ #highlight #뿅뿅지구오락실2 EP.5",
+          "title": "토롱이 VS 지락이들 | 5분뒤 토롱이가 기차를 탄다고?! #뿅뿅지구오락실2 EP.5 | tvN 230609 방송",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1124,
+          "duration_sec": 668,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep5_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/Z4iI5RJvXFI/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/Z4iI5RJvXFI/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/Lb25PAP0rj4/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/Lb25PAP0rj4/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1541,7 +1560,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "random_dance",
@@ -1562,7 +1582,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e05",
@@ -1570,8 +1592,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/nAYBagxXVhI/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/nAYBagxXVhI/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/5KWGQC2OwYU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5KWGQC2OwYU/sddefault.jpg",
     "sub_themes": [
       "random_dance",
       "game_quiz"
@@ -1584,18 +1606,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "nAYBagxXVhI",
+          "video_id": "5KWGQC2OwYU",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "(결말 있음) 지락이들 캐리어 도난 사건🦹‍♂️ #highlight #뿅뿅지구오락실2 EP.6",
+          "title": "지락이들아, 아이돌이 되고 싶어? #highlight #뿅뿅지구오락실2 EP.6",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1390,
+          "duration_sec": 1147,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep6_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/nAYBagxXVhI/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/nAYBagxXVhI/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/5KWGQC2OwYU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5KWGQC2OwYU/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1630,7 +1652,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "game_quiz",
@@ -1651,7 +1674,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e06",
@@ -1659,8 +1683,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/KjrbbPNbfb8/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/KjrbbPNbfb8/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "food_mukbang"
@@ -1673,18 +1697,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "ZGKQ0d-mTfQ",
+          "video_id": "KjrbbPNbfb8",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "이은지는 미미의 오답을 기억할 것입니다. #highlight #뿅뿅지구오락실2 EP.7",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1038,
+          "title": "[#뿅뿅지구오락실2] 지락이들의 방구석 극장 오픈🌟 음악 퀴즈하다가 한 편의 뮤비를 만들어내는 지락이들ㅋㅋ",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1187,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
-          "match_reason": "official_s2_ep7_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/KjrbbPNbfb8/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/KjrbbPNbfb8/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1718,8 +1742,7 @@
     "runtime_min_est": 85,
     "ontology": {
       "format": [
-        "travel_game",
-        "game_quiz"
+        "travel_game"
       ],
       "themes": [
         "morning_mission",
@@ -1770,7 +1793,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1401,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep8_match",
           "thumbnail_url": "https://i.ytimg.com/vi/aH30cj9DPao/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/aH30cj9DPao/sddefault.jpg"
@@ -1837,8 +1860,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/xt55b5ejmtA/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/xt55b5ejmtA/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/c6rsf2f5K3Q/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/c6rsf2f5K3Q/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "team_chaos"
@@ -1851,18 +1874,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "xt55b5ejmtA",
+          "video_id": "c6rsf2f5K3Q",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "꼭꼭 숨어라 머리카락 보일라👻 은지&영지 데이트 #highlight #뿅뿅지구오락실2 EP.9",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1216,
+          "title": "[#뿅뿅지구오락실2] 하는 말 한 마디 한 마디가 💣시한폭탄💣 뿅지오 레전드 릴레이 상식 퀴즈 (라고 쓰고 아무 말 대잔치라고 읽는다^^👍) n번째 복습해도 웃김ㅋㅋㅋ",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1068,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
-          "match_reason": "official_s2_ep9_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/xt55b5ejmtA/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/xt55b5ejmtA/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/c6rsf2f5K3Q/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/c6rsf2f5K3Q/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -1897,7 +1920,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "music_quiz"
       ],
       "themes": [
         "random_dance",
@@ -1918,7 +1941,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e09",
@@ -1948,7 +1972,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1218,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep10_match",
           "thumbnail_url": "https://i.ytimg.com/vi/ZLF-CznH9xk/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/ZLF-CznH9xk/sddefault.jpg"
@@ -1986,7 +2010,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "torong_chase",
@@ -2007,7 +2031,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e10",
@@ -2015,8 +2040,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/nmNQ7YO-DjM/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/nmNQ7YO-DjM/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/so7lO02rZZw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/so7lO02rZZw/sddefault.jpg",
     "sub_themes": [
       "torong_chase",
       "food_mukbang"
@@ -2029,18 +2054,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "nmNQ7YO-DjM",
+          "video_id": "so7lO02rZZw",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[랜플댄] 지락이들이 말아주는 K-POP 댄스 모음💖 #highlight #뿅뿅지구오락실2 EP.11",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1478,
+          "title": "[#뿅뿅지구오락실2] 분신술을 연마한 짭토롱이 ㅋㅋㅋ 6롱이 중 찐토롱은 누구❓❗ 눈 밭에서 벌어지는 추격전 | #지금꼭볼동영상",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1183,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
-          "match_reason": "official_s2_ep11_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/nmNQ7YO-DjM/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/nmNQ7YO-DjM/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s2_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/so7lO02rZZw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/so7lO02rZZw/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2075,7 +2100,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "talk_special"
       ],
       "themes": [
         "game_quiz",
@@ -2096,7 +2122,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e11",
@@ -2104,8 +2131,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/ztHtJm6Lxuo/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/ztHtJm6Lxuo/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/5g5_uIKRlFw/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/5g5_uIKRlFw/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "team_chaos"
@@ -2118,18 +2145,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "ztHtJm6Lxuo",
+          "video_id": "5g5_uIKRlFw",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "🐰토롱 is back🐰 곱게 집에 보내줄 우리가 아니죠~^^ #highlight #뿅뿅지구오락실2 EP.12",
+          "title": "수치심이 몰려오는 드라마 넌센스 퀴즈 #highlight #뿅뿅지구오락실2 EP.12",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1362,
+          "duration_sec": 1321,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s2_ep12_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/ztHtJm6Lxuo/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/ztHtJm6Lxuo/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/5g5_uIKRlFw/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/5g5_uIKRlFw/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2163,8 +2190,7 @@
     "runtime_min_est": 90,
     "ontology": {
       "format": [
-        "self_roadtrip",
-        "game_quiz"
+        "self_roadtrip"
       ],
       "themes": [
         "self_roadtrip",
@@ -2185,7 +2211,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-s02-e12",
@@ -2252,8 +2278,7 @@
     "runtime_min_est": 90,
     "ontology": {
       "format": [
-        "self_roadtrip",
-        "game_quiz"
+        "self_roadtrip"
       ],
       "themes": [
         "self_roadtrip",
@@ -2274,7 +2299,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-sp-e01",
@@ -2363,7 +2388,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "skit_office",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-sp-e02",
@@ -2452,7 +2479,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "skit_office",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-sp-e03",
@@ -2519,8 +2548,7 @@
     "runtime_min_est": 90,
     "ontology": {
       "format": [
-        "self_roadtrip",
-        "game_quiz"
+        "self_roadtrip"
       ],
       "themes": [
         "self_roadtrip",
@@ -2541,7 +2569,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "talk_special",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ea-sp-e04",
@@ -2609,7 +2638,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "travel_game",
@@ -2630,7 +2659,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ea-sp-e05",
@@ -2638,8 +2668,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/7MSGs2Y-iQI/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/7MSGs2Y-iQI/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/U236tYuzlQE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/U236tYuzlQE/sddefault.jpg",
     "sub_themes": [
       "travel_game",
       "torong_chase"
@@ -2652,18 +2682,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "7MSGs2Y-iQI",
+          "video_id": "U236tYuzlQE",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "저희 지락이들, 〈응답하라 2002〉 자유연기 시작하겠습니다! #highlight #뿅뿅지구오락실3 EP.1",
+          "title": "이거... 방송 괜찮아요? 흑화한 미미의 이별 연기🔥 #뿅뿅지구오락실3 EP.1 | tvN 250425 방송",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1177,
+          "duration_sec": 661,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep1_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/7MSGs2Y-iQI/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/7MSGs2Y-iQI/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/U236tYuzlQE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/U236tYuzlQE/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2698,7 +2728,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "random_dance",
@@ -2719,7 +2750,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s03-e01",
@@ -2749,7 +2781,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1116,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep2_match",
           "thumbnail_url": "https://i.ytimg.com/vi/67jdW_LTPOA/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/67jdW_LTPOA/sddefault.jpg"
@@ -2816,8 +2848,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/cnJhPPYD5Lo/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/cnJhPPYD5Lo/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/1WKW5--K3aM/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1WKW5--K3aM/sddefault.jpg",
     "sub_themes": [
       "team_chaos",
       "game_quiz"
@@ -2830,18 +2862,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "cnJhPPYD5Lo",
+          "video_id": "1WKW5--K3aM",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "이거 되게 비참해지네(?) 지락이들을 역대급 고장 나게 만든 신상 게임🍓🍌🍎 #highlight #뿅뿅지구오락실3 EP.3",
+          "title": "놓지 마 지락이들 정신줄!! 여러분 디지털 디톡스가 이렇게나 위험한 겁니다🔥 #highlight #뿅뿅지구오락실3 EP.3",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1138,
+          "duration_sec": 947,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep3_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/cnJhPPYD5Lo/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/cnJhPPYD5Lo/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/1WKW5--K3aM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1WKW5--K3aM/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2876,7 +2908,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "torong_chase",
@@ -2897,7 +2929,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery"
     ],
     "relations": {
       "prev_episode_id": "ea-s03-e03",
@@ -2905,8 +2937,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/_pj2JzzvX-Y/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/_pj2JzzvX-Y/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/S5Ro5jEiOLc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/S5Ro5jEiOLc/sddefault.jpg",
     "sub_themes": [
       "torong_chase",
       "travel_game"
@@ -2919,18 +2951,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "_pj2JzzvX-Y",
+          "video_id": "S5Ro5jEiOLc",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "저는 아직 아이돌이라. (돌변) 독 마신 지락이들 감당하실 수 있겠습니까 #highlight #유료광고포함 #뿅뿅지구오락실3 EP.4",
-          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
-          "channel_name": "tvN Joy",
-          "duration_sec": 1092,
+          "title": "[#뿅뿅지구오락실3] 제작진도 남다른 지락실ㅋㅋ근데 같이 춤추고 토롱이 레이스까지 캐리하는 MZ유진이 모음 #EarthArcade3",
+          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
+          "channel_name": "tvN D ENT",
+          "duration_sec": 1198,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
-          "match_reason": "official_s3_ep4_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/_pj2JzzvX-Y/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/_pj2JzzvX-Y/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s3_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/S5Ro5jEiOLc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/S5Ro5jEiOLc/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -2964,8 +2996,7 @@
     "runtime_min_est": 85,
     "ontology": {
       "format": [
-        "travel_game",
-        "game_quiz"
+        "travel_game"
       ],
       "themes": [
         "morning_mission",
@@ -3016,7 +3047,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1169,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep5_match",
           "thumbnail_url": "https://i.ytimg.com/vi/BBJkfcLjwd8/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/BBJkfcLjwd8/sddefault.jpg"
@@ -3054,7 +3085,7 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "chase_mission"
       ],
       "themes": [
         "torong_chase",
@@ -3075,7 +3106,7 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "chase_mystery"
     ],
     "relations": {
       "prev_episode_id": "ea-s03-e05",
@@ -3105,7 +3136,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1126,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep6_match",
           "thumbnail_url": "https://i.ytimg.com/vi/PR9dg-Zd_v0/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/PR9dg-Zd_v0/sddefault.jpg"
@@ -3194,7 +3225,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1082,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep7_match",
           "thumbnail_url": "https://i.ytimg.com/vi/8sLr0ooMocs/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/8sLr0ooMocs/sddefault.jpg"
@@ -3283,7 +3314,7 @@
           "channel_name": "tvN Joy",
           "duration_sec": 1173,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep8_match",
           "thumbnail_url": "https://i.ytimg.com/vi/4MyA2twe2Ew/maxresdefault.jpg",
           "hq_thumbnail_url": "https://i.ytimg.com/vi/4MyA2twe2Ew/sddefault.jpg"
@@ -3321,7 +3352,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "game_quiz",
+        "music_quiz"
       ],
       "themes": [
         "game_quiz",
@@ -3342,7 +3374,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "relations": {
       "prev_episode_id": "ea-s03-e08",
@@ -3350,8 +3383,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/fUcscHBFxR0/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/fUcscHBFxR0/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/F0DfLPiSvEg/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/F0DfLPiSvEg/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "random_dance"
@@ -3364,18 +3397,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "fUcscHBFxR0",
+          "video_id": "F0DfLPiSvEg",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "영석 곤듀 화내지ㅁr 챌린지 찍다 지락이들에게 제대~로 낚여버림.. #highlight #유료광고포함 #뿅뿅지구오락실3 EP.9",
+          "title": "지락이들 왜 한 팀으로 데뷔 안 함..? 역대급 소름 돋는 랜덤 플레이 댄스 ㄷㄷ #highlight #뿅뿅지구오락실3 EP.9",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1091,
+          "duration_sec": 1004,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep9_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/fUcscHBFxR0/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/fUcscHBFxR0/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/F0DfLPiSvEg/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/F0DfLPiSvEg/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -3439,8 +3472,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/GEw120HJLPc/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/GEw120HJLPc/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/CjTn-Un9UgE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/CjTn-Un9UgE/sddefault.jpg",
     "sub_themes": [
       "team_chaos",
       "game_quiz"
@@ -3453,18 +3486,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "GEw120HJLPc",
+          "video_id": "CjTn-Un9UgE",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "우리 은지는 느리지만 참 착해요~ 신상 게임만 등장하면 고장 나는 맏언니💦 #highlight #유료광고포함 #뿅뿅지구오락실3 EP.10",
+          "title": "내 남친이 여사친과 여행을 간다고?ㅋ 말도 안 되는 사연에 잔뜩 화난 지락이들♨ #highlight #뿅뿅지구오락실3 EP.10",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1187,
+          "duration_sec": 1078,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep10_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/GEw120HJLPc/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/GEw120HJLPc/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/CjTn-Un9UgE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/CjTn-Un9UgE/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -3528,8 +3561,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/IQ9vVMA0OX8/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/IQ9vVMA0OX8/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/OjVoDQaO2Hc/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/OjVoDQaO2Hc/sddefault.jpg",
     "sub_themes": [
       "game_quiz",
       "team_chaos"
@@ -3542,18 +3575,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "IQ9vVMA0OX8",
+          "video_id": "OjVoDQaO2Hc",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "어느 방송이 카메라를 꺼요... 공기놀이 하나로 시즌 3의 마지막을 걸었다♨ #highlight #유료광고포함 #뿅뿅지구오락실3 EP.11",
+          "title": "서로 너~무 잘 알아서 탈임 ㅋㅋㅋ 금지어만 하루 종일 말하다 날 새는 지락이들🔥 #highlight #뿅뿅지구오락실3 EP.11",
           "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
           "channel_name": "tvN Joy",
-          "duration_sec": 1191,
+          "duration_sec": 1182,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.93,
+          "match_confidence": 0.94,
           "match_reason": "official_s3_ep11_match",
-          "thumbnail_url": "https://i.ytimg.com/vi/IQ9vVMA0OX8/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/IQ9vVMA0OX8/sddefault.jpg"
+          "thumbnail_url": "https://i.ytimg.com/vi/OjVoDQaO2Hc/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/OjVoDQaO2Hc/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0
@@ -3588,7 +3621,8 @@
     "ontology": {
       "format": [
         "travel_game",
-        "game_quiz"
+        "music_quiz",
+        "talk_special"
       ],
       "themes": [
         "team_chaos",
@@ -3609,7 +3643,9 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ea-s03-e11",
@@ -3617,8 +3653,8 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": "https://i.ytimg.com/vi/JFwWcA8bAkE/maxresdefault.jpg",
-    "hq_thumbnail_url": "https://i.ytimg.com/vi/JFwWcA8bAkE/sddefault.jpg",
+    "thumbnail_url": "https://i.ytimg.com/vi/1hoW_0Fo2iI/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/1hoW_0Fo2iI/sddefault.jpg",
     "sub_themes": [
       "team_chaos",
       "random_dance"
@@ -3631,18 +3667,18 @@
       "special_playlist_id": null,
       "parts": [
         {
-          "video_id": "JFwWcA8bAkE",
+          "video_id": "1hoW_0Fo2iI",
           "part_index": 1,
           "special_playlist_index": null,
-          "title": "[#EarthArcade3] Gardasil for a group name?💦💉 Lee Eun-ji faints at Mimi’s unthinkable answer lol",
-          "channel_id": "UCsRIHt5FkbGc6cQtCxt-ufA",
-          "channel_name": "tvN D ENT",
-          "duration_sec": 1200,
+          "title": "[#뿅뿅지구오락실3] 지.못.미 과거 대방출에 기절초풍💥 강제 끌올당한 지락이들의 숨겨진 흑역사ㅋㅋ💦 #EarthArcade3",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1162,
           "tier": "official_episode_highlight",
-          "match_confidence": 0.78,
-          "match_reason": "official_s3_highlight_fallback",
-          "thumbnail_url": "https://i.ytimg.com/vi/JFwWcA8bAkE/maxresdefault.jpg",
-          "hq_thumbnail_url": "https://i.ytimg.com/vi/JFwWcA8bAkE/sddefault.jpg"
+          "match_confidence": 0.94,
+          "match_reason": "official_s3_topic_match",
+          "thumbnail_url": "https://i.ytimg.com/vi/1hoW_0Fo2iI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/1hoW_0Fo2iI/sddefault.jpg"
         }
       ],
       "dedup_removed_count": 0

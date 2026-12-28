@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import type { ShowDataset } from '../types/archive';
+import { SHOW_FALLBACK_META } from '../lib/formatters';
 
 export interface BrowseTimelineStripProps {
   dataset: ShowDataset;
@@ -68,6 +69,11 @@ export function BrowseTimelineStrip({
         : `${firstYear}–${lastYear}`
       : '';
 
+  const accentColor =
+    dataset.meta?.accent_color ??
+    SHOW_FALLBACK_META[dataset.show_id]?.accentColor ??
+    '#E50914';
+
   if (years.length === 0) return null;
 
   return (
@@ -84,12 +90,14 @@ export function BrowseTimelineStrip({
             </span>
           )}
           {selectedEntry && (
-            <span className="text-[#F5C518] font-bold tabular-nums">
+            <span className="font-bold tabular-nums" style={{ color: accentColor }}>
               · {selectedEntry.year}년 {selectedEntry.count}화
             </span>
           )}
           {!selectedEntry && selectedEra && (
-            <span className="text-[#E50914] font-bold">· {selectedEra.short_label}</span>
+            <span className="font-bold" style={{ color: accentColor }}>
+              · {selectedEra.short_label}
+            </span>
           )}
         </div>
 
@@ -112,7 +120,7 @@ export function BrowseTimelineStrip({
       <div
         role="group"
         aria-label="연도별 방영 회차 수"
-        className="flex items-end gap-1.5 sm:gap-2.5 overflow-x-auto no-scrollbar pb-0.5"
+        className="flex items-end gap-1 sm:gap-2 overflow-x-auto no-scrollbar pb-0.5"
       >
         {years.map((item) => {
           const isSelected = selectedYear === item.year;
@@ -122,14 +130,25 @@ export function BrowseTimelineStrip({
             item.count > 0 ? Math.max(14, Math.round((item.count / maxCount) * 100)) : 4;
 
           let barColorClass = 'bg-[rgba(245,242,235,0.42)] group-hover:bg-[#F5F2EB]';
+          let barInlineStyle: { height: string; backgroundColor?: string; opacity?: number } = {
+            height: `${heightPct}%`,
+          };
           if (isSelected) {
-            barColorClass = 'bg-[#E50914]';
+            barColorClass = '';
+            barInlineStyle = { height: `${heightPct}%`, backgroundColor: accentColor };
           } else if (selectedYear !== null) {
             barColorClass = 'bg-[#363636] group-hover:bg-[#666666]';
           } else if (selectedEraId) {
-            barColorClass = isInSelectedEra
-              ? 'bg-[#E50914]/80 group-hover:bg-[#E50914]'
-              : 'bg-[#333333] group-hover:bg-[#5A5A5A]';
+            if (isInSelectedEra) {
+              barColorClass = '';
+              barInlineStyle = {
+                height: `${heightPct}%`,
+                backgroundColor: accentColor,
+                opacity: 0.85,
+              };
+            } else {
+              barColorClass = 'bg-[#333333] group-hover:bg-[#5A5A5A]';
+            }
           }
 
           return (
@@ -141,7 +160,7 @@ export function BrowseTimelineStrip({
               aria-label={`${item.year}년 ${item.count}화`}
               title={`${item.year}년 · ${item.count}화`}
               onClick={() => onSelectYear(isSelected ? null : item.year)}
-              className="group flex-1 min-w-[44px] flex flex-col items-center gap-1 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#F5F2EB]/70 rounded-[2px] cursor-pointer"
+              className="group flex-1 min-w-[38px] sm:min-w-[44px] flex flex-col items-center gap-1 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#F5F2EB]/70 rounded-[2px] cursor-pointer"
             >
               <span
                 className={`text-[10px] tabular-nums leading-none transition-colors ${
@@ -153,10 +172,10 @@ export function BrowseTimelineStrip({
                 {item.count}화
               </span>
 
-              <div className="w-full h-8 sm:h-10 flex items-end justify-center px-1">
+              <div className="w-full h-8 sm:h-10 flex items-end justify-center px-0.5 sm:px-1">
                 <div
                   className={`w-full max-w-[56px] rounded-t-[2px] transition-colors ${barColorClass}`}
-                  style={{ height: `${heightPct}%` }}
+                  style={barInlineStyle}
                 />
               </div>
 

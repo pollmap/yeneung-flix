@@ -137,6 +137,47 @@ def _weekly_dates(start: date, count: int, skip_dates: set[date] | None = None) 
     return out
 
 
+def _ea_episode_ontology_and_cross(
+    season_key: int | str,
+    title_ko: str,
+    themes: list[str],
+) -> tuple[list[str], list[str], list[str]]:
+    is_ttbb = season_key == "sp"
+    fmts: list[str] = ["self_roadtrip" if is_ttbb else "travel_game"]
+    if "game_quiz" in themes or re.search(r"퀴즈|외침|제기차기|게임|공기놀이|금지어|대결|마피아", title_ko):
+        fmts.append("game_quiz")
+    if "random_dance" in themes or re.search(r"랜덤|댄스|음악|절대음감|콘서트|챌린지", title_ko):
+        if "music_quiz" not in fmts:
+            fmts.append("music_quiz")
+    if "torong_chase" in themes or re.search(r"토롱이|추격|검거|숨바꼭질|추적", title_ko):
+        if "chase_mission" not in fmts:
+            fmts.append("chase_mission")
+    if re.search(r"감독판|하드털이|미공개|미방분|피날레|비하인드", title_ko):
+        if "talk_special" not in fmts:
+            fmts.append("talk_special")
+
+    cross: list[str] = [CrossFormatId.TRAVEL_SURVIVAL.value]
+    if (
+        "game_quiz" in themes
+        or "random_dance" in themes
+        or "morning_mission" in themes
+        or re.search(r"퀴즈|외침|제기차기|게임|공기놀이|금지어|댄스|기상\s*미션|마피아|챌린지", title_ko)
+    ):
+        cross.append(CrossFormatId.GAME_QUIZ.value)
+    if "torong_chase" in themes or re.search(r"토롱이|추격|검거|숨바꼭질|요원|스파이|추적", title_ko):
+        cross.append(CrossFormatId.CHASE_MYSTERY.value)
+    if "random_dance" in themes or re.search(r"랜덤|댄스|음악|절대음감|콘서트|파티시엘|케이팝", title_ko):
+        cross.append(CrossFormatId.MUSIC_FESTIVAL.value)
+    if re.search(r"감독판|하드털이|미공개|미방분|피날레|비하인드|체크아웃", title_ko):
+        cross.append(CrossFormatId.TALK_SPECIAL.value)
+    if re.search(r"멀티버스|세계관|요원|너드|촌캉스", title_ko):
+        cross.append(CrossFormatId.SKIT_OFFICE.value)
+    if is_ttbb or re.search(r"최후\s*결전|항복\s*선언", title_ko):
+        cross.append(CrossFormatId.LONG_CHALLENGE.value)
+
+    return fmts, list(themes), cross
+
+
 def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     s1_dates = _weekly_dates(date(2022, 6, 24), 12, skip_dates={date(2022, 9, 9)})
     s2_dates = _weekly_dates(date(2023, 5, 12), 12)
@@ -174,6 +215,7 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
             global_no += 1
             ep_id = f"{prefix}-e{ep_num:02d}"
             is_ttbb = season_key == "sp"
+            ep_fmts, ep_themes, ep_cross = _ea_episode_ontology_and_cross(season_key, title_ko, themes)
             episodes_draft.append(
                 {
                     "episode_id": ep_id,
@@ -193,26 +235,38 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
                     "guests": [],
                     "runtime_min_est": 90 if is_ttbb else 85,
                     "ontology": {
-                        "format": ["self_roadtrip" if is_ttbb else "travel_game", "game_quiz"],
-                        "themes": themes,
+                        "format": ep_fmts,
+                        "themes": ep_themes,
                         "members_focus": ["group_all"],
                         "mood": ["comfort_laugh", "chaotic_absurd"],
                         "viewing_context": ["first_timer_pick", "meal_companion"] if is_ttbb else ["binge_arc", "meal_companion"],
                         "intensity": "background_easy" if is_ttbb else "medium_engage",
                     },
-                    "cross_formats": [CrossFormatId.TRAVEL_SURVIVAL.value, CrossFormatId.GAME_QUIZ.value],
+                    "cross_formats": ep_cross,
                     "relations": {
                         "prev_episode_id": None,
                         "next_episode_id": None,
                         "sequel_ids": [],
                         "related_special_ids": [],
                     },
-                    "sub_themes": themes,
+                    "sub_themes": ep_themes,
                     "signature_moment_ko": title_ko,
                 }
             )
 
+    ep_cross_map = {ep["episode_id"]: ep["cross_formats"] for ep in episodes_draft}
     for sp_id, title_ko, era_id, eids, s_date, e_date, themes, summary in special_arc_groups:
+        cf_freq: dict[str, int] = {}
+        for eid in eids:
+            for cf in ep_cross_map.get(eid) or []:
+                cf_freq[cf] = cf_freq.get(cf, 0) + 1
+        sp_cross = [
+            k
+            for k, _ in sorted(
+                cf_freq.items(),
+                key=lambda item: (0 if item[0] == CrossFormatId.TRAVEL_SURVIVAL.value else 1, -item[1]),
+            )
+        ] or [CrossFormatId.TRAVEL_SURVIVAL.value, CrossFormatId.GAME_QUIZ.value]
         specials_draft.append(
             {
                 "special_id": sp_id,
@@ -223,14 +277,14 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
                 "start_date": s_date,
                 "end_date": e_date,
                 "ontology": {
-                    "format": ["travel_game", "game_quiz"],
+                    "format": ["self_roadtrip" if sp_id == "ea-sp-ttbb-gapyeong" else "travel_game", "game_quiz"],
                     "themes": themes,
                     "members_focus": ["group_all"],
                     "mood": ["comfort_laugh", "chaotic_absurd"],
                     "viewing_context": ["binge_arc", "first_timer_pick"],
                     "intensity": "medium_engage",
                 },
-                "cross_formats": [CrossFormatId.TRAVEL_SURVIVAL.value, CrossFormatId.GAME_QUIZ.value],
+                "cross_formats": sp_cross,
                 "special_type": "multi_arc",
                 "entry_episode_id": eids[0],
             }
@@ -253,22 +307,14 @@ def _parse_ea_season_and_ep(title: str) -> tuple[str | None, int | None]:
             return "sp", int(m_ep.group(1))
         return None, None
 
-    # Regular seasons 1, 2, 3
+    # Regular seasons 1, 2, 3 (prefer explicit season marker, then broadcast date YYMMDD)
     season_num: int | None = None
-    if re.search(r"지구오락실\s*3|Earth\s*Arcade\s*3", title, re.I):
+    if re.search(r"지구오락실\s*3|Earth\s*Arcade\s*3|(?:tvN\s*)?25\d{4}", title, re.I):
         season_num = 3
-    elif re.search(r"지구오락실\s*2|Earth\s*Arcade\s*2", title, re.I):
+    elif re.search(r"지구오락실\s*2|Earth\s*Arcade\s*2|(?:tvN\s*)?23\d{4}", title, re.I):
         season_num = 2
-    elif re.search(r"지구오락실\b|Earth\s*Arcade\b", title, re.I):
-        # Check broadcast date hint if season number omitted
-        if re.search(r"tvN\s*25\d{4}", title):
-            season_num = 3
-        elif re.search(r"tvN\s*23\d{4}", title):
-            season_num = 2
-        elif re.search(r"tvN\s*22\d{4}", title):
-            season_num = 1
-        else:
-            season_num = 1
+    elif re.search(r"지구오락실\b|Earth\s*Arcade\b|(?:tvN\s*)?22\d{4}", title, re.I):
+        season_num = 1
 
     if season_num is None:
         return None, None
@@ -280,6 +326,68 @@ def _parse_ea_season_and_ep(title: str) -> tuple[str | None, int | None]:
             return str(season_num), ep_val
 
     return str(season_num), None
+
+
+EA_THEME_KEYWORDS: dict[str, list[str]] = {
+    "torong_chase": ["토롱이", "검거", "포획", "추격", "라이브", "추적"],
+    "random_dance": ["랜플댄", "랜덤", "댄스", "케이팝", "K-POP", "파티시엘", "챌린지", "콘서트"],
+    "game_quiz": ["퀴즈", "외침", "제기", "훈민정음", "딸기", "금지어", "공기", "상식", "오답"],
+    "morning_mission": ["기상", "자네 지금", "숨기기", "입수", "아침"],
+    "food_mukbang": ["먹방", "시장", "브런치", "야식", "한 쌈", "에그타르트"],
+}
+
+
+EA_SEMANTIC_ALIASES: dict[str, list[str]] = {
+    "훈민정음": ["hunminjeongeum", "no foreign languages"],
+    "제기차기": ["jegi", "훈민정음"],
+    "먹방": ["food", "먹방", "korean food"],
+    "라이브": ["라이브", "인★"],
+    "SNS": ["인★", "라이브", "sns"],
+    "딸기": ["strawberry"],
+    "토롱이": ["torong", "토롱이"],
+    "검거": ["catch torong", "포획", "검거", "잡혀버린"],
+    "하드털이": ["비하인드", "미공개"],
+    "감독판": ["미방분", "비하인드"],
+}
+
+
+def _ea_semantic_score(ep: dict[str, Any], cand: dict[str, Any], is_exact_ep: bool) -> float:
+    title = cand["title"]
+    t_low = title.lower()
+    score = 26.0 if is_exact_ep else 0.0
+
+    # Episode title token overlap + English/Korean semantic aliases
+    raw_tokens = re.split(r"[\s·—,\-()]+", ep["title_ko"])
+    tokens = [
+        tok for tok in raw_tokens
+        if len(tok) >= 2 and tok not in ("시즌", "미공개", "하드털이", "피날레", "감독판", "지구", "대작전", "전쟁", "첫")
+    ]
+    for tok in tokens:
+        if tok.lower() in t_low:
+            score += 20.0
+        elif tok in EA_SEMANTIC_ALIASES and any(al in t_low for al in EA_SEMANTIC_ALIASES[tok]):
+            score += 18.0
+
+    # Theme keyword overlap
+    for th in (ep["ontology"]["themes"] or []):
+        for kw in EA_THEME_KEYWORDS.get(th, []):
+            if kw.lower() in t_low:
+                score += 10.0
+
+    # Modest bonus for exact episode YYMMDD air date
+    yymmdd = ep["air_date"].replace("-", "")[2:]
+    if re.search(rf"(?<!\d){yymmdd}(?!\d)", title):
+        score += 8.0
+
+    # Slight penalty for kiss-scene parody if episode isn't about drama parody
+    if "키스씬" in title and "토롱이" in ep["title_ko"]:
+        score -= 18.0
+
+    if cand["duration_sec"] >= 2400:
+        score += 6.0
+    if "highlight" in t_low:
+        score += 3.0
+    return score
 
 
 def _match_earth_arcade_videos(
@@ -335,7 +443,8 @@ def _match_earth_arcade_videos(
                 }
             ]
 
-    # Assign S1-S3: prefer >=600s highlights/compilations; fallback to genuine multi-part segmented_only (>=1800s total)
+    # Assign S1-S3: prefer semantically closest unused >=600s video (exact EP or strong topic match),
+    # then multi-part segmented_only (>=1800s total), never reusing a <2400s video across S1-S3 episodes.
     used_single_vids: set[str] = set()
     for ep in episodes_draft:
         ep_id = ep["episode_id"]
@@ -344,19 +453,24 @@ def _match_earth_arcade_videos(
         s_num = ep["season_number"]
         ep_num = ep["episode_number"]
         ep_cands = list(season_ep_cands.get((s_num, ep_num), []))
+        gen_cands = list(season_general_cands.get(s_num, []))
 
-        # Check >=600s candidates first
-        long_cands = [c for c in ep_cands if c["duration_sec"] >= 600]
-        long_cands.sort(
-            key=lambda c: (
-                0 if c["id"] not in used_single_vids else 1,
-                -int(c["duration_sec"] >= 2400),
-                -int("highlight" in c["title"].lower()),
-                -c["duration_sec"],
-            )
-        )
-        if long_cands:
-            chosen = long_cands[0]
+        # Candidate pool: exact EP >= 600s, plus topic-strong season-general >= 600s (no conflicting EP number)
+        long_pool: list[tuple[float, dict[str, Any], str]] = []
+        for c in ep_cands:
+            if c["duration_sec"] >= 600 and c["id"] not in used_single_vids:
+                sc = _ea_semantic_score(ep, c, is_exact_ep=True)
+                long_pool.append((sc, c, f"official_s{s_num}_ep{ep_num}_match"))
+        for c in gen_cands:
+            if c["duration_sec"] >= 600 and c["id"] not in used_single_vids:
+                sc = _ea_semantic_score(ep, c, is_exact_ep=False)
+                # Only allow general video to beat exact EP if it has strong semantic overlap (>= 22)
+                if sc >= 22.0 or not any(ec["duration_sec"] >= 600 and ec["id"] not in used_single_vids for ec in ep_cands):
+                    long_pool.append((sc, c, f"official_s{s_num}_topic_match"))
+
+        long_pool.sort(key=lambda x: (-x[0], -x[1]["duration_sec"]))
+        if long_pool:
+            _, chosen, reason = long_pool[0]
             used_single_vids.add(chosen["id"])
             tier = classify_candidate_tier(chosen["duration_sec"])
             matched_by_ep[ep_id] = [
@@ -367,8 +481,8 @@ def _match_earth_arcade_videos(
                     "channel_name": chosen["channel_name"],
                     "duration_sec": chosen["duration_sec"],
                     "tier": tier.value,
-                    "match_confidence": 0.93,
-                    "match_reason": f"official_s{s_num}_ep{ep_num}_match",
+                    "match_confidence": 0.94,
+                    "match_reason": reason,
                 }
             ]
             continue
@@ -398,30 +512,6 @@ def _match_earth_arcade_videos(
             matched_by_ep[ep_id] = parts_out
             continue
 
-        # Season-level Diggle >= 10m fallback only for genuinely unmatched episodes (not reusing same video excessively)
-        gen_cands = [
-            c
-            for c in season_general_cands[s_num]
-            if c["duration_sec"] >= 600 and c["id"] not in used_single_vids
-        ]
-        gen_cands.sort(key=lambda c: -c["duration_sec"])
-        if gen_cands:
-            chosen = gen_cands[0]
-            used_single_vids.add(chosen["id"])
-            tier = classify_candidate_tier(chosen["duration_sec"])
-            matched_by_ep[ep_id] = [
-                {
-                    "video_id": chosen["id"],
-                    "title": chosen["title"],
-                    "channel_id": chosen["channel_id"],
-                    "channel_name": chosen["channel_name"],
-                    "duration_sec": chosen["duration_sec"],
-                    "tier": tier.value,
-                    "match_confidence": 0.78,
-                    "match_reason": f"official_s{s_num}_highlight_fallback",
-                }
-            ]
-
     return matched_by_ep
 
 
@@ -442,6 +532,10 @@ def build_earth_arcade(
         ("ea_tvnjoy_s1", TVN_JOY_CHANNEL_ID, "tvN Joy", "뿅뿅지구오락실", 120),
         ("ea_tvnjoy_s2", TVN_JOY_CHANNEL_ID, "tvN Joy", "뿅뿅지구오락실2", 120),
         ("ea_tvnjoy_s3", TVN_JOY_CHANNEL_ID, "tvN Joy", "뿅뿅지구오락실3", 120),
+        ("ea_joy_torong_live", TVN_JOY_CHANNEL_ID, "tvN Joy", "토롱이 라이브", 20),
+        ("ea_diggle_torong", DIGGLE_CHANNEL_ID, "디글 :Diggle", "토롱이", 40),
+        ("ea_diggle_jegi", DIGGLE_CHANNEL_ID, "디글 :Diggle", "지구오락실 훈민정음", 20),
+        ("ea_tvnd_torong", TVN_D_ENT_CHANNEL_ID, "tvN D ENT", "토롱이", 30),
     ]
     for ep_n in range(1, 13):
         channel_searches.append(
@@ -455,9 +549,11 @@ def build_earth_arcade(
         )
 
     playlists = [
+        ("ea_pl_s1_joy", "PLgbB1gJhmG7ADjyNmUhWAwXPTrLflCiqv", TVN_JOY_CHANNEL_ID, "tvN Joy"),
         ("ea_pl_s2_joy", "PLgbB1gJhmG7DKBHE4h7o-q4JEsA3h91oH", TVN_JOY_CHANNEL_ID, "tvN Joy"),
         ("ea_pl_s3_joy", "PLgbB1gJhmG7C7O6A5WOqnxjXywHDav8ue", TVN_JOY_CHANNEL_ID, "tvN Joy"),
         ("ea_pl_ttbb_15ya", "PLr0T5CaHaPwVYbMcyvGZo0yPIP50T8yzM", CHANNEL_15YA_CHANNEL_ID, "채널십오야"),
+        ("ea_pl_diggle_s3", "PLm24nddeR_-Jny1xmJQ9j6XAzEQeQSwuC", DIGGLE_CHANNEL_ID, "디글 :Diggle"),
     ]
 
     raw_entries, total_scanned, dedup_removed = crawl_youtube_sources(
@@ -506,7 +602,7 @@ def build_earth_arcade(
         short_title="지구오락실",
         network="tvN",
         years_label="2022–2025",
-        accent_color="#4B8B3B",
+        accent_color="#EC4899",
         logo_path="brand/earth_arcade.png",
         episode_count=len(eps),
         special_count=len(sps),
@@ -518,6 +614,9 @@ def build_earth_arcade(
         format_labels={
             "travel_game": "해외 로케이션·미션 여행",
             "game_quiz": "랜덤 댄스·인물·음악 퀴즈",
+            "music_quiz": "랜덤 댄스·음악 퀴즈",
+            "chase_mission": "토롱이 검거·추격전",
+            "talk_special": "감독판·하드털이",
             "self_roadtrip": "셀프 로드트립 스핀오프",
         },
         mood_labels={

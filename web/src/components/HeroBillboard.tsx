@@ -120,24 +120,28 @@ export function HeroBillboard({
       >
         <div className="max-w-[640px] space-y-3 sm:space-y-4">
           <div className="flex flex-wrap items-center gap-2">
-            <ShowBadgePill showId={norm.showId} label={showShort} size="md" />
+            <ShowBadgePill showId={norm.showId} label={showShort} size="md" onMedia />
             {norm.crossFormat && (
-              <CrossFormatBadge crossFormatId={norm.crossFormat} size="sm" />
+              <CrossFormatBadge crossFormatId={norm.crossFormat} size="sm" onMedia />
             )}
-            <span className="text-[11px] sm:text-[12px] font-extrabold tracking-[0.12em] text-[#E50914] uppercase">
+            <span className="px-2 py-0.5 rounded-[3px] bg-[#141414]/85 border border-white/10 backdrop-blur-sm text-[11px] sm:text-[12px] font-extrabold tracking-[0.10em] text-[#F5F2EB] uppercase">
+              <span
+                aria-hidden="true"
+                className="inline-block w-1.5 h-1.5 rounded-full bg-[#E50914] mr-1.5 align-middle"
+              />
               {isMultiEpisodeSpecial ? `${norm.episodeCount}부작 특집` : '레전드 에피소드'}
             </span>
           </div>
 
           <h1
             data-testid="hero-title"
-            className="text-[26px] sm:text-[38px] lg:text-[46px] font-black text-[#F5F2EB] leading-[1.12] tracking-tight break-keep drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]"
+            className="text-[24px] min-[360px]:text-[26px] sm:text-[38px] lg:text-[46px] font-black text-[#F5F2EB] leading-[1.12] tracking-tight break-keep drop-shadow-[0_2px_14px_rgba(0,0,0,0.85)]"
           >
             {norm.titleKo}
           </h1>
 
           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-[12.5px] sm:text-[13.5px] font-semibold text-[#D2D2D2] tabular-nums">
-            <AvailabilityBadge status={norm.availabilityStatus} />
+            <AvailabilityBadge status={norm.availabilityStatus} onMedia />
             <span aria-hidden="true" className="text-[#808080]">
               ·
             </span>

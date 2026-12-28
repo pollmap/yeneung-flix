@@ -63,6 +63,7 @@ const RANDOM_FORMAT_PRESETS: readonly RandomFormatPreset[] = [
   { id: 'skit_office', labelKo: '콩트·상황극', crossFormat: 'skit_office' },
   { id: 'game_quiz', labelKo: '게임·퀴즈', crossFormat: 'game_quiz' },
   { id: 'long_challenge', labelKo: '장기 프로젝트', crossFormat: 'long_challenge' },
+  { id: 'talk_special', labelKo: '토크·스페셜', crossFormat: 'talk_special' },
 ];
 
 function isSeriesUnit(item: RandomPickable): item is SeriesEntryUnit {
@@ -390,12 +391,14 @@ export function InstantRandomView({
               directPlayUrl = plan.primaryUrl;
             } else {
               const card: HubRandomCard = item;
+              const showMeta = shows.find((s) => s.show_id === showId);
               titleKo = card.title_ko;
               summaryKo = `${showShort} · ${card.air_date || card.year_label} 방영`;
               yearLabel = card.year_label;
               entryEpisodeId = card.entry_episode_id;
               specialId = card.special_id;
               isMultiEpisodeSpecial = card.kind === 'special';
+              castMembers = showMeta?.signature_cast ?? [];
               thumbnailUrl = card.thumbnail_url;
               directPlayUrl = card.watch_video_id
                 ? buildPartWatchUrl(card.watch_video_id, urlMode)

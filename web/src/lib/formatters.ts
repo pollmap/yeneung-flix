@@ -120,7 +120,7 @@ export const SHOW_FALLBACK_META: Record<
     titleKo: '1박 2일 시즌 1',
     network: 'KBS',
     yearsLabel: '2007–2012',
-    accentColor: '#F5C518',
+    accentColor: '#38BDF8',
   },
   njttw: {
     shortTitle: '신서유기',
@@ -134,21 +134,21 @@ export const SHOW_FALLBACK_META: Record<
     titleKo: '대탈출',
     network: 'tvN',
     yearsLabel: '2018–2021',
-    accentColor: '#FFE600',
+    accentColor: '#F5C518',
   },
   earth_arcade: {
     shortTitle: '지구오락실',
     titleKo: '뿅뿅 지구오락실',
     network: 'tvN',
     yearsLabel: '2022–2025',
-    accentColor: '#FF62A8',
+    accentColor: '#EC4899',
   },
   running_man: {
     shortTitle: '런닝맨',
     titleKo: '런닝맨',
     network: 'SBS',
     yearsLabel: '2010–2026',
-    accentColor: '#3B82F6',
+    accentColor: '#A855F7',
   },
 };
 
@@ -342,17 +342,24 @@ export function formatEpisodeNumberLabel(episode: Episode, shows?: readonly Show
   return `${showPrefix}${seasonLabel} ${episode.episode_number}화`;
 }
 
-export function AvailabilityBadge({ status }: { status: AvailabilityStatus }) {
+export function AvailabilityBadge({
+  status,
+  onMedia = false,
+}: {
+  status: AvailabilityStatus;
+  onMedia?: boolean;
+}) {
   const meta = AVAILABILITY_META[status] ?? AVAILABILITY_META.unavailable_on_youtube;
   return createElement(
     'span',
     {
-      className:
-        'inline-flex items-center px-2 py-0.5 rounded-[4px] text-[11px] font-bold border whitespace-nowrap',
+      className: `inline-flex items-center px-2 py-0.5 rounded-[4px] text-[11px] font-bold border whitespace-nowrap ${
+        onMedia ? 'bg-[#141414]/90 backdrop-blur-md border-white/15' : ''
+      }`,
       style: {
         color: meta.color,
-        backgroundColor: meta.bg,
-        borderColor: meta.border,
+        backgroundColor: onMedia ? 'rgba(20, 20, 20, 0.90)' : meta.bg,
+        borderColor: onMedia ? 'rgba(255, 255, 255, 0.16)' : meta.border,
       },
     },
     meta.label

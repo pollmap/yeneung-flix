@@ -372,7 +372,7 @@ export interface InitialHubData {
 
 export type NavTab = 'home' | 'specials' | 'episodes' | 'random';
 
-export type BrowseSortMode = 'chronological' | 'newest' | 'episode_count' | 'availability';
+export type BrowseSortMode = 'balanced' | 'chronological' | 'newest' | 'episode_count' | 'availability';
 
 export type SpecialScopeFilter = 'all' | 'multi' | 'single';
 

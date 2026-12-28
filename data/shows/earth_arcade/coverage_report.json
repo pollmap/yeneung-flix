@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T10:46:49Z",
+  "generated_at": "2026-12-28T14:51:49Z",
   "total_episodes": 41,
   "status_counts": {
     "full_available": 5,
     "segmented_only": 0,
-    "official_compilation": 1,
-    "official_highlight": 35,
+    "official_compilation": 0,
+    "official_highlight": 36,
     "partial_available": 0,
     "unavailable_on_youtube": 0
   },
@@ -13,17 +13,17 @@
     "original_full_part": 0,
     "original_single_full": 5,
     "original_segmented_playlist": 0,
-    "official_episode_compilation": 1,
-    "official_episode_highlight": 35,
+    "official_episode_compilation": 0,
+    "official_episode_highlight": 36,
     "edited_highlight": 0,
     "edited_compilation": 0,
     "unavailable": 0
   },
-  "total_youtube_videos_scanned": 1702,
-  "unique_catalog_videos": 742,
-  "dedup_removed_total": 960,
+  "total_youtube_videos_scanned": 2171,
+  "unique_catalog_videos": 1066,
+  "dedup_removed_total": 1105,
   "excluded_edited_count": 3,
-  "excluded_live_or_invalid_count": 182,
+  "excluded_live_or_invalid_count": 253,
   "unmatched_episode_ids": [],
   "ko_source_counts": {
     "youtube_official": 0,

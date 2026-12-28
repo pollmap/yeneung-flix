@@ -391,6 +391,57 @@ SEASON_YEARS = {1: 2018, 2: 2019, 3: 2020, 4: 2021}
 SEASON_LABELS = {1: "시즌 1", 2: "시즌 2", 3: "시즌 3", 4: "시즌 4"}
 
 
+def _episode_ontology_and_cross_formats(
+    arc: dict[str, Any],
+    ep_num: int,
+) -> tuple[list[str], list[str], list[str]]:
+    formats = list(arc["formats"])
+    themes = list(arc["themes"])
+    cross = [CrossFormatId.CHASE_MYSTERY.value]
+
+    sp_id = arc["special_id"]
+    if ep_num == 13:
+        if "special_recap" not in formats:
+            formats.append("special_recap")
+        if "season_recap" not in themes:
+            themes.append("season_recap")
+        cross.append(CrossFormatId.TALK_SPECIAL.value)
+        return formats, themes, cross
+
+    if sp_id in {
+        "ge-sp-s01-06-taeyang",
+        "ge-sp-s02-04-heemang",
+        "ge-sp-s03-01-timemachine",
+        "ge-sp-s03-06-kyungsung1",
+        "ge-sp-s04-01-kyungsung2",
+        "ge-sp-s04-05-sky",
+        "ge-sp-s04-06-3rd",
+    }:
+        cross.append(CrossFormatId.LONG_CHALLENGE.value)
+
+    if sp_id in {
+        "ge-sp-s01-05-bunker",
+        "ge-sp-s02-06-murder",
+        "ge-sp-s03-05-breadfactory",
+    }:
+        if "game_quiz" not in themes:
+            themes.append("game_quiz")
+        cross.append(CrossFormatId.GAME_QUIZ.value)
+
+    if sp_id in {
+        "ge-sp-s01-01-gambling",
+        "ge-sp-s01-06-taeyang",
+        "ge-sp-s02-03-mugan",
+        "ge-sp-s03-06-kyungsung1",
+        "ge-sp-s04-01-kyungsung2",
+    }:
+        if "roleplay_infiltration" not in themes:
+            themes.append("roleplay_infiltration")
+        cross.append(CrossFormatId.SKIT_OFFICE.value)
+
+    return formats, themes, cross
+
+
 def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     episodes_draft: list[dict[str, Any]] = []
     specials_draft: list[dict[str, Any]] = []
@@ -399,12 +450,16 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     for arc in ARCS:
         season = arc["season"]
         ep_ids: list[str] = []
+        sp_cross_freq: dict[str, int] = {}
         for idx_in_arc, (ep_num, air_date) in enumerate(zip(arc["ep_nums"], arc["dates"])):
             global_no += 1
             ep_id = f"ge-s{season:02d}-e{ep_num:02d}"
             ep_ids.append(ep_id)
             part_label = "스페셜" if ep_num == 13 else f"{idx_in_arc + 1}부"
             title_ko = f"{arc['title_ko']} ({part_label})"
+            ep_formats, ep_themes, ep_cross = _episode_ontology_and_cross_formats(arc, ep_num)
+            for cf in ep_cross:
+                sp_cross_freq[cf] = sp_cross_freq.get(cf, 0) + 1
             episodes_draft.append(
                 {
                     "episode_id": ep_id,
@@ -424,27 +479,43 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
                     "guests": ["김일중", "신아영"] if season == 2 and ep_num in (11, 12) else [],
                     "runtime_min_est": 75,
                     "ontology": {
-                        "format": arc["formats"],
-                        "themes": arc["themes"],
+                        "format": ep_formats,
+                        "themes": ep_themes,
                         "members_focus": ["group_all"],
                         "mood": arc["mood"],
-                        "viewing_context": ["binge_arc", "first_timer_pick"] if season in (1, 3) else ["binge_arc"],
-                        "intensity": "high_focus",
+                        "viewing_context": (
+                            ["highlight_clip"]
+                            if ep_num == 13
+                            else (["binge_arc", "first_timer_pick"] if season in (1, 3) else ["binge_arc"])
+                        ),
+                        "intensity": "medium_engage" if ep_num == 13 else "high_focus",
                     },
-                    "cross_formats": [CrossFormatId.CHASE_MYSTERY.value],
+                    "cross_formats": ep_cross,
                     "relations": {
                         "prev_episode_id": None,
                         "next_episode_id": None,
                         "sequel_ids": [],
                         "related_special_ids": [],
                     },
-                    "sub_themes": arc["themes"],
+                    "sub_themes": ep_themes,
                     "signature_moment_ko": f"{arc['title_ko']} 단서 해독 및 전원 탈출 작전",
                     "_arc_keywords": arc["keywords"],
                     "_arc_title": arc["title_ko"],
+                    "special_playlist_id": (
+                        "PLvDaoEdHc685sE6yHXAD7jXn2e0bWVQ6E"
+                        if arc["special_id"] == "ge-sp-s02-01-mirae"
+                        else None
+                    ),
                 }
             )
 
+        sp_cross = [
+            k
+            for k, _ in sorted(
+                sp_cross_freq.items(),
+                key=lambda item: (0 if item[0] == CrossFormatId.CHASE_MYSTERY.value else 1, -item[1]),
+            )
+        ]
         specials_draft.append(
             {
                 "special_id": arc["special_id"],
@@ -462,7 +533,12 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
                     "viewing_context": ["binge_arc"],
                     "intensity": "high_focus",
                 },
-                "cross_formats": [CrossFormatId.CHASE_MYSTERY.value],
+                "cross_formats": sp_cross,
+                "playlist_id": (
+                    "PLvDaoEdHc685sE6yHXAD7jXn2e0bWVQ6E"
+                    if arc["special_id"] == "ge-sp-s02-01-mirae"
+                    else None
+                ),
                 "special_type": "multi_arc",
                 "entry_episode_id": ep_ids[0],
             }
@@ -555,24 +631,78 @@ def _match_great_escape_videos(
             scored.append((score, cand))
 
         scored.sort(key=lambda x: (-x[0], -x[1]["duration_sec"]))
-        if not scored:
+        if scored:
+            # Take top compilation
+            best_score, best = scored[0]
+            tier = classify_candidate_tier(best["duration_sec"])
+            part_dict = {
+                "video_id": best["video_id"] if "video_id" in best else best["id"],
+                "title": best["title"],
+                "channel_id": best["channel_id"],
+                "channel_name": best["channel_name"],
+                "duration_sec": best["duration_sec"],
+                "tier": tier.value,
+                "match_confidence": min(0.99, round(0.78 + min(best_score, 30.0) / 150.0, 2)),
+                "match_reason": f"official_{best['channel_name']}_arc_match:{arc['title_ko']}",
+            }
+            for ep_id in ep_ids:
+                matched_by_ep[ep_id] = [dict(part_dict)]
             continue
 
-        # Take top compilation (or top 2 distinct videos if short highlights)
-        best_score, best = scored[0]
-        tier = classify_candidate_tier(best["duration_sec"])
-        part_dict = {
-            "video_id": best["video_id"] if "video_id" in best else best["id"],
-            "title": best["title"],
-            "channel_id": best["channel_id"],
-            "channel_name": best["channel_name"],
-            "duration_sec": best["duration_sec"],
-            "tier": tier.value,
-            "match_confidence": min(0.99, round(0.78 + min(best_score, 30.0) / 150.0, 2)),
-            "match_reason": f"official_{best['channel_name']}_arc_match:{arc['title_ko']}",
-        }
-        for ep_id in ep_ids:
-            matched_by_ep[ep_id] = [dict(part_dict)]
+        # Multi-part segmented_only fallback for arcs lacking a >=600s compilation
+        # (e.g., ge-s02-e01/02 미래대학교 via 티비냥 playlist, ge-s04-e01/02 백 투 더 경성 파트2 via tvN Joy clips)
+        date_by_ep = dict(zip(arc["ep_nums"], arc["dates"]))
+        for ep_num in arc["ep_nums"]:
+            ep_id = f"ge-s{season:02d}-e{ep_num:02d}"
+            yymmdd = date_by_ep[ep_num].replace("-", "")[2:]
+            seg_cands: list[dict[str, Any]] = []
+            for cand in ge_candidates:
+                t = cand["title"]
+                dur = cand["duration_sec"]
+                if dur < 120 or dur >= 600:
+                    continue
+                if re.search(r"내친나똑|예고|티저|하이라이트\s*모음", t, re.I):
+                    continue
+                s_hint = _extract_season_hint(t)
+                if s_hint is not None and s_hint != season:
+                    continue
+                # Must match this exact broadcast date YYMMDD or exact arc+EP number
+                has_date = bool(re.search(rf"(?<!\d){yymmdd}(?!\d)", t))
+                m_ep = re.search(r"EP\.?\s*(\d{1,2})\b", t, re.I)
+                has_ep = bool(m_ep and int(m_ep.group(1)) == ep_num and any(kw.lower() in t.lower() for kw in keywords))
+                if arc["special_id"] == "ge-sp-s02-01-mirae":
+                    if not (has_date and ("미래대" in t or "첫 방송" in t)):
+                        continue
+                elif arc["special_id"] == "ge-sp-s04-01-kyungsung2":
+                    if not (has_date or has_ep):
+                        continue
+                    if re.search(r"태양\s*여고|하늘에\s*쉼터|럭키랜드|크레이지\s*하우스|적송\s*교도소|제3공업단지", t, re.I):
+                        continue
+                elif not (has_date and any(kw.lower() in t.lower() for kw in keywords)):
+                    continue
+                seg_cands.append(cand)
+
+            # Sort chronologically by playlist_index or clip #NN or title
+            seg_cands.sort(
+                key=lambda c: (
+                    c.get("_playlist_index") or 9999,
+                    c["title"],
+                )
+            )
+            if len(seg_cands) >= 2 and sum(c["duration_sec"] for c in seg_cands) >= 1800:
+                matched_by_ep[ep_id] = [
+                    {
+                        "video_id": c["id"],
+                        "title": c["title"],
+                        "channel_id": c["channel_id"],
+                        "channel_name": c["channel_name"],
+                        "duration_sec": c["duration_sec"],
+                        "tier": CanonicalTier.ORIGINAL_SEGMENTED_PLAYLIST.value,
+                        "match_confidence": 0.90,
+                        "match_reason": f"official_segmented_arc_ep:{arc['title_ko']}_{yymmdd}",
+                    }
+                    for c in seg_cands
+                ]
 
     return matched_by_ep
 
@@ -604,10 +734,19 @@ def build_great_escape(
         channel_searches.append(
             (f"ge_arc_tvnjoy_{idx:02d}", TVN_JOY_CHANNEL_ID, "tvN Joy", f"대탈출 {arc['title_ko']}", 20)
         )
+    channel_searches.append(
+        ("ge_diggle_mirae", DIGGLE_CHANNEL_ID, "디글 :Diggle", "미래대학교", 20)
+    )
+    playlists = [
+        ("ge_pl_diggle_cl_mirae", "PLvDaoEdHc685sE6yHXAD7jXn2e0bWVQ6E", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("ge_pl_joy_s4", "PLgbB1gJhmG7ADWexzZ3sTWtvxsBLFDbGs", TVN_JOY_CHANNEL_ID, "tvN Joy"),
+        ("ge_pl_diggle_s4", "PLm24nddeR_-I9NtQlWRTNJlfOyD9Zw6PE", DIGGLE_CHANNEL_ID, "디글 :Diggle"),
+    ]
 
     raw_entries, total_scanned, dedup_removed = crawl_youtube_sources(
         show_id=SHOW_ID,
         channel_searches=channel_searches,
+        playlists=playlists,
         skip_crawl=skip_crawl,
         max_workers=4,
     )
@@ -649,7 +788,7 @@ def build_great_escape(
         short_title="대탈출",
         network="tvN",
         years_label="2018–2021",
-        accent_color="#C9A227",
+        accent_color="#F5C518",
         logo_path="brand/great_escape.png",
         episode_count=len(eps),
         special_count=len(sps),
@@ -657,11 +796,12 @@ def build_great_escape(
         full_or_compilation_count=full_or_comp,
         summary_ko="초대형 세트와 치밀한 세계관(DTCU)으로 한국형 어드벤처 방탈출 예능을 개척한 시즌 1~4 52화·24아크입니다.",
         signature_cast=CAST_ALL,
-        default_tier_note_ko="디글·디글 클래식 100~150분 풀스토리 합본 및 tvN 공식 요약 중심 연결",
+        default_tier_note_ko="디글·디글 클래식 100~150분 풀스토리 합본 및 tvN 공식 회차별 분할 재생 연결",
         format_labels={
             "escape_mystery": "밀실 추리·두뇌 탈출",
             "escape_horror": "공포·좀비·오컬트 탈출",
             "escape_adventure": "시공간·대형 서사 탈출",
+            "special_recap": "시즌 총결산·스페셜",
         },
         mood_labels={
             "high_tension": "도파민·긴장감",
@@ -677,6 +817,9 @@ def build_great_escape(
             "occult_dtcu": "천해명·오컬트 세계관",
             "stealth_infiltration": "잠입·첩보 미션",
             "time_travel_dtcu": "타임머신·경성 서사",
+            "game_quiz": "퀴즈 지옥·두뇌 게임",
+            "roleplay_infiltration": "시대극·잠입 역할 몰입",
+            "season_recap": "비하인드·총결산",
         },
     )
     bundle["show_meta"] = show_meta

@@ -38,13 +38,14 @@ describe('UnifiedAtlasSection (all 4 charts in unified and single-show modes)', 
     fireEvent.click(formatBtn!);
     expect(formatBtn!.getAttribute('aria-pressed')).toBe('true');
 
-    // 2. DnaRadarViz (toggles across 6 shows)
+    // 2. DnaRadarViz (toggles across 6 shows + unified play plan)
     const radar = screen.getByTestId('atlas-dna-radar');
     expect(radar.textContent).toContain('02 · CONTENT DNA RADAR');
     fireEvent.click(screen.getByTestId('radar-toggle-earth_arcade'));
     expect(radar.textContent).toContain('지구오락실');
+    expect(radar.querySelector('a[href*="youtube.com"], button[data-testid*="play"]')).toBeTruthy();
 
-    // 3. MultidimExplorerViz (metric switch + bubble click)
+    // 3. MultidimExplorerViz (metric switch + bubble click + unified play plan)
     const explorer = screen.getByTestId('atlas-4d-explorer');
     expect(explorer.textContent).toContain('03 · ARCHIVE DISTRIBUTION');
     expect(explorer.textContent).not.toContain('X축');
@@ -57,8 +58,9 @@ describe('UnifiedAtlasSection (all 4 charts in unified and single-show modes)', 
     const bubbles = explorer.querySelectorAll('[data-testid^="atlas-4d-bubble-"]');
     expect(bubbles.length).toBeGreaterThanOrEqual(6);
     fireEvent.click(bubbles[bubbles.length - 1]);
+    expect(explorer.querySelector('a[href*="youtube.com"]')).toBeTruthy();
 
-    // 4. LineageContactAtlas (6 show tracks + 12 contact sheet stills)
+    // 4. LineageContactAtlas (6 show tracks + 12 contact sheet stills + unified play plan)
     const tracks = screen.getByTestId('atlas-lineage-tracks');
     expect(tracks.textContent).toContain('04 · SIGNATURE LINEAGES');
     expect(tracks.querySelectorAll('[data-testid^="atlas-lineage-track-"]')).toHaveLength(6);
@@ -67,6 +69,7 @@ describe('UnifiedAtlasSection (all 4 charts in unified and single-show modes)', 
     expect(nodes.length).toBeGreaterThanOrEqual(6);
     fireEvent.click(nodes[nodes.length - 1]);
     expect(screen.getByTestId('atlas-lineage-detail')).toBeTruthy();
+    expect(screen.getByTestId('atlas-lineage-play-btn')).toBeTruthy();
 
     const contactSheet = screen.getByTestId('atlas-contact-sheet');
     expect(contactSheet.querySelectorAll('article')).toHaveLength(12);

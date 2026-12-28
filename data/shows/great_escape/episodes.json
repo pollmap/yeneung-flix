@@ -33,7 +33,8 @@
       ],
       "themes": [
         "teamwork_escape",
-        "puzzle_deduction"
+        "puzzle_deduction",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -49,7 +50,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": null,
@@ -61,7 +63,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg",
     "sub_themes": [
       "teamwork_escape",
-      "puzzle_deduction"
+      "puzzle_deduction",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "사설 도박장 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -122,7 +125,8 @@
       ],
       "themes": [
         "teamwork_escape",
-        "puzzle_deduction"
+        "puzzle_deduction",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -138,7 +142,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s01-e01",
@@ -150,7 +155,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/GQ4pA0-_0T8/sddefault.jpg",
     "sub_themes": [
       "teamwork_escape",
-      "puzzle_deduction"
+      "puzzle_deduction",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "사설 도박장 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -743,7 +749,8 @@
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "game_quiz"
       ],
       "members_focus": [
         "group_all"
@@ -758,7 +765,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ge-s01-e08",
@@ -770,7 +778,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "game_quiz"
     ],
     "signature_moment_ko": "벙커 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -831,7 +840,8 @@
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "game_quiz"
       ],
       "members_focus": [
         "group_all"
@@ -846,7 +856,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ge-s01-e09",
@@ -858,7 +869,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/Z-DXmqC4k3E/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "game_quiz"
     ],
     "signature_moment_ko": "벙커 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -919,7 +931,8 @@
       ],
       "themes": [
         "occult_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -935,7 +948,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s01-e10",
@@ -947,7 +962,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg",
     "sub_themes": [
       "occult_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "태양여고 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -1008,7 +1024,8 @@
       ],
       "themes": [
         "occult_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -1024,7 +1041,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s01-e11",
@@ -1036,7 +1055,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg",
     "sub_themes": [
       "occult_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "태양여고 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -1093,11 +1113,13 @@
     "runtime_min_est": 75,
     "ontology": {
       "format": [
-        "escape_horror"
+        "escape_horror",
+        "special_recap"
       ],
       "themes": [
         "occult_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "season_recap"
       ],
       "members_focus": [
         "group_all"
@@ -1107,13 +1129,13 @@
         "high_tension"
       ],
       "viewing_context": [
-        "binge_arc",
-        "first_timer_pick"
+        "highlight_clip"
       ],
-      "intensity": "high_focus"
+      "intensity": "medium_engage"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ge-s01-e12",
@@ -1125,7 +1147,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/uwae0rZKKLQ/sddefault.jpg",
     "sub_themes": [
       "occult_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "season_recap"
     ],
     "signature_moment_ko": "태양여고 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -1209,19 +1232,34 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": null,
-    "hq_thumbnail_url": null,
+    "thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
       "teamwork_escape"
     ],
     "signature_moment_ko": "미래대학교 단서 해독 및 전원 탈출 작전",
     "youtube": {
-      "availability_status": "unavailable_on_youtube",
-      "canonical_tier": "unavailable",
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
       "episode_playlist_id": null,
-      "special_playlist_id": null,
-      "parts": [],
+      "special_playlist_id": "PLvDaoEdHc685sE6yHXAD7jXn2e0bWVQ6E",
+      "parts": [
+        {
+          "video_id": "WtySyFZgjFE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] 검은 탑에 숨겨진 비밀이 있다⁉ 미래대학교 언어연구실에서 외계인들의 언어를 해독하라👾",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1107,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:미래대학교",
+          "thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/sddefault.jpg"
+        }
+      ],
       "dedup_removed_count": 0
     }
   },
@@ -1282,19 +1320,34 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": null,
-    "hq_thumbnail_url": null,
+    "thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
       "teamwork_escape"
     ],
     "signature_moment_ko": "미래대학교 단서 해독 및 전원 탈출 작전",
     "youtube": {
-      "availability_status": "unavailable_on_youtube",
-      "canonical_tier": "unavailable",
+      "availability_status": "official_highlight",
+      "canonical_tier": "official_episode_highlight",
       "episode_playlist_id": null,
-      "special_playlist_id": null,
-      "parts": [],
+      "special_playlist_id": "PLvDaoEdHc685sE6yHXAD7jXn2e0bWVQ6E",
+      "parts": [
+        {
+          "video_id": "WtySyFZgjFE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "[#대탈출2] 검은 탑에 숨겨진 비밀이 있다⁉ 미래대학교 언어연구실에서 외계인들의 언어를 해독하라👾",
+          "channel_id": "UCWYzc_p0GgfCepIWDHGFmEg",
+          "channel_name": "디글 :Diggle",
+          "duration_sec": 1107,
+          "tier": "official_episode_highlight",
+          "match_confidence": 0.98,
+          "match_reason": "official_디글 :Diggle_arc_match:미래대학교",
+          "thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/sddefault.jpg"
+        }
+      ],
       "dedup_removed_count": 0
     }
   },
@@ -1508,7 +1561,8 @@
       ],
       "themes": [
         "stealth_infiltration",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -1523,7 +1577,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e04",
@@ -1535,7 +1590,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg",
     "sub_themes": [
       "stealth_infiltration",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "무간 교도소 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -1596,7 +1652,8 @@
       ],
       "themes": [
         "stealth_infiltration",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -1611,7 +1668,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e05",
@@ -1623,7 +1681,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/x_ynpkSj47A/sddefault.jpg",
     "sub_themes": [
       "stealth_infiltration",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "무간 교도소 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -1699,7 +1758,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e06",
@@ -1787,7 +1847,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e07",
@@ -2039,7 +2100,8 @@
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "game_quiz"
       ],
       "members_focus": [
         "group_all"
@@ -2053,7 +2115,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e10",
@@ -2065,7 +2128,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "game_quiz"
     ],
     "signature_moment_ko": "살인 감옥 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -2129,7 +2193,8 @@
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "game_quiz"
       ],
       "members_focus": [
         "group_all"
@@ -2143,7 +2208,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e11",
@@ -2155,7 +2221,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "game_quiz"
     ],
     "signature_moment_ko": "살인 감옥 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -2212,11 +2279,13 @@
     "runtime_min_est": 75,
     "ontology": {
       "format": [
-        "escape_mystery"
+        "escape_mystery",
+        "special_recap"
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "season_recap"
       ],
       "members_focus": [
         "group_all"
@@ -2225,12 +2294,13 @@
         "high_tension"
       ],
       "viewing_context": [
-        "binge_arc"
+        "highlight_clip"
       ],
-      "intensity": "high_focus"
+      "intensity": "medium_engage"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e12",
@@ -2242,7 +2312,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/MgMJBxr9sqQ/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "season_recap"
     ],
     "signature_moment_ko": "살인 감옥 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -2318,7 +2389,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s02-e13",
@@ -2406,7 +2478,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e01",
@@ -3013,7 +3086,8 @@
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "game_quiz"
       ],
       "members_focus": [
         "group_all"
@@ -3029,7 +3103,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e08",
@@ -3041,7 +3116,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "game_quiz"
     ],
     "signature_moment_ko": "빵 공장 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -3102,7 +3178,8 @@
       ],
       "themes": [
         "puzzle_deduction",
-        "teamwork_escape"
+        "teamwork_escape",
+        "game_quiz"
       ],
       "members_focus": [
         "group_all"
@@ -3118,7 +3195,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e09",
@@ -3130,7 +3208,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/ZlkbBW5VCh8/sddefault.jpg",
     "sub_themes": [
       "puzzle_deduction",
-      "teamwork_escape"
+      "teamwork_escape",
+      "game_quiz"
     ],
     "signature_moment_ko": "빵 공장 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -3191,7 +3270,8 @@
       ],
       "themes": [
         "time_travel_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -3207,7 +3287,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e10",
@@ -3219,7 +3301,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg",
     "sub_themes": [
       "time_travel_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "백 투 더 경성 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -3280,7 +3363,8 @@
       ],
       "themes": [
         "time_travel_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -3296,7 +3380,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e11",
@@ -3308,7 +3394,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg",
     "sub_themes": [
       "time_travel_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "백 투 더 경성 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -3365,11 +3452,13 @@
     "runtime_min_est": 75,
     "ontology": {
       "format": [
-        "escape_adventure"
+        "escape_adventure",
+        "special_recap"
       ],
       "themes": [
         "time_travel_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "season_recap"
       ],
       "members_focus": [
         "group_all"
@@ -3379,13 +3468,13 @@
         "high_tension"
       ],
       "viewing_context": [
-        "binge_arc",
-        "first_timer_pick"
+        "highlight_clip"
       ],
-      "intensity": "high_focus"
+      "intensity": "medium_engage"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e12",
@@ -3397,7 +3486,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/CrRWHdG6_8c/sddefault.jpg",
     "sub_themes": [
       "time_travel_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "season_recap"
     ],
     "signature_moment_ko": "백 투 더 경성 단서 해독 및 전원 탈출 작전",
     "youtube": {
@@ -3458,7 +3548,8 @@
       ],
       "themes": [
         "time_travel_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -3473,7 +3564,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s03-e13",
@@ -3481,19 +3574,91 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": null,
-    "hq_thumbnail_url": null,
+    "thumbnail_url": "https://i.ytimg.com/vi/06XQs2VDQFE/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/06XQs2VDQFE/sddefault.jpg",
     "sub_themes": [
       "time_travel_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "백 투 더 경성 파트2 단서 해독 및 전원 탈출 작전",
     "youtube": {
-      "availability_status": "unavailable_on_youtube",
-      "canonical_tier": "unavailable",
+      "availability_status": "segmented_only",
+      "canonical_tier": "original_segmented_playlist",
       "episode_playlist_id": null,
       "special_playlist_id": null,
-      "parts": [],
+      "parts": [
+        {
+          "video_id": "06XQs2VDQFE",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "신대장이 신대장했다! 기발한 아이디어로 목패 찾은 '과학 신동' #대탈출4 EP.1 | tvN 210711 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 426,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210711",
+          "thumbnail_url": "https://i.ytimg.com/vi/06XQs2VDQFE/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/06XQs2VDQFE/sddefault.jpg"
+        },
+        {
+          "video_id": "HSqMmAxPItQ",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "잠입한 탈출러들 '그 사람' 발견!! 신의 뜻을 아는 자 = 양지원?! #대탈출4 EP.1 | tvN 210711 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 282,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210711",
+          "thumbnail_url": "https://i.ytimg.com/vi/HSqMmAxPItQ/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HSqMmAxPItQ/sddefault.jpg"
+        },
+        {
+          "video_id": "IMk7c_fbGto",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "경성에서 사라진 '삿갓' 쓴 사람이?! 두뇌포지션 신동-병재의 날카로운 추리 #대탈출4 EP.1 | tvN 210711 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 479,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210711",
+          "thumbnail_url": "https://i.ytimg.com/vi/IMk7c_fbGto/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/IMk7c_fbGto/sddefault.jpg"
+        },
+        {
+          "video_id": "e9nQR0w_PTU",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "충격에 빠진 탈출러들! 비밀의 문 밖으로 펼쳐진 새로운 세상?! #대탈출4 EP.1 | tvN 210711 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 301,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210711",
+          "thumbnail_url": "https://i.ytimg.com/vi/e9nQR0w_PTU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/e9nQR0w_PTU/sddefault.jpg"
+        },
+        {
+          "video_id": "zDkaD4EmmfY",
+          "part_index": 5,
+          "special_playlist_index": null,
+          "title": "'호랑이'가 있다?! 기묘한 타임머신 도착지! 돌아온 만물단서론자 호동 #대탈출4 EP.1 | tvN 210711 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 474,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210711",
+          "thumbnail_url": "https://i.ytimg.com/vi/zDkaD4EmmfY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/zDkaD4EmmfY/sddefault.jpg"
+        }
+      ],
       "dedup_removed_count": 0
     }
   },
@@ -3531,7 +3696,8 @@
       ],
       "themes": [
         "time_travel_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "roleplay_infiltration"
       ],
       "members_focus": [
         "group_all"
@@ -3546,7 +3712,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "relations": {
       "prev_episode_id": "ge-s04-e01",
@@ -3554,19 +3722,133 @@
       "sequel_ids": [],
       "related_special_ids": []
     },
-    "thumbnail_url": null,
-    "hq_thumbnail_url": null,
+    "thumbnail_url": "https://i.ytimg.com/vi/HX6iCP9OKpU/maxresdefault.jpg",
+    "hq_thumbnail_url": "https://i.ytimg.com/vi/HX6iCP9OKpU/sddefault.jpg",
     "sub_themes": [
       "time_travel_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "roleplay_infiltration"
     ],
     "signature_moment_ko": "백 투 더 경성 파트2 단서 해독 및 전원 탈출 작전",
     "youtube": {
-      "availability_status": "unavailable_on_youtube",
-      "canonical_tier": "unavailable",
+      "availability_status": "segmented_only",
+      "canonical_tier": "original_segmented_playlist",
       "episode_playlist_id": null,
       "special_playlist_id": null,
-      "parts": [],
+      "parts": [
+        {
+          "video_id": "HX6iCP9OKpU",
+          "part_index": 1,
+          "special_playlist_index": null,
+          "title": "끝날 때까지 끝난 게 아니다? 귀환을 코앞에 둔 탈출러들, 위기 봉착?! #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 514,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/HX6iCP9OKpU/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/HX6iCP9OKpU/sddefault.jpg"
+        },
+        {
+          "video_id": "UNnVcGvtkoY",
+          "part_index": 2,
+          "special_playlist_index": null,
+          "title": "화형 위기, 김태임 박사와 철방회! 탈출러들이 만든 사이다 반전!! #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 293,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/UNnVcGvtkoY/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/UNnVcGvtkoY/sddefault.jpg"
+        },
+        {
+          "video_id": "0vIs5eaVX0E",
+          "part_index": 3,
+          "special_playlist_index": null,
+          "title": "만물 단서론자 호동! 열쇠 찾기 어시스트부터 비밀번호까지, 하드캐리!! #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 385,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/0vIs5eaVX0E/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/0vIs5eaVX0E/sddefault.jpg"
+        },
+        {
+          "video_id": "C6C2ynUGtms",
+          "part_index": 4,
+          "special_playlist_index": null,
+          "title": "양지원의 본거지를 찾아라! 새로운 시간 여행에서 발견한 것?! (ft.동현의 두뇌플레이) #유료광고포함 #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 447,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/C6C2ynUGtms/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/C6C2ynUGtms/sddefault.jpg"
+        },
+        {
+          "video_id": "XPlMqK9Ttis",
+          "part_index": 5,
+          "special_playlist_index": null,
+          "title": "김발견 리턴즈★ 종민이 찾아 낸 레버, 호동현 크로스로 시원하게 오픈~! #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 264,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/XPlMqK9Ttis/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/XPlMqK9Ttis/sddefault.jpg"
+        },
+        {
+          "video_id": "3xq7liZ0QlI",
+          "part_index": 6,
+          "special_playlist_index": null,
+          "title": "탈출러들 호들호들ㄷㄷ 갑작스런 암흑과 불구덩이! 치밀한 빌런 양지원의 비밀 통로 #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 525,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/3xq7liZ0QlI/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/3xq7liZ0QlI/sddefault.jpg"
+        },
+        {
+          "video_id": "GTm-vHBfuRM",
+          "part_index": 7,
+          "special_playlist_index": null,
+          "title": "납치에 협박까지?! 사진 한 장으로 풀린 아한의 왕-양지원 관계의 수수께끼 #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 260,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/GTm-vHBfuRM/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/GTm-vHBfuRM/sddefault.jpg"
+        },
+        {
+          "video_id": "_5NP9gjrjmk",
+          "part_index": 8,
+          "special_playlist_index": null,
+          "title": "또 풀었어?? 보이는 건 다 열어버리는 신대장의 정답 독주☆ #대탈출4 EP.2 | tvN 210718 방송",
+          "channel_id": "UC78PMQprrZTbU0IlMDsYZPw",
+          "channel_name": "tvN Joy",
+          "duration_sec": 355,
+          "tier": "original_segmented_playlist",
+          "match_confidence": 0.9,
+          "match_reason": "official_segmented_arc_ep:백 투 더 경성 파트2_210718",
+          "thumbnail_url": "https://i.ytimg.com/vi/_5NP9gjrjmk/maxresdefault.jpg",
+          "hq_thumbnail_url": "https://i.ytimg.com/vi/_5NP9gjrjmk/sddefault.jpg"
+        }
+      ],
       "dedup_removed_count": 0
     }
   },
@@ -4145,7 +4427,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s04-e08",
@@ -4233,7 +4516,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s04-e09",
@@ -4321,7 +4605,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s04-e10",
@@ -4409,7 +4694,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "relations": {
       "prev_episode_id": "ge-s04-e11",
@@ -4478,11 +4764,13 @@
     "runtime_min_est": 75,
     "ontology": {
       "format": [
-        "escape_adventure"
+        "escape_adventure",
+        "special_recap"
       ],
       "themes": [
         "time_travel_dtcu",
-        "teamwork_escape"
+        "teamwork_escape",
+        "season_recap"
       ],
       "members_focus": [
         "group_all"
@@ -4492,12 +4780,13 @@
         "touching_warm"
       ],
       "viewing_context": [
-        "binge_arc"
+        "highlight_clip"
       ],
-      "intensity": "high_focus"
+      "intensity": "medium_engage"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "talk_special"
     ],
     "relations": {
       "prev_episode_id": "ge-s04-e12",
@@ -4509,7 +4798,8 @@
     "hq_thumbnail_url": "https://i.ytimg.com/vi/aLLpIKtruyA/sddefault.jpg",
     "sub_themes": [
       "time_travel_dtcu",
-      "teamwork_escape"
+      "teamwork_escape",
+      "season_recap"
     ],
     "signature_moment_ko": "제3공업단지 단서 해독 및 전원 탈출 작전",
     "youtube": {

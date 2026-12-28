@@ -38,24 +38,26 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery",
+      "music_festival"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 4,
-    "total_duration_sec": 7350,
-    "thumbnail_url": "https://i.ytimg.com/vi/eROrOVyUm10/maxresdefault.jpg",
+    "total_duration_sec": 4637,
+    "thumbnail_url": "https://i.ytimg.com/vi/9J28BsI-Z14/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/eROrOVyUm10/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/YN3E67z_Q54/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/9J28BsI-Z14/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/oyibEHqUMFw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5s9Bcuc_zjg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xT8eyCbgtWc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/eROrOVyUm10/sddefault.jpg",
-      "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg",
-      "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg",
-      "https://i.ytimg.com/vi/YN3E67z_Q54/sddefault.jpg"
+      "https://i.ytimg.com/vi/9J28BsI-Z14/sddefault.jpg",
+      "https://i.ytimg.com/vi/oyibEHqUMFw/sddefault.jpg",
+      "https://i.ytimg.com/vi/5s9Bcuc_zjg/sddefault.jpg",
+      "https://i.ytimg.com/vi/xT8eyCbgtWc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "ea-s01-e01",
@@ -111,24 +113,28 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "chase_mystery",
+      "talk_special",
+      "long_challenge"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 8,
-    "total_duration_sec": 9600,
-    "thumbnail_url": "https://i.ytimg.com/vi/v3D7vF24ZoE/maxresdefault.jpg",
+    "total_duration_sec": 8720,
+    "thumbnail_url": "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/v3D7vF24ZoE/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/XmtNTQuFdJI/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/Ixi__Nd8B8w/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/9j-gmrNUvgw/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/62zMGQHikVs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/OF_yyVL0Lmk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/8gH70eYQiOI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/YsBNuY82vGU/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/v3D7vF24ZoE/sddefault.jpg",
-      "https://i.ytimg.com/vi/XmtNTQuFdJI/sddefault.jpg",
-      "https://i.ytimg.com/vi/Ixi__Nd8B8w/sddefault.jpg",
-      "https://i.ytimg.com/vi/9j-gmrNUvgw/sddefault.jpg"
+      "https://i.ytimg.com/vi/62zMGQHikVs/sddefault.jpg",
+      "https://i.ytimg.com/vi/OF_yyVL0Lmk/sddefault.jpg",
+      "https://i.ytimg.com/vi/8gH70eYQiOI/sddefault.jpg",
+      "https://i.ytimg.com/vi/YsBNuY82vGU/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "ea-s01-e05",
@@ -181,24 +187,27 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "skit_office",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 5,
-    "total_duration_sec": 5965,
-    "thumbnail_url": "https://i.ytimg.com/vi/evWiDCjSofQ/maxresdefault.jpg",
+    "total_duration_sec": 4200,
+    "thumbnail_url": "https://i.ytimg.com/vi/ZT1BqR2sVXA/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/evWiDCjSofQ/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/QF4zrJrzsWk/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/4VU9NnMx51A/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/n4XgKbrKO94/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/ZT1BqR2sVXA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/tz3nPiQH8N8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/RtYtvtTnjSo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/sj_0OOhxgjs/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/evWiDCjSofQ/sddefault.jpg",
-      "https://i.ytimg.com/vi/QF4zrJrzsWk/sddefault.jpg",
-      "https://i.ytimg.com/vi/4VU9NnMx51A/sddefault.jpg",
-      "https://i.ytimg.com/vi/n4XgKbrKO94/sddefault.jpg"
+      "https://i.ytimg.com/vi/ZT1BqR2sVXA/sddefault.jpg",
+      "https://i.ytimg.com/vi/tz3nPiQH8N8/sddefault.jpg",
+      "https://i.ytimg.com/vi/RtYtvtTnjSo/sddefault.jpg",
+      "https://i.ytimg.com/vi/sj_0OOhxgjs/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "ea-s02-e01",
@@ -253,24 +262,29 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "skit_office",
+      "chase_mystery",
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 7,
-    "total_duration_sec": 9103,
-    "thumbnail_url": "https://i.ytimg.com/vi/nAYBagxXVhI/maxresdefault.jpg",
+    "total_duration_sec": 8525,
+    "thumbnail_url": "https://i.ytimg.com/vi/5KWGQC2OwYU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/nAYBagxXVhI/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5KWGQC2OwYU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/KjrbbPNbfb8/maxresdefault.jpg",
       "https://i.ytimg.com/vi/aH30cj9DPao/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/xt55b5ejmtA/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/c6rsf2f5K3Q/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/nAYBagxXVhI/sddefault.jpg",
-      "https://i.ytimg.com/vi/ZGKQ0d-mTfQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/5KWGQC2OwYU/sddefault.jpg",
+      "https://i.ytimg.com/vi/KjrbbPNbfb8/sddefault.jpg",
       "https://i.ytimg.com/vi/aH30cj9DPao/sddefault.jpg",
-      "https://i.ytimg.com/vi/xt55b5ejmtA/sddefault.jpg"
+      "https://i.ytimg.com/vi/c6rsf2f5K3Q/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "ea-s02-e06",
@@ -301,7 +315,7 @@
     "end_date": "2024-06-21",
     "ontology": {
       "format": [
-        "travel_game",
+        "self_roadtrip",
         "game_quiz"
       ],
       "themes": [
@@ -323,7 +337,10 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "long_challenge",
+      "game_quiz",
+      "skit_office",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -393,24 +410,27 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery",
+      "skit_office",
+      "music_festival"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 5,
-    "total_duration_sec": 5692,
-    "thumbnail_url": "https://i.ytimg.com/vi/7MSGs2Y-iQI/maxresdefault.jpg",
+    "total_duration_sec": 5091,
+    "thumbnail_url": "https://i.ytimg.com/vi/U236tYuzlQE/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/7MSGs2Y-iQI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/U236tYuzlQE/maxresdefault.jpg",
       "https://i.ytimg.com/vi/67jdW_LTPOA/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/cnJhPPYD5Lo/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/_pj2JzzvX-Y/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/1WKW5--K3aM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/S5Ro5jEiOLc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/7MSGs2Y-iQI/sddefault.jpg",
+      "https://i.ytimg.com/vi/U236tYuzlQE/sddefault.jpg",
       "https://i.ytimg.com/vi/67jdW_LTPOA/sddefault.jpg",
-      "https://i.ytimg.com/vi/cnJhPPYD5Lo/sddefault.jpg",
-      "https://i.ytimg.com/vi/_pj2JzzvX-Y/sddefault.jpg"
+      "https://i.ytimg.com/vi/1WKW5--K3aM/sddefault.jpg",
+      "https://i.ytimg.com/vi/S5Ro5jEiOLc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "ea-s03-e01",
@@ -465,24 +485,27 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "chase_mystery",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 7,
-    "total_duration_sec": 8050,
+    "total_duration_sec": 7807,
     "thumbnail_url": "https://i.ytimg.com/vi/PR9dg-Zd_v0/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/PR9dg-Zd_v0/maxresdefault.jpg",
       "https://i.ytimg.com/vi/8sLr0ooMocs/maxresdefault.jpg",
       "https://i.ytimg.com/vi/4MyA2twe2Ew/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/fUcscHBFxR0/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/F0DfLPiSvEg/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/PR9dg-Zd_v0/sddefault.jpg",
       "https://i.ytimg.com/vi/8sLr0ooMocs/sddefault.jpg",
       "https://i.ytimg.com/vi/4MyA2twe2Ew/sddefault.jpg",
-      "https://i.ytimg.com/vi/fUcscHBFxR0/sddefault.jpg"
+      "https://i.ytimg.com/vi/F0DfLPiSvEg/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "ea-s03-e06",

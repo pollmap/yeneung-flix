@@ -83,8 +83,8 @@ export function NetflixHeader({
         data-scrolled={isScrolled ? 'true' : 'false'}
         className={`${headerPositionClass} transition-all duration-300 ${headerBgClass}`}
       >
-        <div className="relative w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 h-14 md:h-16 flex items-center justify-between gap-2 sm:gap-4">
-          <div className="flex items-center gap-3.5 lg:gap-6 min-w-0">
+        <div className="relative w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-10 h-14 md:h-16 flex items-center justify-between gap-2 lg:gap-4">
+          <div className="flex items-center gap-2 lg:gap-4 xl:gap-6 min-w-0">
             <button
               type="button"
               onClick={() => onTabChange('home')}
@@ -93,8 +93,8 @@ export function NetflixHeader({
               data-testid="brand-logo-btn"
             >
               <YeneungFlixLogo
-                height={30}
-                className="h-6 sm:h-7 w-auto transition-transform duration-200 group-hover:scale-[1.03]"
+                height={36}
+                className="h-7 sm:h-8 md:h-7 lg:h-9 w-auto max-w-[144px] min-[360px]:max-w-[168px] min-[375px]:max-w-[205px] md:max-w-[190px] lg:max-w-[250px] xl:max-w-[280px] object-contain transition-transform duration-200 group-hover:scale-[1.03]"
               />
             </button>
 
@@ -103,7 +103,7 @@ export function NetflixHeader({
               className="hidden md:block h-4 w-px bg-[rgba(245,242,235,0.16)] shrink-0"
             />
 
-            <nav aria-label="데스크톱 주 메뉴" className="hidden md:flex items-center gap-5">
+            <nav aria-label="데스크톱 주 메뉴" className="hidden md:flex items-center gap-1 lg:gap-2">
               {DESKTOP_TABS.map((tab) => {
                 const isActive = activeTab === tab.id;
                 return (
@@ -113,7 +113,7 @@ export function NetflixHeader({
                     data-testid={tab.testId}
                     onClick={() => onTabChange(tab.id)}
                     aria-current={isActive ? 'page' : undefined}
-                    className={`text-[14px] whitespace-nowrap transition-colors duration-150 py-1 cursor-pointer ${
+                    className={`px-2 lg:px-3 py-1 text-[13.5px] lg:text-[14px] whitespace-nowrap shrink-0 transition-colors duration-150 cursor-pointer ${
                       isActive
                         ? 'text-[#F5F2EB] font-bold'
                         : 'text-[#B3B3B3] hover:text-[#F5F2EB] font-medium'
@@ -126,19 +126,22 @@ export function NetflixHeader({
             </nav>
           </div>
 
-          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
               data-testid="header-search-btn"
               onClick={onOpenSearch}
               aria-label="통합 검색 열기 (Ctrl+K)"
-              className="h-9 px-2.5 sm:px-3 rounded-[4px] bg-[#1D1D1D]/90 hover:bg-[#2A2A2A] border border-white/15 text-white text-[12.5px] font-medium flex items-center gap-2 shrink-0 transition-colors cursor-pointer"
+              className="h-9 px-2.5 xl:px-3 rounded-[4px] bg-[#1D1D1D]/90 hover:bg-[#2A2A2A] border border-white/15 text-white text-[12.5px] font-medium flex items-center gap-1.5 xl:gap-2 shrink-0 transition-colors cursor-pointer"
             >
               <Search className="w-4 h-4 text-[#D2D2D2] shrink-0" />
-              <span className="hidden sm:inline text-[#B3B3B3] max-w-[140px] truncate">
+              <span className="hidden md:inline xl:hidden text-[#B3B3B3] max-w-[72px] truncate">
+                {searchQuery.trim() ? searchQuery : '검색'}
+              </span>
+              <span className="hidden xl:inline text-[#B3B3B3] max-w-[140px] truncate">
                 {searchQuery.trim() ? searchQuery : '예능·회차·출연진'}
               </span>
-              <kbd className="hidden lg:inline-flex items-center px-1.5 py-0.5 rounded bg-[#2B2B2B] text-[10px] font-mono text-[#9A9A9A] border border-white/10">
+              <kbd className="hidden xl:inline-flex items-center px-1.5 py-0.5 rounded bg-[#2B2B2B] text-[10px] font-mono text-[#9A9A9A] border border-white/10">
                 Ctrl+K
               </kbd>
             </button>
@@ -149,7 +152,7 @@ export function NetflixHeader({
               onClick={handleShuffleClick}
               aria-label="즉시 랜덤 셔플"
               title="즉시 랜덤 셔플"
-              className="h-9 px-2.5 sm:px-3 rounded-[4px] bg-white/10 hover:bg-white/20 text-white text-[12.5px] font-bold flex items-center gap-1.5 shrink-0 transition-colors cursor-pointer"
+              className="h-9 px-2.5 lg:px-3 rounded-[4px] bg-white/10 hover:bg-white/20 text-white text-[12.5px] font-bold flex items-center gap-1.5 shrink-0 transition-colors cursor-pointer"
             >
               <Dices
                 key={diceTick}
@@ -163,13 +166,16 @@ export function NetflixHeader({
               data-testid="open-youtube-guide-btn"
               onClick={onOpenYouTubeGuide}
               aria-label="YouTube 재생 안내 열기"
-              className="h-9 px-2.5 sm:px-3 rounded-[4px] bg-[#232323]/90 hover:bg-[#333333] border border-white/15 text-white text-[12px] font-bold flex items-center gap-1.5 shrink-0 transition-colors cursor-pointer"
+              className="h-9 px-2.5 lg:px-3 rounded-[4px] bg-[#232323]/90 hover:bg-[#333333] border border-white/15 text-white text-[12px] font-bold flex items-center gap-1.5 shrink-0 transition-colors cursor-pointer"
             >
               <SlidersHorizontal className="w-3.5 h-3.5 text-[#E50914] shrink-0" />
-              <span className="hidden sm:inline whitespace-nowrap">
+              <span className="hidden xl:inline whitespace-nowrap">
                 {urlMode === 'android_intent' ? 'Intent' : 'YouTube 재생 안내'}
               </span>
-              <span className="sm:hidden whitespace-nowrap">
+              <span className="hidden lg:inline xl:hidden whitespace-nowrap">
+                {urlMode === 'android_intent' ? 'Intent' : '재생 안내'}
+              </span>
+              <span className="lg:hidden whitespace-nowrap">
                 {urlMode === 'android_intent' ? 'Intent' : '안내'}
               </span>
             </button>

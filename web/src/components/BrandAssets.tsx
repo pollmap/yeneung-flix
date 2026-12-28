@@ -30,18 +30,19 @@ export interface YeneungFlixLogoProps {
 export function YeneungFlixLogo({
   height = 34,
   className = '',
-  title = '예능플릭스 로고',
+  title = '예능플릭스 6대 예능 통합 로고',
 }: YeneungFlixLogoProps) {
   const src = resolveBrandAssetUrl('brand/yeneungflix-logo.png');
+  const hasExplicitHeightClass = /\bh-\S+/.test(className);
   return (
     <img
       src={src}
       alt={title}
-      width={Math.round(height * 3.25)}
+      width={Math.round(height * (760 / 136))}
       height={height}
       decoding="async"
       className={`object-contain select-none shrink-0 block ${className}`}
-      style={{ height: `${height}px`, width: 'auto' }}
+      style={hasExplicitHeightClass ? undefined : { height: `${height}px`, width: 'auto' }}
     />
   );
 }
@@ -77,6 +78,7 @@ export interface ShowBadgePillProps {
   showId: ShowId;
   label?: string;
   size?: 'sm' | 'md';
+  onMedia?: boolean;
   className?: string;
 }
 
@@ -84,12 +86,17 @@ export function ShowBadgePill({
   showId,
   label,
   size = 'sm',
+  onMedia = false,
   className = '',
 }: ShowBadgePillProps) {
   const meta = SHOW_FALLBACK_META[showId];
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded bg-[#232323] border border-white/12 text-[#F5F2EB] font-bold whitespace-nowrap ${
+      className={`inline-flex items-center gap-1.5 rounded font-bold whitespace-nowrap ${
+        onMedia
+          ? 'bg-[#141414]/90 border border-white/15 backdrop-blur-md text-[#F5F2EB]'
+          : 'bg-[#232323] border border-white/12 text-[#F5F2EB]'
+      } ${
         size === 'sm' ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-[12px]'
       } ${className}`}
     >
@@ -107,6 +114,7 @@ export interface CrossFormatBadgeProps {
   crossFormatId?: CrossFormatId;
   label?: string;
   size?: 'sm' | 'md';
+  onMedia?: boolean;
   className?: string;
 }
 
@@ -114,6 +122,7 @@ export function CrossFormatBadge({
   crossFormatId,
   label,
   size = 'sm',
+  onMedia = false,
   className = '',
 }: CrossFormatBadgeProps) {
   const meta = (crossFormatId && CROSS_FORMAT_META[crossFormatId]) || {
@@ -123,11 +132,13 @@ export function CrossFormatBadge({
   };
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-md font-bold tracking-tight border border-white/10 whitespace-nowrap ${
+      className={`inline-flex items-center gap-1.5 rounded-md font-bold tracking-tight border whitespace-nowrap ${
+        onMedia ? 'border-white/15 backdrop-blur-md' : 'border-white/10'
+      } ${
         size === 'sm' ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-[12px]'
       } ${className}`}
       style={{
-        backgroundColor: meta.softBg,
+        backgroundColor: onMedia ? 'rgba(20, 20, 20, 0.90)' : meta.softBg,
         color: meta.color,
       }}
     >

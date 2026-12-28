@@ -539,26 +539,23 @@ def _build_hub_index(
         ),
         HubThemedRail(
             rail_id="rail-music-long",
-            title_ko="가요제·대형 프로젝트",
-            subtitle_ko="서해안고속도로 가요제·토토가·9주년 런닝구·장기 도전",
+            title_ko="장기 프로젝트·가요제 대장정",
+            subtitle_ko="서해안고속도로 가요제·백두산·DTCU·9주년 런닝구 장기 도전",
             cross_format_filter=CrossFormatId.LONG_CHALLENGE,
             items=_pick_spaced_units(
                 bundles,
-                filter_fn=lambda u: CrossFormatId.MUSIC_FESTIVAL in u.cross_formats
-                or CrossFormatId.LONG_CHALLENGE in u.cross_formats,
+                filter_fn=lambda u: CrossFormatId.LONG_CHALLENGE in u.cross_formats,
                 max_items=rail_item_cap,
             ),
         ),
         HubThemedRail(
             rail_id="rail-meal-friend",
-            title_ko="밥친구 1클릭 명작",
-            subtitle_ko="가볍게 틀어두기 좋은 퀴즈·게임·콩트 레전드",
+            title_ko="밥친구 1클릭 게임·퀴즈",
+            subtitle_ko="가볍게 틀어두기 좋은 복불복·인물퀴즈·깡깡 명작",
             cross_format_filter=CrossFormatId.GAME_QUIZ,
             items=_pick_spaced_units(
                 bundles,
-                filter_fn=lambda u: CrossFormatId.GAME_QUIZ in u.cross_formats
-                or CrossFormatId.SKIT_OFFICE in u.cross_formats
-                or u.availability_status == AvailabilityStatus.FULL_AVAILABLE,
+                filter_fn=lambda u: CrossFormatId.GAME_QUIZ in u.cross_formats,
                 max_items=rail_item_cap,
                 prefer_specials=False,
             ),

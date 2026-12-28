@@ -5,6 +5,7 @@ import {
   applyYouTubeUrlMode,
   buildEpisodeLinkPlan,
   buildEpisodeQueuePlan,
+  buildHubUnitPlan,
   buildSpecialLinkPlan,
   isPlayableStatus,
 } from '../lib/youtubeLinker';
@@ -221,5 +222,22 @@ describe('youtubeLinker (5 PLAYABLE_STATUSES + Level 1/2/3 + android_intent guar
     const nonSkipPlan = buildSpecialLinkPlan(special, [ep1, ep2], { isReverseOrder: false });
     expect(nonSkipPlan.level).toBe(2);
     expect(nonSkipPlan.exportBundle.videoIds[0]).toBe(ep1.youtube.parts[0].video_id);
+  });
+
+  it('computes unified hub play plans via buildHubUnitPlan across playlist, single, multi-video, and unavailable cases', () => {
+    const plPlan = buildHubUnitPlan('대탈출 아크', ['v1', 'v2'], 'PL_HUB_01', 'full_available', 'android_intent');
+    expect(plPlan?.level).toBe(1);
+    expect(plPlan?.primaryUrl).toContain('intent://www.youtube.com/playlist?list=PL_HUB_01');
+
+    const singlePlan = buildHubUnitPlan('단편', ['vidSingle01'], null, 'official_highlight', 'https');
+    expect(singlePlan?.level).toBe(3);
+    expect(singlePlan?.primaryUrl).toBe('https://www.youtube.com/watch?v=vidSingle01');
+
+    const multiPlan = buildHubUnitPlan('모음', ['vid1', 'vid2'], null, 'segmented_only', 'android_intent');
+    expect(multiPlan?.level).toBe(2);
+    expect(multiPlan?.primaryUrl).toBe('https://www.youtube.com/watch_videos?video_ids=vid1,vid2');
+
+    expect(buildHubUnitPlan('미등록', ['v1'], null, 'unavailable_on_youtube', 'https')).toBeUndefined();
+    expect(buildHubUnitPlan('빈영상', [], null, 'full_available', 'https')).toBeUndefined();
   });
 });

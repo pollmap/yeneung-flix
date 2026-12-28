@@ -98,7 +98,7 @@ export default function App() {
   // Specials tab state
   const [specialScope, setSpecialScope] = useState<SpecialScopeFilter>('multi');
   const [specialEraId, setSpecialEraId] = useState('');
-  const [specialSort, setSpecialSort] = useState<BrowseSortMode>('chronological');
+  const [specialSort, setSpecialSort] = useState<BrowseSortMode>('balanced');
 
   // Episodes tab state
   const [episodeYear, setEpisodeYear] = useState<number | null>(null);
@@ -161,6 +161,7 @@ export default function App() {
       setEpisodeYear(null);
       setErrorShowId(null);
       setShowErrorMessage(null);
+      setSpecialSort(nextShow === 'all' ? 'balanced' : 'chronological');
 
       if (nextShow === 'all') {
         showAbortRef.current?.abort();
@@ -227,18 +228,27 @@ export default function App() {
       });
   }, []);
 
-  // Ensure at least one show is loaded when user visits the Specials tab in 'all' mode
+  // Lazily load all remaining unloaded shows on demand when user enters Specials tab in 'all' mode
   useEffect(() => {
-    if (activeTab === 'specials' && activeShow === 'all') {
-      const hasAnyLoaded = Object.values(loadedShows).some(Boolean);
-      if (!hasAnyLoaded && !loadingShowId && shows.length > 0) {
-        const defaultId = shows[0].show_id;
-        void ensureShowLoaded(defaultId).catch(() => {
-          // Non-fatal; user can click a show pill to retry
-        });
-      }
+    if (activeTab !== 'specials' || activeShow !== 'all' || shows.length === 0) {
+      return;
     }
-  }, [activeShow, activeTab, ensureShowLoaded, loadedShows, loadingShowId, shows]);
+    const unloadedIds = shows
+      .map((s) => s.show_id)
+      .filter((id) => !loadedShows[id]);
+    if (unloadedIds.length === 0) {
+      return;
+    }
+    let cancelled = false;
+    void Promise.allSettled(
+      unloadedIds.map((id) => ensureShowLoaded(id))
+    ).then(() => {
+      if (cancelled) return;
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [activeShow, activeTab, ensureShowLoaded, loadedShows, shows]);
 
   const activeLoadedShow: ShowDataset | null =
     activeShow !== 'all' ? (loadedShows[activeShow] ?? null) : null;
@@ -317,6 +327,7 @@ export default function App() {
             setSharedOnlyFullAvailable(false);
             setSpecialEraId('');
             setSpecialScope('all');
+            setSpecialSort('chronological');
             setActiveTab('specials');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           },
@@ -347,6 +358,7 @@ export default function App() {
             setSharedMood('');
             setSharedOnlyFullAvailable(false);
             setSpecialScope('all');
+            setSpecialSort('chronological');
             setActiveTab('specials');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           },
@@ -369,6 +381,7 @@ export default function App() {
         setSharedMood('');
         setSharedOnlyFullAvailable(false);
         setSpecialScope('all');
+        setSpecialSort(r.show_filter ? 'chronological' : 'balanced');
         setActiveTab('specials');
         window.scrollTo({ top: 0, behavior: 'smooth' });
       },

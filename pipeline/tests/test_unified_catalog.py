@@ -65,7 +65,8 @@ def test_unified_catalog_tier1_schema_size_budget_and_coverage() -> None:
     assert len(hub.cross_formats) == 7
     assert len(hub.hero_candidates) >= 1
     assert 1 <= len(hub.top10_units) <= 10
-    assert len(hub.themed_rails) >= 4
+    assert len(hub.themed_rails) >= 10
+    assert all(len(rail.items) >= 6 for rail in hub.themed_rails)
     assert 1 <= len(hub.random_pool) <= 360
     assert {card.show_id for card in hub.random_pool} == EXPECTED_SHOW_IDS
     assert {p.show_id for p in hub.atlas_overview.show_dna_profiles} == EXPECTED_SHOW_IDS

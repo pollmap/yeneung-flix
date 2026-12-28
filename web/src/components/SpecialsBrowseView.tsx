@@ -280,7 +280,7 @@ export function SpecialsBrowseView({
     return SHOW_ORDER.map((id) => loadedShows[id]).filter((ds): ds is ShowDataset => Boolean(ds));
   }, [activeShow, loadedShows]);
 
-  const singleActiveDataset = activeShow !== 'all' ? loadedShows[activeShow] : activeDatasets[0];
+  const singleActiveDataset = activeShow !== 'all' ? loadedShows[activeShow] : undefined;
   const activeShowMeta = useMemo(
     () =>
       activeShow !== 'all'
@@ -349,12 +349,44 @@ export function SpecialsBrowseView({
       }
     }
 
-    scored.sort((a, b) => {
-      if (normalizedQuery && b.score !== a.score) {
-        return b.score - a.score;
+    if (filters.sort === 'balanced') {
+      const buckets = new Map<ShowId, typeof scored>();
+      for (const id of SHOW_ORDER) buckets.set(id, []);
+      for (const item of scored) {
+        const list = buckets.get(item.unit.showId);
+        if (list) list.push(item);
       }
-      return compareSpecialsBySort(a.special, b.special, filters.sort);
-    });
+      for (const list of buckets.values()) {
+        list.sort((a, b) => {
+          if (normalizedQuery && b.score !== a.score) {
+            return b.score - a.score;
+          }
+          return compareSpecialsBySort(a.special, b.special, 'chronological');
+        });
+      }
+      const interleaved: typeof scored = [];
+      let round = 0;
+      while (true) {
+        let added = false;
+        for (const id of SHOW_ORDER) {
+          const list = buckets.get(id);
+          if (list && round < list.length) {
+            interleaved.push(list[round]);
+            added = true;
+          }
+        }
+        if (!added) break;
+        round += 1;
+      }
+      scored.splice(0, scored.length, ...interleaved);
+    } else {
+      scored.sort((a, b) => {
+        if (normalizedQuery && b.score !== a.score) {
+          return b.score - a.score;
+        }
+        return compareSpecialsBySort(a.special, b.special, filters.sort);
+      });
+    }
 
     return {
       filteredEntries: scored,
@@ -381,6 +413,8 @@ export function SpecialsBrowseView({
   const visibleEntries = filteredEntries.slice(0, visibleCount);
   const hasMore = totalItems > visibleCount;
 
+  const defaultSort: BrowseSortMode = activeShow === 'all' ? 'balanced' : 'chronological';
+
   const hasActiveFilters = Boolean(
     filters.query.trim() ||
       filters.eraId ||
@@ -390,7 +424,7 @@ export function SpecialsBrowseView({
       filters.mood ||
       filters.onlyFullAvailable ||
       filters.specialScope !== 'multi' ||
-      filters.sort !== 'chronological'
+      filters.sort !== defaultSort
   );
 
   const updateFilter = <K extends keyof BrowseFilterState>(
@@ -411,7 +445,7 @@ export function SpecialsBrowseView({
       mood: '',
       onlyFullAvailable: false,
       specialScope: 'multi',
-      sort: 'chronological',
+      sort: defaultSort,
     });
   };
 
@@ -688,6 +722,7 @@ export function SpecialsBrowseView({
               onChange={(e) => updateFilter('sort', e.target.value as BrowseSortMode)}
               className="min-h-[34px] w-full sm:w-auto px-2.5 rounded-[4px] bg-[#1E1E1E] text-[#E5E5E5] text-[12px] font-semibold border-b border-[rgba(245,242,235,0.14)] focus:outline-none focus:border-[#F5F2EB]/60 cursor-pointer"
             >
+              <option value="balanced">6예능 균형순</option>
               <option value="chronological">방영순</option>
               <option value="newest">최신순</option>
               <option value="episode_count">화수 많은 순</option>

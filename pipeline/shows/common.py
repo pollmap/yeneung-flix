@@ -360,10 +360,12 @@ def status_and_tier_from_parts(parts: list[YouTubePart]) -> tuple[AvailabilitySt
         total_dur = sum(p.duration_sec for p in parts)
         if len(parts) >= 2 and total_dur >= 1800:
             return AvailabilityStatus.SEGMENTED_ONLY, CanonicalTier.ORIGINAL_SEGMENTED_PLAYLIST
-        # Fallback if a single segmented part isn't >=1800s: reclassify if >=2400 or >=600
-        if total_dur >= 2400:
-            return AvailabilityStatus.OFFICIAL_COMPILATION, CanonicalTier.OFFICIAL_EPISODE_COMPILATION
-        if total_dur >= 600:
+        # Fallback: only >= 600s parts may form an official highlight/compilation
+        long_parts = [p for p in parts if p.duration_sec >= 600]
+        if long_parts:
+            long_dur = sum(p.duration_sec for p in long_parts)
+            if long_dur >= 2400:
+                return AvailabilityStatus.OFFICIAL_COMPILATION, CanonicalTier.OFFICIAL_EPISODE_COMPILATION
             return AvailabilityStatus.OFFICIAL_HIGHLIGHT, CanonicalTier.OFFICIAL_EPISODE_HIGHLIGHT
         return AvailabilityStatus.UNAVAILABLE_ON_YOUTUBE, CanonicalTier.UNAVAILABLE
     if CanonicalTier.OFFICIAL_EPISODE_COMPILATION in tiers:
@@ -440,17 +442,35 @@ def finalize_episodes_and_specials_with_thumbnails(
         status, canonical_tier = status_and_tier_from_parts(valid_parts)
         if status == AvailabilityStatus.UNAVAILABLE_ON_YOUTUBE:
             valid_parts = []
-
-        # Enforce multi-part segmented_only >= 1800s and single-part >= 600s
-        if status == AvailabilityStatus.SEGMENTED_ONLY:
+        elif status == AvailabilityStatus.SEGMENTED_ONLY:
             if len(valid_parts) < 2 or sum(p.duration_sec for p in valid_parts) < 1800:
                 valid_parts = []
                 status = AvailabilityStatus.UNAVAILABLE_ON_YOUTUBE
                 canonical_tier = CanonicalTier.UNAVAILABLE
-        elif valid_parts and len(valid_parts) == 1 and valid_parts[0].duration_sec < 600:
-            valid_parts = []
-            status = AvailabilityStatus.UNAVAILABLE_ON_YOUTUBE
-            canonical_tier = CanonicalTier.UNAVAILABLE
+        else:
+            # Non-segmented episodes must never retain < 600s parts
+            long_parts = [p for p in valid_parts if p.duration_sec >= 600]
+            if not long_parts:
+                valid_parts = []
+                status = AvailabilityStatus.UNAVAILABLE_ON_YOUTUBE
+                canonical_tier = CanonicalTier.UNAVAILABLE
+            else:
+                if len(long_parts) != len(valid_parts) or any(
+                    p.tier == CanonicalTier.ORIGINAL_SEGMENTED_PLAYLIST for p in long_parts
+                ):
+                    valid_parts = [
+                        p.model_copy(
+                            update={
+                                "part_index": idx,
+                                "tier": (
+                                    canonical_tier
+                                    if p.tier == CanonicalTier.ORIGINAL_SEGMENTED_PLAYLIST
+                                    else p.tier
+                                ),
+                            }
+                        )
+                        for idx, p in enumerate(long_parts, start=1)
+                    ]
 
         ep_thumb = valid_parts[0].thumbnail_url if valid_parts else None
         ep_hq_thumb = valid_parts[0].hq_thumbnail_url if valid_parts else None

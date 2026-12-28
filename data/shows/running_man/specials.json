@@ -20,7 +20,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -41,14 +41,18 @@
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
-    "total_original_parts": 1,
-    "total_duration_sec": 3475,
-    "thumbnail_url": "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
+    "total_original_parts": 3,
+    "total_duration_sec": 8364,
+    "thumbnail_url": "https://i.ytimg.com/vi/IqHTkfF32ZU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/IqHTkfF32ZU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/aCSj67WV0Xg/sddefault.jpg"
+      "https://i.ytimg.com/vi/IqHTkfF32ZU/sddefault.jpg",
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/sddefault.jpg",
+      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e001",
@@ -81,7 +85,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -102,17 +107,17 @@
     "playlist_id": null,
     "availability_status": "official_compilation",
     "total_original_parts": 3,
-    "total_duration_sec": 7268,
-    "thumbnail_url": "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
+    "total_duration_sec": 5870,
+    "thumbnail_url": "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/tL8RqO0Bikc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/g9k2ZcPk0mE/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/a3lfc260mvU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/BDHL0YOIOl0/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg",
-      "https://i.ytimg.com/vi/tL8RqO0Bikc/sddefault.jpg",
-      "https://i.ytimg.com/vi/g9k2ZcPk0mE/sddefault.jpg"
+      "https://i.ytimg.com/vi/aCSj67WV0Xg/sddefault.jpg",
+      "https://i.ytimg.com/vi/a3lfc260mvU/sddefault.jpg",
+      "https://i.ytimg.com/vi/BDHL0YOIOl0/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e006",
@@ -146,7 +151,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -163,22 +169,21 @@
     },
     "cross_formats": [
       "game_quiz",
-      "chase_mystery"
+      "chase_mystery",
+      "music_festival"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 3,
-    "total_duration_sec": 2470,
-    "thumbnail_url": "https://i.ytimg.com/vi/UzoRMCqg6qk/maxresdefault.jpg",
+    "total_original_parts": 2,
+    "total_duration_sec": 2658,
+    "thumbnail_url": "https://i.ytimg.com/vi/nZq1UzPSuOU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/UzoRMCqg6qk/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/ZT3r2v5DqQw/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/IWnGs4dL8tY/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/nZq1UzPSuOU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/76zjgZKqLwg/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/UzoRMCqg6qk/sddefault.jpg",
-      "https://i.ytimg.com/vi/ZT3r2v5DqQw/sddefault.jpg",
-      "https://i.ytimg.com/vi/IWnGs4dL8tY/sddefault.jpg"
+      "https://i.ytimg.com/vi/nZq1UzPSuOU/sddefault.jpg",
+      "https://i.ytimg.com/vi/76zjgZKqLwg/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e025",
@@ -267,8 +272,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -288,15 +292,15 @@
       "chase_mystery"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 3475,
-    "thumbnail_url": "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg",
+    "total_duration_sec": 1621,
+    "thumbnail_url": "https://i.ytimg.com/vi/pyWyfXTBeig/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/aCSj67WV0Xg/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/pyWyfXTBeig/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/aCSj67WV0Xg/sddefault.jpg"
+      "https://i.ytimg.com/vi/pyWyfXTBeig/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e041",
@@ -326,8 +330,7 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -387,7 +390,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition",
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -407,17 +411,17 @@
       "chase_mystery"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 7289,
-    "thumbnail_url": "https://i.ytimg.com/vi/0GQ5shymTsY/maxresdefault.jpg",
+    "total_duration_sec": 2564,
+    "thumbnail_url": "https://i.ytimg.com/vi/WUqJ9np0w8M/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/0GQ5shymTsY/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/WUqJ9np0w8M/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/5C5yQyMQsqM/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/0GQ5shymTsY/sddefault.jpg",
-      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg"
+      "https://i.ytimg.com/vi/WUqJ9np0w8M/sddefault.jpg",
+      "https://i.ytimg.com/vi/5C5yQyMQsqM/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e050",
@@ -469,17 +473,17 @@
       "chase_mystery"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 5822,
-    "thumbnail_url": "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg",
+    "total_duration_sec": 2505,
+    "thumbnail_url": "https://i.ytimg.com/vi/XZjc2WpiY5Y/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/JeYoQ83Vda4/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/XZjc2WpiY5Y/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/UZ5a64jxnyE/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/myV9lonNoOw/sddefault.jpg",
-      "https://i.ytimg.com/vi/JeYoQ83Vda4/sddefault.jpg"
+      "https://i.ytimg.com/vi/XZjc2WpiY5Y/sddefault.jpg",
+      "https://i.ytimg.com/vi/UZ5a64jxnyE/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e052",
@@ -532,13 +536,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 909,
-    "thumbnail_url": "https://i.ytimg.com/vi/HMHf82M7cDM/maxresdefault.jpg",
+    "total_duration_sec": 1136,
+    "thumbnail_url": "https://i.ytimg.com/vi/JODq7U1oS-A/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/HMHf82M7cDM/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/JODq7U1oS-A/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/HMHf82M7cDM/sddefault.jpg"
+      "https://i.ytimg.com/vi/JODq7U1oS-A/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e055",
@@ -589,15 +593,15 @@
       "skit_office"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 4534,
-    "thumbnail_url": "https://i.ytimg.com/vi/eOYTcsVLqjc/maxresdefault.jpg",
+    "total_duration_sec": 1381,
+    "thumbnail_url": "https://i.ytimg.com/vi/tvwVGGat8lE/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/eOYTcsVLqjc/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/tvwVGGat8lE/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/eOYTcsVLqjc/sddefault.jpg"
+      "https://i.ytimg.com/vi/tvwVGGat8lE/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e060",
@@ -628,8 +632,9 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "milestone_music",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -646,20 +651,22 @@
     },
     "cross_formats": [
       "game_quiz",
-      "travel_survival"
+      "travel_survival",
+      "music_festival",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2601,
-    "thumbnail_url": "https://i.ytimg.com/vi/mwQVFk7dCOQ/maxresdefault.jpg",
+    "total_duration_sec": 2800,
+    "thumbnail_url": "https://i.ytimg.com/vi/ocgkJ5RtrNo/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/mwQVFk7dCOQ/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/Ct6BqRPMcFk/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/ocgkJ5RtrNo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/z0EeN3-bw8o/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/mwQVFk7dCOQ/sddefault.jpg",
-      "https://i.ytimg.com/vi/Ct6BqRPMcFk/sddefault.jpg"
+      "https://i.ytimg.com/vi/ocgkJ5RtrNo/sddefault.jpg",
+      "https://i.ytimg.com/vi/z0EeN3-bw8o/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e063",
@@ -690,7 +697,6 @@
         "spy_mystery"
       ],
       "themes": [
-        "nametag_battle",
         "betrayal_chemistry"
       ],
       "members_focus": [
@@ -712,13 +718,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1288,
-    "thumbnail_url": "https://i.ytimg.com/vi/y1DoiEQCpm0/maxresdefault.jpg",
+    "total_duration_sec": 1757,
+    "thumbnail_url": "https://i.ytimg.com/vi/FVpsyUbWkQA/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/y1DoiEQCpm0/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/FVpsyUbWkQA/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/y1DoiEQCpm0/sddefault.jpg"
+      "https://i.ytimg.com/vi/FVpsyUbWkQA/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e069",
@@ -750,8 +756,8 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -773,14 +779,14 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2078,
-    "thumbnail_url": "https://i.ytimg.com/vi/KB1xFstqFoE/maxresdefault.jpg",
+    "total_duration_sec": 2438,
+    "thumbnail_url": "https://i.ytimg.com/vi/s--_Ok6QDrs/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/KB1xFstqFoE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/s--_Ok6QDrs/maxresdefault.jpg",
       "https://i.ytimg.com/vi/WwPnE6m1ew8/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/KB1xFstqFoE/sddefault.jpg",
+      "https://i.ytimg.com/vi/s--_Ok6QDrs/sddefault.jpg",
       "https://i.ytimg.com/vi/WwPnE6m1ew8/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -812,8 +818,8 @@
         "fantasy_concept"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "superpower_fantasy",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -830,7 +836,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "long_challenge"
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
@@ -871,8 +878,7 @@
         "spy_mystery"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -893,13 +899,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 2382,
-    "thumbnail_url": "https://i.ytimg.com/vi/YevORkaFU5E/maxresdefault.jpg",
+    "total_duration_sec": 1475,
+    "thumbnail_url": "https://i.ytimg.com/vi/dlDDWR0ckRQ/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/YevORkaFU5E/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/dlDDWR0ckRQ/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/YevORkaFU5E/sddefault.jpg"
+      "https://i.ytimg.com/vi/dlDDWR0ckRQ/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e079",
@@ -952,15 +958,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 1800,
-    "thumbnail_url": "https://i.ytimg.com/vi/MHBwXV0dHNw/maxresdefault.jpg",
+    "total_duration_sec": 2651,
+    "thumbnail_url": "https://i.ytimg.com/vi/sSnZaKWM3Ko/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/MHBwXV0dHNw/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/QVIpojXp3x8/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/sSnZaKWM3Ko/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Q-iXv9Tq5Ac/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/MHBwXV0dHNw/sddefault.jpg",
-      "https://i.ytimg.com/vi/QVIpojXp3x8/sddefault.jpg"
+      "https://i.ytimg.com/vi/sSnZaKWM3Ko/sddefault.jpg",
+      "https://i.ytimg.com/vi/Q-iXv9Tq5Ac/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e082",
@@ -993,7 +999,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -1013,18 +1019,12 @@
       "music_festival"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 2,
-    "total_duration_sec": 3696,
-    "thumbnail_url": "https://i.ytimg.com/vi/U1vUsSwzzto/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/U1vUsSwzzto/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/OTDOPx7j_0Y/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/U1vUsSwzzto/sddefault.jpg",
-      "https://i.ytimg.com/vi/OTDOPx7j_0Y/sddefault.jpg"
-    ],
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e084",
     "co_aired_special_ids": [],
@@ -1055,7 +1055,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -1071,7 +1071,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
@@ -1113,8 +1114,9 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "superpower_fantasy",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1130,20 +1132,21 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "music_festival"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2680,
-    "thumbnail_url": "https://i.ytimg.com/vi/db1VfDpipu8/maxresdefault.jpg",
+    "total_duration_sec": 2694,
+    "thumbnail_url": "https://i.ytimg.com/vi/si89MxM4_ws/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/db1VfDpipu8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/M4o7xdOICzQ/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/si89MxM4_ws/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/uXbNmgMeG3k/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/db1VfDpipu8/sddefault.jpg",
-      "https://i.ytimg.com/vi/M4o7xdOICzQ/sddefault.jpg"
+      "https://i.ytimg.com/vi/si89MxM4_ws/sddefault.jpg",
+      "https://i.ytimg.com/vi/uXbNmgMeG3k/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e093",
@@ -1176,6 +1179,7 @@
         "sports_special"
       ],
       "themes": [
+        "overseas_expedition",
         "nametag_battle",
         "betrayal_chemistry"
       ],
@@ -1194,20 +1198,21 @@
     },
     "cross_formats": [
       "travel_survival",
-      "long_challenge"
+      "long_challenge",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 5087,
-    "thumbnail_url": "https://i.ytimg.com/vi/eYWBojYZOtg/maxresdefault.jpg",
+    "total_duration_sec": 4189,
+    "thumbnail_url": "https://i.ytimg.com/vi/Onr4mOwE4Us/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/eYWBojYZOtg/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/Onr4mOwE4Us/maxresdefault.jpg",
       "https://i.ytimg.com/vi/c-KLSqKrIf0/maxresdefault.jpg",
       "https://i.ytimg.com/vi/VH6sDAVG_Y0/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/eYWBojYZOtg/sddefault.jpg",
+      "https://i.ytimg.com/vi/Onr4mOwE4Us/sddefault.jpg",
       "https://i.ytimg.com/vi/c-KLSqKrIf0/sddefault.jpg",
       "https://i.ytimg.com/vi/VH6sDAVG_Y0/sddefault.jpg"
     ],
@@ -1240,8 +1245,7 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1262,13 +1266,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1796,
-    "thumbnail_url": "https://i.ytimg.com/vi/TbG-6kZZhcA/maxresdefault.jpg",
+    "total_duration_sec": 1543,
+    "thumbnail_url": "https://i.ytimg.com/vi/X396u9ljcsw/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/TbG-6kZZhcA/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/X396u9ljcsw/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/TbG-6kZZhcA/sddefault.jpg"
+      "https://i.ytimg.com/vi/X396u9ljcsw/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e098",
@@ -1299,7 +1303,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -1316,18 +1320,20 @@
     },
     "cross_formats": [
       "game_quiz",
-      "long_challenge"
+      "long_challenge",
+      "music_festival",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1792,
-    "thumbnail_url": "https://i.ytimg.com/vi/oDSi8qfG3CQ/maxresdefault.jpg",
+    "total_duration_sec": 799,
+    "thumbnail_url": "https://i.ytimg.com/vi/kPsA1jO-M0E/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/oDSi8qfG3CQ/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/kPsA1jO-M0E/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/oDSi8qfG3CQ/sddefault.jpg"
+      "https://i.ytimg.com/vi/kPsA1jO-M0E/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e104",
@@ -1358,7 +1364,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -1380,13 +1386,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1129,
-    "thumbnail_url": "https://i.ytimg.com/vi/8eNKLyrk_0c/maxresdefault.jpg",
+    "total_duration_sec": 1404,
+    "thumbnail_url": "https://i.ytimg.com/vi/Hy2KOADkMds/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/8eNKLyrk_0c/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/Hy2KOADkMds/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/8eNKLyrk_0c/sddefault.jpg"
+      "https://i.ytimg.com/vi/Hy2KOADkMds/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e113",
@@ -1417,8 +1423,7 @@
         "spy_mystery"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1439,13 +1444,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1427,
-    "thumbnail_url": "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg",
+    "total_duration_sec": 1331,
+    "thumbnail_url": "https://i.ytimg.com/vi/8ejco6W2uJM/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/myV9lonNoOw/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/8ejco6W2uJM/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/myV9lonNoOw/sddefault.jpg"
+      "https://i.ytimg.com/vi/8ejco6W2uJM/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e118",
@@ -1475,8 +1480,7 @@
         "sports_special"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "superpower_fantasy"
       ],
       "members_focus": [
         "group_all"
@@ -1534,8 +1538,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -1555,16 +1558,12 @@
       "game_quiz"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 1,
-    "total_duration_sec": 884,
-    "thumbnail_url": "https://i.ytimg.com/vi/U9YffFmi1-g/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/U9YffFmi1-g/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/U9YffFmi1-g/sddefault.jpg"
-    ],
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e127",
     "co_aired_special_ids": [],
@@ -1594,8 +1593,7 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "superpower_fantasy"
       ],
       "members_focus": [
         "group_all"
@@ -1616,13 +1614,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 899,
-    "thumbnail_url": "https://i.ytimg.com/vi/O6RGG5Oy1jE/maxresdefault.jpg",
+    "total_duration_sec": 1714,
+    "thumbnail_url": "https://i.ytimg.com/vi/jOysh7NV0-Q/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/O6RGG5Oy1jE/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/jOysh7NV0-Q/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/O6RGG5Oy1jE/sddefault.jpg"
+      "https://i.ytimg.com/vi/jOysh7NV0-Q/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e130",
@@ -1655,7 +1653,8 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
+        "overseas_expedition",
+        "quiz_kkangkkang",
         "betrayal_chemistry"
       ],
       "members_focus": [
@@ -1719,8 +1718,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1737,19 +1735,20 @@
     },
     "cross_formats": [
       "skit_office",
-      "game_quiz"
+      "game_quiz",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2859,
-    "thumbnail_url": "https://i.ytimg.com/vi/8X9uZWbBrOU/maxresdefault.jpg",
+    "total_duration_sec": 3010,
+    "thumbnail_url": "https://i.ytimg.com/vi/7ruIuQZ9bvk/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/8X9uZWbBrOU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/7ruIuQZ9bvk/maxresdefault.jpg",
       "https://i.ytimg.com/vi/-Z2hv_Ln2R8/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/8X9uZWbBrOU/sddefault.jpg",
+      "https://i.ytimg.com/vi/7ruIuQZ9bvk/sddefault.jpg",
       "https://i.ytimg.com/vi/-Z2hv_Ln2R8/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -1780,8 +1779,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1798,18 +1796,19 @@
     },
     "cross_formats": [
       "game_quiz",
-      "skit_office"
+      "skit_office",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1300,
-    "thumbnail_url": "https://i.ytimg.com/vi/BSX0zat_CE0/maxresdefault.jpg",
+    "total_duration_sec": 1786,
+    "thumbnail_url": "https://i.ytimg.com/vi/ef3N8wsrwpA/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/BSX0zat_CE0/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/ef3N8wsrwpA/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/BSX0zat_CE0/sddefault.jpg"
+      "https://i.ytimg.com/vi/ef3N8wsrwpA/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e141",
@@ -1839,8 +1838,7 @@
         "sports_special"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1902,8 +1900,9 @@
         "sports_special"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition",
+        "superpower_fantasy",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1923,16 +1922,20 @@
       "travel_survival"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
-    "total_original_parts": 2,
-    "total_duration_sec": 4409,
-    "thumbnail_url": "https://i.ytimg.com/vi/em5wmYLt6bs/maxresdefault.jpg",
+    "availability_status": "official_highlight",
+    "total_original_parts": 4,
+    "total_duration_sec": 5678,
+    "thumbnail_url": "https://i.ytimg.com/vi/7vcazupY35o/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/em5wmYLt6bs/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/7vcazupY35o/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/AufrNja0fOY/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/c-r0tdmqzRw/maxresdefault.jpg",
       "https://i.ytimg.com/vi/1v__2vB1GPs/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/em5wmYLt6bs/sddefault.jpg",
+      "https://i.ytimg.com/vi/7vcazupY35o/sddefault.jpg",
+      "https://i.ytimg.com/vi/AufrNja0fOY/sddefault.jpg",
+      "https://i.ytimg.com/vi/c-r0tdmqzRw/sddefault.jpg",
       "https://i.ytimg.com/vi/1v__2vB1GPs/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -1964,8 +1967,7 @@
         "spy_mystery"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -1986,13 +1988,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 897,
-    "thumbnail_url": "https://i.ytimg.com/vi/mJRWbNhoWLM/maxresdefault.jpg",
+    "total_duration_sec": 1309,
+    "thumbnail_url": "https://i.ytimg.com/vi/PbfPV44B668/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/mJRWbNhoWLM/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/PbfPV44B668/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/mJRWbNhoWLM/sddefault.jpg"
+      "https://i.ytimg.com/vi/PbfPV44B668/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e155",
@@ -2022,7 +2024,6 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
         "betrayal_chemistry"
       ],
       "members_focus": [
@@ -2042,15 +2043,15 @@
       "game_quiz"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 2486,
-    "thumbnail_url": "https://i.ytimg.com/vi/Fwf78XouF38/maxresdefault.jpg",
+    "total_duration_sec": 1204,
+    "thumbnail_url": "https://i.ytimg.com/vi/fUgATw_w6Z4/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/Fwf78XouF38/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/fUgATw_w6Z4/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/Fwf78XouF38/sddefault.jpg"
+      "https://i.ytimg.com/vi/fUgATw_w6Z4/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e159",
@@ -2080,8 +2081,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2101,16 +2101,12 @@
       "music_festival"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 1,
-    "total_duration_sec": 891,
-    "thumbnail_url": "https://i.ytimg.com/vi/iT4aLM85yI8/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/iT4aLM85yI8/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/iT4aLM85yI8/sddefault.jpg"
-    ],
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e163",
     "co_aired_special_ids": [],
@@ -2142,8 +2138,9 @@
         "nametag_chase"
       ],
       "themes": [
+        "superpower_fantasy",
         "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2160,22 +2157,23 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "game_quiz"
+      "game_quiz",
+      "music_festival"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 3749,
-    "thumbnail_url": "https://i.ytimg.com/vi/tfy-r6gpxSc/maxresdefault.jpg",
+    "total_duration_sec": 3632,
+    "thumbnail_url": "https://i.ytimg.com/vi/dY0VxAlwtVU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/tfy-r6gpxSc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/dY0VxAlwtVU/maxresdefault.jpg",
       "https://i.ytimg.com/vi/MgmWpF3OFpk/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/bJeAthD5PMQ/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/GOj0gda-tWc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/tfy-r6gpxSc/sddefault.jpg",
+      "https://i.ytimg.com/vi/dY0VxAlwtVU/sddefault.jpg",
       "https://i.ytimg.com/vi/MgmWpF3OFpk/sddefault.jpg",
-      "https://i.ytimg.com/vi/bJeAthD5PMQ/sddefault.jpg"
+      "https://i.ytimg.com/vi/GOj0gda-tWc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e171",
@@ -2205,8 +2203,7 @@
         "long_challenge"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2223,18 +2220,19 @@
     },
     "cross_formats": [
       "long_challenge",
-      "travel_survival"
+      "travel_survival",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1775,
-    "thumbnail_url": "https://i.ytimg.com/vi/SPG1L08zvAk/maxresdefault.jpg",
+    "total_duration_sec": 1452,
+    "thumbnail_url": "https://i.ytimg.com/vi/u4RWys14UIs/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/SPG1L08zvAk/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/u4RWys14UIs/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/SPG1L08zvAk/sddefault.jpg"
+      "https://i.ytimg.com/vi/u4RWys14UIs/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e178",
@@ -2266,8 +2264,8 @@
         "overseas_race"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -2289,17 +2287,17 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 2769,
-    "thumbnail_url": "https://i.ytimg.com/vi/9rnRKI3uAOE/maxresdefault.jpg",
+    "total_duration_sec": 3984,
+    "thumbnail_url": "https://i.ytimg.com/vi/L_cRhLDdRzw/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/9rnRKI3uAOE/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/ljPMXWCURro/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/uf_qt1S3J-k/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/L_cRhLDdRzw/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/xTUiRpZlpPk/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/tWjduy_hQwU/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/9rnRKI3uAOE/sddefault.jpg",
-      "https://i.ytimg.com/vi/ljPMXWCURro/sddefault.jpg",
-      "https://i.ytimg.com/vi/uf_qt1S3J-k/sddefault.jpg"
+      "https://i.ytimg.com/vi/L_cRhLDdRzw/sddefault.jpg",
+      "https://i.ytimg.com/vi/xTUiRpZlpPk/sddefault.jpg",
+      "https://i.ytimg.com/vi/tWjduy_hQwU/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e188",
@@ -2329,8 +2327,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -2350,15 +2347,15 @@
       "game_quiz"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 3553,
-    "thumbnail_url": "https://i.ytimg.com/vi/n39HwYP_xlM/maxresdefault.jpg",
+    "total_duration_sec": 1205,
+    "thumbnail_url": "https://i.ytimg.com/vi/rVHQcf5ciyQ/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/n39HwYP_xlM/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/rVHQcf5ciyQ/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/n39HwYP_xlM/sddefault.jpg"
+      "https://i.ytimg.com/vi/rVHQcf5ciyQ/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e195",
@@ -2390,7 +2387,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "superpower_fantasy"
       ],
       "members_focus": [
         "group_all"
@@ -2451,7 +2449,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang",
+        "overseas_expedition"
       ],
       "members_focus": [
         "group_all"
@@ -2468,20 +2467,21 @@
     },
     "cross_formats": [
       "travel_survival",
-      "long_challenge"
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 3105,
-    "thumbnail_url": "https://i.ytimg.com/vi/PGQevG51ylc/maxresdefault.jpg",
+    "total_duration_sec": 2818,
+    "thumbnail_url": "https://i.ytimg.com/vi/Lk-aWvtbbmo/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/PGQevG51ylc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/5NulDZc3Des/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/Lk-aWvtbbmo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/N0OLGX2G870/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/PGQevG51ylc/sddefault.jpg",
-      "https://i.ytimg.com/vi/5NulDZc3Des/sddefault.jpg"
+      "https://i.ytimg.com/vi/Lk-aWvtbbmo/sddefault.jpg",
+      "https://i.ytimg.com/vi/N0OLGX2G870/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e199",
@@ -2511,8 +2511,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -2534,13 +2533,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 708,
-    "thumbnail_url": "https://i.ytimg.com/vi/K7LTpdXkIz8/maxresdefault.jpg",
+    "total_duration_sec": 1432,
+    "thumbnail_url": "https://i.ytimg.com/vi/_YrV1cJwZ-g/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/K7LTpdXkIz8/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/_YrV1cJwZ-g/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/K7LTpdXkIz8/sddefault.jpg"
+      "https://i.ytimg.com/vi/_YrV1cJwZ-g/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e208",
@@ -2570,8 +2569,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2593,13 +2591,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1973,
-    "thumbnail_url": "https://i.ytimg.com/vi/5e3bFuxJWbw/maxresdefault.jpg",
+    "total_duration_sec": 1379,
+    "thumbnail_url": "https://i.ytimg.com/vi/_RSfL5Sqx2k/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/5e3bFuxJWbw/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/_RSfL5Sqx2k/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/5e3bFuxJWbw/sddefault.jpg"
+      "https://i.ytimg.com/vi/_RSfL5Sqx2k/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e209",
@@ -2629,8 +2627,7 @@
         "skit_drama"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -2652,13 +2649,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 866,
-    "thumbnail_url": "https://i.ytimg.com/vi/AYzDfHj9Vrk/maxresdefault.jpg",
+    "total_duration_sec": 1538,
+    "thumbnail_url": "https://i.ytimg.com/vi/3qtTa2bm9sw/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/AYzDfHj9Vrk/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/3qtTa2bm9sw/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/AYzDfHj9Vrk/sddefault.jpg"
+      "https://i.ytimg.com/vi/3qtTa2bm9sw/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e213",
@@ -2689,8 +2686,9 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "superpower_fantasy",
+        "quiz_kkangkkang",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2707,18 +2705,19 @@
     },
     "cross_formats": [
       "game_quiz",
-      "long_challenge"
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 3603,
-    "thumbnail_url": "https://i.ytimg.com/vi/Imeae2DR810/maxresdefault.jpg",
+    "total_duration_sec": 1824,
+    "thumbnail_url": "https://i.ytimg.com/vi/bJeAthD5PMQ/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/Imeae2DR810/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/bJeAthD5PMQ/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/Imeae2DR810/sddefault.jpg"
+      "https://i.ytimg.com/vi/bJeAthD5PMQ/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e227",
@@ -2748,8 +2747,7 @@
         "spy_mystery"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -2829,13 +2827,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 2179,
-    "thumbnail_url": "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg",
+    "total_duration_sec": 1263,
+    "thumbnail_url": "https://i.ytimg.com/vi/_tyqx3q2tcU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/_tyqx3q2tcU/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/bw5Dy_0EmuE/sddefault.jpg"
+      "https://i.ytimg.com/vi/_tyqx3q2tcU/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e247",
@@ -2866,8 +2864,8 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2887,16 +2885,12 @@
       "music_festival"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 1,
-    "total_duration_sec": 896,
-    "thumbnail_url": "https://i.ytimg.com/vi/km2WN7_GPgU/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/km2WN7_GPgU/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/km2WN7_GPgU/sddefault.jpg"
-    ],
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e250",
     "co_aired_special_ids": [],
@@ -2926,7 +2920,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -2943,19 +2937,17 @@
     },
     "cross_formats": [
       "game_quiz",
-      "music_festival"
+      "music_festival",
+      "talk_special",
+      "chase_mystery"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 1,
-    "total_duration_sec": 897,
-    "thumbnail_url": "https://i.ytimg.com/vi/egq0j6ON3qE/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/egq0j6ON3qE/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/egq0j6ON3qE/sddefault.jpg"
-    ],
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e254",
     "co_aired_special_ids": [],
@@ -2970,7 +2962,7 @@
   {
     "show_id": "running_man",
     "special_id": "rm-sp-260-1000man",
-    "title_ko": "밀리언셀러 · 정글의 법칙 vs 런닝맨",
+    "title_ko": "밀리언셀러 · 런닝맨 만장일치 · 복수의 미로",
     "summary_ko": "천만 배우들이 대거 출연해 음반 판매량 배틀과 이름표 추격전을 펼쳤습니다.",
     "era_id": "rm-era-3-7012-late",
     "episode_ids": [
@@ -3009,18 +3001,16 @@
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 3,
-    "total_duration_sec": 3871,
-    "thumbnail_url": "https://i.ytimg.com/vi/glenggISe1A/maxresdefault.jpg",
+    "total_original_parts": 2,
+    "total_duration_sec": 2881,
+    "thumbnail_url": "https://i.ytimg.com/vi/gqbJIP2SdyM/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/glenggISe1A/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/ZJyOEW5Aro8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/sWcgOyX7prc/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/gqbJIP2SdyM/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/XH05242gVLw/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/glenggISe1A/sddefault.jpg",
-      "https://i.ytimg.com/vi/ZJyOEW5Aro8/sddefault.jpg",
-      "https://i.ytimg.com/vi/sWcgOyX7prc/sddefault.jpg"
+      "https://i.ytimg.com/vi/gqbJIP2SdyM/sddefault.jpg",
+      "https://i.ytimg.com/vi/XH05242gVLw/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e260",
@@ -3052,8 +3042,7 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -3075,15 +3064,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2226,
-    "thumbnail_url": "https://i.ytimg.com/vi/jVPKU9P9vOE/maxresdefault.jpg",
+    "total_duration_sec": 3922,
+    "thumbnail_url": "https://i.ytimg.com/vi/NJJMN5CfSLo/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/jVPKU9P9vOE/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/pvDQ_SYmT9A/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/NJJMN5CfSLo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/ahgvczRMBqc/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/jVPKU9P9vOE/sddefault.jpg",
-      "https://i.ytimg.com/vi/pvDQ_SYmT9A/sddefault.jpg"
+      "https://i.ytimg.com/vi/NJJMN5CfSLo/sddefault.jpg",
+      "https://i.ytimg.com/vi/ahgvczRMBqc/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e271",
@@ -3133,15 +3122,15 @@
       "chase_mystery"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 2481,
-    "thumbnail_url": "https://i.ytimg.com/vi/pKI5F-jHRV8/maxresdefault.jpg",
+    "total_duration_sec": 1582,
+    "thumbnail_url": "https://i.ytimg.com/vi/9KCTMFPkEP8/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/pKI5F-jHRV8/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/9KCTMFPkEP8/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/pKI5F-jHRV8/sddefault.jpg"
+      "https://i.ytimg.com/vi/9KCTMFPkEP8/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e277",
@@ -3172,6 +3161,7 @@
         "overseas_race"
       ],
       "themes": [
+        "overseas_expedition",
         "nametag_battle",
         "betrayal_chemistry"
       ],
@@ -3189,7 +3179,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
@@ -3235,7 +3226,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -3257,17 +3249,17 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 3,
-    "total_duration_sec": 3825,
-    "thumbnail_url": "https://i.ytimg.com/vi/8Y3P0xRPec0/maxresdefault.jpg",
+    "total_duration_sec": 3836,
+    "thumbnail_url": "https://i.ytimg.com/vi/ECPRboCwVx0/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/8Y3P0xRPec0/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/OflRTPw_9vg/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/NlKG0-CgpZg/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/ECPRboCwVx0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/YuwJn-RdtZ8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/49HC4zwA2wA/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/8Y3P0xRPec0/sddefault.jpg",
-      "https://i.ytimg.com/vi/OflRTPw_9vg/sddefault.jpg",
-      "https://i.ytimg.com/vi/NlKG0-CgpZg/sddefault.jpg"
+      "https://i.ytimg.com/vi/ECPRboCwVx0/sddefault.jpg",
+      "https://i.ytimg.com/vi/YuwJn-RdtZ8/sddefault.jpg",
+      "https://i.ytimg.com/vi/49HC4zwA2wA/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e292",
@@ -3297,7 +3289,6 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
         "betrayal_chemistry"
       ],
       "members_focus": [
@@ -3320,13 +3311,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 1863,
-    "thumbnail_url": "https://i.ytimg.com/vi/e9KtvYYxyBA/maxresdefault.jpg",
+    "total_duration_sec": 1130,
+    "thumbnail_url": "https://i.ytimg.com/vi/0YhrYFDes28/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/e9KtvYYxyBA/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/0YhrYFDes28/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/e9KtvYYxyBA/sddefault.jpg"
+      "https://i.ytimg.com/vi/0YhrYFDes28/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e327",
@@ -3356,8 +3347,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -3379,13 +3369,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 2295,
-    "thumbnail_url": "https://i.ytimg.com/vi/Nsnkl8ll2j8/maxresdefault.jpg",
+    "total_duration_sec": 1387,
+    "thumbnail_url": "https://i.ytimg.com/vi/SNXtu70iuwI/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/Nsnkl8ll2j8/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/SNXtu70iuwI/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/Nsnkl8ll2j8/sddefault.jpg"
+      "https://i.ytimg.com/vi/SNXtu70iuwI/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e324",
@@ -3418,7 +3408,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition"
       ],
       "members_focus": [
         "group_all"
@@ -3439,16 +3429,14 @@
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 2,
-    "total_duration_sec": 1786,
-    "thumbnail_url": "https://i.ytimg.com/vi/VVW3tzWTVVQ/maxresdefault.jpg",
+    "total_original_parts": 1,
+    "total_duration_sec": 951,
+    "thumbnail_url": "https://i.ytimg.com/vi/9rnRKI3uAOE/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/VVW3tzWTVVQ/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/UQFAHw0-0Co/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/9rnRKI3uAOE/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/VVW3tzWTVVQ/sddefault.jpg",
-      "https://i.ytimg.com/vi/UQFAHw0-0Co/sddefault.jpg"
+      "https://i.ytimg.com/vi/9rnRKI3uAOE/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e346",
@@ -3482,7 +3470,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
+        "overseas_expedition",
         "betrayal_chemistry"
       ],
       "members_focus": [
@@ -3503,21 +3491,21 @@
       "game_quiz"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 4,
-    "total_duration_sec": 5929,
+    "total_duration_sec": 4291,
     "thumbnail_url": "https://i.ytimg.com/vi/BniwZJOpNm8/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/BniwZJOpNm8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/zZUoBD5zXE8/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/mMsyxfziV90/maxresdefault.jpg",
       "https://i.ytimg.com/vi/54tot96HSkY/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/XTENOgr_vhQ/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/ZT3r2v5DqQw/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/BniwZJOpNm8/sddefault.jpg",
-      "https://i.ytimg.com/vi/zZUoBD5zXE8/sddefault.jpg",
+      "https://i.ytimg.com/vi/mMsyxfziV90/sddefault.jpg",
       "https://i.ytimg.com/vi/54tot96HSkY/sddefault.jpg",
-      "https://i.ytimg.com/vi/XTENOgr_vhQ/sddefault.jpg"
+      "https://i.ytimg.com/vi/ZT3r2v5DqQw/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e390",
@@ -3548,8 +3536,8 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -3566,20 +3554,21 @@
     },
     "cross_formats": [
       "game_quiz",
-      "skit_office"
+      "skit_office",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2149,
+    "total_duration_sec": 2162,
     "thumbnail_url": "https://i.ytimg.com/vi/Qh9ZLPHfhKA/maxresdefault.jpg",
     "preview_thumbnails": [
       "https://i.ytimg.com/vi/Qh9ZLPHfhKA/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/Xgqcyk71UzI/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/Na7EJOsmrfM/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
       "https://i.ytimg.com/vi/Qh9ZLPHfhKA/sddefault.jpg",
-      "https://i.ytimg.com/vi/Xgqcyk71UzI/sddefault.jpg"
+      "https://i.ytimg.com/vi/Na7EJOsmrfM/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e409",
@@ -3612,8 +3601,7 @@
         "long_challenge"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -3630,23 +3618,16 @@
     },
     "cross_formats": [
       "music_festival",
-      "long_challenge"
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 3,
-    "total_duration_sec": 2582,
-    "thumbnail_url": "https://i.ytimg.com/vi/l4SOdrPGa70/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/l4SOdrPGa70/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/xbbMcVYVcsE/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/Y-UQDarY6kU/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/l4SOdrPGa70/sddefault.jpg",
-      "https://i.ytimg.com/vi/xbbMcVYVcsE/sddefault.jpg",
-      "https://i.ytimg.com/vi/Y-UQDarY6kU/sddefault.jpg"
-    ],
+    "availability_status": "unavailable_on_youtube",
+    "total_original_parts": 0,
+    "total_duration_sec": 0,
+    "thumbnail_url": null,
+    "preview_thumbnails": [],
+    "preview_hq_thumbnails": [],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e453",
     "co_aired_special_ids": [],
@@ -3678,8 +3659,8 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music",
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -3696,22 +3677,19 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "game_quiz"
+      "game_quiz",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 3,
-    "total_duration_sec": 2544,
-    "thumbnail_url": "https://i.ytimg.com/vi/H1H-bXMuYrw/maxresdefault.jpg",
+    "total_original_parts": 1,
+    "total_duration_sec": 823,
+    "thumbnail_url": "https://i.ytimg.com/vi/3rhP-lDp_uU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/H1H-bXMuYrw/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/HFggsQ5vDjc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/EVxdjgO2u3Q/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/3rhP-lDp_uU/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/H1H-bXMuYrw/sddefault.jpg",
-      "https://i.ytimg.com/vi/HFggsQ5vDjc/sddefault.jpg",
-      "https://i.ytimg.com/vi/EVxdjgO2u3Q/sddefault.jpg"
+      "https://i.ytimg.com/vi/3rhP-lDp_uU/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e500",
@@ -3741,8 +3719,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -3764,13 +3741,13 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 1,
-    "total_duration_sec": 825,
-    "thumbnail_url": "https://i.ytimg.com/vi/f_eQexl2dzM/maxresdefault.jpg",
+    "total_duration_sec": 1375,
+    "thumbnail_url": "https://i.ytimg.com/vi/BBmMAZrbkNw/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/f_eQexl2dzM/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/BBmMAZrbkNw/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/f_eQexl2dzM/sddefault.jpg"
+      "https://i.ytimg.com/vi/BBmMAZrbkNw/sddefault.jpg"
     ],
     "special_type": "single_classic",
     "entry_episode_id": "rm-s01-e559",
@@ -3786,19 +3763,16 @@
   {
     "show_id": "running_man",
     "special_id": "rm-sp-600-kkangkkang",
-    "title_ko": "600회 · 깡깡랜드 · 크리스마스 · 야구 전설 (2022–2026)",
+    "title_ko": "600회 · 깡깡랜드 · 야구 전설 (2022–2026)",
     "summary_ko": "600회를 맞아 시청자가 직접 보낸 미션으로 대결을 펼치고 기부를 실천한 기념 회차입니다.",
     "era_id": "rm-era-5-modern",
     "episode_ids": [
       "rm-s01-e600",
-      "rm-s01-e634",
       "rm-s01-e645",
-      "rm-s01-e684",
-      "rm-s01-e733",
       "rm-s01-e745",
       "rm-s01-e785"
     ],
-    "episode_count": 7,
+    "episode_count": 4,
     "start_date": "2022-04-24",
     "end_date": "2026-01-04",
     "ontology": {
@@ -3807,8 +3781,8 @@
         "sports_special"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -3829,20 +3803,16 @@
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 7,
-    "total_duration_sec": 10759,
-    "thumbnail_url": "https://i.ytimg.com/vi/sFtKqLCIvNE/maxresdefault.jpg",
+    "total_original_parts": 2,
+    "total_duration_sec": 2666,
+    "thumbnail_url": "https://i.ytimg.com/vi/NEE5Rp4C2oA/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/sFtKqLCIvNE/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/fXqNavLMSVw/maxresdefault.jpg",
       "https://i.ytimg.com/vi/NEE5Rp4C2oA/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/58qCEwfZFbc/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/GPJ-Ol3B0O8/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/sFtKqLCIvNE/sddefault.jpg",
-      "https://i.ytimg.com/vi/fXqNavLMSVw/sddefault.jpg",
       "https://i.ytimg.com/vi/NEE5Rp4C2oA/sddefault.jpg",
-      "https://i.ytimg.com/vi/58qCEwfZFbc/sddefault.jpg"
+      "https://i.ytimg.com/vi/GPJ-Ol3B0O8/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e600",
@@ -3873,8 +3843,7 @@
         "nametag_chase"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -3895,15 +3864,15 @@
     "playlist_id": null,
     "availability_status": "official_compilation",
     "total_original_parts": 2,
-    "total_duration_sec": 5059,
-    "thumbnail_url": "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
+    "total_duration_sec": 5294,
+    "thumbnail_url": "https://i.ytimg.com/vi/bWHKoYH5-x0/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/ckdp1tx23QQ/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/bWHKoYH5-x0/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/QZdhz6SQze8/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg",
-      "https://i.ytimg.com/vi/ckdp1tx23QQ/sddefault.jpg"
+      "https://i.ytimg.com/vi/bWHKoYH5-x0/sddefault.jpg",
+      "https://i.ytimg.com/vi/QZdhz6SQze8/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e004",
@@ -3956,15 +3925,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2839,
-    "thumbnail_url": "https://i.ytimg.com/vi/8Jltw3Xz8vI/maxresdefault.jpg",
+    "total_duration_sec": 3154,
+    "thumbnail_url": "https://i.ytimg.com/vi/tOw3Y8eQkbI/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/8Jltw3Xz8vI/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/aa4pUfoIapc/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/tOw3Y8eQkbI/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/009LhJwr3nk/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/8Jltw3Xz8vI/sddefault.jpg",
-      "https://i.ytimg.com/vi/aa4pUfoIapc/sddefault.jpg"
+      "https://i.ytimg.com/vi/tOw3Y8eQkbI/sddefault.jpg",
+      "https://i.ytimg.com/vi/009LhJwr3nk/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e047",
@@ -3995,8 +3964,9 @@
         "overseas_race"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "betrayal_chemistry",
+        "overseas_expedition",
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -4017,15 +3987,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2296,
-    "thumbnail_url": "https://i.ytimg.com/vi/R3txK8Nrq4A/maxresdefault.jpg",
+    "total_duration_sec": 2547,
+    "thumbnail_url": "https://i.ytimg.com/vi/z3OAedBZ-2g/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/R3txK8Nrq4A/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/4ksk1Fi2oYw/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/z3OAedBZ-2g/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/J8vXVrNcvTA/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/R3txK8Nrq4A/sddefault.jpg",
-      "https://i.ytimg.com/vi/4ksk1Fi2oYw/sddefault.jpg"
+      "https://i.ytimg.com/vi/z3OAedBZ-2g/sddefault.jpg",
+      "https://i.ytimg.com/vi/J8vXVrNcvTA/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e057",
@@ -4056,8 +4026,9 @@
         "overseas_race"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition",
+        "quiz_kkangkkang",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -4074,19 +4045,20 @@
     },
     "cross_formats": [
       "travel_survival",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 3488,
-    "thumbnail_url": "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg",
+    "total_duration_sec": 2624,
+    "thumbnail_url": "https://i.ytimg.com/vi/1gvzBSqN5gc/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/bw5Dy_0EmuE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/1gvzBSqN5gc/maxresdefault.jpg",
       "https://i.ytimg.com/vi/lFIZgBAkn54/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/bw5Dy_0EmuE/sddefault.jpg",
+      "https://i.ytimg.com/vi/1gvzBSqN5gc/sddefault.jpg",
       "https://i.ytimg.com/vi/lFIZgBAkn54/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -4118,8 +4090,8 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -4141,15 +4113,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 1789,
-    "thumbnail_url": "https://i.ytimg.com/vi/veQSVg-moBM/maxresdefault.jpg",
+    "total_duration_sec": 2778,
+    "thumbnail_url": "https://i.ytimg.com/vi/2Q9TY1AJ6WU/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/veQSVg-moBM/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/sRSD2JlpTwg/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/2Q9TY1AJ6WU/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/lfCuS-iXK4g/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/veQSVg-moBM/sddefault.jpg",
-      "https://i.ytimg.com/vi/sRSD2JlpTwg/sddefault.jpg"
+      "https://i.ytimg.com/vi/2Q9TY1AJ6WU/sddefault.jpg",
+      "https://i.ytimg.com/vi/lfCuS-iXK4g/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e067",
@@ -4181,7 +4153,7 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -4198,20 +4170,21 @@
     },
     "cross_formats": [
       "game_quiz",
-      "long_challenge"
+      "long_challenge",
+      "chase_mystery"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 1727,
-    "thumbnail_url": "https://i.ytimg.com/vi/8eHTabt9LII/maxresdefault.jpg",
+    "total_duration_sec": 1942,
+    "thumbnail_url": "https://i.ytimg.com/vi/UUgBP3fA4eA/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/8eHTabt9LII/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/r-_Ahw0OIs4/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/UUgBP3fA4eA/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/wahwF8_NDyE/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/8eHTabt9LII/sddefault.jpg",
-      "https://i.ytimg.com/vi/r-_Ahw0OIs4/sddefault.jpg"
+      "https://i.ytimg.com/vi/UUgBP3fA4eA/sddefault.jpg",
+      "https://i.ytimg.com/vi/wahwF8_NDyE/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e109",
@@ -4263,14 +4236,16 @@
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 1,
-    "total_duration_sec": 1301,
+    "total_original_parts": 2,
+    "total_duration_sec": 2724,
     "thumbnail_url": "https://i.ytimg.com/vi/gjiMs84Krp4/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/gjiMs84Krp4/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/gjiMs84Krp4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/F-F-_SqoPTU/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/gjiMs84Krp4/sddefault.jpg"
+      "https://i.ytimg.com/vi/gjiMs84Krp4/sddefault.jpg",
+      "https://i.ytimg.com/vi/F-F-_SqoPTU/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e120",
@@ -4301,8 +4276,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -4319,19 +4293,20 @@
     },
     "cross_formats": [
       "game_quiz",
-      "travel_survival"
+      "travel_survival",
+      "skit_office"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2576,
-    "thumbnail_url": "https://i.ytimg.com/vi/-hZ9o9twdww/maxresdefault.jpg",
+    "total_duration_sec": 3149,
+    "thumbnail_url": "https://i.ytimg.com/vi/qrJmOmgCv_M/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/-hZ9o9twdww/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/qrJmOmgCv_M/maxresdefault.jpg",
       "https://i.ytimg.com/vi/GEOr6DdeF6Q/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/-hZ9o9twdww/sddefault.jpg",
+      "https://i.ytimg.com/vi/qrJmOmgCv_M/sddefault.jpg",
       "https://i.ytimg.com/vi/GEOr6DdeF6Q/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -4363,8 +4338,8 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music",
+        "overseas_expedition"
       ],
       "members_focus": [
         "group_all"
@@ -4381,20 +4356,21 @@
     },
     "cross_formats": [
       "travel_survival",
-      "game_quiz"
+      "game_quiz",
+      "talk_special"
     ],
     "playlist_id": null,
-    "availability_status": "official_compilation",
+    "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 4035,
-    "thumbnail_url": "https://i.ytimg.com/vi/d6Ql9omTcH4/maxresdefault.jpg",
+    "total_duration_sec": 2938,
+    "thumbnail_url": "https://i.ytimg.com/vi/qNlSr5qNTs4/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/d6Ql9omTcH4/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/TR2xx1fysig/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/qNlSr5qNTs4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/p2VcrSqbqIs/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/d6Ql9omTcH4/sddefault.jpg",
-      "https://i.ytimg.com/vi/TR2xx1fysig/sddefault.jpg"
+      "https://i.ytimg.com/vi/qNlSr5qNTs4/sddefault.jpg",
+      "https://i.ytimg.com/vi/p2VcrSqbqIs/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e179",
@@ -4425,8 +4401,8 @@
         "sports_special"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "overseas_expedition",
+        "nametag_battle"
       ],
       "members_focus": [
         "group_all"
@@ -4448,15 +4424,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2070,
-    "thumbnail_url": "https://i.ytimg.com/vi/53bYhN7uE8A/maxresdefault.jpg",
+    "total_duration_sec": 2396,
+    "thumbnail_url": "https://i.ytimg.com/vi/6W_d-5N-Vdc/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/53bYhN7uE8A/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/G2eWO1Rqrb4/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/6W_d-5N-Vdc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/MKnnCCpPfUQ/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/53bYhN7uE8A/sddefault.jpg",
-      "https://i.ytimg.com/vi/G2eWO1Rqrb4/sddefault.jpg"
+      "https://i.ytimg.com/vi/6W_d-5N-Vdc/sddefault.jpg",
+      "https://i.ytimg.com/vi/MKnnCCpPfUQ/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e182",
@@ -4487,7 +4463,7 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
+        "quiz_kkangkkang",
         "betrayal_chemistry"
       ],
       "members_focus": [
@@ -4509,15 +4485,15 @@
     "playlist_id": null,
     "availability_status": "official_highlight",
     "total_original_parts": 2,
-    "total_duration_sec": 2930,
-    "thumbnail_url": "https://i.ytimg.com/vi/TadeNGQMwUI/maxresdefault.jpg",
+    "total_duration_sec": 2942,
+    "thumbnail_url": "https://i.ytimg.com/vi/pK4Pa9Qml14/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/TadeNGQMwUI/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/d-DwGUHv79M/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/pK4Pa9Qml14/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/GP5yr5lNiMM/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/TadeNGQMwUI/sddefault.jpg",
-      "https://i.ytimg.com/vi/d-DwGUHv79M/sddefault.jpg"
+      "https://i.ytimg.com/vi/pK4Pa9Qml14/sddefault.jpg",
+      "https://i.ytimg.com/vi/GP5yr5lNiMM/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e202",
@@ -4548,8 +4524,9 @@
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music",
+        "betrayal_chemistry",
+        "quiz_kkangkkang"
       ],
       "members_focus": [
         "group_all"
@@ -4570,143 +4547,17 @@
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 2,
-    "total_duration_sec": 1762,
-    "thumbnail_url": "https://i.ytimg.com/vi/fnwL3olc2P8/maxresdefault.jpg",
+    "total_original_parts": 1,
+    "total_duration_sec": 857,
+    "thumbnail_url": "https://i.ytimg.com/vi/XxDgO3Jl3Mk/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/fnwL3olc2P8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/PQQiyN_uDjM/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/XxDgO3Jl3Mk/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/fnwL3olc2P8/sddefault.jpg",
-      "https://i.ytimg.com/vi/PQQiyN_uDjM/sddefault.jpg"
+      "https://i.ytimg.com/vi/XxDgO3Jl3Mk/sddefault.jpg"
     ],
     "special_type": "multi_arc",
     "entry_episode_id": "rm-s01-e278",
-    "co_aired_special_ids": [],
-    "series_group_id": null,
-    "series_group_label": null,
-    "sub_themes": [],
-    "signature_quotes": [],
-    "related_special_ids": [],
-    "sequel_special_ids": [],
-    "sub_arc_chapters": []
-  },
-  {
-    "show_id": "running_man",
-    "special_id": "rm-sp-432-christmas-18",
-    "title_ko": "2018 크리스마스 & 2019 신년 특집",
-    "summary_ko": "크리스마스를 맞아 짝꿍 커플들의 진실과 거짓이 뒤섞인 기적 레이스입니다.",
-    "era_id": "rm-era-4-new8",
-    "episode_ids": [
-      "rm-s01-e432",
-      "rm-s01-e435"
-    ],
-    "episode_count": 2,
-    "start_date": "2018-12-23",
-    "end_date": "2019-01-13",
-    "ontology": {
-      "format": [
-        "variety_mission"
-      ],
-      "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
-      ],
-      "members_focus": [
-        "group_all"
-      ],
-      "mood": [
-        "high_tension",
-        "comfort_laugh"
-      ],
-      "viewing_context": [
-        "first_timer_pick",
-        "binge_arc"
-      ],
-      "intensity": "medium_engage"
-    },
-    "cross_formats": [
-      "game_quiz",
-      "talk_special"
-    ],
-    "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 2,
-    "total_duration_sec": 1735,
-    "thumbnail_url": "https://i.ytimg.com/vi/pYXZYTFv8ds/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/pYXZYTFv8ds/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/g3I8fDMhUEk/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/pYXZYTFv8ds/sddefault.jpg",
-      "https://i.ytimg.com/vi/g3I8fDMhUEk/sddefault.jpg"
-    ],
-    "special_type": "multi_arc",
-    "entry_episode_id": "rm-s01-e432",
-    "co_aired_special_ids": [],
-    "series_group_id": null,
-    "series_group_label": null,
-    "sub_themes": [],
-    "signature_quotes": [],
-    "related_special_ids": [],
-    "sequel_special_ids": [],
-    "sub_arc_chapters": []
-  },
-  {
-    "show_id": "running_man",
-    "special_id": "rm-sp-446-mystery-hotel",
-    "title_ko": "미스터리 호텔 & 보필PD 시대",
-    "summary_ko": "유임스본드 전통을 잇는 호텔 금고 잠입 첩보전입니다.",
-    "era_id": "rm-era-4-new8",
-    "episode_ids": [
-      "rm-s01-e449",
-      "rm-s01-e484"
-    ],
-    "episode_count": 2,
-    "start_date": "2019-04-28",
-    "end_date": "2020-01-05",
-    "ontology": {
-      "format": [
-        "spy_mystery"
-      ],
-      "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
-      ],
-      "members_focus": [
-        "group_all"
-      ],
-      "mood": [
-        "high_tension",
-        "comfort_laugh"
-      ],
-      "viewing_context": [
-        "first_timer_pick",
-        "binge_arc"
-      ],
-      "intensity": "medium_engage"
-    },
-    "cross_formats": [
-      "chase_mystery",
-      "game_quiz"
-    ],
-    "playlist_id": null,
-    "availability_status": "official_highlight",
-    "total_original_parts": 2,
-    "total_duration_sec": 1733,
-    "thumbnail_url": "https://i.ytimg.com/vi/yvM0Q_L3lyc/maxresdefault.jpg",
-    "preview_thumbnails": [
-      "https://i.ytimg.com/vi/yvM0Q_L3lyc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/Rv8RB46WccU/maxresdefault.jpg"
-    ],
-    "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/yvM0Q_L3lyc/sddefault.jpg",
-      "https://i.ytimg.com/vi/Rv8RB46WccU/sddefault.jpg"
-    ],
-    "special_type": "multi_arc",
-    "entry_episode_id": "rm-s01-e449",
     "co_aired_special_ids": [],
     "series_group_id": null,
     "series_group_label": null,
@@ -4725,21 +4576,19 @@
     "episode_ids": [
       "rm-s01-e615",
       "rm-s01-e625",
-      "rm-s01-e660",
-      "rm-s01-e700",
-      "rm-s01-e720",
-      "rm-s01-e750"
+      "rm-s01-e700"
     ],
-    "episode_count": 6,
+    "episode_count": 3,
     "start_date": "2022-08-07",
-    "end_date": "2025-04-20",
+    "end_date": "2024-04-14",
     "ontology": {
       "format": [
         "variety_mission"
       ],
       "themes": [
-        "nametag_battle",
-        "betrayal_chemistry"
+        "quiz_kkangkkang",
+        "betrayal_chemistry",
+        "milestone_music"
       ],
       "members_focus": [
         "group_all"
@@ -4760,19 +4609,17 @@
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
-    "total_original_parts": 6,
-    "total_duration_sec": 7271,
-    "thumbnail_url": "https://i.ytimg.com/vi/uYP9KX0uzd8/maxresdefault.jpg",
+    "total_original_parts": 3,
+    "total_duration_sec": 4127,
+    "thumbnail_url": "https://i.ytimg.com/vi/HFggsQ5vDjc/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/uYP9KX0uzd8/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/HpeVjlwrOk4/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/epXRP6oZoFo/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/HFggsQ5vDjc/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/M0_w7jffIpA/maxresdefault.jpg",
       "https://i.ytimg.com/vi/Ce7EQ3RJmAg/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/uYP9KX0uzd8/sddefault.jpg",
-      "https://i.ytimg.com/vi/HpeVjlwrOk4/sddefault.jpg",
-      "https://i.ytimg.com/vi/epXRP6oZoFo/sddefault.jpg",
+      "https://i.ytimg.com/vi/HFggsQ5vDjc/sddefault.jpg",
+      "https://i.ytimg.com/vi/M0_w7jffIpA/sddefault.jpg",
       "https://i.ytimg.com/vi/Ce7EQ3RJmAg/sddefault.jpg"
     ],
     "special_type": "multi_arc",
@@ -4790,20 +4637,42 @@
     "show_id": "running_man",
     "special_id": "rm-sp-7012-classic-singles",
     "title_ko": "7012 단발 레전드 특집 모음 (신들의 전쟁·추성훈·정글·5주년)",
-    "summary_ko": "100회를 맞아 그리스 로마 신화의 신들로 변신해 서로의 약점을 파헤친 기념비적 회차입니다.",
+    "summary_ko": "패떴 원조 박예진의 활약으로 홍대 거리를 뒤흔든 편입니다.",
     "era_id": "rm-era-3-7012-late",
     "episode_ids": [
+      "rm-s01-e034",
+      "rm-s01-e075",
+      "rm-s01-e080",
+      "rm-s01-e087",
+      "rm-s01-e089",
+      "rm-s01-e099",
       "rm-s01-e100",
+      "rm-s01-e115",
+      "rm-s01-e128",
       "rm-s01-e131",
+      "rm-s01-e138",
+      "rm-s01-e143",
       "rm-s01-e145",
+      "rm-s01-e157",
+      "rm-s01-e162",
+      "rm-s01-e166",
+      "rm-s01-e176",
+      "rm-s01-e192",
+      "rm-s01-e205",
+      "rm-s01-e216",
+      "rm-s01-e218",
+      "rm-s01-e224",
+      "rm-s01-e233",
       "rm-s01-e244",
+      "rm-s01-e255",
       "rm-s01-e261",
+      "rm-s01-e285",
       "rm-s01-e305",
       "rm-s01-e318",
       "rm-s01-e360"
     ],
-    "episode_count": 8,
-    "start_date": "2012-06-24",
+    "episode_count": 30,
+    "start_date": "2011-03-06",
     "end_date": "2017-07-23",
     "ontology": {
       "format": [
@@ -4812,7 +4681,8 @@
       ],
       "themes": [
         "nametag_battle",
-        "betrayal_chemistry"
+        "milestone_music",
+        "superpower_fantasy"
       ],
       "members_focus": [
         "group_all"
@@ -4829,27 +4699,30 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "game_quiz"
+      "game_quiz",
+      "music_festival",
+      "talk_special",
+      "skit_office"
     ],
     "playlist_id": null,
     "availability_status": "official_highlight",
-    "total_original_parts": 8,
-    "total_duration_sec": 7232,
-    "thumbnail_url": "https://i.ytimg.com/vi/p9oi98b-JwY/maxresdefault.jpg",
+    "total_original_parts": 27,
+    "total_duration_sec": 36941,
+    "thumbnail_url": "https://i.ytimg.com/vi/AXnQL3OQUkE/maxresdefault.jpg",
     "preview_thumbnails": [
-      "https://i.ytimg.com/vi/p9oi98b-JwY/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/jC4_bwEzwrc/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/SzjnCyusy4A/maxresdefault.jpg",
-      "https://i.ytimg.com/vi/6VHGCyeV8hA/maxresdefault.jpg"
+      "https://i.ytimg.com/vi/AXnQL3OQUkE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/fxB5BN8f1VQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/aSRnAqCFo5Q/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/LwOAxR4ENlU/maxresdefault.jpg"
     ],
     "preview_hq_thumbnails": [
-      "https://i.ytimg.com/vi/p9oi98b-JwY/sddefault.jpg",
-      "https://i.ytimg.com/vi/jC4_bwEzwrc/sddefault.jpg",
-      "https://i.ytimg.com/vi/SzjnCyusy4A/sddefault.jpg",
-      "https://i.ytimg.com/vi/6VHGCyeV8hA/sddefault.jpg"
+      "https://i.ytimg.com/vi/AXnQL3OQUkE/sddefault.jpg",
+      "https://i.ytimg.com/vi/fxB5BN8f1VQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/aSRnAqCFo5Q/sddefault.jpg",
+      "https://i.ytimg.com/vi/LwOAxR4ENlU/sddefault.jpg"
     ],
     "special_type": "multi_arc",
-    "entry_episode_id": "rm-s01-e100",
+    "entry_episode_id": "rm-s01-e034",
     "co_aired_special_ids": [],
     "series_group_id": null,
     "series_group_label": null,

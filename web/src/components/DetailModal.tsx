@@ -435,7 +435,7 @@ export function DetailModal({
 
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#181818] via-[#181818]/40 to-black/25"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#181818] via-[#181818]/80 to-black/30"
           />
 
           <button
@@ -449,15 +449,15 @@ export function DetailModal({
             <X className="w-5 h-5" />
           </button>
 
-          <div className="relative sm:absolute sm:inset-x-0 sm:bottom-0 px-5 sm:px-7 pb-4 pt-3 sm:pt-10 sm:mt-0 z-10 space-y-3">
+          <div className="relative sm:absolute sm:inset-x-0 sm:bottom-0 px-4 sm:px-7 pb-4 pt-3 sm:pt-12 sm:mt-0 z-10 space-y-3">
             <div className="flex flex-wrap items-center gap-2">
-              <ShowBadgePill showId={showId} label={showMeta?.short_title} size="sm" />
-              <AvailabilityBadge status={episode.youtube.availability_status} />
+              <ShowBadgePill showId={showId} label={showMeta?.short_title} size="sm" onMedia />
+              <AvailabilityBadge status={episode.youtube.availability_status} onMedia />
               {primaryCrossFormat && (
-                <CrossFormatBadge crossFormatId={primaryCrossFormat} size="sm" />
+                <CrossFormatBadge crossFormatId={primaryCrossFormat} size="sm" onMedia />
               )}
               {showSpecialTitleBadge && special && (
-                <span className="text-[11px] font-bold px-2 py-0.5 rounded-[3px] bg-[#E50914] text-white">
+                <span className="text-[11px] font-bold px-2 py-0.5 rounded-[3px] bg-[#E50914] text-white border border-white/15 shadow-sm">
                   {special.title_ko}
                 </span>
               )}
@@ -915,7 +915,7 @@ export function DetailModal({
                         showId={showId}
                         crossFormatId={primaryCrossFormat}
                         compact
-                        className="w-24 shrink-0 rounded-[4px]"
+                        className="w-20 sm:w-24 shrink-0 rounded-[4px]"
                         testId={`detail-part-thumb-${part.video_id}`}
                       />
 

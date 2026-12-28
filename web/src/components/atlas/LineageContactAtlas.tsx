@@ -15,7 +15,7 @@ import {
 import { getEpisodesForSpecial, getPlaylistById } from '../../lib/unifiedDataLoader';
 import { AvailabilityBadge, resolveShowShortTitle } from '../../lib/formatters';
 import { buildOrderedSpecialArc } from '../../lib/seriesEntry';
-import { buildEpisodeLinkPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
+import { buildEpisodeLinkPlan, buildHubUnitPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
 import { CrossFormatBadge, ShowBadgePill } from '../BrandAssets';
 import { ThumbnailImage, getEpisodeThumbnailUrls } from '../ThumbnailImage';
 import type { DetailTarget } from '../DetailModal';
@@ -158,46 +158,106 @@ export function LineageContactAtlas({
     return buildOrderedSpecialArc(selectedSpecial, spEps, loadedShow);
   }, [loadedShow, selectedSpecial]);
 
+  const hubUnitLookup = useMemo(() => {
+    const units = [
+      ...(hub.top10_units ?? []),
+      ...(hub.hero_candidates ?? []),
+      ...(hub.themed_rails ?? []).flatMap((r) => r.items),
+      ...(hub.atlas_overview?.contact_sheet ?? []),
+    ];
+    return units;
+  }, [hub]);
+
+  const selectedHubUnit = useMemo(() => {
+    if (!selectedLineage || loadedShow) return null;
+    const m = selectedLineage.milestone;
+    return (
+      hubUnitLookup.find(
+        (u) =>
+          u.show_id === m.showId &&
+          (u.entry_episode_id === m.entryEpisodeId ||
+            (m.specialId && u.special_id === m.specialId) ||
+            u.id === m.id)
+      ) ??
+      hubUnitLookup.find((u) => u.show_id === m.showId && Boolean(u.thumbnail_url)) ??
+      null
+    );
+  }, [hubUnitLookup, loadedShow, selectedLineage]);
+
+  const selectedRandomCard = useMemo(() => {
+    if (!selectedLineage || loadedShow) return null;
+    const m = selectedLineage.milestone;
+    return (
+      (hub.random_pool ?? []).find(
+        (r) =>
+          r.show_id === m.showId &&
+          (r.entry_episode_id === m.entryEpisodeId ||
+            (m.specialId && r.special_id === m.specialId) ||
+            r.id === m.id)
+      ) ?? null
+    );
+  }, [hub.random_pool, loadedShow, selectedLineage]);
+
   const selectedLineagePlan = useMemo(() => {
-    if (!loadedShow || !selectedLineage) return null;
-    if (selectedSpecial && selectedOrderedArc.length >= 2) {
-      const isReverseOrder = Boolean(
-        selectedSpecial.playlist_id &&
-          getPlaylistById(selectedSpecial.playlist_id, loadedShow)?.is_reverse_order
-      );
-      return buildSpecialLinkPlan(selectedSpecial, selectedOrderedArc, { urlMode, isReverseOrder });
+    if (!selectedLineage) return null;
+    if (loadedShow) {
+      if (selectedSpecial && selectedOrderedArc.length >= 2) {
+        const isReverseOrder = Boolean(
+          selectedSpecial.playlist_id &&
+            getPlaylistById(selectedSpecial.playlist_id, loadedShow)?.is_reverse_order
+        );
+        return buildSpecialLinkPlan(selectedSpecial, selectedOrderedArc, {
+          urlMode,
+          isReverseOrder,
+        });
+      }
+      if (selectedEntryEpisode) {
+        return buildEpisodeLinkPlan(selectedEntryEpisode, { urlMode });
+      }
+      return null;
     }
-    if (selectedEntryEpisode) {
-      return buildEpisodeLinkPlan(selectedEntryEpisode, { urlMode });
-    }
-    return null;
-  }, [loadedShow, selectedEntryEpisode, selectedLineage, selectedOrderedArc, selectedSpecial, urlMode]);
+    const m = selectedLineage.milestone;
+    return (
+      buildHubUnitPlan({
+        titleKo: m.titleKo,
+        videoIds: selectedHubUnit?.video_ids,
+        playlistId: selectedHubUnit?.playlist_id,
+        watchVideoId: selectedRandomCard?.watch_video_id,
+        availabilityStatus:
+          selectedHubUnit?.availability_status ??
+          selectedRandomCard?.availability_status ??
+          m.availabilityStatus,
+        urlMode,
+      }) ?? null
+    );
+  }, [
+    loadedShow,
+    selectedEntryEpisode,
+    selectedHubUnit,
+    selectedLineage,
+    selectedOrderedArc,
+    selectedRandomCard,
+    selectedSpecial,
+    urlMode,
+  ]);
 
   const selectedThumb = useMemo(() => {
     if (selectedEntryEpisode) return getEpisodeThumbnailUrls(selectedEntryEpisode);
     if (!selectedLineage) return null;
-    const hubMatch =
-      hub.top10_units.find(
-        (u) =>
-          u.show_id === selectedLineage.milestone.showId &&
-          (u.entry_episode_id === selectedLineage.milestone.entryEpisodeId ||
-            u.special_id === selectedLineage.milestone.specialId)
-      ) ??
-      hub.hero_candidates.find(
-        (u) =>
-          u.show_id === selectedLineage.milestone.showId &&
-          (u.entry_episode_id === selectedLineage.milestone.entryEpisodeId ||
-            u.special_id === selectedLineage.milestone.specialId)
-      ) ??
-      hub.atlas_overview.contact_sheet.find(
-        (u) => u.show_id === selectedLineage.milestone.showId
-      );
-    if (!hubMatch) return null;
-    return {
-      thumbnailUrl: hubMatch.thumbnail_url ?? null,
-      hqThumbnailUrl: hubMatch.hq_thumbnail_url ?? null,
-    };
-  }, [hub, selectedEntryEpisode, selectedLineage]);
+    if (selectedHubUnit) {
+      return {
+        thumbnailUrl: selectedHubUnit.thumbnail_url ?? null,
+        hqThumbnailUrl: selectedHubUnit.hq_thumbnail_url ?? null,
+      };
+    }
+    if (selectedRandomCard?.thumbnail_url) {
+      return {
+        thumbnailUrl: selectedRandomCard.thumbnail_url,
+        hqThumbnailUrl: null,
+      };
+    }
+    return null;
+  }, [selectedEntryEpisode, selectedHubUnit, selectedLineage, selectedRandomCard]);
 
   const arcPreviewFrames = useMemo(() => {
     if (selectedOrderedArc.length < 2) return [];
@@ -647,7 +707,31 @@ export function LineageContactAtlas({
         <div className="bg-[#0D0D0D] border-t border-b border-[rgba(245,242,235,0.14)] p-2.5 sm:p-3.5">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
             {contactSheet.map((item, idx) => {
-              const plan = item.episode ? buildEpisodeLinkPlan(item.episode, { urlMode }) : null;
+              const matchingHubUnit = !item.episode
+                ? hubUnitLookup.find(
+                    (u) =>
+                      u.show_id === item.showId &&
+                      (u.id === item.id || u.entry_episode_id === item.entryEpisodeId)
+                  )
+                : undefined;
+              const matchingRandomCard =
+                !item.episode && !matchingHubUnit
+                  ? (hub.random_pool ?? []).find(
+                      (r) =>
+                        r.show_id === item.showId &&
+                        (r.id === item.id || r.entry_episode_id === item.entryEpisodeId)
+                    )
+                  : undefined;
+              const plan = item.episode
+                ? buildEpisodeLinkPlan(item.episode, { urlMode })
+                : (buildHubUnitPlan({
+                    titleKo: item.titleKo,
+                    videoIds: matchingHubUnit?.video_ids,
+                    playlistId: matchingHubUnit?.playlist_id,
+                    watchVideoId: matchingRandomCard?.watch_video_id,
+                    availabilityStatus: item.availabilityStatus,
+                    urlMode,
+                  }) ?? null);
               const year = (item.airDate || item.yearLabel).slice(0, 4);
               const frameNo = `#${String(idx + 1).padStart(2, '0')}`;
               const showShort = resolveShowShortTitle(item.showId, shows);

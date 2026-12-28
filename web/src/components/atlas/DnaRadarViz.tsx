@@ -18,7 +18,7 @@ import {
 import { getEpisodesForSpecial, getPlaylistById } from '../../lib/unifiedDataLoader';
 import { AvailabilityBadge, SHOW_FALLBACK_META, resolveShowShortTitle } from '../../lib/formatters';
 import { buildOrderedSpecialArc } from '../../lib/seriesEntry';
-import { buildEpisodeLinkPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
+import { buildEpisodeLinkPlan, buildHubUnitPlan, buildSpecialLinkPlan } from '../../lib/youtubeLinker';
 import { ShowBadgePill } from '../BrandAssets';
 import { ThumbnailImage, getEpisodeThumbnailUrls } from '../ThumbnailImage';
 import type { DetailTarget } from '../DetailModal';
@@ -34,10 +34,10 @@ export interface DnaRadarVizProps {
 
 type SingleRadarMode = 'eras' | 'specials';
 
-const RADAR_W = 500;
-const RADAR_H = 390;
-const CX = 250;
-const CY = 195;
+const RADAR_W = 560;
+const RADAR_H = 406;
+const CX = 280;
+const CY = 203;
 const MAX_R = 104;
 const RINGS = [25, 50, 75, 100] as const;
 
@@ -68,7 +68,7 @@ function getLabelPlacement(angleRad: number): {
   anchor: 'start' | 'middle' | 'end';
 } {
   const safeAngle = Number.isFinite(angleRad) ? angleRad : 0;
-  const r = MAX_R + 18;
+  const r = MAX_R + 20;
   const cosA = Math.cos(safeAngle);
   const sinA = Math.sin(safeAngle);
   const baseX = Math.round((CX + cosA * r) * 100) / 100;
@@ -76,14 +76,14 @@ function getLabelPlacement(angleRad: number): {
   if (Math.abs(cosA) < 0.22) {
     return {
       x: baseX,
-      y: sinA < 0 ? baseY - 6 : baseY + 12,
+      y: sinA < 0 ? baseY - 8 : baseY + 14,
       anchor: 'middle',
     };
   }
   if (cosA > 0) {
-    return { x: baseX + 6, y: baseY + 3, anchor: 'start' };
+    return { x: baseX + 8, y: baseY + 4, anchor: 'start' };
   }
-  return { x: baseX - 6, y: baseY + 3, anchor: 'end' };
+  return { x: baseX - 8, y: baseY + 4, anchor: 'end' };
 }
 
 export function DnaRadarViz({
@@ -263,6 +263,44 @@ export function DnaRadarViz({
 
   const isMultiSpecial = Boolean(focusedSpecial && orderedArc.length >= 2);
 
+  const hubCandidateForSeries = useMemo(() => {
+    if (!focusedSeries) return null;
+    const allUnits = [
+      ...(hub.top10_units ?? []),
+      ...(hub.hero_candidates ?? []),
+      ...(hub.themed_rails ?? []).flatMap((r) => r.items),
+      ...(hub.atlas_overview?.contact_sheet ?? []),
+    ];
+    return (
+      allUnits.find(
+        (u) =>
+          u.show_id === focusedSeries.showId &&
+          u.entry_episode_id === focusedSeries.representativeEpisodeId
+      ) ??
+      allUnits.find(
+        (u) => u.show_id === focusedSeries.showId && Boolean(u.thumbnail_url)
+      ) ??
+      allUnits.find((u) => u.show_id === focusedSeries.showId) ??
+      null
+    );
+  }, [focusedSeries, hub]);
+
+  const hubRandomForSeries = useMemo(() => {
+    if (!focusedSeries) return null;
+    const pool = hub.random_pool ?? [];
+    return (
+      pool.find(
+        (r) =>
+          r.show_id === focusedSeries.showId &&
+          r.entry_episode_id === focusedSeries.representativeEpisodeId
+      ) ??
+      pool.find(
+        (r) => r.show_id === focusedSeries.showId && Boolean(r.watch_video_id)
+      ) ??
+      null
+    );
+  }, [focusedSeries, hub.random_pool]);
+
   const playPlan = useMemo(() => {
     if (loadedShow && isMultiSpecial && focusedSpecial) {
       const isReverseOrder = Boolean(
@@ -274,24 +312,51 @@ export function DnaRadarViz({
     if (repEpisode) {
       return buildEpisodeLinkPlan(repEpisode, { urlMode });
     }
+    if (!loadedShow && focusedSeries) {
+      return (
+        buildHubUnitPlan({
+          titleKo: hubCandidateForSeries?.title_ko ?? focusedSeries.labelKo,
+          videoIds: hubCandidateForSeries?.video_ids,
+          playlistId: hubCandidateForSeries?.playlist_id,
+          watchVideoId: hubRandomForSeries?.watch_video_id,
+          availabilityStatus:
+            hubCandidateForSeries?.availability_status ??
+            hubRandomForSeries?.availability_status ??
+            focusedSeries.availabilityStatus,
+          urlMode,
+        }) ?? null
+      );
+    }
     return null;
-  }, [focusedSpecial, isMultiSpecial, loadedShow, orderedArc, repEpisode, urlMode]);
+  }, [
+    focusedSeries,
+    focusedSpecial,
+    hubCandidateForSeries,
+    hubRandomForSeries,
+    isMultiSpecial,
+    loadedShow,
+    orderedArc,
+    repEpisode,
+    urlMode,
+  ]);
 
   const repThumb = useMemo(() => {
     if (repEpisode) return getEpisodeThumbnailUrls(repEpisode);
     if (!focusedSeries) return null;
-    const hubMatch =
-      hub.hero_candidates.find(
-        (u) =>
-          u.show_id === focusedSeries.showId &&
-          (u.entry_episode_id === focusedSeries.representativeEpisodeId || Boolean(u.thumbnail_url))
-      ) ?? hub.top10_units.find((u) => u.show_id === focusedSeries.showId);
-    if (!hubMatch) return null;
-    return {
-      thumbnailUrl: hubMatch.thumbnail_url ?? null,
-      hqThumbnailUrl: hubMatch.hq_thumbnail_url ?? null,
-    };
-  }, [focusedSeries, hub.hero_candidates, hub.top10_units, repEpisode]);
+    if (hubCandidateForSeries) {
+      return {
+        thumbnailUrl: hubCandidateForSeries.thumbnail_url ?? null,
+        hqThumbnailUrl: hubCandidateForSeries.hq_thumbnail_url ?? null,
+      };
+    }
+    if (hubRandomForSeries?.thumbnail_url) {
+      return {
+        thumbnailUrl: hubRandomForSeries.thumbnail_url,
+        hqThumbnailUrl: null,
+      };
+    }
+    return null;
+  }, [focusedSeries, hubCandidateForSeries, hubRandomForSeries, repEpisode]);
 
   const axesMeta = focusedSeries?.axes ?? allSeries[0]?.axes ?? [];
   const axisCount = Math.max(1, axesMeta.length);

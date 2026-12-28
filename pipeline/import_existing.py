@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import re
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -45,6 +47,31 @@ ONETWOD_FORMAT_TO_CROSS: dict[str, CrossFormatId] = {
 }
 
 
+MUDO_GAME_QUIZ_SPECIAL_IDS: set[str] = {
+    "sp-s02-master-of-quiz",
+    "sp-bingo-2013",
+    "sp-babo-war-2015",
+    "sp-telepathy-2010",
+    "sp-seven-2010",
+}
+
+MUDO_GAME_QUIZ_RE = re.compile(
+    r"퀴즈|빙고|게임|보드\s*게임|부루마불|주사위|윷놀이|골든벨|장학\s*퀴즈|스피드\s*퀴즈|"
+    r"거꾸로\s*말해요|마피아|라이어|텔레파시|짝꿍|줄넘기|받아쓰기|알까기|제기차기|딱지|"
+    r"오락실|인물\s*퀴즈|끝말잇기|네\s*글자|고깔|동고동락|바보\s*전쟁|식신|숫자\s*야구"
+)
+
+ONETWOD_GAME_QUIZ_RE = re.compile(
+    r"복불복|퀴즈|게임|올림픽|제기|탁구|족구|마피아|장학|절대음감|기상\s*미션|내기"
+)
+ONETWOD_LONG_CHALLENGE_RE = re.compile(
+    r"백두산|광역시|해안선|시청자\s*투어|남극|탐사|종주|일주|100회|200회"
+)
+ONETWOD_MUSIC_FESTIVAL_RE = re.compile(
+    r"노래자랑|가요|콘서트|공연|음악회|밴드|합창"
+)
+
+
 def map_formats_to_cross(
     formats: list[str],
     mapping: dict[str, CrossFormatId],
@@ -59,6 +86,75 @@ def map_formats_to_cross(
             out.append(cf)
     if not out:
         out.append(default)
+    return out
+
+
+def _append_cross(out: list[CrossFormatId], cf: CrossFormatId, *, prepend: bool = False) -> None:
+    if cf in out:
+        return
+    if prepend:
+        out.insert(0, cf)
+    else:
+        out.append(cf)
+
+
+def _enrich_mudo_cross_formats(
+    base: list[CrossFormatId],
+    *,
+    special_id: str | None,
+    text: str,
+) -> list[CrossFormatId]:
+    out = list(base)
+    is_quiz_sp = special_id in MUDO_GAME_QUIZ_SPECIAL_IDS
+    if is_quiz_sp or MUDO_GAME_QUIZ_RE.search(text):
+        _append_cross(
+            out,
+            CrossFormatId.GAME_QUIZ,
+            prepend=(special_id == "sp-s02-master-of-quiz"),
+        )
+    return out
+
+
+def _enrich_1n2d_cross_formats(
+    base: list[CrossFormatId],
+    *,
+    ontology: dict[str, Any],
+    text: str,
+) -> list[CrossFormatId]:
+    out = list(base)
+    formats = set(ontology.get("format") or [])
+    themes = set(ontology.get("themes") or [])
+    if (
+        "bokbulbok_survival" in formats
+        or "bokbulbok_bet" in themes
+        or ONETWOD_GAME_QUIZ_RE.search(text)
+    ):
+        _append_cross(out, CrossFormatId.GAME_QUIZ)
+    if ONETWOD_LONG_CHALLENGE_RE.search(text):
+        _append_cross(out, CrossFormatId.LONG_CHALLENGE)
+    if ONETWOD_MUSIC_FESTIVAL_RE.search(text):
+        _append_cross(out, CrossFormatId.MUSIC_FESTIVAL)
+    return out
+
+
+def _merge_special_cross_formats(
+    base: list[CrossFormatId],
+    member_cross_lists: list[list[CrossFormatId]],
+    extra_from_special: list[CrossFormatId],
+) -> list[CrossFormatId]:
+    freq: Counter[CrossFormatId] = Counter()
+    for cfs in member_cross_lists:
+        for cf in cfs:
+            freq[cf] += 1
+    for cf in extra_from_special:
+        freq[cf] += 1
+
+    out: list[CrossFormatId] = []
+    # Preserve primary base format order first, then extras sorted by member frequency
+    for cf in base:
+        _append_cross(out, cf)
+    for cf, _ in freq.most_common():
+        _append_cross(out, cf)
     return out
 
 
@@ -108,6 +204,7 @@ def import_show_from_archive(
     _assert_no_mq(raw_specials, f"{show_id}/specials.json")
 
     episodes: list[Episode] = []
+    ep_cross_by_id: dict[str, list[CrossFormatId]] = {}
     for raw_ep in raw_episodes:
         ep_dict = dict(raw_ep)
         ep_dict["show_id"] = show_id
@@ -115,20 +212,67 @@ def import_show_from_archive(
             list(ep_dict.get("cast_members") or []),
             list(ep_dict.get("guests") or []),
         )
-        formats = list((ep_dict.get("ontology") or {}).get("format") or [])
-        ep_dict["cross_formats"] = [
-            cf.value for cf in map_formats_to_cross(formats, format_mapping, default_cross_format)
-        ]
+        ontology = dict(ep_dict.get("ontology") or {})
+        formats = list(ontology.get("format") or [])
+        base_cf = map_formats_to_cross(formats, format_mapping, default_cross_format)
+        text = f"{ep_dict.get('title_ko') or ''} {ep_dict.get('synopsis_ko') or ''}"
+        if show_id == "mudo":
+            enriched_cf = _enrich_mudo_cross_formats(
+                base_cf,
+                special_id=ep_dict.get("special_id"),
+                text=text,
+            )
+        elif show_id == "1n2d":
+            enriched_cf = _enrich_1n2d_cross_formats(
+                base_cf,
+                ontology=ontology,
+                text=text,
+            )
+        else:
+            enriched_cf = base_cf
+        ep_dict["cross_formats"] = [cf.value for cf in enriched_cf]
+        ep_cross_by_id[ep_dict["episode_id"]] = enriched_cf
         episodes.append(Episode.model_validate(ep_dict))
 
     specials: list[Special] = []
     for raw_sp in raw_specials:
         sp_dict = dict(raw_sp)
         sp_dict["show_id"] = show_id
-        formats = list((sp_dict.get("ontology") or {}).get("format") or [])
-        sp_dict["cross_formats"] = [
-            cf.value for cf in map_formats_to_cross(formats, format_mapping, default_cross_format)
+        ontology = dict(sp_dict.get("ontology") or {})
+        formats = list(ontology.get("format") or [])
+        base_cf = map_formats_to_cross(formats, format_mapping, default_cross_format)
+        text = f"{sp_dict.get('title_ko') or ''} {sp_dict.get('summary_ko') or ''}"
+        if show_id == "mudo":
+            sp_extra = _enrich_mudo_cross_formats(
+                base_cf,
+                special_id=sp_dict.get("special_id"),
+                text=text,
+            )
+        elif show_id == "1n2d":
+            sp_extra = _enrich_1n2d_cross_formats(
+                base_cf,
+                ontology=ontology,
+                text=text,
+            )
+        else:
+            sp_extra = base_cf
+        member_cfs = [
+            ep_cross_by_id[eid]
+            for eid in (sp_dict.get("episode_ids") or [])
+            if eid in ep_cross_by_id
         ]
+        # Keep Special.cross_formats strictly consistent with member episodes (no drift from summary-only regex)
+        merged_cf = _merge_special_cross_formats(
+            base_cf,
+            member_cfs,
+            [] if member_cfs else sp_extra,
+        )
+        if show_id == "mudo" and sp_dict.get("special_id") == "sp-s02-master-of-quiz":
+            # Ensure GAME_QUIZ leads for 퀴즈의 달인
+            merged_cf = [CrossFormatId.GAME_QUIZ] + [
+                cf for cf in merged_cf if cf != CrossFormatId.GAME_QUIZ
+            ]
+        sp_dict["cross_formats"] = [cf.value for cf in merged_cf]
         specials.append(Special.model_validate(sp_dict))
 
     eras: list[Era] = []
@@ -227,7 +371,7 @@ def import_1n2d(source_dir: Path = DEFAULT_1N2D_DATA_DIR) -> dict[str, Any]:
             "short_title": "1박 2일 S1",
             "network": "KBS",
             "years_label": "2007–2012",
-            "accent_color": "#2E86AB",
+            "accent_color": "#38BDF8",
             "summary_ko": "전국 팔도를 누비며 복불복과 야생 리얼 버라이어티를 정립한 KBS 시즌 1 232화·109여행 아카이브입니다.",
             "signature_cast": ["강호동", "이수근", "은지원", "김종민", "이승기", "김C", "MC몽"],
             "default_tier_note_ko": "KBS Entertain·깔깔티비 공식 완편 및 회차 합본 100% 연결",

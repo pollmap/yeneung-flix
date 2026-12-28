@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { AlertCircle, Loader2, RotateCcw } from 'lucide-react';
 import type { ActiveShowFilter, ShowId, ShowMeta } from '../types/archive';
 import { SHOW_FALLBACK_META } from '../lib/formatters';
@@ -57,6 +58,19 @@ export function ShowHubStrip({
     };
   });
 
+  const tileRefs = useRef<Partial<Record<ActiveShowFilter, HTMLButtonElement | null>>>({});
+
+  useEffect(() => {
+    const activeEl = tileRefs.current[activeShow];
+    if (activeEl && typeof activeEl.scrollIntoView === 'function') {
+      activeEl.scrollIntoView({
+        behavior: 'smooth',
+        block: 'nearest',
+        inline: 'center',
+      });
+    }
+  }, [activeShow]);
+
   const totalEpisodes = orderedShows.reduce((sum, s) => sum + s.episode_count, 0);
 
   return (
@@ -83,17 +97,26 @@ export function ShowHubStrip({
         className="w-full max-w-full overflow-x-auto no-scrollbar flex items-stretch gap-2.5 sm:gap-3 pb-1"
       >
         <button
+          ref={(el) => {
+            tileRefs.current.all = el;
+          }}
           type="button"
           role="tab"
           aria-selected={activeShow === 'all'}
           data-testid="show-hub-tile-all"
           onClick={() => onSelectShow('all')}
-          className={`shrink-0 min-w-[118px] sm:min-w-[136px] px-3.5 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1 transition-all cursor-pointer ${
+          className={`relative overflow-hidden shrink-0 min-w-[118px] sm:min-w-[136px] px-3.5 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1 transition-all cursor-pointer ${
             activeShow === 'all'
               ? 'bg-[#232323] border-[#E50914] text-white shadow-[0_6px_20px_rgba(229,9,20,0.22)]'
               : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#202020] hover:border-white/25 hover:text-white'
           }`}
         >
+          {activeShow === 'all' && (
+            <span
+              aria-hidden="true"
+              className="absolute top-0 inset-x-0 h-[2px] bg-[#E50914]"
+            />
+          )}
           <span className="inline-flex items-center gap-1.5 text-[10.5px] font-extrabold tracking-wider uppercase text-[#E50914]">
             <span className="w-1.5 h-1.5 rounded-full bg-[#E50914]" aria-hidden="true" />
             <span>UNIFIED HUB</span>
@@ -115,6 +138,9 @@ export function ShowHubStrip({
           return (
             <button
               key={show.show_id}
+              ref={(el) => {
+                tileRefs.current[show.show_id] = el;
+              }}
               type="button"
               role="tab"
               aria-selected={isActive}
@@ -125,12 +151,19 @@ export function ShowHubStrip({
                   ? { borderColor: accent, boxShadow: `0 6px 20px ${accent}2E` }
                   : undefined
               }
-              className={`group shrink-0 min-w-[144px] sm:min-w-[164px] px-3.5 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1.5 transition-all cursor-pointer ${
+              className={`group relative overflow-hidden shrink-0 min-w-[144px] sm:min-w-[164px] px-3.5 py-2.5 rounded-[6px] border text-left flex flex-col justify-between gap-1.5 transition-all cursor-pointer ${
                 isActive
                   ? 'bg-[#232323] text-white'
                   : 'bg-[#181818] border-white/10 text-[#B3B3B3] hover:bg-[#202020] hover:border-white/25 hover:text-white'
               }`}
             >
+              {isActive && (
+                <span
+                  aria-hidden="true"
+                  className="absolute top-0 inset-x-0 h-[2px]"
+                  style={{ backgroundColor: accent }}
+                />
+              )}
               <div className="flex items-center justify-between gap-2 w-full">
                 <span className="text-[10px] font-bold text-[#808080] tabular-nums whitespace-nowrap">
                   {show.network} · {show.years_label}
@@ -154,11 +187,11 @@ export function ShowHubStrip({
                 )}
               </div>
 
-              <div className="h-8 flex items-center">
+              <div className="h-9 flex items-center justify-start">
                 <ShowLogoImg
                   showId={show.show_id}
-                  height={28}
-                  className="max-w-[120px] h-7 w-auto object-contain"
+                  height={32}
+                  className="max-w-[120px] max-h-8 w-auto object-contain"
                 />
               </div>
 

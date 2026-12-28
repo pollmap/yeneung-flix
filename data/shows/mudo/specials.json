@@ -301,6 +301,7 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
+      "game_quiz",
       "talk_special",
       "long_challenge",
       "skit_office"
@@ -698,7 +699,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFEVeG7vWcARLoa9r753wDEL",
     "availability_status": "full_available",
@@ -771,7 +773,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -1143,7 +1146,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -1269,7 +1273,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -1476,7 +1481,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -2223,7 +2229,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -3863,7 +3870,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -5098,7 +5106,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -5473,7 +5482,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -7253,7 +7263,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFHNwi9IMIGIjoB2m_t-mtxb",
     "availability_status": "full_available",
@@ -7703,7 +7714,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -8152,7 +8164,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFF-VxNxvFyohyI6-Z--1orH",
     "availability_status": "full_available",
@@ -9134,7 +9147,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -9206,7 +9220,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFFq-rzqmglr0ROVeLSklft0",
     "availability_status": "full_available",
@@ -9341,7 +9356,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -10733,7 +10749,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFFsjNbUuslfBb6b2PFqbK4r",
     "availability_status": "full_available",
@@ -11097,7 +11114,8 @@
     },
     "cross_formats": [
       "skit_office",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFErriIykUZPnsNuMf1uJS74",
     "availability_status": "full_available",
@@ -11386,7 +11404,8 @@
     },
     "cross_formats": [
       "skit_office",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -11466,7 +11485,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -11706,7 +11726,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -11855,7 +11876,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFH-d0ixVd1kCD6aPuEO1bhQ",
     "availability_status": "partial_available",
@@ -12301,7 +12323,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -12376,7 +12399,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFFYNZG3FDw5A4LlA9LbsU7d",
     "availability_status": "full_available",
@@ -12448,7 +12472,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -12749,7 +12774,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFFuIs9Q2s18BrRWkSIUq2Ga",
     "availability_status": "full_available",
@@ -12819,7 +12845,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -13381,7 +13408,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -13449,7 +13477,8 @@
       "intensity": "medium_engage"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -13808,7 +13837,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -14007,7 +14037,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -14396,7 +14427,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFENCRijSjFL277UjNza2svu",
     "availability_status": "full_available",
@@ -14539,7 +14571,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFHJVx_hbHQp-cJetv0Hn9sY",
     "availability_status": "segmented_only",
@@ -14679,7 +14712,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -14744,7 +14778,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "long_challenge"
+      "long_challenge",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -15413,7 +15448,8 @@
     },
     "cross_formats": [
       "travel_survival",
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -16747,7 +16783,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "partial_available",
@@ -17110,7 +17147,8 @@
     },
     "cross_formats": [
       "talk_special",
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -18844,7 +18882,8 @@
     },
     "cross_formats": [
       "chase_mystery",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -18920,7 +18959,8 @@
     },
     "cross_formats": [
       "long_challenge",
-      "travel_survival"
+      "travel_survival",
+      "game_quiz"
     ],
     "playlist_id": "PLmoHGB_WydFH_eFQer7wcZ09PKcy-WBNk",
     "availability_status": "full_available",
@@ -19358,7 +19398,8 @@
       "intensity": "background_easy"
     },
     "cross_formats": [
-      "talk_special"
+      "talk_special",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",
@@ -19652,7 +19693,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "full_available",
@@ -20930,7 +20972,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "skit_office"
+      "skit_office",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "segmented_only",

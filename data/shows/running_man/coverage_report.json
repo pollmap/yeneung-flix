@@ -1,36 +1,55 @@
 {
-  "generated_at": "2026-12-28T10:46:50Z",
-  "total_episodes": 152,
+  "generated_at": "2026-12-28T14:51:52Z",
+  "total_episodes": 164,
   "status_counts": {
     "full_available": 0,
     "segmented_only": 0,
-    "official_compilation": 20,
-    "official_highlight": 131,
+    "official_compilation": 5,
+    "official_highlight": 139,
     "partial_available": 0,
-    "unavailable_on_youtube": 1
+    "unavailable_on_youtube": 20
   },
   "tier_counts": {
     "original_full_part": 0,
     "original_single_full": 0,
     "original_segmented_playlist": 0,
-    "official_episode_compilation": 20,
-    "official_episode_highlight": 131,
+    "official_episode_compilation": 5,
+    "official_episode_highlight": 139,
     "edited_highlight": 0,
     "edited_compilation": 0,
-    "unavailable": 1
+    "unavailable": 20
   },
-  "total_youtube_videos_scanned": 3158,
-  "unique_catalog_videos": 2364,
-  "dedup_removed_total": 794,
-  "excluded_edited_count": 15,
-  "excluded_live_or_invalid_count": 258,
+  "total_youtube_videos_scanned": 5337,
+  "unique_catalog_videos": 3759,
+  "dedup_removed_total": 1578,
+  "excluded_edited_count": 41,
+  "excluded_live_or_invalid_count": 277,
   "unmatched_episode_ids": [
-    "rm-s01-e121"
+    "rm-s01-e030",
+    "rm-s01-e084",
+    "rm-s01-e085",
+    "rm-s01-e127",
+    "rm-s01-e163",
+    "rm-s01-e244",
+    "rm-s01-e250",
+    "rm-s01-e254",
+    "rm-s01-e260",
+    "rm-s01-e278",
+    "rm-s01-e305",
+    "rm-s01-e346",
+    "rm-s01-e360",
+    "rm-s01-e453",
+    "rm-s01-e467",
+    "rm-s01-e468",
+    "rm-s01-e500",
+    "rm-s01-e511",
+    "rm-s01-e600",
+    "rm-s01-e785"
   ],
   "ko_source_counts": {
     "youtube_official": 0,
     "kowiki": 0,
-    "curated_ko": 152,
+    "curated_ko": 164,
     "enwiki_localized": 0
   },
   "thumbnail_probe_stats": {

@@ -629,3 +629,106 @@ export function buildEpisodeQueuePlan(
         : '모바일 YouTube에서 연속 큐로 실행됩니다. 필요 시 아래 개별 파트 또는 ID 복사를 이용하세요.',
   };
 }
+
+export interface HubUnitPlanInput {
+  titleKo: string;
+  videoIds?: string[];
+  playlistId?: string | null;
+  watchVideoId?: string | null;
+  availabilityStatus: AvailabilityStatus;
+  urlMode?: YouTubeUrlMode;
+}
+
+export function buildHubUnitPlan(input: HubUnitPlanInput): YouTubeLinkPlan | undefined;
+export function buildHubUnitPlan(
+  titleKo: string,
+  videoIds: string[],
+  playlistId: string | null | undefined,
+  availabilityStatus: AvailabilityStatus,
+  urlMode?: YouTubeUrlMode,
+  watchVideoId?: string | null
+): YouTubeLinkPlan | undefined;
+export function buildHubUnitPlan(
+  titleOrInput: string | HubUnitPlanInput,
+  videoIdsArg?: string[],
+  playlistIdArg?: string | null,
+  availabilityStatusArg?: AvailabilityStatus,
+  urlModeArg?: YouTubeUrlMode,
+  watchVideoIdArg?: string | null
+): YouTubeLinkPlan | undefined {
+  const input: HubUnitPlanInput =
+    typeof titleOrInput === 'string'
+      ? {
+          titleKo: titleOrInput,
+          videoIds: videoIdsArg,
+          playlistId: playlistIdArg,
+          availabilityStatus: availabilityStatusArg ?? 'unavailable_on_youtube',
+          urlMode: urlModeArg,
+          watchVideoId: watchVideoIdArg,
+        }
+      : titleOrInput;
+
+  const urlMode = input.urlMode ?? 'https';
+  if (!isPlayableStatus(input.availabilityStatus)) return undefined;
+
+  const uniqueVideoIds = Array.from(
+    new Set(
+      [...(input.videoIds ?? []), ...(input.watchVideoId ? [input.watchVideoId] : [])].filter(
+        Boolean
+      )
+    )
+  );
+
+  if (input.playlistId && !BANNED_BULK_PLAYLIST_IDS.has(input.playlistId)) {
+    const httpsUrl = buildPlaylistHttpsUrl(input.playlistId);
+    return {
+      isAvailable: true,
+      level: 1,
+      strategyLabel: '특집 공식 재생목록',
+      primaryHttpsUrl: httpsUrl,
+      primaryUrl: applyYouTubeUrlMode(httpsUrl, urlMode),
+      playlistId: input.playlistId,
+      batches: [],
+      partLinks: [],
+      totalVideos: Math.max(1, uniqueVideoIds.length),
+      exportBundle: formatYouTubeExport(uniqueVideoIds),
+      noteKo: '공식 YouTube 채널 재생목록으로 연결됩니다.',
+    };
+  }
+
+  if (uniqueVideoIds.length === 1) {
+    const httpsUrl = buildPartWatchHttpsUrl(uniqueVideoIds[0]);
+    return {
+      isAvailable: true,
+      level: 3,
+      strategyLabel: '공식 영상 바로 재생',
+      primaryHttpsUrl: httpsUrl,
+      primaryUrl: buildPartWatchUrl(uniqueVideoIds[0], urlMode),
+      playlistId: null,
+      batches: [],
+      partLinks: [],
+      totalVideos: 1,
+      exportBundle: formatYouTubeExport(uniqueVideoIds),
+      noteKo: `${input.titleKo} 공식 영상으로 즉시 연결됩니다.`,
+    };
+  }
+
+  if (uniqueVideoIds.length > 1) {
+    const httpsUrl = buildWatchVideosHttpsUrl(uniqueVideoIds.slice(0, MAX_WATCH_VIDEOS_BATCH));
+    return {
+      isAvailable: true,
+      level: 2,
+      strategyLabel: `연속 재생 큐 (${uniqueVideoIds.length}편)`,
+      primaryHttpsUrl: httpsUrl,
+      primaryUrl: httpsUrl,
+      playlistId: null,
+      batches: [],
+      partLinks: [],
+      totalVideos: uniqueVideoIds.length,
+      exportBundle: formatYouTubeExport(uniqueVideoIds),
+      noteKo: '공식 YouTube 연속 재생 큐로 연결됩니다.',
+    };
+  }
+
+  return undefined;
+}

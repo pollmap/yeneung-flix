@@ -348,17 +348,20 @@ export function TitleCard({
           {renderThumbnailArtwork()}
 
           {isMultiEpisodeSpecial && (
-            <div className="pointer-events-none absolute top-1.5 left-1.5 flex items-center gap-1 px-1.5 py-0.5 rounded-[2px] bg-black/75 backdrop-blur-sm">
-              <span className="text-[10px] font-black text-[#E50914] leading-none">N</span>
+            <div className="pointer-events-none absolute top-1.5 left-1.5 flex items-center gap-1.5 px-1.5 py-0.5 rounded-[3px] bg-[#141414]/90 border border-white/15 backdrop-blur-sm">
+              <span
+                aria-hidden="true"
+                className="w-1.5 h-1.5 rounded-full bg-[#E50914] shrink-0"
+              />
               <span className="text-[10px] font-bold text-white leading-none tabular-nums">
-                {norm.episodeCount}화
+                {norm.episodeCount}부작
               </span>
             </div>
           )}
 
           {!hideShowBadge && (
             <div className="pointer-events-none absolute top-1.5 right-1.5">
-              <ShowBadgePill showId={norm.showId} label={showShort} size="sm" />
+              <ShowBadgePill showId={norm.showId} label={showShort} size="sm" onMedia />
             </div>
           )}
 
@@ -446,17 +449,20 @@ export function TitleCard({
         {renderThumbnailArtwork()}
 
         {isMultiEpisodeSpecial && (
-          <div className="pointer-events-none absolute top-1.5 left-1.5 flex items-center gap-1 px-1.5 py-0.5 rounded-[2px] bg-black/75 backdrop-blur-sm">
-            <span className="text-[10px] font-black text-[#E50914] leading-none">N</span>
+          <div className="pointer-events-none absolute top-1.5 left-1.5 flex items-center gap-1.5 px-1.5 py-0.5 rounded-[3px] bg-[#141414]/90 border border-white/15 backdrop-blur-sm">
+            <span
+              aria-hidden="true"
+              className="w-1.5 h-1.5 rounded-full bg-[#E50914] shrink-0"
+            />
             <span className="text-[10px] font-bold text-white leading-none tabular-nums">
-              {norm.episodeCount}화
+              {norm.episodeCount}부작
             </span>
           </div>
         )}
 
         {!hideShowBadge && (
           <div className="pointer-events-none absolute top-1.5 right-1.5">
-            <ShowBadgePill showId={norm.showId} label={showShort} size="sm" />
+            <ShowBadgePill showId={norm.showId} label={showShort} size="sm" onMedia />
           </div>
         )}
 

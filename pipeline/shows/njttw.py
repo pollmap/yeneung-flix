@@ -12,6 +12,7 @@ from pipeline.models import (
     TVN_D_ENT_CHANNEL_ID,
     TVN_JOY_CHANNEL_ID,
     AvailabilityStatus,
+    CanonicalTier,
     CrossFormatId,
     ShowMeta,
 )
@@ -345,6 +346,66 @@ SEASON_SPECS: list[dict[str, Any]] = [
 ]
 
 
+def _nj_episode_ontology_and_cross(
+    season_key: str,
+    title_ko: str,
+) -> tuple[list[str], list[str], list[str]]:
+    is_special = bool(re.search(r"감독판|미방분|프리퀄|단합대회", title_ko))
+    fmts: list[str] = ["talk_special" if is_special else "travel_game"]
+    if re.search(r"퀴즈|외침|말해요|게임|탁구|족구|배드민턴|기상\s*미션|드래곤볼|줄넘기|마피아|좀비|송가락|경매|고깔|방울|대결|사수", title_ko):
+        fmts.append("game_quiz")
+    if re.search(r"추격전|좀비|방울|어메이징\s*레이스|마피아|숨기기|사수전|레이스", title_ko):
+        fmts.append("chase_mission")
+    if re.search(r"분장|도사|레트로|글로벌|시네마|흥부전|별주부전|귀신|강시|부르마|크리링|저팔계|삼장법사|발연기", title_ko):
+        fmts.append("skit_costume")
+    if re.search(r"음악|OST|노래", title_ko):
+        fmts.append("music_quiz")
+
+    themes: list[str] = []
+    if re.search(r"드래곤볼|성구|용신|미션|레이스", title_ko):
+        themes.append("dragon_ball_quest")
+    if re.search(r"기상\s*미션|모닝|아침|숨기기|사수", title_ko):
+        themes.append("morning_mission")
+    if re.search(r"분장|캐릭터|부르마|크리링|피콜로|강시|귀신|도사|레트로|시네마|흥부전|별주부전|삼장법사|저팔계", title_ko):
+        themes.append("character_costume")
+    if re.search(r"퀴즈|외침|말해요|송가락|고깔|탁구|줄넘기|게임", title_ko):
+        themes.append("game_quiz")
+    if re.search(r"먹방|야시장|딤섬|훠궈|쌀국수|라면|특산물|대게|해산물|계란|나나매점", title_ko):
+        themes.append("food_mukbang")
+    if is_special or "비하인드" in title_ko:
+        themes.append("director_cut")
+    if not themes:
+        themes.append("dragon_ball_quest")
+
+    cross: list[str] = []
+    if is_special:
+        cross.append(CrossFormatId.TALK_SPECIAL.value)
+        cross.append(CrossFormatId.TRAVEL_SURVIVAL.value)
+    else:
+        cross.append(CrossFormatId.TRAVEL_SURVIVAL.value)
+
+    if re.search(
+        r"퀴즈|외침|말해요|게임|기상\s*미션|송가락|고깔|탁구|족구|배드민턴|줄넘기|마피아|좀비|경매|드래곤볼|오답",
+        title_ko,
+    ):
+        if CrossFormatId.GAME_QUIZ.value not in cross:
+            cross.append(CrossFormatId.GAME_QUIZ.value)
+    if re.search(r"추격전|마피아|좀비|어메이징\s*레이스|방울|레이스|사수|숨기기|탐험", title_ko):
+        cross.append(CrossFormatId.CHASE_MYSTERY.value)
+    if re.search(r"분장|도사|레트로|시네마|흥부전|별주부전|발연기|귀신|강시|조은사이", title_ko):
+        cross.append(CrossFormatId.SKIT_OFFICE.value)
+    if re.search(r"음악\s*퀴즈|OST|노래", title_ko):
+        cross.append(CrossFormatId.MUSIC_FESTIVAL.value)
+    if re.search(r"7성구|대첩|용신|파이널|병마용", title_ko):
+        cross.append(CrossFormatId.LONG_CHALLENGE.value)
+    if not is_special and re.search(r"출정식|비하인드|오답\s*모음|파산\s*위기", title_ko):
+        cross.append(CrossFormatId.TALK_SPECIAL.value)
+    if season_key == "2p5" and CrossFormatId.GAME_QUIZ.value not in cross:
+        cross.append(CrossFormatId.GAME_QUIZ.value)
+
+    return fmts, themes, cross
+
+
 def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     episodes_draft: list[dict[str, Any]] = []
     specials_draft: list[dict[str, Any]] = []
@@ -352,10 +413,14 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
 
     for spec in SEASON_SPECS:
         ep_ids: list[str] = []
+        sp_cross_freq: dict[str, int] = {}
         for idx, (air_date, title_ko) in enumerate(zip(spec["dates"], spec["titles"]), start=1):
             global_no += 1
             ep_id = f"{spec['prefix']}-e{idx:02d}"
             ep_ids.append(ep_id)
+            ep_fmts, ep_themes, ep_cross = _nj_episode_ontology_and_cross(spec["season_key"], title_ko)
+            for cf in ep_cross:
+                sp_cross_freq[cf] = sp_cross_freq.get(cf, 0) + 1
             episodes_draft.append(
                 {
                     "episode_id": ep_id,
@@ -375,27 +440,38 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
                     "guests": [],
                     "runtime_min_est": 35 if spec["season_key"] in ("1", "2p5") else 80,
                     "ontology": {
-                        "format": ["travel_game", "game_quiz"],
-                        "themes": ["dragon_ball_quest", "morning_mission", "character_costume"],
+                        "format": ep_fmts,
+                        "themes": ep_themes,
                         "members_focus": ["group_all"],
                         "mood": ["chaotic_absurd", "comfort_laugh"],
-                        "viewing_context": ["binge_arc", "meal_companion"],
+                        "viewing_context": (
+                            ["highlight_clip", "meal_companion"]
+                            if "감독판" in title_ko or "미방분" in title_ko
+                            else ["binge_arc", "meal_companion"]
+                        ),
                         "intensity": "background_easy",
                     },
-                    "cross_formats": [CrossFormatId.TRAVEL_SURVIVAL.value, CrossFormatId.GAME_QUIZ.value],
+                    "cross_formats": ep_cross,
                     "relations": {
                         "prev_episode_id": None,
                         "next_episode_id": None,
                         "sequel_ids": [],
                         "related_special_ids": [],
                     },
-                    "sub_themes": ["dragon_ball_quest", "game_quiz"],
+                    "sub_themes": ep_themes,
                     "signature_moment_ko": title_ko,
                     "_season_key": spec["season_key"],
                     "_season_keywords": spec["keywords"],
                 }
             )
 
+        sp_cross = [
+            k
+            for k, _ in sorted(
+                sp_cross_freq.items(),
+                key=lambda item: (0 if item[0] == CrossFormatId.TRAVEL_SURVIVAL.value else 1, -item[1]),
+            )
+        ] or [CrossFormatId.TRAVEL_SURVIVAL.value, CrossFormatId.GAME_QUIZ.value]
         specials_draft.append(
             {
                 "special_id": spec["sp_id"],
@@ -413,7 +489,7 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
                     "viewing_context": ["binge_arc", "first_timer_pick"],
                     "intensity": "background_easy",
                 },
-                "cross_formats": [CrossFormatId.TRAVEL_SURVIVAL.value, CrossFormatId.GAME_QUIZ.value],
+                "cross_formats": sp_cross,
                 "special_type": "multi_arc" if len(ep_ids) >= 2 else "single_classic",
                 "entry_episode_id": ep_ids[0],
             }
@@ -428,7 +504,64 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     return episodes_draft, specials_draft
 
 
-def _parse_nj_season_ep(title: str) -> tuple[str | None, int | None]:
+S3_DATE_TO_EP: dict[str, int] = {
+    "170108": 1, "01/08": 1,
+    "170115": 2, "01/15": 2,
+    "170122": 3, "01/22": 3,
+    "170129": 4, "01/29": 4,
+    "170205": 5, "02/05": 5,
+    "170212": 6, "02/12": 6,
+    "170219": 7, "02/19": 7,
+    "170226": 8, "02/26": 8,
+    "170305": 9, "03/05": 9,
+    "170312": 10, "03/12": 10,
+}
+
+S4_DATE_TO_EP: dict[str, int] = {
+    "170613": 1, "06/13": 1,
+    "170620": 2, "06/20": 2,
+    "170627": 3, "06/27": 3,
+    "170704": 4, "07/04": 4,
+    "170711": 5, "07/11": 5,
+    "170718": 6, "07/18": 6,
+    "170725": 7, "07/25": 7,
+    "170801": 8, "08/01": 8,
+    "170808": 9, "08/08": 9,
+    "170815": 10, "08/15": 10,
+    "170822": 11, "08/22": 11,
+}
+
+S1_PLAYLIST_TO_EP: dict[str, int] = {
+    "PLvDaoEdHc684PWbgG2QXw4GkwxOLvYEBN": 1,  # 신서유기1 1화 160408
+    "PLvDaoEdHc685Tj1sVsJxf46dz4nntETLA": 2,  # 신서유기1 2화 160415
+}
+
+S3_PLAYLIST_TO_EP: dict[str, int] = {
+    "PLvDaoEdHc6850nNEVZIKoeCJVS8Qo3q_u": 1,  # 신서유기3 1화 170108
+    "PLvDaoEdHc684hL41bw1QhACzLaGczW8uI": 4,  # 신서유기3 4화 170129
+}
+
+S4_PLAYLIST_TO_EP: dict[str, int] = {
+    "PLvDaoEdHc687_MpxouaqLen3NOiNDmO_s": 1,
+    "PLvDaoEdHc686PyO3jBofxkQpMdi9970xH": 3,
+    "PLvDaoEdHc687Fyg5BVhhSysUu0p37PuLK": 4,
+    "PLvDaoEdHc685xHwdIXAqKgRMxgEaHqIoB": 5,
+    "PLvDaoEdHc6845GWL3DMWEJqmkyg9MkAch": 6,
+    "PLvDaoEdHc687ImVtsJyiBzB-UhzEGJvRE": 7,
+    "PLvDaoEdHc686ykwlEgVLoCLLHr2lgdZhP": 8,
+    "PLvDaoEdHc687rO551ywMJ2tinFPrP2T4z": 9,
+    "PLvDaoEdHc6855RAKufLsvqcjHfY5UkZcC": 10,
+}
+
+
+def _parse_nj_season_ep(title: str, source_pl: str | None = None) -> tuple[str | None, int | None]:
+    if source_pl in S1_PLAYLIST_TO_EP:
+        return "1", S1_PLAYLIST_TO_EP[source_pl]
+    if source_pl in S3_PLAYLIST_TO_EP:
+        return "3", S3_PLAYLIST_TO_EP[source_pl]
+    if source_pl in S4_PLAYLIST_TO_EP:
+        return "4", S4_PLAYLIST_TO_EP[source_pl]
+
     s_key: str | None = None
     for pat, k in [
         (r"신서유기\s*2\.5", "2p5"),
@@ -439,15 +572,37 @@ def _parse_nj_season_ep(title: str) -> tuple[str | None, int | None]:
         (r"신서유기\s*4(?!\d)|Journey\s*to\s*the\s*West\s*4(?!\d)", "4"),
         (r"신서유기\s*3(?!\d)|Journey\s*to\s*the\s*West\s*3(?!\d)", "3"),
         (r"신서유기\s*2(?!\d)|Journey\s*to\s*the\s*West\s*2(?!\d)", "2"),
-        (r"신서유기\s*1(?!\d)|이승기|시안", "1"),
+        (r"신서유기\s*1(?!\d)|이승기|시안|Lee\s*Su-geun|슈퍼\s*피그맨|Qin\s*Shi\s*Huang", "1"),
     ]:
         if re.search(pat, title, re.I):
             s_key = k
             break
 
+    if source_pl == "PLZy--KiLn8Vg" and s_key is None:
+        s_key = "1"
+
+    # Broadcast date YYMMDD / MM/DD disambiguation for S3 & S4
+    for dt_key, epn in S3_DATE_TO_EP.items():
+        if re.search(rf"(?<!\d){re.escape(dt_key)}(?!\d)", title):
+            return s_key or "3", epn
+    for dt_key, epn in S4_DATE_TO_EP.items():
+        if re.search(rf"(?<!\d){re.escape(dt_key)}(?!\d)", title):
+            return s_key or "4", epn
+    if re.search(r"(?<!\d)160408(?!\d)", title):
+        return "1", 1
+    if re.search(r"(?<!\d)160415(?!\d)", title):
+        return "1", 2
+
     m_ep = re.search(r"(?:EP\.?|/)\s*0?(\d{1,2})\s*(?:화|\b)", title, re.I)
     ep_num = int(m_ep.group(1)) if m_ep else None
     return s_key, ep_num
+
+
+def _clip_order_key(c: dict[str, Any]) -> tuple[int, int, str]:
+    m_num = re.search(r"#(\d{1,2})\b", c["title"])
+    clip_no = int(m_num.group(1)) if m_num else 999
+    pl_idx = int(c.get("_playlist_index") or 9999)
+    return (clip_no, pl_idx, c["title"])
 
 
 def _match_njttw_videos(
@@ -457,22 +612,51 @@ def _match_njttw_videos(
     nj_cands = [
         c
         for c in candidates
-        if re.search(r"신서유기|New\s*Journey\s*to\s*the\s*West|tvnbros", c["title"], re.I)
-        and c["duration_sec"] >= 600
+        if (
+            re.search(r"신서유기|New\s*Journey\s*to\s*the\s*West|tvnbros", c["title"], re.I)
+            or c.get("_source_playlist_id") in (
+                "PLZy--KiLn8Vg",
+                "PLvDaoEdHc684FkMCJEwEhTjSrLFyyQMX4",
+                "PLvDaoEdHc684PWbgG2QXw4GkwxOLvYEBN",
+                "PLvDaoEdHc685Tj1sVsJxf46dz4nntETLA",
+                "PLvDaoEdHc6850nNEVZIKoeCJVS8Qo3q_u",
+                "PLvDaoEdHc687TsO63SNDONEkvhuG5mwi3",
+                "PLvDaoEdHc684hL41bw1QhACzLaGczW8uI",
+                "PLvDaoEdHc687tTGRrkCs0op7Yu0COae5W",
+                "PLvDaoEdHc687_MpxouaqLen3NOiNDmO_s",
+                "PLvDaoEdHc686PyO3jBofxkQpMdi9970xH",
+                "PLvDaoEdHc687Fyg5BVhhSysUu0p37PuLK",
+                "PLvDaoEdHc685xHwdIXAqKgRMxgEaHqIoB",
+                "PLvDaoEdHc6845GWL3DMWEJqmkyg9MkAch",
+                "PLvDaoEdHc687ImVtsJyiBzB-UhzEGJvRE",
+                "PLvDaoEdHc686ykwlEgVLoCLLHr2lgdZhP",
+                "PLvDaoEdHc687rO551ywMJ2tinFPrP2T4z",
+                "PLvDaoEdHc6855RAKufLsvqcjHfY5UkZcC",
+                "PLgbB1gJhmG7Df1j2LdxV1gGVb84q8BaOK",
+            )
+        )
+        and c["duration_sec"] >= 120
     ]
 
-    by_season_ep: dict[tuple[str, int], list[dict[str, Any]]] = {}
+    by_season_ep_long: dict[tuple[str, int], list[dict[str, Any]]] = {}
+    by_season_ep_seg: dict[tuple[str, int], list[dict[str, Any]]] = {}
     by_season_pool: dict[str, list[dict[str, Any]]] = {}
+    season_neutral_pool: list[dict[str, Any]] = []
 
     for cand in nj_cands:
-        s_key, ep_num = _parse_nj_season_ep(cand["title"])
+        s_key, ep_num = _parse_nj_season_ep(cand["title"], cand.get("_source_playlist_id"))
         if s_key and ep_num:
-            # Season 2 uses web-clip numbering (1..46화); only map 1화/2화 directly by ep_num,
-            # while higher numbers route through title-keyword scoring across S2 pool.
             if s_key != "2" or ep_num <= 2:
-                by_season_ep.setdefault((s_key, ep_num), []).append(cand)
-        if s_key:
-            by_season_pool.setdefault(s_key, []).append(cand)
+                if cand["duration_sec"] >= 600:
+                    by_season_ep_long.setdefault((s_key, ep_num), []).append(cand)
+                else:
+                    by_season_ep_seg.setdefault((s_key, ep_num), []).append(cand)
+        if cand["duration_sec"] >= 600:
+            if s_key:
+                by_season_pool.setdefault(s_key, []).append(cand)
+            else:
+                # Season-neutral cross-season compilation (e.g. [#신서유기] 고깔/음악퀴즈/용볼 모음)
+                season_neutral_pool.append(cand)
 
     matched_by_ep: dict[str, list[dict[str, Any]]] = {}
     used_counts: dict[str, int] = {}
@@ -483,15 +667,14 @@ def _match_njttw_videos(
             return cnt == 0
         return cnt < 2
 
-    # First pass: exact season + ep_num matches (e.g. tvNbros7 EP.10, 신서유기2/2화)
-    # Process in deterministic order so EP.10 claims EP.10 before earlier episodes.
+    # Pass 1: exact season + ep_num >= 600s matches
     for ep in episodes_draft:
         ep_id = ep["episode_id"]
         s_key = ep["_season_key"]
         ep_num = ep["episode_number"]
         exact = [
             c
-            for c in by_season_ep.get((s_key, ep_num), [])
+            for c in by_season_ep_long.get((s_key, ep_num), [])
             if _can_use(c)
             and not (s_key == "2" and ep_num <= 3 and re.search(r"리장|제2\d화|제3\d화|제4\d화", c["title"]))
         ]
@@ -513,16 +696,57 @@ def _match_njttw_videos(
                 }
             ]
 
-    # Second pass: title/keyword match within the exact season pool (strictly honoring reuse cap)
+    # Pass 2: exact season + ep_num ORIGINAL_SEGMENTED_PLAYLIST (e.g. S1 E01, S3 E01/E04, S4 E03..E10)
     for ep in episodes_draft:
         ep_id = ep["episode_id"]
         if ep_id in matched_by_ep:
             continue
         s_key = ep["_season_key"]
-        if s_key == "1":
-            # S1 web episodes are not uploaded to official YouTube channels
-            continue
+        ep_num = ep["episode_number"]
+        seg_raw = [
+            c
+            for c in by_season_ep_seg.get((s_key, ep_num), [])
+            if used_counts.get(c["id"], 0) == 0 and c["duration_sec"] >= 120
+        ]
+        # Deduplicate and sort chronologically
+        seen_ids: set[str] = set()
+        seg_cands: list[dict[str, Any]] = []
+        for c in sorted(seg_raw, key=_clip_order_key):
+            if c["id"] not in seen_ids:
+                seen_ids.add(c["id"])
+                seg_cands.append(c)
 
+        if len(seg_cands) >= 2 and sum(c["duration_sec"] for c in seg_cands) >= 1800:
+            # Cap at 16 parts per episode to keep JSON crisp
+            picked = seg_cands[:16]
+            if sum(c["duration_sec"] for c in picked) < 1800:
+                picked = seg_cands
+            for c in picked:
+                used_counts[c["id"]] = used_counts.get(c["id"], 0) + 1
+            matched_by_ep[ep_id] = [
+                {
+                    "video_id": c["id"],
+                    "title": c["title"],
+                    "channel_id": c["channel_id"],
+                    "channel_name": c["channel_name"],
+                    "duration_sec": c["duration_sec"],
+                    "tier": CanonicalTier.ORIGINAL_SEGMENTED_PLAYLIST.value,
+                    "match_confidence": 0.91,
+                    "match_reason": f"official_njttw_s{s_key}_ep{ep_num}_segmented_playlist",
+                }
+                for c in picked
+            ]
+            # Link dedicated single-episode 티비냥 playlist if all parts share it
+            pls = {c.get("_source_playlist_id") for c in picked if c.get("_source_playlist_id")}
+            if len(pls) == 1:
+                ep["episode_playlist_id"] = next(iter(pls))
+
+    # Pass 3: title/keyword match within the exact season pool (plus S1 PLZy--KiLn8Vg 4 videos)
+    for ep in episodes_draft:
+        ep_id = ep["episode_id"]
+        if ep_id in matched_by_ep:
+            continue
+        s_key = ep["_season_key"]
         ep_title_tokens = [
             tok for tok in re.split(r"[\s·—,\-()]+", ep["title_ko"])
             if len(tok) >= 2 and not tok.isdigit()
@@ -535,13 +759,21 @@ def _match_njttw_videos(
         for c in pool:
             t = c["title"]
             if s_key == "2" and ep["episode_number"] <= 3 and re.search(r"리장|제27화|제28화|제3\d화|제4\d화", t):
-                # Early S2 episodes took place in Chengdu, not Lijiang
                 continue
-            # Avoid matching a clip with explicit different EP number onto another episode
-            _, c_ep = _parse_nj_season_ep(t)
+            _, c_ep = _parse_nj_season_ep(t, c.get("_source_playlist_id"))
             if s_key != "2" and c_ep is not None and c_ep != ep["episode_number"]:
                 continue
             hits = sum(1 for tok in ep_title_tokens if tok in t)
+            # S1 English title keyword bonuses
+            if s_key == "1":
+                if ep["episode_number"] == 5 and "Qin Shi Huang" in t:
+                    hits += 3
+                elif ep["episode_number"] == 4 and "슈퍼 피그맨" in t:
+                    hits += 3
+                elif ep["episode_number"] == 3 and "cartoon character" in t:
+                    hits += 3
+                elif ep["episode_number"] == 2 and "body language" in t:
+                    hits += 3
             unused_bonus = 20.0 if used_counts.get(c["id"], 0) == 0 else 0.0
             dur_bonus = min(c["duration_sec"] / 600.0, 10.0)
             scored.append((hits * 10.0 + unused_bonus + dur_bonus, c))
@@ -562,6 +794,69 @@ def _match_njttw_videos(
                 "tier": tier.value,
                 "match_confidence": 0.85,
                 "match_reason": f"official_njttw_s{s_key}_topic_match",
+            }
+        ]
+
+    # Pass 4: for remaining unmatched episodes (e.g. S3 topics lacking full playlists, S2.5, S4 E11),
+    # match season-neutral >=2400s official [#신서유기] topic compilations (max reuse <= 2, zero season conflicts)
+    for ep in episodes_draft:
+        ep_id = ep["episode_id"]
+        if ep_id in matched_by_ep:
+            continue
+        s_key = ep["_season_key"]
+        ep_title_tokens = [
+            tok for tok in re.split(r"[\s·—,\-()]+", ep["title_ko"])
+            if len(tok) >= 2 and not tok.isdigit() and tok not in ("시즌", "이동", "대작전", "전쟁")
+        ]
+        scored_neutral: list[tuple[float, dict[str, Any]]] = []
+        for c in season_neutral_pool:
+            if c["duration_sec"] < 2400 or not _can_use(c):
+                continue
+            t = c["title"]
+            # Reject any compilation explicitly naming 피오/규현 conflict with S1/S2
+            if s_key in ("1", "2") and re.search(r"피오|송민호|규현", t):
+                continue
+            hits = sum(1 for tok in ep_title_tokens if tok in t)
+            # Semantic topic aliases
+            if "고깔" in ep["title_ko"] and "고깔" in t:
+                hits += 2
+            if "음악" in ep["title_ko"] and "음악" in t:
+                hits += 2
+            if "기상" in ep["title_ko"] and "기상" in t:
+                hits += 2
+            if "인물" in ep["title_ko"] and "인물" in t:
+                hits += 2
+            if "드래곤볼" in ep["title_ko"] and "용볼" in t:
+                hits += 2
+            if "감독판" in ep["title_ko"] and re.search(r"레전드|모음|메이킹|외전", t):
+                hits += 1
+            if "먹방" in ep["title_ko"] and re.search(r"음식|먹방|삼겹살|라면", t):
+                hits += 2
+            if "줄넘기" in ep["title_ko"] and re.search(r"게임|리믹스", t):
+                hits += 1
+            if "프리퀄" in ep["title_ko"] and re.search(r"단합|게임|레전드", t):
+                hits += 1
+            if hits == 0:
+                continue
+            unused_bonus = 25.0 if used_counts.get(c["id"], 0) == 0 else 0.0
+            scored_neutral.append((hits * 12.0 + unused_bonus + min(c["duration_sec"] / 1200.0, 6.0), c))
+
+        if not scored_neutral:
+            continue
+        scored_neutral.sort(key=lambda x: -x[0])
+        chosen = scored_neutral[0][1]
+        used_counts[chosen["id"]] = used_counts.get(chosen["id"], 0) + 1
+        tier = classify_candidate_tier(chosen["duration_sec"])
+        matched_by_ep[ep_id] = [
+            {
+                "video_id": chosen["id"],
+                "title": chosen["title"],
+                "channel_id": chosen["channel_id"],
+                "channel_name": chosen["channel_name"],
+                "duration_sec": chosen["duration_sec"],
+                "tier": tier.value,
+                "match_confidence": 0.80,
+                "match_reason": f"official_njttw_s{s_key}_compilation_topic_match",
             }
         ]
 
@@ -591,11 +886,32 @@ def build_njttw(
         ("nj_tvnjoy_s2_ep", TVN_JOY_CHANNEL_ID, "tvN Joy", "신서유기2/2화", 40),
         ("nj_tvnjoy_s2_all", TVN_JOY_CHANNEL_ID, "tvN Joy", "신서유기2/", 80),
         ("nj_15ya_main", CHANNEL_15YA_CHANNEL_ID, "채널십오야", "신서유기", 100),
+        ("nj_diggle_s3_kokkal", DIGGLE_CHANNEL_ID, "디글 :Diggle", "신서유기3 고깔", 30),
+        ("nj_tvnd_s3_kokkal", TVN_D_ENT_CHANNEL_ID, "tvN D ENT", "신서유기3 고깔", 30),
+        ("nj_diggle_cl_s3_kokkal", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic", "신서유기3 고깔", 30),
+        ("nj_diggle_cl_s4_170822", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic", "신서유기 170822", 25),
+        ("nj_tvnjoy_s4_170822", TVN_JOY_CHANNEL_ID, "tvN Joy", "신서유기 170822", 25),
     ]
     playlists = [
         ("nj_pl_joy_s3", "PLgbB1gJhmG7Df1j2LdxV1gGVb84q8BaOK", TVN_JOY_CHANNEL_ID, "tvN Joy"),
         ("nj_pl_joy_s5", "PLgbB1gJhmG7BAE9ewcwCWq4zqC1b0UkZq", TVN_JOY_CHANNEL_ID, "tvN Joy"),
         ("nj_pl_15ya_nj", "PLr0T5CaHaPwXCI06IXUCpyKSDxZ8wqbEx", CHANNEL_15YA_CHANNEL_ID, "채널십오야"),
+        ("nj_pl_cl_s1_full", "PLZy--KiLn8Vg", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s1_e1", "PLvDaoEdHc684PWbgG2QXw4GkwxOLvYEBN", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s1_e2", "PLvDaoEdHc685Tj1sVsJxf46dz4nntETLA", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s3_e1", "PLvDaoEdHc6850nNEVZIKoeCJVS8Qo3q_u", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s3_e4", "PLvDaoEdHc684hL41bw1QhACzLaGczW8uI", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s3_zip", "PLvDaoEdHc687TsO63SNDONEkvhuG5mwi3", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e1", "PLvDaoEdHc687_MpxouaqLen3NOiNDmO_s", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e3", "PLvDaoEdHc686PyO3jBofxkQpMdi9970xH", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e4", "PLvDaoEdHc687Fyg5BVhhSysUu0p37PuLK", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e5", "PLvDaoEdHc685xHwdIXAqKgRMxgEaHqIoB", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e6", "PLvDaoEdHc6845GWL3DMWEJqmkyg9MkAch", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e7", "PLvDaoEdHc687ImVtsJyiBzB-UhzEGJvRE", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e8", "PLvDaoEdHc686ykwlEgVLoCLLHr2lgdZhP", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e9", "PLvDaoEdHc687rO551ywMJ2tinFPrP2T4z", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_e10", "PLvDaoEdHc6855RAKufLsvqcjHfY5UkZcC", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
+        ("nj_pl_cl_s4_zip", "PLvDaoEdHc687tTGRrkCs0op7Yu0COae5W", DIGGLE_CLASSIC_CHANNEL_ID, "디글 클래식 :Diggle Classic"),
     ]
 
     raw_entries, total_scanned, dedup_removed = crawl_youtube_sources(
@@ -644,7 +960,7 @@ def build_njttw(
         short_title="신서유기",
         network="tvN",
         years_label="2015–2020",
-        accent_color="#3D7A8A",
+        accent_color="#FB923C",
         logo_path="brand/njttw.png",
         episode_count=len(eps),
         special_count=len(sps),
@@ -652,10 +968,14 @@ def build_njttw(
         full_or_compilation_count=full_or_comp,
         summary_ko="드래곤볼을 찾아 떠난 요괴들의 리얼막장 모험활극! 시즌 1(시안)부터 시즌 8(옛날옛적에)까지 전 시즌 카탈로그입니다.",
         signature_cast=["강호동", "이수근", "은지원", "안재현", "규현", "송민호", "피오", "이승기"],
-        default_tier_note_ko="디글·디글 클래식·tvN D·tvN Joy 10분~2시간 공식 요약 및 합본 중심 연결 (외전 제외)",
+        default_tier_note_ko="디글·디글 클래식·tvN D·tvN Joy 10분~2시간 공식 요약·합본 및 회차별 분할 재생 연결 (외전 제외)",
         format_labels={
             "travel_game": "드래곤볼 원정·해외 여행",
             "game_quiz": "인물퀴즈·고요 속의 외침",
+            "chase_mission": "추격전·어메이징 레이스·마피아",
+            "skit_costume": "캐릭터 분장쇼·콩트",
+            "music_quiz": "음악·OST 퀴즈",
+            "talk_special": "감독판·미방분·프리퀄",
         },
         mood_labels={
             "chaotic_absurd": "대환장·오답 퍼레이드",
@@ -666,6 +986,8 @@ def build_njttw(
             "morning_mission": "기상 미션·숨기기 전쟁",
             "character_costume": "캐릭터 분장쇼",
             "game_quiz": "인물·사자성어·음악 퀴즈",
+            "food_mukbang": "현지 먹방·라면·특산물",
+            "director_cut": "감독판·미방분·비하인드",
         },
     )
     return bundle

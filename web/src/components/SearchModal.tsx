@@ -18,13 +18,10 @@ import {
   resolveShowShortTitle,
 } from '../lib/formatters';
 import {
-  applyYouTubeUrlMode,
   buildEpisodeLinkPlan,
+  buildHubUnitPlan,
   buildPartWatchUrl,
   buildSpecialLinkPlan,
-  buildWatchVideosHttpsUrl,
-  formatYouTubeExport,
-  isPlayableStatus,
 } from '../lib/youtubeLinker';
 import { getEpisodesForSpecial } from '../lib/unifiedDataLoader';
 import { CrossFormatBadge, ShowBadgePill } from './BrandAssets';
@@ -90,65 +87,6 @@ function scoreQuery(q: string, fields: { title: string; subtitle?: string; cast?
   return 0;
 }
 
-function buildHubUnitPlan(
-  titleKo: string,
-  videoIds: string[],
-  playlistId: string | null | undefined,
-  availabilityStatus: AvailabilityStatus,
-  urlMode: YouTubeUrlMode
-): YouTubeLinkPlan | undefined {
-  if (!isPlayableStatus(availabilityStatus)) return undefined;
-  if (playlistId) {
-    const httpsUrl = `https://www.youtube.com/playlist?list=${encodeURIComponent(playlistId)}`;
-    return {
-      isAvailable: true,
-      level: 1,
-      strategyLabel: '특집 공식 재생목록',
-      primaryHttpsUrl: httpsUrl,
-      primaryUrl: applyYouTubeUrlMode(httpsUrl, urlMode),
-      playlistId,
-      batches: [],
-      partLinks: [],
-      totalVideos: Math.max(1, videoIds.length),
-      exportBundle: formatYouTubeExport(videoIds),
-      noteKo: '공식 YouTube 채널 재생목록으로 연결됩니다.',
-    };
-  }
-  if (videoIds.length === 1) {
-    const httpsUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(videoIds[0])}`;
-    return {
-      isAvailable: true,
-      level: 3,
-      strategyLabel: '공식 영상 바로 재생',
-      primaryHttpsUrl: httpsUrl,
-      primaryUrl: buildPartWatchUrl(videoIds[0], urlMode),
-      playlistId: null,
-      batches: [],
-      partLinks: [],
-      totalVideos: 1,
-      exportBundle: formatYouTubeExport(videoIds),
-      noteKo: `${titleKo} 공식 영상으로 즉시 연결됩니다.`,
-    };
-  }
-  if (videoIds.length > 1) {
-    const httpsUrl = buildWatchVideosHttpsUrl(videoIds.slice(0, 50));
-    return {
-      isAvailable: true,
-      level: 2,
-      strategyLabel: `연속 재생 큐 (${videoIds.length}편)`,
-      primaryHttpsUrl: httpsUrl,
-      primaryUrl: httpsUrl,
-      playlistId: null,
-      batches: [],
-      partLinks: [],
-      totalVideos: videoIds.length,
-      exportBundle: formatYouTubeExport(videoIds),
-      noteKo: '공식 YouTube 연속 재생 큐로 연결됩니다.',
-    };
-  }
-  return undefined;
-}
-
 export function SearchModal({
   isOpen,
   onClose,
@@ -164,8 +102,22 @@ export function SearchModal({
 }: SearchModalProps) {
   const [filterShow, setFilterShow] = useState<ActiveShowFilter>('all');
   const [loadingShowId, setLoadingShowId] = useState<ShowId | null>(null);
+  const [loadingAllShows, setLoadingAllShows] = useState(false);
   const inputRef = useRef<HTMLInputElement | null>(null);
   const onCloseRef = useRef(onClose);
+
+  const unloadedShowIds = useMemo(
+    () => SHOW_ORDER.filter((id) => !loadedShows[id]),
+    [loadedShows]
+  );
+
+  const handleLoadAllShows = () => {
+    if (loadingAllShows || unloadedShowIds.length === 0) return;
+    setLoadingAllShows(true);
+    void Promise.allSettled(unloadedShowIds.map((id) => onEnsureShowLoaded(id))).finally(() => {
+      setLoadingAllShows(false);
+    });
+  };
 
   useEffect(() => {
     onCloseRef.current = onClose;
@@ -308,13 +260,13 @@ export function SearchModal({
       });
       if (score <= 0) continue;
 
-      const plan = buildHubUnitPlan(
-        unit.title_ko,
-        unit.video_ids,
-        unit.playlist_id,
-        unit.availability_status,
-        urlMode
-      );
+      const plan = buildHubUnitPlan({
+        titleKo: unit.title_ko,
+        videoIds: unit.video_ids,
+        playlistId: unit.playlist_id,
+        availabilityStatus: unit.availability_status,
+        urlMode,
+      });
 
       hits.set(dedupeKey, {
         key: dedupeKey,
@@ -477,14 +429,30 @@ export function SearchModal({
         </div>
 
         <div className="flex-1 overflow-y-auto p-3 sm:p-4 space-y-2">
-          <div className="flex items-center justify-between px-1 pb-1 text-[11.5px] text-[#808080] tabular-nums">
+          <div className="flex flex-wrap items-center justify-between gap-2 px-1 pb-1 text-[11.5px] text-[#808080] tabular-nums">
             <span>
               {query.trim()
                 ? `"${query.trim()}" 검색 결과 ${results.length}건`
                 : `추천 아카이브 ${results.length}건`}
             </span>
-            {filterShow !== 'all' && !loadedShows[filterShow] && (
+            {filterShow !== 'all' && !loadedShows[filterShow] ? (
               <span>전체 회차 색인 불러오는 중...</span>
+            ) : (
+              filterShow === 'all' &&
+              unloadedShowIds.length > 0 && (
+                <button
+                  type="button"
+                  data-testid="search-load-all-shows-btn"
+                  disabled={loadingAllShows}
+                  onClick={handleLoadAllShows}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] bg-[#242424] hover:bg-[#323232] border border-white/12 text-[#F5F2EB] text-[11px] font-bold transition-colors cursor-pointer disabled:opacity-60"
+                >
+                  {loadingAllShows && <Loader2 className="w-3 h-3 animate-spin" />}
+                  <span>
+                    {loadingAllShows ? '전체 회차 불러오는 중...' : '6대 예능 전체 회차 불러와 검색'}
+                  </span>
+                </button>
+              )
             )}
           </div>
 

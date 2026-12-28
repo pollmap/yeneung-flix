@@ -33,7 +33,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "skit_office"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -263,7 +264,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -322,7 +324,10 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -382,13 +387,17 @@
     "cross_formats": [
       "chase_mystery"
     ],
-    "playlist_id": null,
-    "availability_status": "unavailable_on_youtube",
-    "total_original_parts": 0,
-    "total_duration_sec": 0,
-    "thumbnail_url": null,
-    "preview_thumbnails": [],
-    "preview_hq_thumbnails": [],
+    "playlist_id": "PLvDaoEdHc685sE6yHXAD7jXn2e0bWVQ6E",
+    "availability_status": "official_highlight",
+    "total_original_parts": 1,
+    "total_duration_sec": 1107,
+    "thumbnail_url": "https://i.ytimg.com/vi/WtySyFZgjFE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/WtySyFZgjFE/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/WtySyFZgjFE/sddefault.jpg"
+    ],
     "special_type": "multi_arc",
     "entry_episode_id": "ge-s02-e01",
     "co_aired_special_ids": [],
@@ -492,7 +501,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "skit_office"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -550,7 +560,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -666,7 +677,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -723,7 +736,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -955,7 +969,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "game_quiz"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -1014,7 +1029,10 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -1072,15 +1090,27 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "skit_office"
     ],
     "playlist_id": null,
-    "availability_status": "unavailable_on_youtube",
-    "total_original_parts": 0,
-    "total_duration_sec": 0,
-    "thumbnail_url": null,
-    "preview_thumbnails": [],
-    "preview_hq_thumbnails": [],
+    "availability_status": "segmented_only",
+    "total_original_parts": 13,
+    "total_duration_sec": 5005,
+    "thumbnail_url": "https://i.ytimg.com/vi/06XQs2VDQFE/maxresdefault.jpg",
+    "preview_thumbnails": [
+      "https://i.ytimg.com/vi/06XQs2VDQFE/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/HSqMmAxPItQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/IMk7c_fbGto/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/e9nQR0w_PTU/maxresdefault.jpg"
+    ],
+    "preview_hq_thumbnails": [
+      "https://i.ytimg.com/vi/06XQs2VDQFE/sddefault.jpg",
+      "https://i.ytimg.com/vi/HSqMmAxPItQ/sddefault.jpg",
+      "https://i.ytimg.com/vi/IMk7c_fbGto/sddefault.jpg",
+      "https://i.ytimg.com/vi/e9nQR0w_PTU/sddefault.jpg"
+    ],
     "special_type": "multi_arc",
     "entry_episode_id": "ge-s04-e01",
     "co_aired_special_ids": [],
@@ -1299,7 +1329,8 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",
@@ -1358,7 +1389,9 @@
       "intensity": "high_focus"
     },
     "cross_formats": [
-      "chase_mystery"
+      "chase_mystery",
+      "long_challenge",
+      "talk_special"
     ],
     "playlist_id": null,
     "availability_status": "official_compilation",

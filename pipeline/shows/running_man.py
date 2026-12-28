@@ -25,6 +25,18 @@ CROSS_SHOW_CONTAMINATION_RE = re.compile(
     re.I,
 )
 EXPLICIT_RM_EP_RE = re.compile(r"(?:\bEP\.?\s*(\d{1,3})\b|\b(\d{1,3})회\b)", re.I)
+EXPLICIT_RM_EP_DOT_RE = re.compile(r"\bEP\.?\s*(\d{1,3})\b", re.I)
+EXPLICIT_RM_HOE_RE = re.compile(
+    r"(?<!제)\b(\d{1,3})회(?!\s*(?:런닝맨\s*선수권|선수권|대회|최강자|올림픽|특집전|골든벨|꽝손))",
+    re.I,
+)
+
+
+def _extract_rm_ep_nums(title: str) -> set[int]:
+    dot_nums = {int(m.group(1)) for m in EXPLICIT_RM_EP_DOT_RE.finditer(title)}
+    if dot_nums:
+        return dot_nums
+    return {int(m.group(1)) for m in EXPLICIT_RM_HOE_RE.finditer(title)}
 
 CAST_7012 = ["유재석", "지석진", "김종국", "하하", "개리", "송지효", "이광수"]
 CAST_EARLY_WITH_JK = ["유재석", "지석진", "김종국", "하하", "개리", "송지효", "이광수", "송중기"]
@@ -140,7 +152,7 @@ CURATED_SPECIALS: list[tuple[str, str, str, list[str], list[str], list[str], lis
         "rm-era-1-early",
         ["variety_mission", "nametag_chase"],
         ["game_quiz", "chase_mystery"],
-        ["박보영", "지석진", "이광수", "감옥"],
+        [],
         [
             (25, "2011-01-09", "애니메이션 센터 만화방 추격전", ["박보영"], "서울 애니메이션 센터", "박보영과 함께 1대8 미션 및 치열한 이름표 뜯기를 펼친 겨울 특집입니다."),
             (27, "2011-01-23", "예술의 전당 — 동방신기 1대9 추격", ["유노윤호", "최강창민"], "예술의 전당", "동방신기 2인이 헌터로 나서 멤버 전원 이름표를 노리는 긴박한 레이스입니다."),
@@ -164,7 +176,7 @@ CURATED_SPECIALS: list[tuple[str, str, str, list[str], list[str], list[str], lis
         "rm-era-1-early",
         ["variety_mission"],
         ["talk_special", "chase_mystery"],
-        ["이광수", "유재석", "방울"],
+        ["송중기", "굿바이", "박중훈", "이선균"],
         [
             (41, "2011-05-01", "송중기 마지막 촬영 — 눈물과 추억의 굿바이 레이스", ["박중훈", "이선균"], "경기도 양평", "연기 활동을 위해 하차하는 송중기와 원년 멤버들이 뜨거운 눈물을 나눈 명작 회차입니다."),
         ],
@@ -675,11 +687,11 @@ CURATED_SPECIALS: list[tuple[str, str, str, list[str], list[str], list[str], lis
     ),
     (
         "rm-sp-260-1000man",
-        "밀리언셀러 · 정글의 법칙 vs 런닝맨",
+        "밀리언셀러 · 런닝맨 만장일치 · 복수의 미로",
         "rm-era-3-7012-late",
         ["nametag_chase", "variety_mission"],
         ["chase_mystery", "travel_survival"],
-        ["Law of the Jungle", "정글", "김병만", "복수의 미로"],
+        [],
         [
             (260, "2015-08-16", "밀리언셀러 역전 레이스 (1)", ["황정민", "유해진", "오달수", "장윤주", "정만식"], "서울 강남", "천만 배우들이 대거 출연해 음반 판매량 배틀과 이름표 추격전을 펼쳤습니다."),
             (263, "2015-09-06", "복수의 미로 — 해피광수데이 후속편", ["박서준", "이동욱", "유라"], "서울 여의도", "이광수의 복수전을 테마로 한 미로 레이스입니다."),
@@ -813,7 +825,7 @@ CURATED_SPECIALS: list[tuple[str, str, str, list[str], list[str], list[str], lis
         "rm-era-4-new8",
         ["spy_mystery", "variety_mission"],
         ["chase_mystery", "game_quiz"],
-        ["타짜", "유재석", "이광수", "김종국", "양세찬"],
+        [],
         [
             (500, "2020-04-26", "500회 특집 — 10년 동고동락 탐욕의 캠핑", ["보미", "박초롱", "이미주", "청하", "최유정"], "경기도 양평", "대망의 500회! 걸그룹 게스트들과 500회를 기념하며 초심과 탐욕이 충돌한 편입니다."),
             (511, "2020-07-12", "10주년 생방송 특집 — 괴도 런닝맨을 잡아라", [], "SBS 프리즘타워", "10주년 당일 시청자 문자 투표로 실시간 범인을 검거한 사상 최초 생방송 레이스입니다."),
@@ -826,24 +838,21 @@ CURATED_SPECIALS: list[tuple[str, str, str, list[str], list[str], list[str], lis
         "rm-era-4-new8",
         ["variety_mission"],
         ["talk_special", "long_challenge"],
-        ["이광수", "아프지망고", "유재석"],
+        [],
         [
             (559, "2021-06-13", "굿바이 나의 특별한 형제 — 이광수 마지막 방송", [], "서울 상암·여의도", "11년 3,991일간 쉼 없이 달려온 영원한 아시아 프린스 이광수의 눈물과 웃음의 마지막 회차입니다."),
         ],
     ),
     (
         "rm-sp-600-kkangkkang",
-        "600회 · 깡깡랜드 · 크리스마스 · 야구 전설 (2022–2026)",
+        "600회 · 깡깡랜드 · 야구 전설 (2022–2026)",
         "rm-era-5-modern",
         ["variety_mission", "sports_special"],
         ["game_quiz", "talk_special"],
-        ["깡깡", "크리스마스", "류현진", "오픈런", "모찌"],
+        [],
         [
             (600, "2022-04-24", "600회 특집 — 시청자와 함께하는 기부 레이스", [], "서울 상암동", "600회를 맞아 시청자가 직접 보낸 미션으로 대결을 펼치고 기부를 실천한 기념 회차입니다."),
-            (634, "2022-12-25", "크리스마스 특집 — 산타가 된 런닝맨", [], "경기도 파주", "연말 크리스마스 분위기를 살려 시민들에게 깜짝 선물을 배달한 따뜻한 특집입니다."),
             (645, "2023-03-12", "깡깡랜드 상식 퀴즈 대란", ["주우재", "노윤서"], "서울", "양세찬·송지효·하하의 무해한 상식 오답이 밈으로 등극한 깡깡랜드 특집입니다."),
-            (684, "2023-12-17", "연말 특집 — 2023 최고의 화제 장면 결산", [], "서울", "연말 시상식과 함께 돌아본 웃음 폭탄 미션 편입니다."),
-            (733, "2024-12-22", "메리 머리에 크리스마스 — 지예은 정식 합류 시즌", [], "서울 상암동", "신규 멤버 지예은과 6인이 펼친 유쾌한 연말 크리스마스 특집입니다."),
             (745, "2025-03-16", "산 넘어 깡깡 — 끝없는 릴레이 상식 퀴즈", [], "경기도", "산 넘고 물 건너 이어지는 지칠 줄 모르는 깡깡 릴레이 퀴즈 특집입니다."),
             (785, "2026-01-04", "신년 특집 야구 전설 — 류현진·이대호 연봉 협상전", ["류현진", "이대호"], "서울", "류현진과 이대호가 함께 출격해 2026년 새해를 연 레전드 스포츠 특집입니다."),
         ],
@@ -1015,29 +1024,26 @@ def _expand_more_authentic_episodes() -> list[tuple[str, str, str, list[str], li
             (432, "2018-12-23", "크리스마스 기적 — 수영·전효성·박하나·한선화", ["수영", "전효성", "박하나", "한선화", "성훈", "황치열"], "경기도", "크리스마스를 맞아 짝꿍 커플들의 진실과 거짓이 뒤섞인 기적 레이스입니다."),
             (435, "2019-01-13", "내 아이디는 런닝맨 — 1탄", ["박성웅", "라미란", "진영", "이이경"], "서울", "지압판과 막무가내 미션으로 새해를 연 대작 1편입니다."),
         ]),
-        ("rm-sp-446-mystery-hotel", "미스터리 호텔 & 보필PD 시대", "rm-era-4-new8", ["spy_mystery"], ["chase_mystery", "game_quiz"], ["보필", "이광수", "유재석", "양세찬"], [
+        ("rm_sp-446-mystery-hotel", "미스터리 호텔 & 보필PD 시대", "rm-era-4-new8", ["spy_mystery"], ["chase_mystery", "game_quiz"], [], [
             (449, "2019-04-28", "요임스본드 리턴즈 — 1억 원 금고 추적", ["전효성", "에스더"], "인천 호텔", "유임스본드 전통을 잇는 호텔 금고 잠입 첩보전입니다."),
             (484, "2020-01-05", "글로벌 깡깡 대결 — 전효성·허경환·강태오", ["강태오", "전효성", "허경환", "요요미"], "서울", "런닝맨 공식 깡깡 라인이 총집결해 퀴즈 참사를 일으킨 신년 특집입니다."),
         ]),
-        ("rm-sp-520-tazza-2", "전설의 타짜 2 & 3 — 지석진의 역습", "rm-era-4-new8", ["spy_mystery"], ["chase_mystery", "game_quiz"], ["타짜", "지석진", "이광수", "양세찬"], [
+        ("rm-sp-520-tazza-2", "전설의 타짜 2 & 3 — 지석진의 역습", "rm-era-4-new8", ["spy_mystery"], ["chase_mystery", "game_quiz"], [], [
             (522, "2020-09-27", "추석 특집 — 미국 vs 한국 짝꿍 미션", ["차태현"], "경기도", "절친 차태현이 함께해 명절 분위기를 띄운 추석 특집입니다."),
             (540, "2021-01-31", "누나들이 간다 — 차청화·김재화·신동미", ["차청화", "김재화", "신동미"], "서울", "대세 신스틸러 배우들의 거침없는 입담이 빛난 회차입니다."),
         ]),
-        ("rm-sp-610-modern-22", "유재석·지석진 18년 케미 & 양세찬 게임", "rm-era-5-modern", ["variety_mission"], ["game_quiz", "talk_special"], ["양세찬 게임", "지석진", "유재석", "깡깡"], [
+        ("rm-sp-610-modern-22", "유재석·지석진 18년 케미 & 양세찬 게임", "rm-era-5-modern", ["variety_mission"], ["game_quiz", "talk_special"], [], [
             (615, "2022-08-07", "꼬리에 꼬리를 무는 양세찬 게임 대란", ["하도권", "주우재", "이이경"], "서울", "석가모니 등 기상천외한 단어 추리로 밈을 탄생시킨 양세찬 게임 특집입니다."),
             (625, "2022-10-16", "지팔지꼰 — 지석진과 유재석의 18년 찐친 케미", [], "서울", "지석진 말실수와 유재석의 집요한 놀림이 쉴 틈 없이 터진 레전드 회차입니다."),
-            (660, "2023-06-25", "런닝맨 여름 먹방 대탐험", [], "서울·경기", "줄줄이 먹방 미션으로 시청자들의 식욕을 자극한 여름 밥친구 특집입니다."),
             (700, "2024-04-14", "700회 특집 — 14년 대장정 700회 라이브", [], "서울 상암동", "국내 버라이어티 사상 최장수 기록을 경신하며 700회를 자축한 기념 회차입니다."),
-            (720, "2024-09-22", "모찌 나가요 & 가을 운동회", ["주현영", "김아영"], "경기도", "유쾌한 게스트들과 함께한 가을 특집입니다."),
-            (750, "2025-04-20", "오픈런 쟁탈전 & 15주년 봄 소풍", [], "서울", "15주년을 향해 달리는 멤버들의 끝나지 않는 오픈런 레이스입니다."),
         ]),
     ]
     return extra
 
 
 _ALL_EXTRA = _expand_more_authentic_episodes()
-# Select the 15 rich multi-episode arcs + 1 curated 7012 single-episode legends collection
-# to land cleanly inside SPEC.md bounds (150-200 episodes / 60-80 specials).
+# Select rich multi-episode arcs + curated 7012 single-episode legends collection
+# to land cleanly inside SPEC.md bounds (150-200 eps / 60-80 specials) with high exact-EP coverage.
 _SELECTED_MULTI_IDS = {
     "rm-sp-004-science",
     "rm-sp-047-bigbang-early",
@@ -1051,16 +1057,41 @@ _SELECTED_MULTI_IDS = {
     "rm-sp-182-winter-olympics",
     "rm-sp-202-quiz-king",
     "rm-sp-278-xman",
-    "rm-sp-432-christmas-18",
     "rm-sp-446-mystery-hotel",
     "rm-sp-610-modern-22",
 }
 _CLASSIC_SINGLE_IDS = {
+    "rm-sp-034-uee",
+    "rm-sp-075-idol-king",
+    "rm-sp-080-retro-3",
+    "rm-sp-087-first-love",
+    "rm-sp-089-alice",
+    "rm-sp-099-kings-war",
     "rm-sp-100-gods",
+    "rm-sp-115-mud",
+    "rm-sp-128-money",
     "rm-sp-131-bounty",
+    "rm-sp-137-pabo-ondal",
+    "rm-sp-138-school",
+    "rm-sp-141-animal-kingdom",
+    "rm-sp-143-karaoke",
     "rm-sp-145-jungle-1",
+    "rm-sp-147-flower-boys",
+    "rm-sp-157-crime",
+    "rm-sp-162-king-idol",
+    "rm-sp-166-heirs",
+    "rm-sp-176-popular",
+    "rm-sp-192-land-tour",
+    "rm-sp-205-alba",
+    "rm-sp-213-actress",
+    "rm-sp-216-heroes",
+    "rm-sp-218-orchestra",
+    "rm-sp-224-polar",
+    "rm-sp-233-gold",
     "rm-sp-244-wedding",
+    "rm-sp-255-queen-summer",
     "rm-sp-261-5th-ghost",
+    "rm-sp-285-best5",
     "rm-sp-305-avengers-2",
     "rm-sp-318-yooims-4",
     "rm-sp-360-7th-family",
@@ -1100,6 +1131,47 @@ for sp in ALL_SPECIALS:
         DEDUPED_SPECIALS.append((sp_id, sp_title, era_id, fmts, cfmts, kws, cleaned_eps))
 
 
+def _rm_episode_themes_and_cross(
+    title_ko: str,
+    summary: str,
+    base_cfmts: list[str],
+) -> tuple[list[str], list[str]]:
+    text = f"{title_ko} {summary}"
+    themes: list[str] = []
+    if re.search(r"이름표|추격|방울|숨바꼭질|헌터|사냥|최강자전|아수라|100\s*vs\s*100|유임스본드|스파이|좀비|감옥|탈출", text):
+        themes.append("nametag_battle")
+    if re.search(r"배신|스파이|몰래카메라|속|해피\s*광수|트루|월요커플|케미|커플|절친|티키타카|브로맨스|단짝|짝꿍|찐친|황금\s*vs", text):
+        themes.append("betrayal_chemistry")
+    if re.search(r"초능력|롤롤|데스노트|시간여행|환생|어벤져스|히어로|신들의\s*전쟁|이상한\s*나라", text):
+        themes.append("superpower_fantasy")
+    if re.search(r"퀴즈|깡깡|빙고|타짜|딱지|양세찬\s*게임|당연하지|오답|진실|미션", text):
+        themes.append("quiz_kkangkkang")
+    if re.search(r"태국|홍콩|마카오|베트남|호주|두바이|일본|베이징|인도네시아|제주도|국토|해외|원정|드림컵|상하이|요코하마|스위스|영국", text):
+        themes.append("overseas_expedition")
+    if re.search(r"100회|200회|300회|500회|600회|700회|주년|굿바이|크리스마스|신년|연말|팬미팅|런닝구|노래방|아이돌|빅뱅|소녀시대|X맨|동창회", text):
+        themes.append("milestone_music")
+    if not themes:
+        themes.append("nametag_battle")
+
+    cross = list(base_cfmts)
+    def _add(cf: str) -> None:
+        if cf not in cross:
+            cross.append(cf)
+
+    if re.search(r"100회|200회|300회|500회|600회|700회|굿바이|주년|크리스마스|신년|연말|X맨|동창회", text):
+        _add(CrossFormatId.TALK_SPECIAL.value)
+    if re.search(r"노래방|아이돌|빅뱅|소녀시대|런닝구|팬미팅|콘서트", text):
+        _add(CrossFormatId.MUSIC_FESTIVAL.value)
+    if re.search(r"퀴즈|깡깡|딱지|빙고|양세찬\s*게임|타짜|올림픽|당연하지", text):
+        _add(CrossFormatId.GAME_QUIZ.value)
+    if re.search(r"이름표|방울|숨바꼭질|추격|스파이|유임스본드|좀비|귀신|헌터|범인|타짜", text):
+        _add(CrossFormatId.CHASE_MYSTERY.value)
+    if re.search(r"상황극|드라마|악녀|온달|임금|왕의|학교|연극부|야유회|분장", text):
+        _add(CrossFormatId.SKIT_OFFICE.value)
+
+    return themes, cross
+
+
 def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, str]]:
     """Build ~130-170 episodes and ~65 specials in chronological episode_number order."""
     raw_eps: list[dict[str, Any]] = []
@@ -1109,6 +1181,8 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]], 
     for sp_id, sp_title, era_id, fmts, cfmts, kws, ep_list in DEDUPED_SPECIALS:
         ep_ids: list[str] = []
         dates: list[str] = []
+        sp_cross_freq: dict[str, int] = {}
+        sp_themes_freq: dict[str, int] = {}
         for ep_num, air_date, title_ko, guests, location, summary in ep_list:
             ep_id = f"rm-s01-e{ep_num:03d}"
             ep_ids.append(ep_id)
@@ -1116,6 +1190,11 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]], 
             cast = _cast_for_ep(ep_num)
             clean_guests = [g for g in guests if g not in set(cast)]
             era_counts[era_id] = era_counts.get(era_id, 0) + 1
+            ep_themes, ep_cross = _rm_episode_themes_and_cross(title_ko, summary, cfmts)
+            for cf in ep_cross:
+                sp_cross_freq[cf] = sp_cross_freq.get(cf, 0) + 1
+            for th in ep_themes:
+                sp_themes_freq[th] = sp_themes_freq.get(th, 0) + 1
             raw_eps.append(
                 {
                     "episode_id": ep_id,
@@ -1136,25 +1215,30 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]], 
                     "runtime_min_est": 80,
                     "ontology": {
                         "format": fmts,
-                        "themes": ["nametag_battle", "betrayal_chemistry"],
+                        "themes": ep_themes,
                         "members_focus": ["group_all"],
                         "mood": ["high_tension", "comfort_laugh"],
                         "viewing_context": ["first_timer_pick", "meal_companion"] if len(ep_list) == 1 else ["binge_arc", "first_timer_pick"],
                         "intensity": "medium_engage",
                     },
-                    "cross_formats": cfmts,
+                    "cross_formats": ep_cross,
                     "relations": {
                         "prev_episode_id": None,
                         "next_episode_id": None,
                         "sequel_ids": [],
                         "related_special_ids": [],
                     },
-                    "sub_themes": ["nametag_battle"],
+                    "sub_themes": ep_themes,
                     "signature_moment_ko": title_ko,
                     "_match_keywords": kws + clean_guests,
                 }
             )
 
+        sp_cross = list(cfmts)
+        for cf, _ in sorted(sp_cross_freq.items(), key=lambda item: -item[1]):
+            if cf not in sp_cross:
+                sp_cross.append(cf)
+        sp_themes = [th for th, _ in sorted(sp_themes_freq.items(), key=lambda item: -item[1])][:3] or ["nametag_battle"]
         specials_draft.append(
             {
                 "special_id": sp_id,
@@ -1166,13 +1250,13 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]], 
                 "end_date": max(dates),
                 "ontology": {
                     "format": fmts,
-                    "themes": ["nametag_battle", "betrayal_chemistry"],
+                    "themes": sp_themes,
                     "members_focus": ["group_all"],
                     "mood": ["high_tension", "comfort_laugh"],
                     "viewing_context": ["first_timer_pick", "binge_arc"],
                     "intensity": "medium_engage",
                 },
-                "cross_formats": cfmts,
+                "cross_formats": sp_cross,
                 "special_type": "multi_arc" if len(ep_ids) >= 2 else "single_classic",
                 "entry_episode_id": ep_ids[0],
             }
@@ -1190,14 +1274,51 @@ def _build_draft_catalog() -> tuple[list[dict[str, Any]], list[dict[str, Any]], 
     return raw_eps, specials_draft, era_counts
 
 
+NOISE_SEARCH_TOKENS: set[str] = {
+    "특집", "레이스", "런닝맨", "대결", "전설", "탄생", "미션", "게임",
+    "모음", "모음집", "레전드", "마지막", "촬영", "준비", "출격", "개막",
+    "최후", "결전", "비밀", "추적", "전쟁", "반전", "1탄", "2탄", "3탄",
+    "1부", "2부", "3부", "완결", "피날레", "리턴즈", "특급", "스페셜",
+    "유재석", "지석진", "김종국", "하하", "개리", "송지효", "이광수",
+    "전소민", "양세찬", "지예은", "광수", "지효", "종국", "재석", "석진",
+    "세찬", "소민", "호랑이", "기린", "능력자", "에이스", "월요커플",
+    "해외", "커플", "게스트", "스타", "영웅", "추억", "눈물", "폭소",
+    "vs", "day", "d-day", "시작", "장면", "여름", "형제", "메리", "벌칙",
+    "모찌", "오픈런", "금고", "유재석의", "런닝맨을", "전설의", "케미",
+    "찐친", "말실수", "아티스트", "콜라보", "탐욕의", "캠핑", "생방송",
+    "괴도", "기부", "화제", "결산", "정식", "합류", "시즌", "소풍",
+    "쟁탈전", "크리스마스", "연말", "신년", "단체", "칼군무", "실행",
+    "대작전", "프로젝트", "글로벌", "리얼", "가족", "특산물", "먹방",
+    "왕좌의", "고비드", "신스틸러", "조회수", "어벤져스",
+    "이름표", "티키타카", "절대", "고수",
+}
+
+EXPLICIT_GUEST_MARKERS: tuple[str, ...] = (
+    "공효진", "정우성", "박보영", "수지", "류현진", "박지성", "김수현", "빅뱅",
+    "소녀시대", "최민수", "아이유", "추성훈", "송중기", "이다해", "김병만", "고수",
+    "한효주", "설인아", "박진영", "박희순", "공유", "차태현", "존박", "조정치",
+    "신세경", "보아", "이경규", "이동욱", "한혜진", "김우빈", "이종석", "지성",
+    "주지훈", "윤보미", "설현", "제니", "이다희", "이상엽", "강한나", "홍진영",
+    "조정석", "도경수", "이선빈", "여진구", "임시완", "이성경", "박신혜", "이승기",
+    "이대호", "박형식", "황희찬", "윤성빈", "강태오", "전효성", "주우재",
+)
+
+EXPLICIT_LOCATION_MARKERS: tuple[str, ...] = (
+    "마카오", "영국", "홍콩", "두바이", "호주", "베이징", "제주", "태국", "상하이",
+    "요코하마", "스위스", "베트남",
+)
+
+
 def _match_running_man_videos(
     episodes_draft: list[dict[str, Any]],
     candidates: list[dict[str, Any]],
 ) -> dict[str, list[dict[str, Any]]]:
     """
     Match Running Man episodes to official SBS Catch, SBS 빽능, and 런닝맨 공식 >=600s videos.
-    Strictly enforces Running Man title marker, bans cross-show contamination, rejects conflicting
-    episode numbers, enforces 7012 era guard (ep <= 324), and avoids numeric substring false matches.
+    Two-pass semantic matcher:
+      Pass 1: Exact EP.N / N회 matches first so specific episode uploads never get stolen.
+      Pass 2: High-precision semantic keyword matches (strict cast-tenure, guest, topic,
+              and location guards; max reuse <= 2; zero generic member-name false matches).
     """
     rm_cands = [
         c
@@ -1208,57 +1329,179 @@ def _match_running_man_videos(
     ]
 
     matched_by_ep: dict[str, list[dict[str, Any]]] = {}
-    used_vids: set[str] = set()
+    used_counts: dict[str, int] = {}
 
+    def _is_eligible_for_ep(ep: dict[str, Any], c: dict[str, Any], *, exact_ep_mode: bool = False) -> tuple[bool, set[int]]:
+        ep_num = ep["episode_number"]
+        t = c["title"]
+        found_nums = _extract_rm_ep_nums(t)
+        if found_nums and ep_num not in found_nums:
+            return False, found_nums
+
+        # Strict era & cast-tenure guards across all 5 RM eras
+        if ep_num <= 324 and re.search(r"전소민|양세찬|Somin|Sechan|지예은", t, re.I):
+            return False, found_nums
+        if ep_num > 324 and re.search(r"개리|Gary|Garry|월요\s*커플", t, re.I):
+            return False, found_nums
+        if ep_num > 559 and re.search(r"이광수|광수|Kwang-?soo|Gwangsoo", t, re.I):
+            return False, found_nums
+        if ep_num > 679 and re.search(r"전소민|Somin", t, re.I):
+            return False, found_nums
+        if ep_num < 733 and "지예은" in t:
+            return False, found_nums
+
+        if exact_ep_mode and ep_num in found_nums:
+            return True, found_nums
+
+        # Prevent 해피광수데이 / 복수의 미로 from matching unrelated episodes
+        if "해피광수데이" in t and ep_num not in (247, 263):
+            return False, found_nums
+        if "트루개리쇼" in t and ep_num != 60:
+            return False, found_nums
+        # Prevent generic 방울 레이스 compilation from matching 송중기 굿바이 (Ep 41)
+        if ep_num == 41 and "방울 레이스" in t:
+            return False, found_nums
+        # Prevent 2026 Ep 785 from reusing 2013 Ryu compilation
+        if ep_num == 785 and ("깡깡" in t or "모음집" in t):
+            return False, found_nums
+
+        ep_context = f"{ep['title_ko']} {ep['synopsis_ko']} {' '.join(ep.get('guests') or [])} {' '.join(ep.get('filming_locations') or [])}"
+
+        # Reject if compilation explicitly highlights a specific guest absent from this episode
+        for named_guest in EXPLICIT_GUEST_MARKERS:
+            if named_guest in t and named_guest not in ep_context:
+                return False, found_nums
+
+        # Reject if compilation explicitly highlights an overseas/special location absent from this episode
+        for loc in EXPLICIT_LOCATION_MARKERS:
+            if loc in t and loc not in ep_context:
+                return False, found_nums
+
+        # Reject horror/new-year/mukbang themed compilations on unrelated episodes
+        if re.search(r"납량특집|공포특집|귀신", t) and not re.search(r"공포|귀신|좀비|납량|담력|전율미궁", ep_context):
+            return False, found_nums
+        if re.search(r"신년\s*특집|신년\s*운세", t) and not (ep["air_date"][5:7] == "01" or "신년" in ep_context):
+            return False, found_nums
+        if "먹방 특집" in t and not re.search(r"먹방|요리|김장", ep_context):
+            return False, found_nums
+
+        return True, found_nums
+
+    # Pass 1: Exact EP.N / N회 match
     for ep in episodes_draft:
         ep_id = ep["episode_id"]
         ep_num = ep["episode_number"]
+        exact_scored: list[tuple[float, dict[str, Any]]] = []
+        for c in rm_cands:
+            if used_counts.get(c["id"], 0) >= 2:
+                continue
+            ok, found_nums = _is_eligible_for_ep(ep, c, exact_ep_mode=True)
+            if not ok or ep_num not in found_nums:
+                continue
+            unused_bonus = 30.0 if used_counts.get(c["id"], 0) == 0 else 0.0
+            dur_bonus = min(c["duration_sec"] / 300.0, 8.0)
+            exact_scored.append((unused_bonus + dur_bonus, c))
+
+        if exact_scored:
+            exact_scored.sort(key=lambda x: (-x[0], -x[1]["duration_sec"]))
+            best = exact_scored[0][1]
+            used_counts[best["id"]] = used_counts.get(best["id"], 0) + 1
+            tier = classify_candidate_tier(best["duration_sec"])
+            matched_by_ep[ep_id] = [
+                {
+                    "video_id": best["id"],
+                    "title": best["title"],
+                    "channel_id": best["channel_id"],
+                    "channel_name": best["channel_name"],
+                    "duration_sec": best["duration_sec"],
+                    "tier": tier.value,
+                    "match_confidence": 0.96,
+                    "match_reason": f"official_sbs_ep{ep_num}_exact:{best['channel_name']}",
+                }
+            ]
+
+    # Pass 2: High-precision semantic keyword match for remaining episodes (strict max reuse <= 2)
+    for ep in episodes_draft:
+        ep_id = ep["episode_id"]
+        if ep_id in matched_by_ep:
+            continue
+        ep_num = ep["episode_number"]
         title_ko = ep["title_ko"]
-        kws = list(ep.get("_match_keywords") or [])
+        guests = list(ep.get("guests") or [])
+        kws = [k for k in (ep.get("_match_keywords") or []) if k not in NOISE_SEARCH_TOKENS]
         title_tokens = [
             tok
-            for tok in re.split(r"[\s·—,\-()]+", title_ko)
-            if len(tok) >= 2 and not tok.isdigit() and not re.fullmatch(r"\d+(?:화|회|탄|부|년|주|명|인|대\d+)", tok)
+            for tok in re.split(r"[\s·—,\-()'\"]+", title_ko)
+            if len(tok) >= 2
+            and not tok.isdigit()
+            and not re.fullmatch(r"\d+(?:화|회|탄|부|년|주|명|인|대\d+|주년|km)", tok, re.I)
+            and tok not in NOISE_SEARCH_TOKENS
         ]
-        search_terms = [
-            t
-            for t in (kws + title_tokens)
-            if len(t) >= 2 and not t.isdigit() and not re.fullmatch(r"\d+[A-Za-z가-힣]?", t)
-        ]
+        # Deduplicate preserving order
+        search_terms: list[str] = []
+        for t in kws + guests + title_tokens:
+            if len(t) >= 2 and t not in search_terms and not t.isdigit():
+                search_terms.append(t)
+
+        # Episode-specific semantic aliases
+        if ep_num in (2, 3):
+            search_terms.append("방울 레이스")
+        if ep_num in (5, 6):
+            search_terms.append("방울 숨바꼭질")
+        if ep_num == 516:
+            search_terms.extend(["타짜", "tazza"])
+        if ep_num == 559:
+            search_terms.append("아프지망고")
+        if ep_num == 615:
+            search_terms.append("양세찬 게임")
+        if ep_num == 625:
+            search_terms.append("지팔지꼰")
+        if ep_num == 645:
+            search_terms.append("깡깡")
+        if ep_num == 745:
+            search_terms.append("산 넘어 깡깡")
+
+        if not search_terms:
+            continue
 
         scored: list[tuple[float, dict[str, Any]]] = []
         for c in rm_cands:
+            if used_counts.get(c["id"], 0) >= 2:
+                continue
+            ok, _ = _is_eligible_for_ep(ep, c, exact_ep_mode=False)
+            if not ok:
+                continue
             t = c["title"]
             t_low = t.lower()
 
-            # Reject conflicting explicit episode numbers (e.g. ep.288 on ep 57, 700회 on ep 79)
-            found_nums = {
-                int(m.group(1) or m.group(2))
-                for m in EXPLICIT_RM_EP_RE.finditer(t)
-            }
-            if found_nums and ep_num not in found_nums:
+            def _term_hits_title(term: str) -> bool:
+                tl = term.lower()
+                if tl == "승리":
+                    return "빅뱅" in t_low or bool(re.search(r"승리(?!에|를)", t))
+                if tl == "유리":
+                    return "소녀시대" in t_low or bool(re.search(r"유리(?!멘탈)", t))
+                if tl == "청하":
+                    return "청하" in t and "요청하" not in t
+                if tl.isascii():
+                    return bool(re.search(rf"\b{re.escape(tl)}\b", t_low))
+                return tl in t_low
+
+            hits = sum(1 for term in search_terms if _term_hits_title(term))
+            if hits == 0:
+                continue
+            # Single generic word match on a #런닝맨 #멤버 random clip is NOT sufficient
+            is_generic_short_clip = bool(re.search(r"#런닝맨\s+#", t) and not re.search(r"모음|특집|zip|Collection|tazza|Yang Sechan|지팔지꼰|산 넘어 깡깡|꽝손", t, re.I))
+            if is_generic_short_clip and hits < 2:
                 continue
 
-            # Strict 7012 era guard (2010-2016 ep <= 324 cannot match Somin/Sechan/Jiyeeun clips)
-            if ep_num <= 324 and re.search(r"전소민|양세찬|Somin|Sechan|지예은", t, re.I):
-                continue
+            score = hits * 12.0
+            if any(g.lower() in t_low for g in guests):
+                score += 10.0
 
-            score = 0.0
-            if ep_num in found_nums:
-                score += 30.0
-
-            for term in search_terms:
-                if term.lower() in t_low:
-                    score += 8.0
-
-            if score <= 0:
-                continue
-
-            if c["id"] not in used_vids:
-                score += 18.0
+            if used_counts.get(c["id"], 0) == 0:
+                score += 16.0
             elif c["duration_sec"] < 2400:
-                # Avoid reusing short highlights across unrelated episodes
-                score -= 15.0
+                score -= 10.0
 
             if c["duration_sec"] >= 2400:
                 score += 5.0
@@ -1272,10 +1515,10 @@ def _match_running_man_videos(
             continue
 
         best_score, best = scored[0]
-        if best_score < 8.0:
+        if best_score < 12.0:
             continue
 
-        used_vids.add(best["id"])
+        used_counts[best["id"]] = used_counts.get(best["id"], 0) + 1
         tier = classify_candidate_tier(best["duration_sec"])
         matched_by_ep[ep_id] = [
             {
@@ -1285,7 +1528,7 @@ def _match_running_man_videos(
                 "channel_name": best["channel_name"],
                 "duration_sec": best["duration_sec"],
                 "tier": tier.value,
-                "match_confidence": min(0.96, round(0.75 + min(best_score, 30.0) / 140.0, 2)),
+                "match_confidence": min(0.95, round(0.76 + min(best_score, 30.0) / 140.0, 2)),
                 "match_reason": f"official_sbs_match:{best['channel_name']}",
             }
         ]
@@ -1315,14 +1558,39 @@ def build_running_man(
         ("rm_bbaek_hongkong", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "런닝맨 홍콩", 30),
         ("rm_bbaek_dubai", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "런닝맨 두바이", 30),
         ("rm_bbaek_gang", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "런닝맨 깡깡", 40),
+        ("rm_bbaek_ep1", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "Running Man EP1", 10),
+        ("rm_bbaek_ep4", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "Running Man EP4", 10),
+        ("rm_bbaek_ep41", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan Ep. 41", 10),
+        ("rm_bbaek_ep51", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan Ep. 51", 10),
+        ("rm_bbaek_ep61", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan EP.61", 10),
+        ("rm_bbaek_ep121", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan EP.121", 10),
+        ("rm_bbaek_ep150", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan EP.150", 10),
+        ("rm_bbaek_ep151", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan EP.151", 10),
+        ("rm_bbaek_ep153", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "RunningMan EP.153", 10),
+        ("rm_bbaek_songjk", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "런닝맨 송중기", 20),
+        ("rm_bbaek_sjw", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", "런닝맨 정우성", 20),
         ("rm_off_search_ryu", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "류현진", 30),
         ("rm_off_search_tazza", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "타짜", 30),
         ("rm_off_search_fan", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "런닝구", 30),
         ("rm_off_search_600", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "600회", 30),
         ("rm_off_search_700", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "700회", 30),
+        ("rm_off_search_ysc", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "양세찬 게임", 20),
+        ("rm_off_search_kkang", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널", "산 넘어 깡깡", 15),
     ]
+    for _epn in (
+        11, 15, 25, 27, 34, 47, 53, 55, 57, 58, 60, 63, 64, 67, 68, 72, 75, 79,
+        80, 82, 87, 89, 94, 95, 98, 99, 100, 104, 109, 115, 118, 128, 130, 131,
+        137, 138, 140, 141, 143, 147, 155, 157, 159, 162, 166, 173, 176, 178,
+        179, 180, 184, 188, 189, 191, 192, 195, 199, 202, 203, 205, 208, 209,
+        213, 216, 218, 224, 233, 247, 255, 263, 267, 271, 277, 279, 285, 292,
+        295, 300, 318, 324, 327,
+    ):
+        channel_searches.append(
+            (f"rm_bbaek_ep{_epn}", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능", f"RunningMan EP.{_epn}", 8)
+        )
     playlists = [
         ("rm_bbaek_pl_zip", "PLiutUG5JYIAe7ejqXAOO6061srnPos5VX", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능"),
+        ("rm_bbaek_pl_rewind", "PLiutUG5JYIAdCIMJ9PosmVfUAEi1EKkLK", SBS_BBAEKNEUNG_CHANNEL_ID, "SBS 옛날 예능 - 빽능"),
         ("rm_off_pl_legend", "PLDUW2toqHcdMtz8Ruihyrmg-O1OZS20iS", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널"),
         ("rm_off_pl_zip", "PLDUW2toqHcdPI0HBp5mq-fyRC6JJLohIW", SBS_RM_OFFICIAL_CHANNEL_ID, "런닝맨 - 스브스 공식 채널"),
     ]
@@ -1378,7 +1646,7 @@ def build_running_man(
         short_title="런닝맨",
         network="SBS",
         years_label="2010–2026",
-        accent_color="#A663CC",
+        accent_color="#A855F7",
         logo_path="brand/running_man.png",
         episode_count=len(eps),
         special_count=len(sps),
@@ -1406,6 +1674,10 @@ def build_running_man(
         theme_labels={
             "nametag_battle": "이름표 뜯기·최강자전",
             "betrayal_chemistry": "배신·기린·월요커플",
+            "superpower_fantasy": "초능력·시간여행·히어로",
+            "quiz_kkangkkang": "깡깡 퀴즈·타짜·딱지",
+            "overseas_expedition": "해외 원정·드림컵",
+            "milestone_music": "기념 회차·팬미팅·무대",
         },
     )
     return bundle

@@ -290,7 +290,7 @@ export function EpisodesGuideView({
       filters.format ||
       filters.mood ||
       filters.onlyFullAvailable ||
-      filters.sort !== 'chronological'
+      (filters.sort !== 'chronological' && filters.sort !== 'balanced')
   );
 
   const updateFilter = <K extends keyof BrowseFilterState>(
@@ -511,7 +511,7 @@ export function EpisodesGuideView({
 
                 <select
                   aria-label="정렬 기준"
-                  value={filters.sort}
+                  value={filters.sort === 'balanced' ? 'chronological' : filters.sort}
                   onChange={(e) => updateFilter('sort', e.target.value as BrowseSortMode)}
                   className="min-h-[34px] w-full sm:w-auto px-2.5 rounded-[4px] bg-[#1E1E1E] text-[#E5E5E5] text-[12px] font-semibold border-b border-[rgba(245,242,235,0.14)] focus:outline-none focus:border-[#F5F2EB]/60 cursor-pointer"
                 >

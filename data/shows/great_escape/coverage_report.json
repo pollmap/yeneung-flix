@@ -1,35 +1,30 @@
 {
-  "generated_at": "2026-12-28T10:46:49Z",
+  "generated_at": "2026-12-28T14:51:49Z",
   "total_episodes": 52,
   "status_counts": {
     "full_available": 0,
-    "segmented_only": 0,
+    "segmented_only": 2,
     "official_compilation": 48,
-    "official_highlight": 0,
+    "official_highlight": 2,
     "partial_available": 0,
-    "unavailable_on_youtube": 4
+    "unavailable_on_youtube": 0
   },
   "tier_counts": {
     "original_full_part": 0,
     "original_single_full": 0,
-    "original_segmented_playlist": 0,
+    "original_segmented_playlist": 2,
     "official_episode_compilation": 48,
-    "official_episode_highlight": 0,
+    "official_episode_highlight": 2,
     "edited_highlight": 0,
     "edited_compilation": 0,
-    "unavailable": 4
+    "unavailable": 0
   },
-  "total_youtube_videos_scanned": 1747,
-  "unique_catalog_videos": 889,
-  "dedup_removed_total": 858,
+  "total_youtube_videos_scanned": 1917,
+  "unique_catalog_videos": 979,
+  "dedup_removed_total": 938,
   "excluded_edited_count": 0,
-  "excluded_live_or_invalid_count": 301,
-  "unmatched_episode_ids": [
-    "ge-s02-e01",
-    "ge-s02-e02",
-    "ge-s04-e01",
-    "ge-s04-e02"
-  ],
+  "excluded_live_or_invalid_count": 316,
+  "unmatched_episode_ids": [],
   "ko_source_counts": {
     "youtube_official": 0,
     "kowiki": 0,
@@ -37,9 +32,9 @@
     "enwiki_localized": 0
   },
   "thumbnail_probe_stats": {
-    "verified_live_count": 22,
+    "verified_live_count": 36,
     "optimistic_fallback_count": 0,
-    "maxres_count": 22,
+    "maxres_count": 36,
     "sd_count": 0,
     "hq_count": 0,
     "mq_count": 0,
