@@ -99,7 +99,8 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<NavTab>('home');
   const [urlMode, setUrlMode] = useState<YouTubeUrlMode>(() => loadSavedUrlMode());
 
-  // Shared search & filter state
+  // Shared browse filter state (isolated from quick SearchModal query so Ctrl+K never leaks 0-result filters into Browse tabs)
+  const [modalSearchQuery, setModalSearchQuery] = useState('');
   const [sharedQuery, setSharedQuery] = useState('');
   const [sharedCrossFormat, setSharedCrossFormat] = useState<CrossFormatId | ''>('');
   const [sharedFormat, setSharedFormat] = useState('');
@@ -168,6 +169,7 @@ export default function App() {
     (nextShow: ActiveShowFilter) => {
       setActiveShow(nextShow);
       setHeroShuffleIndex(0);
+      setSharedQuery('');
       setSpecialEraId('');
       setEpisodeEraId('');
       setEpisodeYear(null);
@@ -221,6 +223,7 @@ export default function App() {
     setActiveUniverse(nextUniverse);
     setActiveShow('all');
     setHeroShuffleIndex(0);
+    setSharedQuery('');
     setSpecialEraId('');
     setEpisodeEraId('');
     setEpisodeYear(null);
@@ -661,7 +664,7 @@ export default function App() {
           setActiveTab(tab);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
-        searchQuery={sharedQuery}
+        searchQuery={modalSearchQuery}
         onOpenSearch={() => setSearchModalOpen(true)}
         onShufflePick={handleHeaderShufflePick}
         urlMode={urlMode}
@@ -852,8 +855,8 @@ export default function App() {
       <SearchModal
         isOpen={searchModalOpen}
         onClose={() => setSearchModalOpen(false)}
-        query={sharedQuery}
-        onQueryChange={setSharedQuery}
+        query={modalSearchQuery}
+        onQueryChange={setModalSearchQuery}
         shows={shows}
         hub={hub}
         loadedShows={loadedShows}
